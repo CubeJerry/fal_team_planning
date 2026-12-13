@@ -59,7 +59,8 @@ Imported from the shared community FAL / FakeFAL tracking spreadsheets cataloged
 ├── .github/workflows/
 │   └── update_mal_data.yml              # Twice-daily cron (01:17 & 13:17 UTC) + on-demand multi-season dispatch
 ├── config/
-│   └── seasons.json                     # Master ON/OFF switch, auto-rollover window & per-season overrides
+│   ├── seasons.json                     # Master ON/OFF switch, auto-rollover window & per-season overrides
+│   └── winter_2027_team.example.json    # Editable team & weekly-conditions config for the DP rotation solver
 ├── data/
 │   ├── index.json                       # Auto-generated chronological catalog of all 18+ seasons & raw URLs
 │   └── <season_slug>/                   # Separate subfolder per season (fall_2022/ .. winter_2027/, ...)
@@ -75,13 +76,14 @@ Imported from the shared community FAL / FakeFAL tracking spreadsheets cataloged
 ├── docs/
 │   ├── fal_strategy_guide.md            # Evergreen distilled Moozooh FAL pre-season & in-season heuristics
 │   ├── gemini_scheduled_prompt.md       # Ready-to-paste daily Gemini Scheduled Action prompt
-│   ├── historical_calibration.md        # Empirical 2022–2026 calibration playbook
+│   ├── historical_calibration.md        # Evergreen 17-season empirical modeling & discussion playbook
 │   └── winter_2027_rules.md             # Season-specific FAL rules archive (add <season>_rules.md as needed)
 ├── scripts/
 │   ├── season_config.py                 # Shared season config loader, auto-rollover & FAL calendar estimator
 │   ├── fetch_mal_stats.py               # Multi-season MAL stats fetcher (Tenrai v1 / Jikan v4 compatible)
 │   ├── build_summary.py                 # Joins shows.csv + history.csv -> summaries, daily_growth.csv & index.json
 │   ├── query_history.py                 # Longitudinal query CLI (N days ago, date ranges, anime curves)
+│   ├── optimize_rotation.py             # Exact & risk-aware DP solver for Swaps, Aces, Wildcards & gatekeeping
 │   └── import_retrospective_sheets.py   # Zero-dependency importer for historical FAL .xlsx tracking sheets
 └── requirements.txt
 ```
@@ -139,6 +141,28 @@ python scripts/query_history.py --season winter_2027 --as-of 2026-12-25 --days-a
 python scripts/query_history.py --season winter_2027 --mal-id 61035 --format markdown
 python scripts/query_history.py --season winter_2027 --search "Sakamoto" --format csv
 ```
+
+---
+
+## DP Rotation, Ace-Carousel & Wildcard Optimizer
+
+Use [`scripts/optimize_rotation.py`](scripts/optimize_rotation.py) (zero external dependencies) to compute the mathematically optimal **Active 5 / Bench 3 rotation**, **Ace order** (`+75,000` / `−5,000`), **4-swap budget**, and **Wildcard choice** (`Booster +10,000` vs. `Extra Swap −5,000` in W10–W13), with an analytical Gaussian risk model (`--uncertainty`) that penalizes coin-flip Aces and near-cap landmines:
+
+```bash
+# 1. Pre-season portfolio simulation (optimizes which 5 of 8 start Active in Week 1)
+python scripts/optimize_rotation.py --team-file config/winter_2027_team.example.json --optimize-start --uncertainty 0.08
+
+# 2. Live mid-season weekly decision (update observed stats, hiatus_weeks, or overrides in your JSON)
+python scripts/optimize_rotation.py --team-file my_team.json --from-week 6 --uncertainty 0.06
+
+# 3. Historical or ongoing-season backtest directly from data/<season>/fal_weekly.csv
+python scripts/optimize_rotation.py --season fall_2026 --from-week 12 --swaps-used 3 \
+  --active "Ao no Hako Season 2,Koori no Jouheki 2nd Season,Seitokai ni mo Ana wa Aru!,Yasei no Last Boss ga Arawareta! 2nd Season,Hotaru no Yomeiri" \
+  --already-aced "Ao no Hako Season 2,Koori no Jouheki 2nd Season,Seitokai ni mo Ana wa Aru!,Hotaru no Yomeiri,Tensei shitara Ken deshita II" \
+  --team "Ao no Hako Season 2,Koori no Jouheki 2nd Season,Seitokai ni mo Ana wa Aru!,Yasei no Last Boss ga Arawareta! 2nd Season,Hotaru no Yomeiri,Tensei shitara Ken deshita II,Doumo,Ranma"
+```
+
+Per-show JSON fields support **any weekly condition**: `premiere_week`, `days_before_w1_cutoff` (models W1 broadcast-day gatekeeping), `finale_week` / `disc_shape` (`w12_finale`, `w13_finale`, `early_finale`, `ep1_spike`, `backloaded`), `score_drift_total`, `hiatus_weeks`, `observed` (auto-anchors future weeks to live actuals), and week-specific `overrides`.
 
 ---
 
