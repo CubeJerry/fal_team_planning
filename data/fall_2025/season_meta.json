@@ -1,0 +1,35 @@
+{
+  "season_slug": "fall_2025",
+  "source_type": "retrospective_sheet",
+  "source_sheet_id": "1uGxnqlZM2LS-Vec0__YwGdHDWcV9TZ6BskAGwB9JMYw",
+  "source_sheet_url": "https://docs.google.com/spreadsheets/d/1uGxnqlZM2LS-Vec0__YwGdHDWcV9TZ6BskAGwB9JMYw",
+  "is_fakefal": false,
+  "participants": 18537,
+  "season_status": "ended",
+  "season_start_utc": "2025-09-28T22:00:00Z",
+  "season_end_utc": "2025-12-28T22:00:00Z",
+  "ace_threshold": 60000,
+  "disqualified_listed": [
+    "One Punch Man 3",
+    "Spy x Family Season 3"
+  ],
+  "weeks_recorded": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "shows_count": 65,
+  "eligible_count": 63,
+  "history_rows": 910
+}

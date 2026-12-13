@@ -1,0 +1,586 @@
+date_utc,snapshot_timestamp_utc,mal_id,title,type,fal_eligible,is_sequel,episodes,aired_from,fal_premiere_week,plan_to_watch,favorites,fav_to_ptw_ratio,members,watching,completed,on_hold,dropped,score,scored_by,ptw_delta_prev_day,ptw_pct_prev_day,fav_delta_prev_day,fav_pct_prev_day,ptw_delta_since_first,ptw_pct_since_first,fav_delta_since_first,fav_pct_since_first,days_since_first_seen
+2022-10-09,2022-10-09T22:00:00Z,30455,Eternal Boys,TV,True,False,,,Week 1,,,,652,652,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,42962,Uzaki-chan wa Asobitai! Double,TV,True,False,,,Week 1,,,,33700,33700,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,43771,Muv-Luv Alternative 2nd Season,TV,True,True,,,Week 1,,,,2322,2322,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,46654,IDOLiSH7: Third Beat! Part 2,TV,True,True,,,Week 1,,,,1614,1614,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,47917,Bocchi the Rock!,TV,True,False,,,Week 1,,,,12095,12095,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,48316,Kage no Jitsuryokusha ni Naritakute!,TV,True,False,,,Week 1,,,,47213,47213,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,48491,Yama no Susume: Next Summit,TV,True,False,,,Week 1,,,,3134,3134,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,48542,Do It Yourself!!,TV,True,False,,,Week 1,,,,15690,15690,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,49304,Seiken Densetsu: Legend of Mana - The Teardrop Crystal,TV,True,False,,,Week 1,,,,3178,3178,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,49533,Uchi no Shishou wa Shippo ga Nai,TV,True,False,,,Week 1,,,,5602,5602,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,49596,Blue Lock,TV,True,False,,,Week 1,,,,45876,45876,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,49709,Fumetsu no Anata e 2nd Season,TV,True,True,,,Week 3+,,,,0,0,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,49784,Mairimashita! Iruma-kun 3rd Season,TV,True,True,,,Week 1,,,,16084,16084,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,49828,Kidou Senshi Gundam: Suisei no Majo,TV,True,False,,,Week 1,,,,22311,22311,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,49849,Shinmai Renkinjutsushi no Tenpo Keiei,TV,True,False,,,Week 1,,,,12074,12074,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,49891,Tensei shitara Ken deshita,TV,True,False,,,Week 1,,,,43726,43726,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,49979,Akuyaku Reijou nano de Last Boss wo Kattemimashita,TV,True,False,,,Week 1,,,,31961,31961,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,50010,KanColle: Itsuka Ano Umi de,TV,True,False,,,Week 3+,,,,0,0,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,50348,Peter Grill to Kenja no Jikan: Super Extra,TV,True,False,,,Week 1,,,,1290,1290,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,50425,"Fuufu Ijou, Koibito Miman.",TV,True,False,,,Week 1,,,,6535,6535,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,50528,Golden Kamuy 4th Season,TV,True,True,,,Week 1,,,,15226,15226,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,50552,Yowamushi Pedal: Limit Break,TV,True,False,,,Week 1,,,,2184,2184,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,50559,Obake Zukan!,TV,True,False,,,Week 1,,,,10,10,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,50590,Koukyuu no Karasu,TV,True,False,,,Week 1,,,,14694,14694,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,50638,C Danchi,TV,True,False,,,Week 1,,,,4484,4484,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,50663,Poputepipikku 2nd Season,TV,True,True,,,Week 1,,,,8482,8482,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,50710,Urusei Yatsura (2022),TV,True,False,,,Week 2,,,,0,0,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,50923,Mushikaburi-hime,TV,True,False,,,Week 1,,,,9291,9291,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,51098,Shinobi no Ittoki,TV,True,False,,,Week 1,,,,27547,27547,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,51128,Noumin Kanren no Skill bakka Agetetara Nazeka Tsuyoku Natta.,TV,True,False,,,Week 1,,,,21268,21268,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,51212,Futoku no Guild,TV,True,False,,,Week 1,,,,10928,10928,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,51293,Megaton-kyuu Musashi 2nd Season,TV,True,True,,,Week 1,,,,240,240,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,51306,Duel Masters Win,TV,True,False,,,Week 1,,,,40,40,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,51403,Renai Flops,TV,True,False,,,Week 2,,,,0,0,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,51464,4-nin wa Sorezore Uso wo Tsuku,TV,True,False,,,Week 3+,,,,0,0,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,51680,Cool Doji Danshi,TV,True,False,,,Week 3+,,,,0,0,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,51986,Meitantei Conan: Hannin no Hanzawa-san,TV,True,False,,,Week 1,,,,946,946,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,52046,"Yuusha Party wo Tsuihou sareta Beast Tamer, Saikyoushu no Nekomimi Shoujo 
+to Deau",TV,True,False,,,Week 1,,,,24690,24690,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,52193,Akiba Meido Sensou,TV,True,False,,,Week 1,,,,16363,16363,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,52319,Vazzrock The Animation,TV,True,False,,,Week 1,,,,790,790,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,52381,Aru Asa Dummy Head Mic ni Natteita Ore-kun no Jinsei,TV,True,False,,,Week 3+,,,,0,0,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,52460,Punirunes,TV,True,False,,,Week 1,,,,64,64,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,52935,Pui Pui Molcar: Driving School,TV,True,False,,,Week 1,,,,380,380,0,,,,,,,,,,,,,0.0
+2022-10-09,2022-10-09T22:00:00Z,52964,Sylvanian Families: Freya no Happy Diary,TV,True,False,,,Week 1,,,,12,12,0,,,,,,,,,,,,,0.0
+2022-10-16,2022-10-16T22:00:00Z,30455,Eternal Boys,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,42962,Uzaki-chan wa Asobitai! Double,TV,True,False,,,Week 1,,,,41157,41157,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,43771,Muv-Luv Alternative 2nd Season,TV,True,True,,,Week 1,,,,,,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,46654,IDOLiSH7: Third Beat! Part 2,TV,True,True,,,Week 1,,,,,,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,47917,Bocchi the Rock!,TV,True,False,,,Week 1,,,,26327,26327,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,48316,Kage no Jitsuryokusha ni Naritakute!,TV,True,False,,,Week 1,,,,69747,69747,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,48491,Yama no Susume: Next Summit,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,48542,Do It Yourself!!,TV,True,False,,,Week 1,,,,22665,22665,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,49304,Seiken Densetsu: Legend of Mana - The Teardrop Crystal,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,49533,Uchi no Shishou wa Shippo ga Nai,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,49596,Blue Lock,TV,True,False,,,Week 1,,,,110279,110279,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,49709,Fumetsu no Anata e 2nd Season,TV,True,True,,,Week 3+,,,,0,0,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,49784,Mairimashita! Iruma-kun 3rd Season,TV,True,True,,,Week 1,,,,30392,30392,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,49828,Kidou Senshi Gundam: Suisei no Majo,TV,True,False,,,Week 1,,,,29323,29323,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,49849,Shinmai Renkinjutsushi no Tenpo Keiei,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,49891,Tensei shitara Ken deshita,TV,True,False,,,Week 1,,,,56085,56085,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,49979,Akuyaku Reijou nano de Last Boss wo Kattemimashita,TV,True,False,,,Week 1,,,,39175,39175,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,50010,KanColle: Itsuka Ano Umi de,TV,True,False,,,Week 3+,,,,0,0,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,50348,Peter Grill to Kenja no Jikan: Super Extra,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,50425,"Fuufu Ijou, Koibito Miman.",TV,True,False,,,Week 1,,,,35021,35021,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,50528,Golden Kamuy 4th Season,TV,True,True,,,Week 1,,,,19706,19706,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,50552,Yowamushi Pedal: Limit Break,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,50559,Obake Zukan!,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,50590,Koukyuu no Karasu,TV,True,False,,,Week 1,,,,18345,18345,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,50638,C Danchi,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,50663,Poputepipikku 2nd Season,TV,True,True,,,Week 1,,,,,,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,50710,Urusei Yatsura (2022),TV,True,False,,,Week 2,,,,24725,24725,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,50923,Mushikaburi-hime,TV,True,False,,,Week 1,,,,14278,14278,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,51098,Shinobi no Ittoki,TV,True,False,,,Week 1,,,,37220,37220,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,51128,Noumin Kanren no Skill bakka Agetetara Nazeka Tsuyoku Natta.,TV,True,False,,,Week 1,,,,27236,27236,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,51212,Futoku no Guild,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,51293,Megaton-kyuu Musashi 2nd Season,TV,True,True,,,Week 1,,,,,,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,51306,Duel Masters Win,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,51403,Renai Flops,TV,True,False,,,Week 2,,,,13042,13042,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,51464,4-nin wa Sorezore Uso wo Tsuku,TV,True,False,,,Week 3+,,,,,,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,51680,Cool Doji Danshi,TV,True,False,,,Week 3+,,,,,,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,51986,Meitantei Conan: Hannin no Hanzawa-san,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,52046,"Yuusha Party wo Tsuihou sareta Beast Tamer, Saikyoushu no Nekomimi Shoujo 
+to Deau",TV,True,False,,,Week 1,,,,32994,32994,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,52193,Akiba Meido Sensou,TV,True,False,,,Week 1,,,,27899,27899,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,52319,Vazzrock The Animation,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,52381,Aru Asa Dummy Head Mic ni Natteita Ore-kun no Jinsei,TV,True,False,,,Week 3+,,,,,,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,52460,Punirunes,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,52935,Pui Pui Molcar: Driving School,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,7.0
+2022-10-16,2022-10-16T22:00:00Z,52964,Sylvanian Families: Freya no Happy Diary,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,7.0
+2022-10-23,2022-10-23T22:00:00Z,30455,Eternal Boys,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,42962,Uzaki-chan wa Asobitai! Double,TV,True,False,,,Week 1,,,,45053,45053,0,,,7.36,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,43771,Muv-Luv Alternative 2nd Season,TV,True,True,,,Week 1,,,,,,0,,,,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,46654,IDOLiSH7: Third Beat! Part 2,TV,True,True,,,Week 1,,,,,,0,,,,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,47917,Bocchi the Rock!,TV,True,False,,,Week 1,,,,33362,33362,0,,,8.28,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,48316,Kage no Jitsuryokusha ni Naritakute!,TV,True,False,,,Week 1,,,,82355,82355,0,,,7.71,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,48491,Yama no Susume: Next Summit,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,48542,Do It Yourself!!,TV,True,False,,,Week 1,,,,26359,26359,0,,,7.54,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,49304,Seiken Densetsu: Legend of Mana - The Teardrop Crystal,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,49533,Uchi no Shishou wa Shippo ga Nai,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,49596,Blue Lock,TV,True,False,,,Week 1,,,,133365,133365,0,,,8.33,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,49709,Fumetsu no Anata e 2nd Season,TV,True,True,,,Week 3+,,,,10316,10316,0,,,8.14,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,49784,Mairimashita! Iruma-kun 3rd Season,TV,True,True,,,Week 1,,,,36023,36023,0,,,8.18,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,49828,Kidou Senshi Gundam: Suisei no Majo,TV,True,False,,,Week 1,,,,33073,33073,0,,,8.08,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,49849,Shinmai Renkinjutsushi no Tenpo Keiei,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,49891,Tensei shitara Ken deshita,TV,True,False,,,Week 1,,,,62881,62881,0,,,7.40,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,49979,Akuyaku Reijou nano de Last Boss wo Kattemimashita,TV,True,False,,,Week 1,,,,43543,43543,0,,,7.50,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,50010,KanColle: Itsuka Ano Umi de,TV,True,False,,,Week 3+,,,,,,0,,,,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,50348,Peter Grill to Kenja no Jikan: Super Extra,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,50425,"Fuufu Ijou, Koibito Miman.",TV,True,False,,,Week 1,,,,45541,45541,0,,,7.40,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,50528,Golden Kamuy 4th Season,TV,True,True,,,Week 1,,,,21916,21916,0,,,8.35,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,50552,Yowamushi Pedal: Limit Break,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,50559,Obake Zukan!,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,50590,Koukyuu no Karasu,TV,True,False,,,Week 1,,,,20239,20239,0,,,7.33,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,50638,C Danchi,TV,True,False,,,Week 1,,,,,,,,,,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,50663,Poputepipikku 2nd Season,TV,True,True,,,Week 1,,,,,,0,,,,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,50710,Urusei Yatsura (2022),TV,True,False,,,Week 2,,,,35996,35996,0,,,7.42,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,50923,Mushikaburi-hime,TV,True,False,,,Week 1,,,,16855,16855,0,,,7.24,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,51098,Shinobi no Ittoki,TV,True,False,,,Week 1,,,,41287,41287,0,,,6.60,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,51128,Noumin Kanren no Skill bakka Agetetara Nazeka Tsuyoku Natta.,TV,True,False,,,Week 1,,,,29842,29842,0,,,6.11,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,51212,Futoku no Guild,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,51293,Megaton-kyuu Musashi 2nd Season,TV,True,True,,,Week 1,,,,,,0,,,,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,51306,Duel Masters Win,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,51403,Renai Flops,TV,True,False,,,Week 2,,,,18793,18793,0,,,6.74,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,51464,4-nin wa Sorezore Uso wo Tsuku,TV,True,False,,,Week 3+,,,,,,0,,,,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,51680,Cool Doji Danshi,TV,True,False,,,Week 3+,,,,,,0,,,,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,51986,Meitantei Conan: Hannin no Hanzawa-san,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,52046,"Yuusha Party wo Tsuihou sareta Beast Tamer, Saikyoushu no Nekomimi Shoujo 
+to Deau",TV,True,False,,,Week 1,,,,38369,38369,0,,,7.00,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,52193,Akiba Meido Sensou,TV,True,False,,,Week 1,,,,33363,33363,0,,,7.61,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,52319,Vazzrock The Animation,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,52381,Aru Asa Dummy Head Mic ni Natteita Ore-kun no Jinsei,TV,True,False,,,Week 3+,,,,,,0,,,,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,52460,Punirunes,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,52935,Pui Pui Molcar: Driving School,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,14.0
+2022-10-23,2022-10-23T22:00:00Z,52964,Sylvanian Families: Freya no Happy Diary,TV,True,False,,,Week 1,,,,,,0,,,,,,,,,,,,,14.0
+2022-10-31,2022-10-31T02:05:00Z,30455,Eternal Boys,TV,True,False,,,Week 1,,36,,1837,1647,2,,190,6.23,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,42962,Uzaki-chan wa Asobitai! Double,TV,True,False,,,Week 1,,609,,48818,47896,14,,922,7.37,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,43771,Muv-Luv Alternative 2nd Season,TV,True,True,,,Week 1,,38,,3772,3623,1,,149,6.63,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,46654,IDOLiSH7: Third Beat! Part 2,TV,True,True,,,Week 1,,81,,2444,2324,0,,120,8.07,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,47917,Bocchi the Rock!,TV,True,False,,,Week 1,,482,,39473,39019,7,,454,8.37,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,48316,Kage no Jitsuryokusha ni Naritakute!,TV,True,False,,,Week 1,,1908,,93773,91709,16,,2064,7.74,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,48491,Yama no Susume: Next Summit,TV,True,False,,,Week 1,,36,,4761,4493,0,,268,7.15,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,48542,Do It Yourself!!,TV,True,False,,,Week 1,,178,,29703,28651,3,,1052,7.56,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,49304,Seiken Densetsu: Legend of Mana - The Teardrop Crystal,TV,True,False,,,Week 1,,45,,6144,4922,0,,1222,5.88,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,49533,Uchi no Shishou wa Shippo ga Nai,TV,True,False,,,Week 1,,22,,8147,6747,0,,1400,6.32,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,49596,Blue Lock,TV,True,False,,,Week 1,,2242,,148816,147362,18,,1454,8.27,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,49709,Fumetsu no Anata e 2nd Season,TV,True,True,,,Week 3+,,790,,39866,39719,5,,147,8.21,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,49784,Mairimashita! Iruma-kun 3rd Season,TV,True,True,,,Week 1,,678,,40412,40191,7,,221,8.19,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,49828,Kidou Senshi Gundam: Suisei no Majo,TV,True,False,,,Week 1,,333,,36159,35517,1,,642,8.03,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,49849,Shinmai Renkinjutsushi no Tenpo Keiei,TV,True,False,,,Week 1,,87,,19308,18091,3,,1217,6.71,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,49891,Tensei shitara Ken deshita,TV,True,False,,,Week 1,,563,,69357,67442,6,,1915,7.40,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,49979,Akuyaku Reijou nano de Last Boss wo Kattemimashita,TV,True,False,,,Week 1,,305,,48112,46408,2,,1704,7.48,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,50010,KanColle: Itsuka Ano Umi de,TV,True,False,,,Week 3+,,147,,10,10,1,,0,,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,50348,Peter Grill to Kenja no Jikan: Super Extra,TV,True,False,,,Week 1,,112,,13102,12742,4,,360,6.42,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,50425,"Fuufu Ijou, Koibito Miman.",TV,True,False,,,Week 1,,437,,54518,53147,11,,1371,7.46,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,50528,Golden Kamuy 4th Season,TV,True,True,,,Week 1,,248,,23458,23320,2,,138,8.34,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,50552,Yowamushi Pedal: Limit Break,TV,True,False,,,Week 1,,101,,5662,5540,2,,122,7.58,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,50559,Obake Zukan!,TV,True,False,,,Week 1,,0,,54,22,0,,32,,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,50590,Koukyuu no Karasu,TV,True,False,,,Week 1,,161,,22851,21505,0,,1346,7.33,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,50638,C Danchi,TV,True,False,,,Week 1,,79,,7182,6548,2644,,634,5.42,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,50663,Poputepipikku 2nd Season,TV,True,True,,,Week 1,,93,,12904,12567,0,,337,7.44,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,50710,Urusei Yatsura (2022),TV,True,False,,,Week 2,,495,,42831,41141,3,,1690,7.40,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,50923,Mushikaburi-hime,TV,True,False,,,Week 1,,226,,19227,18329,3,,898,7.23,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,51098,Shinobi no Ittoki,TV,True,False,,,Week 1,,413,,46972,43383,4,,3589,6.46,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,51128,Noumin Kanren no Skill bakka Agetetara Nazeka Tsuyoku Natta.,TV,True,False,,,Week 1,,252,,34869,31621,3,,3248,6.02,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,51212,Futoku no Guild,TV,True,False,,,Week 1,,128,,21202,19645,5,,1557,6.20,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,51293,Megaton-kyuu Musashi 2nd Season,TV,True,True,,,Week 1,,5,,765,690,0,,75,6.27,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,51306,Duel Masters Win,TV,True,False,,,Week 1,,1,,92,42,0,,50,,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,51403,Renai Flops,TV,True,False,,,Week 2,,198,,22833,21612,4,,1221,6.65,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,51464,4-nin wa Sorezore Uso wo Tsuku,TV,True,False,,,Week 3+,,57,,9179,8457,4,,722,6.78,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,51680,Cool Doji Danshi,TV,True,False,,,Week 3+,,178,,9369,9045,0,,324,7.23,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,51986,Meitantei Conan: Hannin no Hanzawa-san,TV,True,False,,,Week 1,,16,,2089,1967,0,,122,6.79,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,52046,"Yuusha Party wo Tsuihou sareta Beast Tamer, Saikyoushu no Nekomimi Shoujo 
+to Deau",TV,True,False,,,Week 1,,317,,44101,42551,8,,1550,7.02,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,52193,Akiba Meido Sensou,TV,True,False,,,Week 1,,156,,37599,36265,7,,1334,7.59,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,52319,Vazzrock The Animation,TV,True,False,,,Week 1,,23,,1481,953,0,,528,4.96,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,52381,Aru Asa Dummy Head Mic ni Natteita Ore-kun no Jinsei,TV,True,False,,,Week 3+,,44,,4372,3938,1,,434,5.56,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,52460,Punirunes,TV,True,False,,,Week 1,,1,,142,88,0,,54,,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,52935,Pui Pui Molcar: Driving School,TV,True,False,,,Week 1,,15,,1329,1264,1,,65,6.98,,,,,,,,,,21.17
+2022-10-31,2022-10-31T02:05:00Z,52964,Sylvanian Families: Freya no Happy Diary,TV,True,False,,,Week 1,,0,,62,26,1,,36,,,,,,,,,,,21.17
+2022-11-06,2022-11-06T22:00:00Z,30455,Eternal Boys,TV,True,False,,,Week 1,,39,,2099,1863,1,,236,6.26,,,,3,8.33,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,42962,Uzaki-chan wa Asobitai! Double,TV,True,False,,,Week 1,,627,,51625,50547,10,,1078,7.38,,,,18,2.96,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,43771,Muv-Luv Alternative 2nd Season,TV,True,True,,,Week 1,,40,,3941,3775,0,,166,6.64,,,,2,5.26,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,46654,IDOLiSH7: Third Beat! Part 2,TV,True,True,,,Week 1,,87,,2571,2445,0,,126,8.10,,,,6,7.41,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,47917,Bocchi the Rock!,TV,True,False,,,Week 1,,749,,46301,45734,12,,567,8.48,,,,267,55.39,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,48316,Kage no Jitsuryokusha ni Naritakute!,TV,True,False,,,Week 1,,2114,,103724,101220,21,,2504,7.77,,,,206,10.80,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,48491,Yama no Susume: Next Summit,TV,True,False,,,Week 1,,37,,5030,4731,0,,299,7.18,,,,1,2.78,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,48542,Do It Yourself!!,TV,True,False,,,Week 1,,203,,31473,30209,2,,1264,7.55,,,,25,14.04,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,49304,Seiken Densetsu: Legend of Mana - The Teardrop Crystal,TV,True,False,,,Week 1,,47,,6344,4938,0,,1406,5.81,,,,2,4.44,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,49533,Uchi no Shishou wa Shippo ga Nai,TV,True,False,,,Week 1,,26,,8363,6827,0,,1536,6.32,,,,4,18.18,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,49596,Blue Lock,TV,True,False,,,Week 1,,2451,,160180,158273,40,,1907,8.25,,,,209,9.32,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,49709,Fumetsu no Anata e 2nd Season,TV,True,True,,,Week 3+,,826,,49329,49046,5,,283,8.17,,,,36,4.56,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,49784,Mairimashita! Iruma-kun 3rd Season,TV,True,True,,,Week 1,,727,,43850,43600,12,,250,8.19,,,,49,7.23,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,49828,Kidou Senshi Gundam: Suisei no Majo,TV,True,False,,,Week 1,,366,,38192,37435,2,,757,8.01,,,,33,9.91,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,49849,Shinmai Renkinjutsushi no Tenpo Keiei,TV,True,False,,,Week 1,,97,,20242,18811,0,,1431,6.68,,,,10,11.49,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,49891,Tensei shitara Ken deshita,TV,True,False,,,Week 1,,631,,73672,71449,7,,2223,7.39,,,,68,12.08,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,49979,Akuyaku Reijou nano de Last Boss wo Kattemimashita,TV,True,False,,,Week 1,,333,,50718,48745,13,,1973,7.48,,,,28,9.18,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,50010,KanColle: Itsuka Ano Umi de,TV,True,False,,,Week 3+,,165,,2536,2466,0,,70,7.09,,,,18,12.24,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,50348,Peter Grill to Kenja no Jikan: Super Extra,TV,True,False,,,Week 1,,116,,14065,13625,8,,440,6.37,,,,4,3.57,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,50425,"Fuufu Ijou, Koibito Miman.",TV,True,False,,,Week 1,,540,,60468,58824,13,,1644,7.50,,,,103,23.57,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,50528,Golden Kamuy 4th Season,TV,True,True,,,Week 1,,260,,24522,24355,5,,167,8.33,,,,12,4.84,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,50552,Yowamushi Pedal: Limit Break,TV,True,False,,,Week 1,,107,,6001,5865,1,,136,7.58,,,,6,5.94,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,50559,Obake Zukan!,TV,True,False,,,Week 1,,0,,60,24,0,,36,,,,,0,,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,50590,Koukyuu no Karasu,TV,True,False,,,Week 1,,173,,23934,22371,1,,1563,7.33,,,,12,7.45,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,50638,C Danchi,TV,True,False,,,Week 1,,86,,7666,6970,3339,,696,5.39,,,,7,8.86,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,50663,Poputepipikku 2nd Season,TV,True,True,,,Week 1,,100,,13535,13155,0,,380,7.45,,,,7,7.53,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,50710,Urusei Yatsura (2022),TV,True,False,,,Week 2,,544,,47049,44812,7,,2237,7.37,,,,49,9.90,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,50923,Mushikaburi-hime,TV,True,False,,,Week 1,,243,,20525,19399,1,,1126,7.20,,,,17,7.52,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,51098,Shinobi no Ittoki,TV,True,False,,,Week 1,,449,,49383,44753,7,,4630,6.32,,,,36,8.72,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,51128,Noumin Kanren no Skill bakka Agetetara Nazeka Tsuyoku Natta.,TV,True,False,,,Week 1,,266,,36864,32983,8,,3881,5.93,,,,14,5.56,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,51212,Futoku no Guild,TV,True,False,,,Week 1,,137,,21090,21090,,,,,,,,9,7.03,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,51293,Megaton-kyuu Musashi 2nd Season,TV,True,True,,,Week 1,,6,,791,705,0,,86,6.25,,,,1,20.00,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,51306,Duel Masters Win,TV,True,False,,,Week 1,,1,,103,48,0,,55,,,,,0,0.00,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,51403,Renai Flops,TV,True,False,,,Week 2,,228,,25732,24200,5,,1532,6.63,,,,30,15.15,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,51464,4-nin wa Sorezore Uso wo Tsuku,TV,True,False,,,Week 3+,,60,,9048,9048,,,,,,,,3,5.26,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,51680,Cool Doji Danshi,TV,True,False,,,Week 3+,,189,,10548,10548,,,,,,,,11,6.18,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,51986,Meitantei Conan: Hannin no Hanzawa-san,TV,True,False,,,Week 1,,18,,2240,2100,0,,140,6.80,,,,2,12.50,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,52046,"Yuusha Party wo Tsuihou sareta Beast Tamer, Saikyoushu no Nekomimi Shoujo 
+to Deau",TV,True,False,,,Week 1,,365,,48132,46332,10,,1800,7.03,,,,48,15.14,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,52193,Akiba Meido Sensou,TV,True,False,,,Week 1,,183,,39918,38262,6,,1656,7.57,,,,27,17.31,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,52319,Vazzrock The Animation,TV,True,False,,,Week 1,,24,,1530,970,0,,560,4.90,,,,1,4.35,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,52381,Aru Asa Dummy Head Mic ni Natteita Ore-kun no Jinsei,TV,True,False,,,Week 3+,,47,,4681,4167,1,,514,5.44,,,,3,6.82,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,52460,Punirunes,TV,True,False,,,Week 1,,1,,150,89,0,,61,,,,,0,0.00,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,52935,Pui Pui Molcar: Driving School,TV,True,False,,,Week 1,,14,,1395,1324,2,,71,6.95,,,,-1,-6.67,,,,,28.0
+2022-11-06,2022-11-06T22:00:00Z,52964,Sylvanian Families: Freya no Happy Diary,TV,True,False,,,Week 1,,0,,68,28,0,,40,,,,,0,,,,,,28.0
+2022-11-13,2022-11-13T22:00:00Z,30455,Eternal Boys,TV,True,False,,,Week 1,,40,,2198,1944,0,,254,6.30,,,,1,2.56,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,42962,Uzaki-chan wa Asobitai! Double,TV,True,False,,,Week 1,,662,,53813,52606,21,,1207,7.37,,,,35,5.58,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,43771,Muv-Luv Alternative 2nd Season,TV,True,True,,,Week 1,,41,,4056,3875,0,,181,6.62,,,,1,2.50,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,46654,IDOLiSH7: Third Beat! Part 2,TV,True,True,,,Week 1,,89,,2636,2509,0,,127,8.13,,,,2,2.30,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,47917,Bocchi the Rock!,TV,True,False,,,Week 1,,1086,,54147,53479,12,,668,8.58,,,,337,44.99,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,48316,Kage no Jitsuryokusha ni Naritakute!,TV,True,False,,,Week 1,,2260,,111737,108865,20,,2872,7.78,,,,146,6.91,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,48491,Yama no Susume: Next Summit,TV,True,False,,,Week 1,,38,,5170,4854,0,,316,7.20,,,,1,2.70,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,48542,Do It Yourself!!,TV,True,False,,,Week 1,,218,,32907,31456,,,1451,7.54,,,,15,7.39,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,49304,Seiken Densetsu: Legend of Mana - The Teardrop Crystal,TV,True,False,,,Week 1,,47,,6467,4983,0,,1484,5.78,,,,0,0.00,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,49533,Uchi no Shishou wa Shippo ga Nai,TV,True,False,,,Week 1,,27,,8483,6899,0,,1584,6.32,,,,1,3.85,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,49596,Blue Lock,TV,True,False,,,Week 1,,2691,,170734,168402,34,,2332,8.25,,,,240,9.79,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,49709,Fumetsu no Anata e 2nd Season,TV,True,True,,,Week 3+,,855,,55437,55006,8,,431,8.12,,,,29,3.51,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,49784,Mairimashita! Iruma-kun 3rd Season,TV,True,True,,,Week 1,,749,,46536,46254,9,,282,8.18,,,,22,3.03,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,49828,Kidou Senshi Gundam: Suisei no Majo,TV,True,False,,,Week 1,,391,,39906,39073,,,833,8.00,,,,25,6.83,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,49849,Shinmai Renkinjutsushi no Tenpo Keiei,TV,True,False,,,Week 1,,,,19368,19368,,,,,,,,,,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,49891,Tensei shitara Ken deshita,TV,True,False,,,Week 1,,670,,77173,74687,8,,2486,7.39,,,,39,6.18,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,49979,Akuyaku Reijou nano de Last Boss wo Kattemimashita,TV,True,False,,,Week 1,,361,,52981,50755,9,,2226,7.48,,,,28,8.41,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,50010,KanColle: Itsuka Ano Umi de,TV,True,False,,,Week 3+,,170,,3279,3172,2,,107,7.14,,,,5,3.03,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,50348,Peter Grill to Kenja no Jikan: Super Extra,TV,True,False,,,Week 1,,,,14288,14288,,,,,,,,,,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,50425,"Fuufu Ijou, Koibito Miman.",TV,True,False,,,Week 1,,654,,66170,64269,15,,1901,7.56,,,,114,21.11,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,50528,Golden Kamuy 4th Season,TV,True,True,,,Week 1,,268,,25050,24857,,,193,8.32,,,,8,3.08,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,50552,Yowamushi Pedal: Limit Break,TV,True,False,,,Week 1,,112,,6201,6058,2,,143,7.59,,,,5,4.67,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,50559,Obake Zukan!,TV,True,False,,,Week 1,,0,,63,26,0,,37,,,,,0,,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,50590,Koukyuu no Karasu,TV,True,False,,,Week 1,,183,,24862,23125,,,1737,7.34,,,,10,5.78,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,50638,C Danchi,TV,True,False,,,Week 1,,93,,7902,7170,3637,,732,5.41,,,,7,8.14,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,50663,Poputepipikku 2nd Season,TV,True,True,,,Week 1,,104,,14095,13667,,,428,7.47,,,,4,4.00,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,50710,Urusei Yatsura (2022),TV,True,False,,,Week 2,,575,,49655,46954,3,,2701,7.35,,,,31,5.70,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,50923,Mushikaburi-hime,TV,True,False,,,Week 1,,260,,21514,20219,,,1295,7.16,,,,17,7.00,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,51098,Shinobi no Ittoki,TV,True,False,,,Week 1,,476,,51605,46090,8,,5515,6.25,,,,27,6.01,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,51128,Noumin Kanren no Skill bakka Agetetara Nazeka Tsuyoku Natta.,TV,True,False,,,Week 1,,282,,38510,34067,,,4443,5.88,,,,16,6.02,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,51212,Futoku no Guild,TV,True,False,,,Week 1,,,,22312,22312,,,,,,,,,,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,51293,Megaton-kyuu Musashi 2nd Season,TV,True,True,,,Week 1,,6,,811,724,0,,87,6.28,,,,0,0.00,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,51306,Duel Masters Win,TV,True,False,,,Week 1,,1,,105,49,0,,56,,,,,0,0.00,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,51403,Renai Flops,TV,True,False,,,Week 2,,252,,28102,26302,,,1800,6.61,,,,24,10.53,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,51464,4-nin wa Sorezore Uso wo Tsuku,TV,True,False,,,Week 3+,,64,,10307,9323,0,,984,6.80,,,,4,6.67,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,51680,Cool Doji Danshi,TV,True,False,,,Week 3+,,,,11840,11840,,,,,,,,,,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,51986,Meitantei Conan: Hannin no Hanzawa-san,TV,True,False,,,Week 1,,17,,2292,2140,0,,152,6.81,,,,-1,-5.56,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,52046,"Yuusha Party wo Tsuihou sareta Beast Tamer, Saikyoushu no Nekomimi Shoujo 
+to Deau",TV,True,False,,,Week 1,,391,,51470,49400,12,,2070,7.02,,,,26,7.12,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,52193,Akiba Meido Sensou,TV,True,False,,,Week 1,,201,,41773,39841,4,,1932,7.55,,,,18,9.84,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,52319,Vazzrock The Animation,TV,True,False,,,Week 1,,25,,1567,986,0,,581,4.88,,,,1,4.17,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,52381,Aru Asa Dummy Head Mic ni Natteita Ore-kun no Jinsei,TV,True,False,,,Week 3+,,47,,4831,4271,0,,560,5.39,,,,0,0.00,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,52460,Punirunes,TV,True,False,,,Week 1,,1,,159,94,0,,65,,,,,0,0.00,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,52935,Pui Pui Molcar: Driving School,TV,True,False,,,Week 1,,14,,1442,1369,1,,73,6.89,,,,0,0.00,,,,,35.0
+2022-11-13,2022-11-13T22:00:00Z,52964,Sylvanian Families: Freya no Happy Diary,TV,True,False,,,Week 1,,0,,72,30,0,,42,,,,,0,,,,,,35.0
+2022-11-20,2022-11-20T22:00:00Z,30455,Eternal Boys,TV,True,False,,,Week 1,,42,,2339,2060,0,,279,6.33,,,,2,5.00,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,42962,Uzaki-chan wa Asobitai! Double,TV,True,False,,,Week 1,,684,,55636,54288,20,,1348,7.37,,,,22,3.32,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,43771,Muv-Luv Alternative 2nd Season,TV,True,True,,,Week 1,,41,,4219,4024,0,,195,6.60,,,,0,0.00,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,46654,IDOLiSH7: Third Beat! Part 2,TV,True,True,,,Week 1,,98,,2763,2624,0,,139,8.15,,,,9,10.11,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,47917,Bocchi the Rock!,TV,True,False,,,Week 1,,1490,,62022,61274,14,,748,8.65,,,,404,37.20,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,48316,Kage no Jitsuryokusha ni Naritakute!,TV,True,False,,,Week 1,,2410,,118458,115240,20,,3218,7.79,,,,150,6.64,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,48491,Yama no Susume: Next Summit,TV,True,False,,,Week 1,,39,,5357,5024,0,,333,7.21,,,,1,2.63,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,48542,Do It Yourself!!,TV,True,False,,,Week 1,,231,,34042,32380,3,,1662,7.53,,,,13,5.96,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,49304,Seiken Densetsu: Legend of Mana - The Teardrop Crystal,TV,True,False,,,Week 1,,51,,6679,5055,0,,1624,5.74,,,,4,8.51,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,49533,Uchi no Shishou wa Shippo ga Nai,TV,True,False,,,Week 1,,29,,8705,6998,0,,1707,6.32,,,,2,7.41,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,49596,Blue Lock,TV,True,False,,,Week 1,,2905,,179311,176528,42,,2783,8.24,,,,214,7.95,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,49709,Fumetsu no Anata e 2nd Season,TV,True,True,,,Week 3+,,888,,59705,59102,13,,603,8.08,,,,33,3.86,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,49784,Mairimashita! Iruma-kun 3rd Season,TV,True,True,,,Week 1,,779,,48735,48426,8,,309,8.17,,,,30,4.01,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,49828,Kidou Senshi Gundam: Suisei no Majo,TV,True,False,,,Week 1,,402,,41108,40254,0,,854,7.99,,,,11,2.81,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,49849,Shinmai Renkinjutsushi no Tenpo Keiei,TV,True,False,,,Week 1,,114,,21640,19888,4,,1752,6.61,,,,,,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,49891,Tensei shitara Ken deshita,TV,True,False,,,Week 1,,706,,80252,77504,12,,2748,7.39,,,,36,5.37,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,49979,Akuyaku Reijou nano de Last Boss wo Kattemimashita,TV,True,False,,,Week 1,,370,,54624,52320,21,,2304,7.46,,,,9,2.49,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,50010,KanColle: Itsuka Ano Umi de,TV,True,False,,,Week 3+,,178,,4033,3857,1,,176,7.10,,,,8,4.71,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,50348,Peter Grill to Kenja no Jikan: Super Extra,TV,True,False,,,Week 1,,126,,15414,14856,6,,558,6.30,,,,,,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,50425,"Fuufu Ijou, Koibito Miman.",TV,True,False,,,Week 1,,757,,71300,69153,18,,2147,7.59,,,,103,15.75,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,50528,Golden Kamuy 4th Season,TV,True,True,,,Week 1,,274,,25409,25214,7,,195,8.32,,,,6,2.24,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,50552,Yowamushi Pedal: Limit Break,TV,True,False,,,Week 1,,116,,6506,6350,2,,156,7.57,,,,4,3.57,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,50559,Obake Zukan!,TV,True,False,,,Week 1,,0,,70,29,0,,41,,,,,0,,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,50590,Koukyuu no Karasu,TV,True,False,,,Week 1,,203,,25675,23808,0,,1867,7.36,,,,20,10.93,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,50638,C Danchi,TV,True,False,,,Week 1,,101,,8296,7504,4136,,792,5.42,,,,8,8.60,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,50663,Poputepipikku 2nd Season,TV,True,True,,,Week 1,,106,,14431,13986,8,,445,7.48,,,,2,1.92,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,50710,Urusei Yatsura (2022),TV,True,False,,,Week 2,,609,,51637,48499,6,,3138,7.33,,,,34,5.91,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,50923,Mushikaburi-hime,TV,True,False,,,Week 1,,266,,22150,20818,1,,1332,7.12,,,,6,2.31,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,51098,Shinobi no Ittoki,TV,True,False,,,Week 1,,499,,53344,47054,6,,6290,6.20,,,,23,4.83,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,51128,Noumin Kanren no Skill bakka Agetetara Nazeka Tsuyoku Natta.,TV,True,False,,,Week 1,,291,,39911,35058,8,,4853,5.85,,,,9,3.19,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,51212,Futoku no Guild,TV,True,False,,,Week 1,,160,,25399,23332,0,,2067,6.22,,,,,,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,51293,Megaton-kyuu Musashi 2nd Season,TV,True,True,,,Week 1,,7,,837,741,0,,96,6.22,,,,1,16.67,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,51306,Duel Masters Win,TV,True,False,,,Week 1,,1,,114,53,0,,61,,,,,0,0.00,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,51403,Renai Flops,TV,True,False,,,Week 2,,279,,30051,27906,5,,2145,6.54,,,,27,10.71,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,51464,4-nin wa Sorezore Uso wo Tsuku,TV,True,False,,,Week 3+,,67,,10892,9729,0,,1163,6.79,,,,3,4.69,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,51680,Cool Doji Danshi,TV,True,False,,,Week 3+,,222,,13290,12804,1,,486,7.40,,,,,,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,51986,Meitantei Conan: Hannin no Hanzawa-san,TV,True,False,,,Week 1,,20,,2406,2244,1,,162,6.82,,,,3,17.65,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,52046,"Yuusha Party wo Tsuihou sareta Beast Tamer, Saikyoushu no Nekomimi Shoujo 
+to Deau",TV,True,False,,,Week 1,,424,,54236,51961,14,,2275,7.02,,,,33,8.44,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,52193,Akiba Meido Sensou,TV,True,False,,,Week 1,,215,,43270,41024,7,,2246,7.53,,,,14,6.97,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,52319,Vazzrock The Animation,TV,True,False,,,Week 1,,29,,1620,1007,0,,613,4.84,,,,4,16.00,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,52381,Aru Asa Dummy Head Mic ni Natteita Ore-kun no Jinsei,TV,True,False,,,Week 3+,,53,,5158,4506,1,,652,5.32,,,,6,12.77,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,52460,Punirunes,TV,True,False,,,Week 1,,1,,170,97,0,,73,,,,,0,0.00,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,52935,Pui Pui Molcar: Driving School,TV,True,False,,,Week 1,,14,,1499,1413,0,,86,6.96,,,,0,0.00,,,,,42.0
+2022-11-20,2022-11-20T22:00:00Z,52964,Sylvanian Families: Freya no Happy Diary,TV,True,False,,,Week 1,,0,,77,31,0,,46,,,,,0,,,,,,42.0
+2022-11-27,2022-11-27T22:00:00Z,30455,Eternal Boys,TV,True,False,,,Week 1,,47,,2462,2156,0,,306,6.36,,,,5,11.90,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,42962,Uzaki-chan wa Asobitai! Double,TV,True,False,,,Week 1,,700,,57276,55788,22,,1488,7.35,,,,16,2.34,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,43771,Muv-Luv Alternative 2nd Season,TV,True,True,,,Week 1,,43,,4341,4128,0,,213,6.60,,,,2,4.88,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,46654,IDOLiSH7: Third Beat! Part 2,TV,True,True,,,Week 1,,102,,2843,2696,1,,147,8.20,,,,4,4.08,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,47917,Bocchi the Rock!,TV,True,False,,,Week 1,,2056,,70791,69932,27,,859,8.74,,,,566,37.99,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,48316,Kage no Jitsuryokusha ni Naritakute!,TV,True,False,,,Week 1,,2574,,125311,121788,19,,3523,7.81,,,,164,6.80,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,48491,Yama no Susume: Next Summit,TV,True,False,,,Week 1,,42,,5460,5104,0,,356,7.22,,,,3,7.69,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,48542,Do It Yourself!!,TV,True,False,,,Week 1,,247,,35217,33400,2,,1817,7.51,,,,16,6.93,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,49304,Seiken Densetsu: Legend of Mana - The Teardrop Crystal,TV,True,False,,,Week 1,,53,,6761,5059,0,,1702,5.71,,,,2,3.92,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,49533,Uchi no Shishou wa Shippo ga Nai,TV,True,False,,,Week 1,,28,,8808,7042,0,,1766,6.32,,,,-1,-3.45,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,49596,Blue Lock,TV,True,False,,,Week 1,,3154,,190341,187196,47,,3145,8.24,,,,249,8.57,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,49709,Fumetsu no Anata e 2nd Season,TV,True,True,,,Week 3+,,918,,63233,62460,11,,773,8.06,,,,30,3.38,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,49784,Mairimashita! Iruma-kun 3rd Season,TV,True,True,,,Week 1,,807,,50791,50424,15,,367,8.14,,,,28,3.59,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,49828,Kidou Senshi Gundam: Suisei no Majo,TV,True,False,,,Week 1,,441,,43154,42128,2,,1026,7.98,,,,39,9.70,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,49849,Shinmai Renkinjutsushi no Tenpo Keiei,TV,True,False,,,Week 1,,127,,22300,20272,1,,2028,6.59,,,,13,11.40,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,49891,Tensei shitara Ken deshita,TV,True,False,,,Week 1,,753,,83354,80328,15,,3026,7.40,,,,47,6.66,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,49979,Akuyaku Reijou nano de Last Boss wo Kattemimashita,TV,True,False,,,Week 1,,420,,56598,53852,12,,2746,7.45,,,,50,13.51,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,50010,KanColle: Itsuka Ano Umi de,TV,True,False,,,Week 3+,,182,,4310,4088,0,,222,7.06,,,,4,2.25,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,50348,Peter Grill to Kenja no Jikan: Super Extra,TV,True,False,,,Week 1,,138,,16037,15352,5,,685,6.28,,,,12,9.52,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,50425,"Fuufu Ijou, Koibito Miman.",TV,True,False,,,Week 1,,834,,76507,74144,11,,2363,7.63,,,,77,10.17,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,50528,Golden Kamuy 4th Season,TV,True,True,,,Week 1,,289,,25799,25572,7,,227,8.32,,,,15,5.47,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,50552,Yowamushi Pedal: Limit Break,TV,True,False,,,Week 1,,120,,6694,6528,2,,166,7.58,,,,4,3.45,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,50559,Obake Zukan!,TV,True,False,,,Week 1,,0,,71,28,0,,43,,,,,0,,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,50590,Koukyuu no Karasu,TV,True,False,,,Week 1,,217,,26302,24308,2,,1994,7.37,,,,14,6.90,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,50638,C Danchi,TV,True,False,,,Week 1,,103,,8491,7664,4376,,827,5.42,,,,2,1.98,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,50663,Poputepipikku 2nd Season,TV,True,True,,,Week 1,,114,,14768,14267,3,,501,7.50,,,,8,7.55,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,50710,Urusei Yatsura (2022),TV,True,False,,,Week 2,,639,,53449,49984,5,,3465,7.32,,,,30,4.93,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,50923,Mushikaburi-hime,TV,True,False,,,Week 1,,298,,22983,21376,5,,1607,7.10,,,,32,12.03,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,51098,Shinobi no Ittoki,TV,True,False,,,Week 1,,515,,55442,48390,10,,7052,6.15,,,,16,3.21,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,51128,Noumin Kanren no Skill bakka Agetetara Nazeka Tsuyoku Natta.,TV,True,False,,,Week 1,,301,,41180,35892,14,,5288,5.83,,,,10,3.44,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,51212,Futoku no Guild,TV,True,False,,,Week 1,,192,,26627,24292,8,,2335,6.24,,,,32,20.00,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,51293,Megaton-kyuu Musashi 2nd Season,TV,True,True,,,Week 1,,7,,857,756,0,,101,6.28,,,,0,0.00,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,51306,Duel Masters Win,TV,True,False,,,Week 1,,1,,115,54,0,,61,,,,,0,0.00,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,51403,Renai Flops,TV,True,False,,,Week 2,,301,,31917,29453,6,,2464,6.51,,,,22,7.89,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,51464,4-nin wa Sorezore Uso wo Tsuku,TV,True,False,,,Week 3+,,69,,11207,9960,0,,1247,6.81,,,,2,2.99,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,51680,Cool Doji Danshi,TV,True,False,,,Week 3+,,246,,14262,13680,1,,582,7.44,,,,24,10.81,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,51986,Meitantei Conan: Hannin no Hanzawa-san,TV,True,False,,,Week 1,,20,,2449,2280,0,,169,6.83,,,,0,0.00,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,52046,"Yuusha Party wo Tsuihou sareta Beast Tamer, Saikyoushu no Nekomimi Shoujo 
+to Deau",TV,True,False,,,Week 1,,455,,56879,54360,14,,2519,7.01,,,,31,7.31,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,52193,Akiba Meido Sensou,TV,True,False,,,Week 1,,250,,46056,43536,5,,2520,7.51,,,,35,16.28,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,52319,Vazzrock The Animation,TV,True,False,,,Week 1,,30,,1653,1025,0,,628,4.80,,,,1,3.45,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,52381,Aru Asa Dummy Head Mic ni Natteita Ore-kun no Jinsei,TV,True,False,,,Week 3+,,55,,5299,4584,1,,715,5.27,,,,2,3.77,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,52460,Punirunes,TV,True,False,,,Week 1,,1,,170,96,0,,74,,,,,0,0.00,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,52935,Pui Pui Molcar: Driving School,TV,True,False,,,Week 1,,16,,1539,1449,2,,90,6.97,,,,2,14.29,,,,,49.0
+2022-11-27,2022-11-27T22:00:00Z,52964,Sylvanian Families: Freya no Happy Diary,TV,True,False,,,Week 1,,0,,78,31,0,,47,,,,,0,,,,,,49.0
+2022-12-04,2022-12-04T22:00:00Z,30455,Eternal Boys,TV,True,False,,,Week 1,,49,,2527,2201,0,,326,6.38,,,,2,4.26,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,42962,Uzaki-chan wa Asobitai! Double,TV,True,False,,,Week 1,,717,,58715,57096,19,,1619,7.34,,,,17,2.43,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,43771,Muv-Luv Alternative 2nd Season,TV,True,True,,,Week 1,,44,,4446,4210,0,,236,6.60,,,,1,2.33,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,46654,IDOLiSH7: Third Beat! Part 2,TV,True,True,,,Week 1,,108,,2934,2782,1,,152,8.22,,,,6,5.88,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,47917,Bocchi the Rock!,TV,True,False,,,Week 1,,2632,,79730,78760,29,,970,8.79,,,,576,28.02,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,48316,Kage no Jitsuryokusha ni Naritakute!,TV,True,False,,,Week 1,,2717,,131233,127409,19,,3824,7.82,,,,143,5.56,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,48491,Yama no Susume: Next Summit,TV,True,False,,,Week 1,,42,,5583,5203,0,,380,7.25,,,,0,0.00,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,48542,Do It Yourself!!,TV,True,False,,,Week 1,,268,,35998,34026,3,,1972,7.50,,,,21,8.50,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,49304,Seiken Densetsu: Legend of Mana - The Teardrop Crystal,TV,True,False,,,Week 1,,55,,6879,5093,0,,1786,5.68,,,,2,3.77,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,49533,Uchi no Shishou wa Shippo ga Nai,TV,True,False,,,Week 1,,31,,8904,7073,0,,1831,6.32,,,,3,10.71,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,49596,Blue Lock,TV,True,False,,,Week 1,,3416,,201098,197575,50,,3523,8.24,,,,262,8.31,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,49709,Fumetsu no Anata e 2nd Season,TV,True,True,,,Week 3+,,934,,65970,65076,13,,894,8.05,,,,16,1.74,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,49784,Mairimashita! Iruma-kun 3rd Season,TV,True,True,,,Week 1,,833,,52521,52100,16,,421,8.12,,,,26,3.22,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,49828,Kidou Senshi Gundam: Suisei no Majo,TV,True,False,,,Week 1,,463,,44476,43340,6,,1136,7.96,,,,22,4.99,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,49849,Shinmai Renkinjutsushi no Tenpo Keiei,TV,True,False,,,Week 1,,131,,22815,20636,1,,2179,6.56,,,,4,3.15,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,49891,Tensei shitara Ken deshita,TV,True,False,,,Week 1,,796,,86146,82871,17,,3275,7.40,,,,43,5.71,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,49979,Akuyaku Reijou nano de Last Boss wo Kattemimashita,TV,True,False,,,Week 1,,444,,58219,55232,19,,2987,7.43,,,,24,5.71,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,50010,KanColle: Itsuka Ano Umi de,TV,True,False,,,Week 3+,,185,,4500,4255,5,,245,7.09,,,,3,1.65,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,50348,Peter Grill to Kenja no Jikan: Super Extra,TV,True,False,,,Week 1,,145,,16480,15721,5,,759,6.25,,,,7,5.07,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,50425,"Fuufu Ijou, Koibito Miman.",TV,True,False,,,Week 1,,923,,80749,78156,29,,2593,7.63,,,,89,10.67,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,50528,Golden Kamuy 4th Season,TV,True,True,,,Week 1,,298,,26103,25864,7,,239,8.31,,,,9,3.11,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,50552,Yowamushi Pedal: Limit Break,TV,True,False,,,Week 1,,120,,6863,6676,0,,187,7.57,,,,0,0.00,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,50559,Obake Zukan!,TV,True,False,,,Week 1,,0,,76,28,0,,48,,,,,0,,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,50590,Koukyuu no Karasu,TV,True,False,,,Week 1,,236,,26912,24820,3,,2092,7.39,,,,19,8.76,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,50638,C Danchi,TV,True,False,,,Week 1,,107,,8674,7810,4623,,864,5.43,,,,4,3.88,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,50663,Poputepipikku 2nd Season,TV,True,True,,,Week 1,,113,,15105,14562,2,,543,7.52,,,,-1,-0.88,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,50710,Urusei Yatsura (2022),TV,True,False,,,Week 2,,668,,54759,50894,1,,3865,7.31,,,,29,4.54,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,50923,Mushikaburi-hime,TV,True,False,,,Week 1,,309,,23573,21802,3,,1771,7.07,,,,11,3.69,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,51098,Shinobi no Ittoki,TV,True,False,,,Week 1,,543,,56977,49283,8,,7694,6.12,,,,28,5.44,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,51128,Noumin Kanren no Skill bakka Agetetara Nazeka Tsuyoku Natta.,TV,True,False,,,Week 1,,313,,42314,36706,17,,5608,5.81,,,,12,3.99,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,51212,Futoku no Guild,TV,True,False,,,Week 1,,203,,27591,25102,9,,2489,6.25,,,,11,5.73,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,51293,Megaton-kyuu Musashi 2nd Season,TV,True,True,,,Week 1,,8,,869,761,0,,108,6.30,,,,1,14.29,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,51306,Duel Masters Win,TV,True,False,,,Week 1,,1,,119,55,0,,64,,,,,0,0.00,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,51403,Renai Flops,TV,True,False,,,Week 2,,326,,33638,30906,8,,2732,6.57,,,,25,8.31,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,51464,4-nin wa Sorezore Uso wo Tsuku,TV,True,False,,,Week 3+,,69,,11494,10147,0,,1347,6.82,,,,0,0.00,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,51680,Cool Doji Danshi,TV,True,False,,,Week 3+,,272,,15004,14377,1,,627,7.46,,,,26,10.57,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,51986,Meitantei Conan: Hannin no Hanzawa-san,TV,True,False,,,Week 1,,24,,2509,2329,1,,180,6.84,,,,4,20.00,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,52046,"Yuusha Party wo Tsuihou sareta Beast Tamer, Saikyoushu no Nekomimi Shoujo 
+to Deau",TV,True,False,,,Week 1,,486,,59184,56444,15,,2740,6.99,,,,31,6.81,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,52193,Akiba Meido Sensou,TV,True,False,,,Week 1,,263,,47618,44843,2,,2775,7.50,,,,13,5.20,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,52319,Vazzrock The Animation,TV,True,False,,,Week 1,,30,,1687,1038,0,,649,4.79,,,,0,0.00,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,52381,Aru Asa Dummy Head Mic ni Natteita Ore-kun no Jinsei,TV,True,False,,,Week 3+,,55,,5406,4623,0,,783,5.21,,,,0,0.00,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,52460,Punirunes,TV,True,False,,,Week 1,,1,,174,95,0,,79,,,,,0,0.00,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,52935,Pui Pui Molcar: Driving School,TV,True,False,,,Week 1,,17,,1582,1483,3,,99,6.96,,,,1,6.25,,,,,56.0
+2022-12-04,2022-12-04T22:00:00Z,52964,Sylvanian Families: Freya no Happy Diary,TV,True,False,,,Week 1,,0,,84,32,0,,52,,,,,0,,,,,,56.0
+2022-12-11,2022-12-11T22:00:00Z,30455,Eternal Boys,TV,True,False,,,Week 1,,50,,2578,2228,1,,350,6.42,,,,1,2.04,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,42962,Uzaki-chan wa Asobitai! Double,TV,True,False,,,Week 1,,740,,60166,58424,42,,1742,7.33,,,,23,3.21,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,43771,Muv-Luv Alternative 2nd Season,TV,True,True,,,Week 1,,48,,4556,4312,1,,244,6.64,,,,4,9.09,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,46654,IDOLiSH7: Third Beat! Part 2,TV,True,True,,,Week 1,,109,,3010,2852,0,,158,8.24,,,,1,0.93,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,47917,Bocchi the Rock!,TV,True,False,,,Week 1,,3171,,88185,87132,38,,1053,8.81,,,,539,20.48,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,48316,Kage no Jitsuryokusha ni Naritakute!,TV,True,False,,,Week 1,,2848,,136453,132323,40,,4130,7.81,,,,131,4.82,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,48491,Yama no Susume: Next Summit,TV,True,False,,,Week 1,,44,,5708,5308,1,,400,7.26,,,,2,4.76,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,48542,Do It Yourself!!,TV,True,False,,,Week 1,,289,,36746,34612,4,,2134,7.49,,,,21,7.84,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,49304,Seiken Densetsu: Legend of Mana - The Teardrop Crystal,TV,True,False,,,Week 1,,55,,6974,5115,0,,1859,5.67,,,,0,0.00,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,49533,Uchi no Shishou wa Shippo ga Nai,TV,True,False,,,Week 1,,33,,9014,7112,0,,1902,6.33,,,,2,6.45,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,49596,Blue Lock,TV,True,False,,,Week 1,,3636,,210257,206372,67,,3885,8.25,,,,220,6.44,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,49709,Fumetsu no Anata e 2nd Season,TV,True,True,,,Week 3+,,965,,68436,67360,18,,1076,8.04,,,,31,3.32,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,49784,Mairimashita! Iruma-kun 3rd Season,TV,True,True,,,Week 1,,857,,54092,53612,24,,480,8.10,,,,24,2.88,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,49828,Kidou Senshi Gundam: Suisei no Majo,TV,True,False,,,Week 1,,477,,45705,44460,11,,1245,7.95,,,,14,3.02,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,49849,Shinmai Renkinjutsushi no Tenpo Keiei,TV,True,False,,,Week 1,,143,,23320,21000,9,,2320,6.55,,,,12,9.16,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,49891,Tensei shitara Ken deshita,TV,True,False,,,Week 1,,853,,88743,85272,44,,3471,7.41,,,,57,7.16,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,49979,Akuyaku Reijou nano de Last Boss wo Kattemimashita,TV,True,False,,,Week 1,,488,,62192,58968,14072,,3224,7.39,,,,44,9.91,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,50010,KanColle: Itsuka Ano Umi de,TV,True,False,,,Week 3+,,188,,4655,4388,0,,267,7.11,,,,3,1.62,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,50348,Peter Grill to Kenja no Jikan: Super Extra,TV,True,False,,,Week 1,,151,,16923,16112,10,,811,6.23,,,,6,4.14,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,50425,"Fuufu Ijou, Koibito Miman.",TV,True,False,,,Week 1,,987,,84850,82040,43,,2810,7.62,,,,64,6.93,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,50528,Golden Kamuy 4th Season,TV,True,True,,,Week 1,,308,,26081,25828,4,,253,8.30,,,,10,3.36,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,50552,Yowamushi Pedal: Limit Break,TV,True,False,,,Week 1,,124,,7016,6816,1,,200,7.57,,,,4,3.33,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,50559,Obake Zukan!,TV,True,False,,,Week 1,,0,,81,29,0,,52,,,,,0,,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,50590,Koukyuu no Karasu,TV,True,False,,,Week 1,,246,,27471,25260,6,,2211,7.38,,,,10,4.24,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,50638,C Danchi,TV,True,False,,,Week 1,,117,,8870,7972,4820,,898,5.43,,,,10,9.35,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,50663,Poputepipikku 2nd Season,TV,True,True,,,Week 1,,116,,15394,14812,12,,582,7.51,,,,3,2.65,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,50710,Urusei Yatsura (2022),TV,True,False,,,Week 2,,688,,55771,51536,8,,4235,7.30,,,,20,2.99,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,50923,Mushikaburi-hime,TV,True,False,,,Week 1,,322,,24064,22128,5,,1936,7.02,,,,13,4.21,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,51098,Shinobi no Ittoki,TV,True,False,,,Week 1,,564,,58386,50120,20,,8266,6.10,,,,21,3.87,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,51128,Noumin Kanren no Skill bakka Agetetara Nazeka Tsuyoku Natta.,TV,True,False,,,Week 1,,324,,43382,37408,23,,5974,5.79,,,,11,3.51,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,51212,Futoku no Guild,TV,True,False,,,Week 1,,221,,28544,25904,11,,2640,6.26,,,,18,8.87,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,51293,Megaton-kyuu Musashi 2nd Season,TV,True,True,,,Week 1,,9,,899,785,0,,114,6.30,,,,1,12.50,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,51306,Duel Masters Win,TV,True,False,,,Week 1,,2,,129,61,0,,68,,,,,1,100.00,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,51403,Renai Flops,TV,True,False,,,Week 2,,343,,35063,32068,12,,2995,6.57,,,,17,5.21,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,51464,4-nin wa Sorezore Uso wo Tsuku,TV,True,False,,,Week 3+,,69,,11746,10348,0,,1398,6.83,,,,0,0.00,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,51680,Cool Doji Danshi,TV,True,False,,,Week 3+,,285,,15625,14936,2,,689,7.47,,,,13,4.78,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,51986,Meitantei Conan: Hannin no Hanzawa-san,TV,True,False,,,Week 1,,25,,2580,2385,1,,195,6.84,,,,1,4.17,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,52046,"Yuusha Party wo Tsuihou sareta Beast Tamer, Saikyoushu no Nekomimi Shoujo 
+to Deau",TV,True,False,,,Week 1,,518,,61273,58316,46,,2957,6.98,,,,32,6.58,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,52193,Akiba Meido Sensou,TV,True,False,,,Week 1,,291,,48847,45832,8,,3015,7.50,,,,28,10.65,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,52319,Vazzrock The Animation,TV,True,False,,,Week 1,,30,,1713,1048,0,,665,4.78,,,,0,0.00,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,52381,Aru Asa Dummy Head Mic ni Natteita Ore-kun no Jinsei,TV,True,False,,,Week 3+,,54,,5529,4689,0,,840,5.16,,,,-1,-1.82,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,52460,Punirunes,TV,True,False,,,Week 1,,1,,184,100,0,,84,,,,,0,0.00,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,52935,Pui Pui Molcar: Driving School,TV,True,False,,,Week 1,,18,,1635,1528,2,,107,6.97,,,,1,5.88,,,,,63.0
+2022-12-11,2022-12-11T22:00:00Z,52964,Sylvanian Families: Freya no Happy Diary,TV,True,False,,,Week 1,,0,,89,32,0,,57,,,,,0,,,,,,63.0
+2022-12-18,2022-12-18T22:00:00Z,30455,Eternal Boys,TV,True,False,,,Week 1,,51,,2652,2277,1,,375,6.41,,,,1,2.00,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,42962,Uzaki-chan wa Asobitai! Double,TV,True,False,,,Week 1,,753,,61819,59924,84,,1895,7.33,,,,13,1.76,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,43771,Muv-Luv Alternative 2nd Season,TV,True,True,,,Week 1,,49,,4687,4426,5,,261,6.67,,,,1,2.08,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,46654,IDOLiSH7: Third Beat! Part 2,TV,True,True,,,Week 1,,117,,3099,2935,1,,164,8.24,,,,8,7.34,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,47917,Bocchi the Rock!,TV,True,False,,,Week 1,,3855,,97939,96724,120,,1215,8.84,,,,684,21.57,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,48316,Kage no Jitsuryokusha ni Naritakute!,TV,True,False,,,Week 1,,2989,,141888,137436,49,,4452,7.83,,,,141,4.95,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,48491,Yama no Susume: Next Summit,TV,True,False,,,Week 1,,47,,5850,5430,0,,420,7.26,,,,3,6.82,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,48542,Do It Yourself!!,TV,True,False,,,Week 1,,306,,37563,35263,13,,2300,7.48,,,,17,5.88,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,49304,Seiken Densetsu: Legend of Mana - The Teardrop Crystal,TV,True,False,,,Week 1,,57,,7074,5113,3,,1961,5.64,,,,2,3.64,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,49533,Uchi no Shishou wa Shippo ga Nai,TV,True,False,,,Week 1,,36,,9126,7151,3,,1975,6.35,,,,3,9.09,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,49596,Blue Lock,TV,True,False,,,Week 1,,3879,,219099,214794,72,,4305,8.25,,,,243,6.68,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,49709,Fumetsu no Anata e 2nd Season,TV,True,True,,,Week 3+,,979,,70909,69652,12,,1257,8.04,,,,14,1.45,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,49784,Mairimashita! Iruma-kun 3rd Season,TV,True,True,,,Week 1,,866,,55750,55202,25,,548,8.08,,,,9,1.05,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,49828,Kidou Senshi Gundam: Suisei no Majo,TV,True,False,,,Week 1,,485,,46834,45482,16,,1352,7.92,,,,8,1.68,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,49849,Shinmai Renkinjutsushi no Tenpo Keiei,TV,True,False,,,Week 1,,153,,23990,21498,22,,2492,6.54,,,,10,6.99,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,49891,Tensei shitara Ken deshita,TV,True,False,,,Week 1,,953,,99527,95836,35436,,3691,7.59,,,,100,11.72,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,49979,Akuyaku Reijou nano de Last Boss wo Kattemimashita,TV,True,False,,,Week 1,,520,,66553,63072,27068,,3481,7.34,,,,32,6.56,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,50010,KanColle: Itsuka Ano Umi de,TV,True,False,,,Week 3+,,191,,4887,4596,3,,291,7.06,,,,3,1.60,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,50348,Peter Grill to Kenja no Jikan: Super Extra,TV,True,False,,,Week 1,,154,,17361,16466,21,,895,6.20,,,,3,1.99,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,50425,"Fuufu Ijou, Koibito Miman.",TV,True,False,,,Week 1,,1082,,89209,86168,74,,3041,7.63,,,,95,9.63,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,50528,Golden Kamuy 4th Season,TV,True,True,,,Week 1,,313,,26056,25784,11,,272,8.30,,,,5,1.62,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,50552,Yowamushi Pedal: Limit Break,TV,True,False,,,Week 1,,127,,7158,6947,2,,211,7.56,,,,3,2.42,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,50559,Obake Zukan!,TV,True,False,,,Week 1,,0,,86,30,0,,56,,,,,0,,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,50590,Koukyuu no Karasu,TV,True,False,,,Week 1,,261,,28065,25732,18,,2333,7.40,,,,15,6.10,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,50638,C Danchi,TV,True,False,,,Week 1,,120,,9118,8179,5125,,939,5.38,,,,3,2.56,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,50663,Poputepipikku 2nd Season,TV,True,True,,,Week 1,,116,,16002,15392,3024,,610,7.54,,,,0,0.00,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,50710,Urusei Yatsura (2022),TV,True,False,,,Week 2,,721,,56822,52208,9,,4614,7.29,,,,33,4.80,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,50923,Mushikaburi-hime,TV,True,False,,,Week 1,,336,,24623,22531,22,,2092,6.99,,,,14,4.35,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,51098,Shinobi no Ittoki,TV,True,False,,,Week 1,,578,,59916,51036,34,,8880,6.08,,,,14,2.48,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,51128,Noumin Kanren no Skill bakka Agetetara Nazeka Tsuyoku Natta.,TV,True,False,,,Week 1,,335,,46704,40290,9010,,6414,5.90,,,,11,3.40,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,51212,Futoku no Guild,TV,True,False,,,Week 1,,231,,29580,26750,29,,2830,6.28,,,,10,4.52,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,51293,Megaton-kyuu Musashi 2nd Season,TV,True,True,,,Week 1,,9,,916,802,0,,114,6.28,,,,0,0.00,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,51306,Duel Masters Win,TV,True,False,,,Week 1,,2,,132,63,0,,69,,,,,0,0.00,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,51403,Renai Flops,TV,True,False,,,Week 2,,358,,36453,33140,23,,3313,6.54,,,,15,4.37,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,51464,4-nin wa Sorezore Uso wo Tsuku,TV,True,False,,,Week 3+,,70,,12057,10580,2,,1477,6.84,,,,1,1.45,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,51680,Cool Doji Danshi,TV,True,False,,,Week 3+,,307,,16332,15582,4,,750,7.51,,,,22,7.72,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,51986,Meitantei Conan: Hannin no Hanzawa-san,TV,True,False,,,Week 1,,25,,2647,2437,1,,210,6.81,,,,0,0.00,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,52046,"Yuusha Party wo Tsuihou sareta Beast Tamer, Saikyoushu no Nekomimi Shoujo 
+to Deau",TV,True,False,,,Week 1,,536,,64052,60838,209,,3214,6.94,,,,18,3.47,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,52193,Akiba Meido Sensou,TV,True,False,,,Week 1,,306,,50199,46874,23,,3325,7.50,,,,15,5.15,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,52319,Vazzrock The Animation,TV,True,False,,,Week 1,,30,,1747,1065,0,,682,4.90,,,,0,0.00,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,52381,Aru Asa Dummy Head Mic ni Natteita Ore-kun no Jinsei,TV,True,False,,,Week 3+,,54,,5703,4808,3,,895,5.14,,,,0,0.00,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,52460,Punirunes,TV,True,False,,,Week 1,,1,,193,106,0,,87,,,,,0,0.00,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,52935,Pui Pui Molcar: Driving School,TV,True,False,,,Week 1,,17,,1679,1566,3,,113,7.33,,,,-1,-5.56,,,,,70.0
+2022-12-18,2022-12-18T22:00:00Z,52964,Sylvanian Families: Freya no Happy Diary,TV,True,False,,,Week 1,,0,,98,36,0,,62,,,,,0,,,,,,70.0
+2022-12-25,2022-12-25T22:00:00Z,30455,Eternal Boys,TV,True,False,,,Week 1,,51,,3053,2648,1,,405,6.39,,,,0,0.00,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,42962,Uzaki-chan wa Asobitai! Double,TV,True,False,,,Week 1,,780,,72960,70876,16728,,2084,7.28,,,,27,3.59,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,43771,Muv-Luv Alternative 2nd Season,TV,True,True,,,Week 1,,53,,5993,5708,2424,,285,6.50,,,,4,8.16,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,46654,IDOLiSH7: Third Beat! Part 2,TV,True,True,,,Week 1,,122,,3338,3164,7,,174,8.23,,,,5,4.27,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,47917,Bocchi the Rock!,TV,True,False,,,Week 1,,6427,,122876,121504,40668,,1372,9.01,,,,2572,66.72,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,48316,Kage no Jitsuryokusha ni Naritakute!,TV,True,False,,,Week 1,,3183,,166308,161440,91,,4868,7.84,,,,194,6.49,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,48491,Yama no Susume: Next Summit,TV,True,False,,,Week 1,,57,,7150,6693,2693,,457,7.57,,,,10,21.28,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,48542,Do It Yourself!!,TV,True,False,,,Week 1,,358,,42771,40232,14988,,2539,7.53,,,,52,16.99,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,49304,Seiken Densetsu: Legend of Mana - The Teardrop Crystal,TV,True,False,,,Week 1,,57,,8261,6160,1508,,2101,5.60,,,,0,0.00,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,49533,Uchi no Shishou wa Shippo ga Nai,TV,True,False,,,Week 1,,38,,10510,8417,2504,,2093,6.68,,,,2,5.56,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,49596,Blue Lock,TV,True,False,,,Week 1,,4152,,245689,240836,193,,4853,8.26,,,,273,7.04,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,49709,Fumetsu no Anata e 2nd Season,TV,True,True,,,Week 3+,,1014,,79308,77784,38,,1524,8.02,,,,35,3.58,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,49784,Mairimashita! Iruma-kun 3rd Season,TV,True,True,,,Week 1,,883,,65200,64568,55,,632,8.05,,,,17,1.96,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,49828,Kidou Senshi Gundam: Suisei no Majo,TV,True,False,,,Week 1,,504,,50223,48740,38,,1483,7.90,,,,19,3.92,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,49849,Shinmai Renkinjutsushi no Tenpo Keiei,TV,True,False,,,Week 1,,161,,30992,28236,12256,,2756,6.61,,,,8,5.23,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,49891,Tensei shitara Ken deshita,TV,True,False,,,Week 1,,1039,,118630,114644,58876,,3986,7.58,,,,86,9.02,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,49979,Akuyaku Reijou nano de Last Boss wo Kattemimashita,TV,True,False,,,Week 1,,554,,75119,71244,34796,,3875,7.31,,,,34,6.54,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,50010,KanColle: Itsuka Ano Umi de,TV,True,False,,,Week 3+,,189,,5460,5120,4,,340,6.98,,,,-2,-1.05,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,50348,Peter Grill to Kenja no Jikan: Super Extra,TV,True,False,,,Week 1,,158,,21199,20188,868,,1011,6.13,,,,4,2.60,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,50425,"Fuufu Ijou, Koibito Miman.",TV,True,False,,,Week 1,,1226,,107825,104448,9364,,3377,7.71,,,,144,13.31,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,50528,Golden Kamuy 4th Season,TV,True,True,,,Week 1,,322,,26892,26596,21,,296,8.30,,,,9,2.88,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,50552,Yowamushi Pedal: Limit Break,TV,True,False,,,Week 1,,130,,7969,7721,4,,248,7.53,,,,3,2.36,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,50559,Obake Zukan!,TV,True,False,,,Week 1,,0,,87,28,0,,59,,,,,0,,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,50590,Koukyuu no Karasu,TV,True,False,,,Week 1,,286,,31109,28592,5808,,2517,7.51,,,,25,9.58,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,50638,C Danchi,TV,True,False,,,Week 1,,121,,9896,8900,5500,,996,5.32,,,,1,0.83,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,50663,Poputepipikku 2nd Season,TV,True,True,,,Week 1,,121,,17192,16544,6576,,648,7.52,,,,5,4.31,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,50710,Urusei Yatsura (2022),TV,True,False,,,Week 2,,740,,62315,57160,12,,5155,7.28,,,,19,2.64,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,50923,Mushikaburi-hime,TV,True,False,,,Week 1,,352,,28385,26052,7400,,2333,6.92,,,,16,4.76,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,51098,Shinobi no Ittoki,TV,True,False,,,Week 1,,607,,74183,64304,20420,,9879,6.06,,,,29,5.02,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,51128,Noumin Kanren no Skill bakka Agetetara Nazeka Tsuyoku Natta.,TV,True,False,,,Week 1,,352,,59566,52476,20420,,7090,5.89,,,,17,5.07,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,51212,Futoku no Guild,TV,True,False,,,Week 1,,268,,40982,37868,12272,,3114,6.60,,,,37,16.02,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,51293,Megaton-kyuu Musashi 2nd Season,TV,True,True,,,Week 1,,10,,986,864,1,,122,6.26,,,,1,11.11,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,51306,Duel Masters Win,TV,True,False,,,Week 1,,2,,136,65,0,,71,,,,,0,0.00,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,51403,Renai Flops,TV,True,False,,,Week 2,,379,,44899,41120,108,,3779,6.49,,,,21,5.87,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,51464,4-nin wa Sorezore Uso wo Tsuku,TV,True,False,,,Week 3+,,85,,13789,12196,3476,,1593,7.12,,,,15,21.43,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,51680,Cool Doji Danshi,TV,True,False,,,Week 3+,,333,,19821,18960,9,,861,7.53,,,,26,8.47,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,51986,Meitantei Conan: Hannin no Hanzawa-san,TV,True,False,,,Week 1,,26,,2968,2740,872,,228,6.79,,,,1,4.00,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,52046,"Yuusha Party wo Tsuihou sareta Beast Tamer, Saikyoushu no Nekomimi Shoujo 
+to Deau",TV,True,False,,,Week 1,,592,,80350,76816,19212,,3534,7.01,,,,56,10.45,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,52193,Akiba Meido Sensou,TV,True,False,,,Week 1,,426,,58526,54828,19032,,3698,7.71,,,,120,39.22,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,52319,Vazzrock The Animation,TV,True,False,,,Week 1,,32,,2023,1320,3,,703,4.88,,,,2,6.67,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,52381,Aru Asa Dummy Head Mic ni Natteita Ore-kun no Jinsei,TV,True,False,,,Week 3+,,54,,6552,5576,14,,976,5.12,,,,0,0.00,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,52460,Punirunes,TV,True,False,,,Week 1,,1,,202,113,0,,89,,,,,0,0.00,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,52935,Pui Pui Molcar: Driving School,TV,True,False,,,Week 1,,18,,1798,1676,372,,122,7.09,,,,1,5.88,,,,,77.0
+2022-12-25,2022-12-25T22:00:00Z,52964,Sylvanian Families: Freya no Happy Diary,TV,True,False,,,Week 1,,0,,101,37,0,,64,,,,,0,,,,,,77.0
+2023-01-02,2023-01-02T02:54:00Z,30455,Eternal Boys,TV,True,False,,,Week 1,,51,,3245,2812,2,,433,6.40,,,,0,0.00,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,42962,Uzaki-chan wa Asobitai! Double,TV,True,False,,,Week 1,,794,,79958,77637,35839,,2321,7.24,,,,14,1.79,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,43771,Muv-Luv Alternative 2nd Season,TV,True,True,,,Week 1,,54,,6477,6166,3216,,311,6.48,,,,1,1.89,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,46654,IDOLiSH7: Third Beat! Part 2,TV,True,True,,,Week 1,,124,,3524,3338,1,,186,8.23,,,,2,1.64,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,47917,Bocchi the Rock!,TV,True,False,,,Week 1,,9173,,153411,151775,90789,,1636,9.00,,,,2746,42.73,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,48316,Kage no Jitsuryokusha ni Naritakute!,TV,True,False,,,Week 1,,3426,,180172,174744,134,,5428,7.87,,,,243,7.63,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,48491,Yama no Susume: Next Summit,TV,True,False,,,Week 1,,64,,7633,7143,3482,,490,7.59,,,,7,12.28,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,48542,Do It Yourself!!,TV,True,False,,,Week 1,,367,,45273,42416,20598,,2857,7.51,,,,9,2.51,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,49304,Seiken Densetsu: Legend of Mana - The Teardrop Crystal,TV,True,False,,,Week 1,,61,,8716,6443,2343,,2273,5.55,,,,4,7.02,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,49533,Uchi no Shishou wa Shippo ga Nai,TV,True,False,,,Week 1,,40,,10996,8774,3707,,2222,6.71,,,,2,5.26,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,49596,Blue Lock,TV,True,False,,,Week 1,,4451,,261360,255815,242,,5545,8.27,,,,299,7.20,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,49709,Fumetsu no Anata e 2nd Season,TV,True,True,,,Week 3+,,1041,,83889,82104,38,,1785,8.02,,,,27,2.66,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,49784,Mairimashita! Iruma-kun 3rd Season,TV,True,True,,,Week 1,,912,,69127,68379,43,,748,8.03,,,,29,3.28,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,49828,Kidou Senshi Gundam: Suisei no Majo,TV,True,False,,,Week 1,,535,,52507,50815,51,,1692,7.87,,,,31,6.15,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,49849,Shinmai Renkinjutsushi no Tenpo Keiei,TV,True,False,,,Week 1,,167,,33318,30280,15665,,3038,6.60,,,,6,3.73,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,49891,Tensei shitara Ken deshita,TV,True,False,,,Week 1,,1095,,128347,123952,72533,,4395,7.57,,,,56,5.39,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,49979,Akuyaku Reijou nano de Last Boss wo Kattemimashita,TV,True,False,,,Week 1,,585,,79368,75028,40452,,4340,7.28,,,,31,5.60,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,50010,KanColle: Itsuka Ano Umi de,TV,True,False,,,Week 3+,,192,,5710,5325,2,,385,6.94,,,,3,1.59,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,50348,Peter Grill to Kenja no Jikan: Super Extra,TV,True,False,,,Week 1,,164,,24237,23069,8816,,1168,5.97,,,,6,3.80,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,50425,"Fuufu Ijou, Koibito Miman.",TV,True,False,,,Week 1,,1471,,125611,121817,58548,,3794,7.62,,,,245,19.98,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,50528,Golden Kamuy 4th Season,TV,True,True,,,Week 1,,339,,27219,26888,19,,331,8.29,,,,17,5.28,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,50552,Yowamushi Pedal: Limit Break,TV,True,False,,,Week 1,,130,,8335,8066,4,,269,7.53,,,,0,0.00,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,50559,Obake Zukan!,TV,True,False,,,Week 1,,0,,90,30,0,,60,,,,,0,,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,50590,Koukyuu no Karasu,TV,True,False,,,Week 1,,313,,33398,30661,13103,,2737,7.51,,,,27,9.44,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,50638,C Danchi,TV,True,False,,,Week 1,,121,,10260,9188,5894,,1072,5.31,,,,0,0.00,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,50663,Poputepipikku 2nd Season,TV,True,True,,,Week 1,,123,,17933,17215,8297,,718,7.50,,,,2,1.65,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,50710,Urusei Yatsura (2022),TV,True,False,,,Week 2,,749,,64359,58548,17,,5811,7.26,,,,9,1.22,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,50923,Mushikaburi-hime,TV,True,False,,,Week 1,,366,,30191,27585,11265,,2606,6.88,,,,14,3.98,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,51098,Shinobi no Ittoki,TV,True,False,,,Week 1,,612,,79085,68108,27255,,10977,6.06,,,,5,0.82,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,51128,Noumin Kanren no Skill bakka Agetetara Nazeka Tsuyoku Natta.,TV,True,False,,,Week 1,,357,,64591,56794,26008,,7797,5.89,,,,5,1.42,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,51212,Futoku no Guild,TV,True,False,,,Week 1,,299,,45555,42094,18110,,3461,6.60,,,,31,11.57,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,51293,Megaton-kyuu Musashi 2nd Season,TV,True,True,,,Week 1,,10,,1021,896,0,,125,6.26,,,,0,0.00,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,51306,Duel Masters Win,TV,True,False,,,Week 1,,2,,137,66,0,,71,,,,,0,0.00,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,51403,Renai Flops,TV,True,False,,,Week 2,,438,,51672,47267,15420,,4405,6.69,,,,59,15.57,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,51464,4-nin wa Sorezore Uso wo Tsuku,TV,True,False,,,Week 3+,,92,,15270,13527,7487,,1743,7.16,,,,7,8.24,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,51680,Cool Doji Danshi,TV,True,False,,,Week 3+,,348,,21762,20783,11,,979,7.55,,,,15,4.50,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,51986,Meitantei Conan: Hannin no Hanzawa-san,TV,True,False,,,Week 1,,26,,3108,2868,1183,,240,6.74,,,,0,0.00,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,52046,"Yuusha Party wo Tsuihou sareta Beast Tamer, Saikyoushu no Nekomimi Shoujo 
+to Deau",TV,True,False,,,Week 1,,633,,91336,87354,42759,,3982,6.97,,,,41,6.93,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,52193,Akiba Meido Sensou,TV,True,False,,,Week 1,,504,,63259,59094,28210,,4165,7.71,,,,78,18.31,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,52319,Vazzrock The Animation,TV,True,False,,,Week 1,,31,,2180,1450,418,,730,5.38,,,,-1,-3.12,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,52381,Aru Asa Dummy Head Mic ni Natteita Ore-kun no Jinsei,TV,True,False,,,Week 3+,,62,,7196,6123,2072,,1073,5.02,,,,8,14.81,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,52460,Punirunes,TV,True,False,,,Week 1,,1,,205,114,0,,91,,,,,0,0.00,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,52935,Pui Pui Molcar: Driving School,TV,True,False,,,Week 1,,17,,1904,1779,845,,125,7.07,,,,-1,-5.56,,,,,84.2
+2023-01-02,2023-01-02T02:54:00Z,52964,Sylvanian Families: Freya no Happy Diary,TV,True,False,,,Week 1,,0,,105,39,0,,66,,,,,0,,,,,,84.2

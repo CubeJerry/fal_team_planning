@@ -1,0 +1,1163 @@
+fal_week,timestamp_utc,mal_id,title,fal_eligible,status,score,watching,completed,dropped,favorites,plan_to_watch,discussion,all_discussion,pts_total,pts_watching,pts_discussion,pts_score,pts_dropped,pts_favorites
+-4,2023-09-03T21:30:00Z,42385,The iDOLM@STER Million Live!,False,NYA,,0,,0,21,5862,,,,,,,,
+-4,2023-09-03T21:30:00Z,44081,B-Project: Netsuretsu*Love Call,False,NYA,,0,,0,15,3391,,,,,,,,
+-4,2023-09-03T21:30:00Z,44583,Rail Romanesque 2,False,NYA,,0,,0,4,3925,,,,,,,,
+-4,2023-09-03T21:30:00Z,49766,Under Ninja,False,NYA,,0,,0,46,15574,,,,,,,,
+-4,2023-09-03T21:30:00Z,50184,Seiken Gakuin no Makentsukai,True,NYA,,0,,0,371,30124,,,,,,,,
+-4,2023-09-03T21:30:00Z,50583,Buta no Liver wa Kanetsu Shiro,False,NYA,,0,,0,14,8290,,,,,,,,
+-4,2023-09-03T21:30:00Z,50586,Migi to Dali,True,NYA,,0,,0,12,6149,,,,,,,,
+-4,2023-09-03T21:30:00Z,50664,Saihate no Paladin: Tetsusabi no Yama no Ou,True,NYA,,0,,0,158,53252,,,,,,,,
+-4,2023-09-03T21:30:00Z,50695,MF Ghost,True,NYA,,0,,0,162,16772,,,,,,,,
+-4,2023-09-03T21:30:00Z,51215,Seijo no Maryoku wa Bannou desu Season 2,False,NYA,,0,,0,137,33312,,,,,,,,
+-4,2023-09-03T21:30:00Z,51297,Ragna Crimson,True,NYA,,0,,0,143,23905,,,,,,,,
+-4,2023-09-03T21:30:00Z,51304,FLCL: Grunge,False,NYA,,0,,0,155,26240,,,,,,,,
+-4,2023-09-03T21:30:00Z,51794,Nanatsu no Taizai: Mokushiroku no Yonkishi,False,NYA,,0,,0,117,30732,,,,,,,,
+-4,2023-09-03T21:30:00Z,51956,Paradox Live the Animation,False,NYA,,0,,0,168,10999,,,,,,,,
+-4,2023-09-03T21:30:00Z,52347,"Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",True,NYA,,0,,0,65,18793,,,,,,,,
+-4,2023-09-03T21:30:00Z,52741,Undead Unluck,True,NYA,,0,,0,194,33620,,,,,,,,
+-4,2023-09-03T21:30:00Z,52934,"Konyaku Haki sareta Reijou wo Hirotta Ore ga, Ikenai Koto wo Oshiekomu",True,NYA,,0,,0,88,19033,,,,,,,,
+-4,2023-09-03T21:30:00Z,52962,"Tearmoon Teikoku Monogatari: Dantoudai kara Hajimaru, Hime no Tensei Gyakuten Story",True,NYA,,0,,0,51,13686,,,,,,,,
+-4,2023-09-03T21:30:00Z,52985,Dekoboko Majo no Oyako Jijou,False,NYA,,0,,0,28,9678,,,,,,,,
+-4,2023-09-03T21:30:00Z,52990,"Keikenzumi na Kimi to, Keiken Zero na Ore ga, Otsukiai suru Hanashi.",True,NYA,,0,,0,549,42329,,,,,,,,
+-4,2023-09-03T21:30:00Z,52991,Sousou no Frieren,True,NYA,,0,,0,343,67050,,,,,,,,
+-4,2023-09-03T21:30:00Z,53040,Kanojo mo Kanojo Season 2,True,NYA,,0,,0,129,34008,,,,,,,,
+-4,2023-09-03T21:30:00Z,53237,Shy,True,NYA,,0,,0,28,10305,,,,,,,,
+-4,2023-09-03T21:30:00Z,53262,Hoshikuzu Telepath,True,NYA,,0,,0,72,15532,,,,,,,,
+-4,2023-09-03T21:30:00Z,53300,Ojou to Banken-kun,False,NYA,,0,,0,99,18743,,,,,,,,
+-4,2023-09-03T21:30:00Z,53439,Boushoku no Berserk,True,NYA,,0,,0,81,13420,,,,,,,,
+-4,2023-09-03T21:30:00Z,53494,Boukensha ni Naritai to Miyako ni Deteitta Musume ga S-Rank ni Natteta,True,NYA,,0,,0,42,12125,,,,,,,,
+-4,2023-09-03T21:30:00Z,53526,Uma Musume: Pretty Derby Season 3,True,NYA,,0,,0,19,7852,,,,,,,,
+-4,2023-09-03T21:30:00Z,53633,Bullbuster,False,NYA,,0,,0,4,2356,,,,,,,,
+-4,2023-09-03T21:30:00Z,53833,Watashi no Oshi wa Akuyaku Reijou.,True,NYA,,0,,0,167,21594,,,,,,,,
+-4,2023-09-03T21:30:00Z,53848,Megumi no Daigo: Kyuukoku no Orange,False,NYA,,0,,0,8,5035,,,,,,,,
+-4,2023-09-03T21:30:00Z,53879,Kamonohashi Ron no Kindan Suiri,True,NYA,,0,,0,255,30982,,,,,,,,
+-4,2023-09-03T21:30:00Z,54041,16bit Sensation: Another Layer,True,NYA,,0,,0,8,2744,,,,,,,,
+-4,2023-09-03T21:30:00Z,54103,Hikikomari Kyuuketsuki no Monmon,True,NYA,,0,,0,212,24191,,,,,,,,
+-4,2023-09-03T21:30:00Z,54294,Dog Signal,False,NYA,,0,,0,2,1646,,,,,,,,
+-4,2023-09-03T21:30:00Z,54301,Overtake!,True,NYA,,0,,0,132,15345,,,,,,,,
+-4,2023-09-03T21:30:00Z,54362,Hametsu no Oukoku,True,NYA,,0,,0,262,29963,,,,,,,,
+-4,2023-09-03T21:30:00Z,54431,Toaru Ossan no VRMMO Katsudouki,False,NYA,,0,,0,26,7797,,,,,,,,
+-4,2023-09-03T21:30:00Z,54492,Kusuriya no Hitorigoto,True,NYA,,0,,0,335,43372,,,,,,,,
+-4,2023-09-03T21:30:00Z,54616,Potion-danomi de Ikinobimasu!,False,NYA,,0,,0,19,5061,,,,,,,,
+-4,2023-09-03T21:30:00Z,54638,Kawagoe Boys Sing,False,NYA,,0,,0,9,1452,,,,,,,,
+-4,2023-09-03T21:30:00Z,54714,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo,True,NYA,,0,,0,316,29876,,,,,,,,
+-4,2023-09-03T21:30:00Z,54716,Kibou no Chikara: Otona Precure '23,False,NYA,,0,,0,14,2449,,,,,,,,
+-4,2023-09-03T21:30:00Z,54743,Dead Mount Death Play Part 2,True,NYA,,0,,0,57,31364,,,,,,,,
+-4,2023-09-03T21:30:00Z,54798,Kamierabi,True,NYA,,0,,0,25,9493,,,,,,,,
+-4,2023-09-03T21:30:00Z,54803,Captain Tsubasa Season 2: Junior Youth-hen,False,NYA,,0,,0,41,5141,,,,,,,,
+-4,2023-09-03T21:30:00Z,54852,Kikansha no Mahou wa Tokubetsu desu,True,NYA,,0,,0,55,10007,,,,,,,,
+-4,2023-09-03T21:30:00Z,54858,Hypnosis Mic: Division Rap Battle - Rhyme Anima +,False,NYA,,0,,0,33,4699,,,,,,,,
+-4,2023-09-03T21:30:00Z,54914,Bikkurimen,False,NYA,,0,,0,0,1315,,,,,,,,
+-4,2023-09-03T21:30:00Z,54918,Tokyo Revengers: Tenjiku-hen,True,NYA,,0,,0,326,66174,,,,,,,,
+-4,2023-09-03T21:30:00Z,55153,Yuzuki-san Chi no Yonkyoudai.,True,NYA,,0,,0,19,5809,,,,,,,,
+-4,2023-09-03T21:30:00Z,55310,Atarashii Joushi wa Do Tennen,False,NYA,,0,,0,11,3198,,,,,,,,
+-4,2023-09-03T21:30:00Z,55644,Dr. Stone: New World Part 2,True,NYA,,0,,0,177,84410,,,,,,,,
+-4,2023-09-03T21:30:00Z,55742,Mahoutsukai no Yome Season 2 Part 2,True,NYA,,0,,0,50,31943,,,,,,,,
+-4,2023-09-03T21:30:00Z,55775,Kizuna no Allele Season 2,False,NYA,,0,,0,3,1620,,,,,,,,
+-4,2023-09-03T21:30:00Z,55894,Bokura no Ame-iro Protocol,False,NYA,,0,,0,26,5125,,,,,,,,
+-4,2023-09-03T21:30:00Z,56425,Houkago Shounen Hanako-kun,False,NYA,,0,,0,83,13057,,,,,,,,
+-3,2023-09-10T21:31:00Z,42385,The iDOLM@STER Million Live!,False,NYA,,0,,0,22,5935,,,,,,,,
+-3,2023-09-10T21:31:00Z,44081,B-Project: Netsuretsu*Love Call,False,NYA,,0,,0,16,3435,,,,,,,,
+-3,2023-09-10T21:31:00Z,44583,Rail Romanesque 2,False,NYA,,0,,0,4,4002,,,,,,,,
+-3,2023-09-10T21:31:00Z,49766,Under Ninja,False,NYA,,0,,0,49,16604,,,,,,,,
+-3,2023-09-10T21:31:00Z,50184,Seiken Gakuin no Makentsukai,True,NYA,,0,,0,375,31125,,,,,,,,
+-3,2023-09-10T21:31:00Z,50583,Buta no Liver wa Kanetsu Shiro,False,NYA,,0,,0,16,8843,,,,,,,,
+-3,2023-09-10T21:31:00Z,50586,Migi to Dali,True,NYA,,0,,0,13,6537,,,,,,,,
+-3,2023-09-10T21:31:00Z,50664,Saihate no Paladin: Tetsusabi no Yama no Ou,True,NYA,,0,,0,162,54141,,,,,,,,
+-3,2023-09-10T21:31:00Z,50695,MF Ghost,True,NYA,,0,,0,163,17273,,,,,,,,
+-3,2023-09-10T21:31:00Z,50995,Zenryoku Usagi (2023),False,NYA,,0,,0,1,37,,,,,,,,
+-3,2023-09-10T21:31:00Z,51215,Seijo no Maryoku wa Bannou desu Season 2,False,NYA,,0,,0,142,33920,,,,,,,,
+-3,2023-09-10T21:31:00Z,51297,Ragna Crimson,True,NYA,,0,,0,152,25403,,,,,,,,
+-3,2023-09-10T21:31:00Z,51304,FLCL: Grunge,False,AIR,5.63,612,,24,159,26092,,,,,,,,
+-3,2023-09-10T21:31:00Z,51794,Nanatsu no Taizai: Mokushiroku no Yonkishi,False,NYA,,0,,0,119,31127,,,,,,,,
+-3,2023-09-10T21:31:00Z,51956,Paradox Live the Animation,False,NYA,,0,,0,174,11864,,,,,,,,
+-3,2023-09-10T21:31:00Z,52347,"Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",True,NYA,,0,,0,67,19630,,,,,,,,
+-3,2023-09-10T21:31:00Z,52741,Undead Unluck,True,NYA,,0,,0,200,35702,,,,,,,,
+-3,2023-09-10T21:31:00Z,52934,"Konyaku Haki sareta Reijou wo Hirotta Ore ga, Ikenai Koto wo Oshiekomu",True,NYA,,0,,0,91,20006,,,,,,,,
+-3,2023-09-10T21:31:00Z,52962,"Tearmoon Teikoku Monogatari: Dantoudai kara Hajimaru, Hime no Tensei Gyakuten Story",True,NYA,,0,,0,53,14389,,,,,,,,
+-3,2023-09-10T21:31:00Z,52985,Dekoboko Majo no Oyako Jijou,False,NYA,,0,,0,29,10168,,,,,,,,
+-3,2023-09-10T21:31:00Z,52990,"Keikenzumi na Kimi to, Keiken Zero na Ore ga, Otsukiai suru Hanashi.",True,NYA,,0,,0,564,44699,,,,,,,,
+-3,2023-09-10T21:31:00Z,52991,Sousou no Frieren,True,NYA,,0,,0,356,71133,,,,,,,,
+-3,2023-09-10T21:31:00Z,53040,Kanojo mo Kanojo Season 2,True,NYA,,0,,0,135,34950,,,,,,,,
+-3,2023-09-10T21:31:00Z,53237,Shy,True,NYA,,0,,0,35,11636,,,,,,,,
+-3,2023-09-10T21:31:00Z,53262,Hoshikuzu Telepath,True,NYA,,0,,0,78,16270,,,,,,,,
+-3,2023-09-10T21:31:00Z,53300,Ojou to Banken-kun,False,NYA,,0,,0,141,21667,,,,,,,,
+-3,2023-09-10T21:31:00Z,53439,Boushoku no Berserk,True,NYA,,0,,0,86,14618,,,,,,,,
+-3,2023-09-10T21:31:00Z,53494,Boukensha ni Naritai to Miyako ni Deteitta Musume ga S-Rank ni Natteta,True,NYA,,0,,0,46,12841,,,,,,,,
+-3,2023-09-10T21:31:00Z,53526,Uma Musume: Pretty Derby Season 3,True,NYA,,0,,0,20,8041,,,,,,,,
+-3,2023-09-10T21:31:00Z,53633,Bullbuster,False,NYA,,0,,0,4,2543,,,,,,,,
+-3,2023-09-10T21:31:00Z,53833,Watashi no Oshi wa Akuyaku Reijou.,True,NYA,,0,,0,175,22574,,,,,,,,
+-3,2023-09-10T21:31:00Z,53848,Megumi no Daigo: Kyuukoku no Orange,False,NYA,,0,,0,9,5470,,,,,,,,
+-3,2023-09-10T21:31:00Z,53879,Kamonohashi Ron no Kindan Suiri,True,NYA,,0,,0,264,32303,,,,,,,,
+-3,2023-09-10T21:31:00Z,54041,16bit Sensation: Another Layer,True,NYA,,0,,0,8,3234,,,,,,,,
+-3,2023-09-10T21:31:00Z,54103,Hikikomari Kyuuketsuki no Monmon,True,NYA,,0,,0,222,25236,,,,,,,,
+-3,2023-09-10T21:31:00Z,54294,Dog Signal,False,NYA,,0,,0,2,1754,,,,,,,,
+-3,2023-09-10T21:31:00Z,54301,Overtake!,True,NYA,,0,,0,132,15943,,,,,,,,
+-3,2023-09-10T21:31:00Z,54362,Hametsu no Oukoku,True,NYA,,0,,0,266,31281,,,,,,,,
+-3,2023-09-10T21:31:00Z,54431,Toaru Ossan no VRMMO Katsudouki,False,NYA,,0,,0,31,8341,,,,,,,,
+-3,2023-09-10T21:31:00Z,54492,Kusuriya no Hitorigoto,True,NYA,,0,,0,342,45541,,,,,,,,
+-3,2023-09-10T21:31:00Z,54616,Potion-danomi de Ikinobimasu!,False,NYA,,0,,0,21,5334,,,,,,,,
+-3,2023-09-10T21:31:00Z,54638,Kawagoe Boys Sing,False,NYA,,0,,0,9,1574,,,,,,,,
+-3,2023-09-10T21:31:00Z,54714,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo,True,NYA,,0,,0,329,31671,,,,,,,,
+-3,2023-09-10T21:31:00Z,54716,Kibou no Chikara: Otona Precure '23,False,NYA,,0,,0,14,2559,,,,,,,,
+-3,2023-09-10T21:31:00Z,54743,Dead Mount Death Play Part 2,True,NYA,,0,,0,60,32534,,,,,,,,
+-3,2023-09-10T21:31:00Z,54798,Kamierabi,True,NYA,,0,,0,28,10278,,,,,,,,
+-3,2023-09-10T21:31:00Z,54803,Captain Tsubasa Season 2: Junior Youth-hen,False,NYA,,0,,0,42,5233,,,,,,,,
+-3,2023-09-10T21:31:00Z,54852,Kikansha no Mahou wa Tokubetsu desu,True,NYA,,0,,0,59,11054,,,,,,,,
+-3,2023-09-10T21:31:00Z,54858,Hypnosis Mic: Division Rap Battle - Rhyme Anima +,False,NYA,,0,,0,35,4824,,,,,,,,
+-3,2023-09-10T21:31:00Z,54914,Bikkurimen,False,NYA,,0,,0,3,1409,,,,,,,,
+-3,2023-09-10T21:31:00Z,54918,Tokyo Revengers: Tenjiku-hen,True,NYA,,0,,0,335,67953,,,,,,,,
+-3,2023-09-10T21:31:00Z,55153,Yuzuki-san Chi no Yonkyoudai.,True,NYA,,0,,0,23,6524,,,,,,,,
+-3,2023-09-10T21:31:00Z,55310,Atarashii Joushi wa Do Tennen,False,NYA,,0,,0,16,3731,,,,,,,,
+-3,2023-09-10T21:31:00Z,55644,Dr. Stone: New World Part 2,True,NYA,,0,,0,191,87101,,,,,,,,
+-3,2023-09-10T21:31:00Z,55742,Mahoutsukai no Yome Season 2 Part 2,True,NYA,,0,,0,50,32870,,,,,,,,
+-3,2023-09-10T21:31:00Z,55775,Kizuna no Allele Season 2,False,NYA,,0,,0,4,1692,,,,,,,,
+-3,2023-09-10T21:31:00Z,55894,Bokura no Ame-iro Protocol,False,NYA,,0,,0,27,5859,,,,,,,,
+-3,2023-09-10T21:31:00Z,56425,Houkago Shounen Hanako-kun,False,NYA,,0,,0,92,15364,,,,,,,,
+-3,2023-09-10T21:31:00Z,56484,Cabeon,False,AIR,,5,,7,0,18,,,,,,,,
+-3,2023-09-10T21:31:00Z,56485,Shasha and Milo,False,NYA,,0,,0,0,34,,,,,,,,
+-3,2023-09-10T21:31:00Z,56487,Matsuinu,False,NYA,,0,,0,1,489,,,,,,,,
+-3,2023-09-10T21:31:00Z,56504,Chickip Dancers 3rd Season,False,NYA,,0,,0,0,52,,,,,,,,
+-3,2023-09-10T21:31:00Z,56505,Shinobanai! Crypto Ninja Sakuya,False,NYA,,0,,0,0,36,,,,,,,,
+-3,2023-09-10T21:31:00Z,56566,Beyblade X,False,NYA,,0,,0,0,162,,,,,,,,
+-3,2023-09-10T21:31:00Z,56588,Ochibi-san,False,NYA,,0,,0,0,33,,,,,,,,
+-2,2023-09-17T21:31:00Z,42385,The iDOLM@STER Million Live!,False,NYA,,0,,0,23,6044,,,,,,,,
+-2,2023-09-17T21:31:00Z,44081,B-Project: Netsuretsu*Love Call,False,NYA,,0,,0,17,3517,,,,,,,,
+-2,2023-09-17T21:31:00Z,44583,Rail Romanesque 2,False,NYA,,0,,0,4,4135,,,,,,,,
+-2,2023-09-17T21:31:00Z,49766,Under Ninja,False,NYA,,0,,0,59,18089,,,,,,,,
+-2,2023-09-17T21:31:00Z,50184,Seiken Gakuin no Makentsukai,True,NYA,,0,,0,387,32587,,,,,,,,
+-2,2023-09-17T21:31:00Z,50583,Buta no Liver wa Kanetsu Shiro,False,NYA,,0,,0,19,9890,,,,,,,,
+-2,2023-09-17T21:31:00Z,50586,Migi to Dali,True,NYA,,0,,0,16,7193,,,,,,,,
+-2,2023-09-17T21:31:00Z,50664,Saihate no Paladin: Tetsusabi no Yama no Ou,True,NYA,,0,,0,176,55633,,,,,,,,
+-2,2023-09-17T21:31:00Z,50695,MF Ghost,True,NYA,,0,,0,173,18044,,,,,,,,
+-2,2023-09-17T21:31:00Z,50995,Zenryoku Usagi (2023),False,NYA,,0,,0,1,55,,,,,,,,
+-2,2023-09-17T21:31:00Z,51215,Seijo no Maryoku wa Bannou desu Season 2,False,NYA,,0,,0,151,34919,,,,,,,,
+-2,2023-09-17T21:31:00Z,51297,Ragna Crimson,True,NYA,,0,,0,164,27392,,,,,,,,
+-2,2023-09-17T21:31:00Z,51304,FLCL: Grunge,False,AIR,5.03,1493,,177,168,25701,,,,,,,,
+-2,2023-09-17T21:31:00Z,51794,Nanatsu no Taizai: Mokushiroku no Yonkishi,False,NYA,,0,,0,128,31802,,,,,,,,
+-2,2023-09-17T21:31:00Z,51956,Paradox Live the Animation,False,NYA,,0,,0,179,12986,,,,,,,,
+-2,2023-09-17T21:31:00Z,52347,"Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",True,NYA,,0,,0,88,21893,,,,,,,,
+-2,2023-09-17T21:31:00Z,52741,Undead Unluck,True,NYA,,0,,0,212,39379,,,,,,,,
+-2,2023-09-17T21:31:00Z,52934,"Konyaku Haki sareta Reijou wo Hirotta Ore ga, Ikenai Koto wo Oshiekomu",True,NYA,,0,,0,115,21844,,,,,,,,
+-2,2023-09-17T21:31:00Z,52962,"Tearmoon Teikoku Monogatari: Dantoudai kara Hajimaru, Hime no Tensei Gyakuten Story",True,NYA,,0,,0,58,15317,,,,,,,,
+-2,2023-09-17T21:31:00Z,52985,Dekoboko Majo no Oyako Jijou,False,NYA,,0,,0,36,11136,,,,,,,,
+-2,2023-09-17T21:31:00Z,52990,"Keikenzumi na Kimi to, Keiken Zero na Ore ga, Otsukiai suru Hanashi.",True,NYA,,0,,0,589,48182,,,,,,,,
+-2,2023-09-17T21:31:00Z,52991,Sousou no Frieren,True,NYA,,0,,0,376,75665,,,,,,,,
+-2,2023-09-17T21:31:00Z,53040,Kanojo mo Kanojo Season 2,True,NYA,,0,,0,140,36545,,,,,,,,
+-2,2023-09-17T21:31:00Z,53237,Shy,True,NYA,,0,,0,44,12985,,,,,,,,
+-2,2023-09-17T21:31:00Z,53262,Hoshikuzu Telepath,True,NYA,,0,,0,82,17500,,,,,,,,
+-2,2023-09-17T21:31:00Z,53300,Ojou to Banken-kun,False,NYA,,0,,0,169,23766,,,,,,,,
+-2,2023-09-17T21:31:00Z,53439,Boushoku no Berserk,True,NYA,,0,,0,98,16794,,,,,,,,
+-2,2023-09-17T21:31:00Z,53494,Boukensha ni Naritai to Miyako ni Deteitta Musume ga S-Rank ni Natteta,True,NYA,,0,,0,50,14043,,,,,,,,
+-2,2023-09-17T21:31:00Z,53526,Uma Musume: Pretty Derby Season 3,True,NYA,,0,,0,21,8316,,,,,,,,
+-2,2023-09-17T21:31:00Z,53633,Bullbuster,False,NYA,,0,,0,4,2869,,,,,,,,
+-2,2023-09-17T21:31:00Z,53833,Watashi no Oshi wa Akuyaku Reijou.,True,NYA,,0,,0,187,23935,,,,,,,,
+-2,2023-09-17T21:31:00Z,53848,Megumi no Daigo: Kyuukoku no Orange,False,NYA,,0,,0,10,6205,,,,,,,,
+-2,2023-09-17T21:31:00Z,53879,Kamonohashi Ron no Kindan Suiri,True,NYA,,0,,0,277,34287,,,,,,,,
+-2,2023-09-17T21:31:00Z,54041,16bit Sensation: Another Layer,True,NYA,,0,,0,11,4369,,,,,,,,
+-2,2023-09-17T21:31:00Z,54103,Hikikomari Kyuuketsuki no Monmon,True,NYA,,0,,0,226,26693,,,,,,,,
+-2,2023-09-17T21:31:00Z,54294,Dog Signal,False,NYA,,0,,0,2,1883,,,,,,,,
+-2,2023-09-17T21:31:00Z,54301,Overtake!,True,NYA,,0,,0,138,16941,,,,,,,,
+-2,2023-09-17T21:31:00Z,54362,Hametsu no Oukoku,True,NYA,,0,,0,279,33222,,,,,,,,
+-2,2023-09-17T21:31:00Z,54431,Toaru Ossan no VRMMO Katsudouki,False,NYA,,0,,0,32,9244,,,,,,,,
+-2,2023-09-17T21:31:00Z,54492,Kusuriya no Hitorigoto,True,NYA,,0,,0,356,48692,,,,,,,,
+-2,2023-09-17T21:31:00Z,54616,Potion-danomi de Ikinobimasu!,False,NYA,,0,,0,21,5879,,,,,,,,
+-2,2023-09-17T21:31:00Z,54638,Kawagoe Boys Sing,False,NYA,,0,,0,9,1799,,,,,,,,
+-2,2023-09-17T21:31:00Z,54714,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo,True,NYA,,0,,0,341,34181,,,,,,,,
+-2,2023-09-17T21:31:00Z,54716,Kibou no Chikara: Otona Precure '23,False,NYA,,0,,0,15,2766,,,,,,,,
+-2,2023-09-17T21:31:00Z,54743,Dead Mount Death Play Part 2,True,NYA,,0,,0,74,34406,,,,,,,,
+-2,2023-09-17T21:31:00Z,54798,Kamierabi,True,NYA,,0,,0,36,11059,,,,,,,,
+-2,2023-09-17T21:31:00Z,54803,Captain Tsubasa Season 2: Junior Youth-hen,False,NYA,,0,,0,46,5434,,,,,,,,
+-2,2023-09-17T21:31:00Z,54852,Kikansha no Mahou wa Tokubetsu desu,True,NYA,,0,,0,68,12339,,,,,,,,
+-2,2023-09-17T21:31:00Z,54858,Hypnosis Mic: Division Rap Battle - Rhyme Anima +,False,NYA,,0,,0,35,5017,,,,,,,,
+-2,2023-09-17T21:31:00Z,54914,Bikkurimen,False,NYA,,0,,0,3,1549,,,,,,,,
+-2,2023-09-17T21:31:00Z,54918,Tokyo Revengers: Tenjiku-hen,True,NYA,,0,,0,354,70297,,,,,,,,
+-2,2023-09-17T21:31:00Z,55153,Yuzuki-san Chi no Yonkyoudai.,True,NYA,,0,,0,27,7553,,,,,,,,
+-2,2023-09-17T21:31:00Z,55310,Atarashii Joushi wa Do Tennen,False,NYA,,0,,0,26,4858,,,,,,,,
+-2,2023-09-17T21:31:00Z,55644,Dr. Stone: New World Part 2,True,NYA,,0,,0,207,90766,,,,,,,,
+-2,2023-09-17T21:31:00Z,55742,Mahoutsukai no Yome Season 2 Part 2,True,NYA,,0,,0,59,34288,,,,,,,,
+-2,2023-09-17T21:31:00Z,55775,Kizuna no Allele Season 2,False,NYA,,0,,0,4,1809,,,,,,,,
+-2,2023-09-17T21:31:00Z,55894,Bokura no Ame-iro Protocol,False,NYA,,0,,0,35,7156,,,,,,,,
+-2,2023-09-17T21:31:00Z,56425,Houkago Shounen Hanako-kun,False,NYA,,0,,0,103,17739,,,,,,,,
+-2,2023-09-17T21:31:00Z,56484,Cabeon,False,AIR,,7,,11,0,22,,,,,,,,
+-2,2023-09-17T21:31:00Z,56485,Shasha and Milo,False,NYA,,0,,0,0,42,,,,,,,,
+-2,2023-09-17T21:31:00Z,56487,Matsuinu,False,NYA,,0,,0,1,558,,,,,,,,
+-2,2023-09-17T21:31:00Z,56504,Chickip Dancers 3rd Season,False,NYA,,0,,0,0,71,,,,,,,,
+-2,2023-09-17T21:31:00Z,56505,Shinobanai! Crypto Ninja Sakuya,False,NYA,,0,,0,0,51,,,,,,,,
+-2,2023-09-17T21:31:00Z,56566,Beyblade X,False,NYA,,0,,0,0,293,,,,,,,,
+-2,2023-09-17T21:31:00Z,56588,Ochibi-san,False,NYA,,0,,0,0,79,,,,,,,,
+-1,2023-09-25T10:06:00Z,42385,The iDOLM@STER Million Live!,False,NYA,,0,,0,25,6217,,,,,,,,
+-1,2023-09-25T10:06:00Z,44081,B-Project: Netsuretsu*Love Call,False,NYA,,0,,0,18,3657,,,,,,,,
+-1,2023-09-25T10:06:00Z,44583,Rail Romanesque 2,False,NYA,,0,,0,6,4423,,,,,,,,
+-1,2023-09-25T10:06:00Z,49766,Under Ninja,False,NYA,,0,,0,84,21715,,,,,,,,
+-1,2023-09-25T10:06:00Z,50184,Seiken Gakuin no Makentsukai,True,NYA,,0,,0,413,36308,,,,,,,,
+-1,2023-09-25T10:06:00Z,50583,Buta no Liver wa Kanetsu Shiro,False,NYA,,0,,0,24,11800,,,,,,,,
+-1,2023-09-25T10:06:00Z,50586,Migi to Dali,True,NYA,,0,,0,17,8426,,,,,,,,
+-1,2023-09-25T10:06:00Z,50664,Saihate no Paladin: Tetsusabi no Yama no Ou,True,NYA,,0,,0,185,59183,,,,,,,,
+-1,2023-09-25T10:06:00Z,50695,MF Ghost,True,NYA,,0,,0,182,19614,,,,,,,,
+-1,2023-09-25T10:06:00Z,50995,Zenryoku Usagi (2023),False,NYA,,0,,0,1,73,,,,,,,,
+-1,2023-09-25T10:06:00Z,51215,Seijo no Maryoku wa Bannou desu Season 2,False,NYA,,0,,0,162,37260,,,,,,,,
+-1,2023-09-25T10:06:00Z,51297,Ragna Crimson,True,NYA,,0,,0,176,30899,,,,,,,,
+-1,2023-09-25T10:06:00Z,51304,FLCL: Grunge,False,FIN,4.81,1975,,266,172,25572,,,,,,,,
+-1,2023-09-25T10:06:00Z,51794,Nanatsu no Taizai: Mokushiroku no Yonkishi,False,NYA,,0,,0,138,32999,,,,,,,,
+-1,2023-09-25T10:06:00Z,51956,Paradox Live the Animation,False,NYA,,0,,0,187,14211,,,,,,,,
+-1,2023-09-25T10:06:00Z,52347,"Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",True,NYA,,0,,0,101,24992,,,,,,,,
+-1,2023-09-25T10:06:00Z,52741,Undead Unluck,True,NYA,,0,,0,241,47796,,,,,,,,
+-1,2023-09-25T10:06:00Z,52934,"Konyaku Haki sareta Reijou wo Hirotta Ore ga, Ikenai Koto wo Oshiekomu",True,NYA,,0,,0,134,24744,,,,,,,,
+-1,2023-09-25T10:06:00Z,52962,"Tearmoon Teikoku Monogatari: Dantoudai kara Hajimaru, Hime no Tensei Gyakuten Story",True,NYA,,0,,0,62,16963,,,,,,,,
+-1,2023-09-25T10:06:00Z,52985,Dekoboko Majo no Oyako Jijou,False,NYA,,0,,0,41,13120,,,,,,,,
+-1,2023-09-25T10:06:00Z,52990,"Keikenzumi na Kimi to, Keiken Zero na Ore ga, Otsukiai suru Hanashi.",True,NYA,,0,,0,633,56034,,,,,,,,
+-1,2023-09-25T10:06:00Z,52991,Sousou no Frieren,True,NYA,,0,,0,417,85980,,,,,,,,
+-1,2023-09-25T10:06:00Z,53040,Kanojo mo Kanojo Season 2,True,NYA,,0,,0,156,40111,,,,,,,,
+-1,2023-09-25T10:06:00Z,53237,Shy,True,NYA,,0,,0,47,15260,,,,,,,,
+-1,2023-09-25T10:06:00Z,53262,Hoshikuzu Telepath,True,NYA,,0,,0,86,19763,,,,,,,,
+-1,2023-09-25T10:06:00Z,53300,Ojou to Banken-kun,False,NYA,,0,,0,200,26425,,,,,,,,
+-1,2023-09-25T10:06:00Z,53439,Boushoku no Berserk,True,NYA,,0,,0,137,21634,,,,,,,,
+-1,2023-09-25T10:06:00Z,53494,Boukensha ni Naritai to Miyako ni Deteitta Musume ga S-Rank ni Natteta,True,NYA,,0,,0,54,16516,,,,,,,,
+-1,2023-09-25T10:06:00Z,53526,Uma Musume: Pretty Derby Season 3,True,NYA,,0,,0,24,8853,,,,,,,,
+-1,2023-09-25T10:06:00Z,53633,Bullbuster,False,NYA,,0,,0,7,3624,,,,,,,,
+-1,2023-09-25T10:06:00Z,53833,Watashi no Oshi wa Akuyaku Reijou.,True,NYA,,0,,0,195,26425,,,,,,,,
+-1,2023-09-25T10:06:00Z,53848,Megumi no Daigo: Kyuukoku no Orange,False,NYA,,0,,0,14,7512,,,,,,,,
+-1,2023-09-25T10:06:00Z,53879,Kamonohashi Ron no Kindan Suiri,True,NYA,,0,,0,289,38489,,,,,,,,
+-1,2023-09-25T10:06:00Z,54041,16bit Sensation: Another Layer,True,NYA,,0,,0,14,6249,,,,,,,,
+-1,2023-09-25T10:06:00Z,54103,Hikikomari Kyuuketsuki no Monmon,True,NYA,,0,,0,238,29506,,,,,,,,
+-1,2023-09-25T10:06:00Z,54294,Dog Signal,False,NYA,,0,,0,4,2159,,,,,,,,
+-1,2023-09-25T10:06:00Z,54301,Overtake!,True,NYA,,0,,0,146,19042,,,,,,,,
+-1,2023-09-25T10:06:00Z,54362,Hametsu no Oukoku,True,NYA,,0,,0,293,36806,,,,,,,,
+-1,2023-09-25T10:06:00Z,54431,Toaru Ossan no VRMMO Katsudouki,False,NYA,,0,,0,40,11096,,,,,,,,
+-1,2023-09-25T10:06:00Z,54492,Kusuriya no Hitorigoto,True,NYA,,0,,0,372,54721,,,,,,,,
+-1,2023-09-25T10:06:00Z,54616,Potion-danomi de Ikinobimasu!,False,NYA,,0,,0,22,6996,,,,,,,,
+-1,2023-09-25T10:06:00Z,54638,Kawagoe Boys Sing,False,NYA,,0,,0,9,2094,,,,,,,,
+-1,2023-09-25T10:06:00Z,54714,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo,True,NYA,,0,,0,358,39821,,,,,,,,
+-1,2023-09-25T10:06:00Z,54716,Kibou no Chikara: Otona Precure '23,False,NYA,,0,,0,18,3087,,,,,,,,
+-1,2023-09-25T10:06:00Z,54743,Dead Mount Death Play Part 2,True,NYA,,0,,0,87,38485,,,,,,,,
+-1,2023-09-25T10:06:00Z,54798,Kamierabi,True,NYA,,0,,0,39,12365,,,,,,,,
+-1,2023-09-25T10:06:00Z,54803,Captain Tsubasa Season 2: Junior Youth-hen,False,NYA,,0,,0,48,5750,,,,,,,,
+-1,2023-09-25T10:06:00Z,54852,Kikansha no Mahou wa Tokubetsu desu,True,NYA,,0,,0,73,14702,,,,,,,,
+-1,2023-09-25T10:06:00Z,54858,Hypnosis Mic: Division Rap Battle - Rhyme Anima +,False,NYA,,0,,0,37,5297,,,,,,,,
+-1,2023-09-25T10:06:00Z,54914,Bikkurimen,False,NYA,,0,,0,2,1728,,,,,,,,
+-1,2023-09-25T10:06:00Z,54918,Tokyo Revengers: Tenjiku-hen,True,NYA,,0,,0,382,75703,,,,,,,,
+-1,2023-09-25T10:06:00Z,55153,Yuzuki-san Chi no Yonkyoudai.,True,NYA,,0,,0,32,9324,,,,,,,,
+-1,2023-09-25T10:06:00Z,55310,Atarashii Joushi wa Do Tennen,False,NYA,,0,,0,26,6413,,,,,,,,
+-1,2023-09-25T10:06:00Z,55644,Dr. Stone: New World Part 2,True,NYA,,0,,0,235,98963,,,,,,,,
+-1,2023-09-25T10:06:00Z,55742,Mahoutsukai no Yome Season 2 Part 2,True,NYA,,0,,0,63,37372,,,,,,,,
+-1,2023-09-25T10:06:00Z,55775,Kizuna no Allele Season 2,False,NYA,,0,,0,7,2023,,,,,,,,
+-1,2023-09-25T10:06:00Z,55894,Bokura no Ame-iro Protocol,False,NYA,,0,,0,35,9382,,,,,,,,
+-1,2023-09-25T10:06:00Z,56425,Houkago Shounen Hanako-kun,False,NYA,,0,,0,136,22934,,,,,,,,
+-1,2023-09-25T10:06:00Z,56484,Cabeon,False,AIR,,9,,20,0,32,,,,,,,,
+-1,2023-09-25T10:06:00Z,56485,Shasha and Milo,False,NYA,,0,,0,0,60,,,,,,,,
+-1,2023-09-25T10:06:00Z,56487,Matsuinu,False,NYA,,0,,0,1,637,,,,,,,,
+-1,2023-09-25T10:06:00Z,56504,Chickip Dancers 3rd Season,False,AIR,,1,,0,0,87,,,,,,,,
+-1,2023-09-25T10:06:00Z,56505,Shinobanai! Crypto Ninja Sakuya,False,NYA,,0,,0,0,78,,,,,,,,
+-1,2023-09-25T10:06:00Z,56566,Beyblade X,False,NYA,,0,,0,2,451,,,,,,,,
+-1,2023-09-25T10:06:00Z,56588,Ochibi-san,False,NYA,,0,,0,0,131,,,,,,,,
+0,2023-10-01T21:00:00Z,42385,The iDOLM@STER Million Live!,False,NYA,,0,,0,24,6414,,,,,,,,
+0,2023-10-01T21:00:00Z,44081,B-Project: Netsuretsu*Love Call,False,NYA,,0,,0,19,3785,,,,,,,,
+0,2023-10-01T21:00:00Z,44583,Rail Romanesque 2,False,NYA,,0,,0,6,4740,,,,,,,,
+0,2023-10-01T21:00:00Z,49766,Under Ninja,False,NYA,,0,,0,106,25361,,,,,,,,
+0,2023-10-01T21:00:00Z,50184,Seiken Gakuin no Makentsukai,True,NYA,,0,,0,464,40361,26,26,,,,,,
+0,2023-10-01T21:00:00Z,50583,Buta no Liver wa Kanetsu Shiro,False,NYA,,0,,0,26,14056,,,,,,,,
+0,2023-10-01T21:00:00Z,50586,Migi to Dali,True,NYA,,0,,0,19,9801,,,,,,,,
+0,2023-10-01T21:00:00Z,50664,Saihate no Paladin: Tetsusabi no Yama no Ou,True,NYA,,0,,0,201,63159,,,,,,,,
+0,2023-10-01T21:00:00Z,50695,MF Ghost,True,AIR,7.30,3385,,66,241,20871,44,44,,,,,,
+0,2023-10-01T21:00:00Z,50995,Zenryoku Usagi (2023),False,NYA,,0,,0,1,88,,,,,,,,
+0,2023-10-01T21:00:00Z,51215,Seijo no Maryoku wa Bannou desu Season 2,False,NYA,,0,,0,167,39711,,,,,,,,
+0,2023-10-01T21:00:00Z,51297,Ragna Crimson,True,AIR,7.79,10941,,146,219,30905,86,86,,,,,,
+0,2023-10-01T21:00:00Z,51304,FLCL: Grunge,False,FIN,4.80,2457,,337,173,25464,88,88,,,,,,
+0,2023-10-01T21:00:00Z,51794,Nanatsu no Taizai: Mokushiroku no Yonkishi,False,NYA,,0,,0,144,34384,,,,,,,,
+0,2023-10-01T21:00:00Z,51956,Paradox Live the Animation,False,NYA,,0,,0,195,15599,,,,,,,,
+0,2023-10-01T21:00:00Z,52347,"Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",True,AIR,7.85,7493,,39,120,25647,71,71,,,,,,
+0,2023-10-01T21:00:00Z,52741,Undead Unluck,True,NYA,,0,,0,266,56171,,,,,,,,
+0,2023-10-01T21:00:00Z,52934,"Konyaku Haki sareta Reijou wo Hirotta Ore ga, Ikenai Koto wo Oshiekomu",True,NYA,,0,,0,146,28019,,,,,,,,
+0,2023-10-01T21:00:00Z,52962,"Tearmoon Teikoku Monogatari: Dantoudai kara Hajimaru, Hime no Tensei Gyakuten Story",True,NYA,,0,,0,66,18597,,,,,,,,
+0,2023-10-01T21:00:00Z,52985,Dekoboko Majo no Oyako Jijou,False,AIR,6.71,2730,,146,48,13890,39,39,,,,,,
+0,2023-10-01T21:00:00Z,52990,"Keikenzumi na Kimi to, Keiken Zero na Ore ga, Otsukiai suru Hanashi.",True,NYA,,0,,0,675,63366,,,,,,,,
+0,2023-10-01T21:00:00Z,52991,Sousou no Frieren,True,AIR,9.02,48050,,186,1119,78210,424,424,,,,,,
+0,2023-10-01T21:00:00Z,53040,Kanojo mo Kanojo Season 2,True,NYA,,0,,0,168,43666,,,,,,,,
+0,2023-10-01T21:00:00Z,53237,Shy,True,NYA,,0,,0,53,17678,,,,,,,,
+0,2023-10-01T21:00:00Z,53262,Hoshikuzu Telepath,True,NYA,,0,,0,109,23235,,,,,,,,
+0,2023-10-01T21:00:00Z,53300,Ojou to Banken-kun,False,AIR,6.43,9720,,635,237,24209,77,77,,,,,,
+0,2023-10-01T21:00:00Z,53439,Boushoku no Berserk,True,NYA,,0,,0,188,26776,28,28,,,,,,
+0,2023-10-01T21:00:00Z,53494,Boukensha ni Naritai to Miyako ni Deteitta Musume ga S-Rank ni Natteta,True,NYA,,0,,0,78,19490,55,55,,,,,,
+0,2023-10-01T21:00:00Z,53526,Uma Musume: Pretty Derby Season 3,True,NYA,,0,,0,27,9486,,,,,,,,
+0,2023-10-01T21:00:00Z,53633,Bullbuster,False,NYA,,0,,0,7,4365,,,,,,,,
+0,2023-10-01T21:00:00Z,53833,Watashi no Oshi wa Akuyaku Reijou.,True,NYA,,0,,0,202,29205,,,,,,,,
+0,2023-10-01T21:00:00Z,53848,Megumi no Daigo: Kyuukoku no Orange,False,AIR,6.79,3847,,144,21,7369,25,25,,,,,,
+0,2023-10-01T21:00:00Z,53879,Kamonohashi Ron no Kindan Suiri,True,NYA,,0,,0,307,42928,,,,,,,,
+0,2023-10-01T21:00:00Z,54041,16bit Sensation: Another Layer,True,NYA,,0,,0,17,8241,,,,,,,,
+0,2023-10-01T21:00:00Z,54103,Hikikomari Kyuuketsuki no Monmon,True,NYA,,0,,0,250,32600,,,,,,,,
+0,2023-10-01T21:00:00Z,54294,Dog Signal,False,NYA,,0,,0,4,2414,,,,,,,,
+0,2023-10-01T21:00:00Z,54301,Overtake!,True,AIR,7.25,2838,,54,170,20153,37,37,,,,,,
+0,2023-10-01T21:00:00Z,54362,Hametsu no Oukoku,True,NYA,,0,,0,314,40482,,,,,,,,
+0,2023-10-01T21:00:00Z,54431,Toaru Ossan no VRMMO Katsudouki,False,NYA,,0,,0,41,13213,2,2,,,,,,
+0,2023-10-01T21:00:00Z,54492,Kusuriya no Hitorigoto,True,NYA,,0,,0,387,60990,,,,,,,,
+0,2023-10-01T21:00:00Z,54616,Potion-danomi de Ikinobimasu!,False,NYA,,0,,0,23,8203,,,,,,,,
+0,2023-10-01T21:00:00Z,54638,Kawagoe Boys Sing,False,NYA,,0,,0,9,2387,,,,,,,,
+0,2023-10-01T21:00:00Z,54714,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo,True,NYA,,0,,0,386,45753,,,,,,,,
+0,2023-10-01T21:00:00Z,54716,Kibou no Chikara: Otona Precure '23,False,NYA,,0,,0,19,3402,,,,,,,,
+0,2023-10-01T21:00:00Z,54743,Dead Mount Death Play Part 2,True,NYA,,0,,0,96,42541,,,,,,,,
+0,2023-10-01T21:00:00Z,54798,Kamierabi,True,NYA,,0,,0,40,13839,,,,,,,,
+0,2023-10-01T21:00:00Z,54803,Captain Tsubasa Season 2: Junior Youth-hen,False,AIR,,646,,15,52,5669,3,3,,,,,,
+0,2023-10-01T21:00:00Z,54852,Kikansha no Mahou wa Tokubetsu desu,True,NYA,,0,,0,83,17225,,,,,,,,
+0,2023-10-01T21:00:00Z,54858,Hypnosis Mic: Division Rap Battle - Rhyme Anima +,False,NYA,,0,,0,39,5581,,,,,,,,
+0,2023-10-01T21:00:00Z,54914,Bikkurimen,False,NYA,,0,,0,2,1938,,,,,,,,
+0,2023-10-01T21:00:00Z,54918,Tokyo Revengers: Tenjiku-hen,True,NYA,,0,,0,413,81139,,,,,,,,
+0,2023-10-01T21:00:00Z,55153,Yuzuki-san Chi no Yonkyoudai.,True,NYA,,0,,0,36,11093,2,2,,,,,,
+0,2023-10-01T21:00:00Z,55310,Atarashii Joushi wa Do Tennen,False,NYA,,0,,0,27,7987,,,,,,,,
+0,2023-10-01T21:00:00Z,55644,Dr. Stone: New World Part 2,True,NYA,,0,,0,268,107727,,,,,,,,
+0,2023-10-01T21:00:00Z,55742,Mahoutsukai no Yome Season 2 Part 2,True,NYA,,0,,0,70,40572,,,,,,,,
+0,2023-10-01T21:00:00Z,55775,Kizuna no Allele Season 2,False,NYA,,0,,0,8,2232,,,,,,,,
+0,2023-10-01T21:00:00Z,55894,Bokura no Ame-iro Protocol,False,NYA,,0,,0,37,11432,,,,,,,,
+0,2023-10-01T21:00:00Z,56425,Houkago Shounen Hanako-kun,False,NYA,,0,,0,159,27174,,,,,,,,
+0,2023-10-01T21:00:00Z,56484,Cabeon,False,AIR,,11,,29,0,37,,,,,,,,
+0,2023-10-01T21:00:00Z,56485,Shasha and Milo,False,NYA,,0,,0,0,74,,,,,,,,
+0,2023-10-01T21:00:00Z,56487,Matsuinu,False,NYA,,0,,0,1,677,,,,,,,,
+0,2023-10-01T21:00:00Z,56504,Chickip Dancers 3rd Season,False,AIR,,7,,29,0,80,,,,,,,,
+0,2023-10-01T21:00:00Z,56505,Shinobanai! Crypto Ninja Sakuya,False,NYA,,0,,0,0,105,,,,,,,,
+0,2023-10-01T21:00:00Z,56566,Beyblade X,False,NYA,,0,,0,4,599,,,,,,,,
+0,2023-10-01T21:00:00Z,56588,Ochibi-san,False,NYA,,0,,0,0,196,,,,,,,,
+1,2023-10-08T21:00:00Z,42385,The iDOLM@STER Million Live!,False,AIR,6.69,800,,50,27,6096,19,19,400,400,0,0,0,0
+1,2023-10-08T21:00:00Z,44081,B-Project: Netsuretsu*Love Call,False,AIR,6.22,539,,71,20,3540,1,1,269,269,0,0,0,0
+1,2023-10-08T21:00:00Z,44583,Rail Romanesque 2,False,AIR,,335,,46,6,4650,5,5,167,167,0,0,0,0
+1,2023-10-08T21:00:00Z,49766,Under Ninja,False,AIR,6.53,9402,,496,127,22559,70,70,4701,4701,0,0,0,0
+1,2023-10-08T21:00:00Z,50184,Seiken Gakuin no Makentsukai,True,AIR,7.13,24748,,425,526,35130,71,97,12374,12374,0,0,0,0
+1,2023-10-08T21:00:00Z,50583,Buta no Liver wa Kanetsu Shiro,False,AIR,6.30,5583,,400,32,13182,55,55,2791,2791,0,0,0,0
+1,2023-10-08T21:00:00Z,50586,Migi to Dali,True,AIR,6.87,9153,,435,46,9369,92,92,4576,4576,0,0,0,0
+1,2023-10-08T21:00:00Z,50664,Saihate no Paladin: Tetsusabi no Yama no Ou,True,AIR,7.23,11990,,127,233,58644,34,34,5995,5995,0,0,0,0
+1,2023-10-08T21:00:00Z,50695,MF Ghost,True,AIR,7.53,12291,,250,284,18307,75,116,6145,6145,0,0,0,0
+1,2023-10-08T21:00:00Z,50995,Zenryoku Usagi (2023),False,AIR,,7,,16,1,90,,,3,3,0,0,0,0
+1,2023-10-08T21:00:00Z,51215,Seijo no Maryoku wa Bannou desu Season 2,False,AIR,7.45,13518,,155,188,32871,40,40,6759,6759,0,0,0,0
+1,2023-10-08T21:00:00Z,51297,Ragna Crimson,True,AIR,7.80,32159,,604,336,32933,122,205,16079,16079,0,0,0,0
+1,2023-10-08T21:00:00Z,51304,FLCL: Grunge,False,FIN,4.79,2870,,407,174,25358,3,91,1435,1435,0,0,0,0
+1,2023-10-08T21:00:00Z,51794,Nanatsu no Taizai: Mokushiroku no Yonkishi,False,AIR,6.67,1144,,59,165,34523,13,13,572,572,0,0,0,0
+1,2023-10-08T21:00:00Z,51956,Paradox Live the Animation,False,AIR,7.10,5311,,369,231,14507,62,62,2655,2655,0,0,0,0
+1,2023-10-08T21:00:00Z,52347,"Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",True,AIR,7.90,34426,,237,196,24491,148,205,17213,17213,0,0,0,0
+1,2023-10-08T21:00:00Z,52741,Undead Unluck,True,AIR,8.08,26871,,149,366,53540,126,126,13435,13435,0,0,0,0
+1,2023-10-08T21:00:00Z,52934,"Konyaku Haki sareta Reijou wo Hirotta Ore ga, Ikenai Koto wo Oshiekomu",True,AIR,7.17,17900,,453,178,24072,76,76,8950,8950,0,0,0,0
+1,2023-10-08T21:00:00Z,52962,"Tearmoon Teikoku Monogatari: Dantoudai kara Hajimaru, Hime no Tensei Gyakuten Story",True,AIR,7.22,7462,,149,77,16658,52,52,3731,3731,0,0,0,0
+1,2023-10-08T21:00:00Z,52985,Dekoboko Majo no Oyako Jijou,False,AIR,6.57,11607,,1057,61,12504,69,98,5803,5803,0,0,0,0
+1,2023-10-08T21:00:00Z,52990,"Keikenzumi na Kimi to, Keiken Zero na Ore ga, Otsukiai suru Hanashi.",True,AIR,6.78,23446,,688,775,56080,162,162,11723,11723,0,0,0,0
+1,2023-10-08T21:00:00Z,52991,Sousou no Frieren,True,AIR,8.95,91690,,463,1676,77811,293,708,45845,45845,0,0,0,0
+1,2023-10-08T21:00:00Z,53040,Kanojo mo Kanojo Season 2,True,AIR,7.37,15024,,171,190,37099,75,75,7512,7512,0,0,0,0
+1,2023-10-08T21:00:00Z,53237,Shy,True,AIR,7.11,14317,,466,71,14622,85,85,7158,7158,0,0,0,0
+1,2023-10-08T21:00:00Z,53262,Hoshikuzu Telepath,True,NYA,,0,,0,126,25475,,,0,0,0,0,0,0
+1,2023-10-08T21:00:00Z,53300,Ojou to Banken-kun,False,AIR,6.35,16279,,1499,265,23394,64,141,8139,8139,0,0,0,0
+1,2023-10-08T21:00:00Z,53439,Boushoku no Berserk,True,AIR,7.33,29139,,436,281,26415,84,104,14569,14569,0,0,0,0
+1,2023-10-08T21:00:00Z,53494,Boukensha ni Naritai to Miyako ni Deteitta Musume ga S-Rank ni Natteta,True,AIR,6.86,17559,,634,100,17820,52,106,8779,8779,0,0,0,0
+1,2023-10-08T21:00:00Z,53526,Uma Musume: Pretty Derby Season 3,True,AIR,7.62,3577,,72,36,7826,39,39,1788,1788,0,0,0,0
+1,2023-10-08T21:00:00Z,53633,Bullbuster,False,AIR,5.89,2539,,394,9,3789,38,38,1269,1269,0,0,0,0
+1,2023-10-08T21:00:00Z,53833,Watashi no Oshi wa Akuyaku Reijou.,True,AIR,7.44,19730,,417,274,23057,101,101,9865,9865,0,0,0,0
+1,2023-10-08T21:00:00Z,53848,Megumi no Daigo: Kyuukoku no Orange,False,AIR,6.82,7592,,458,26,6984,30,53,3796,3796,0,0,0,0
+1,2023-10-08T21:00:00Z,53879,Kamonohashi Ron no Kindan Suiri,True,AIR,7.51,22574,,459,382,37006,81,81,11287,11287,0,0,0,0
+1,2023-10-08T21:00:00Z,54041,16bit Sensation: Another Layer,True,AIR,7.21,9632,,215,35,7827,84,84,4816,4816,0,0,0,0
+1,2023-10-08T21:00:00Z,54103,Hikikomari Kyuuketsuki no Monmon,True,AIR,7.38,10269,,245,295,30166,69,69,5134,5134,0,0,0,0
+1,2023-10-08T21:00:00Z,54294,Dog Signal,False,NYA,,0,,0,6,2642,,,0,0,0,0,0,0
+1,2023-10-08T21:00:00Z,54301,Overtake!,True,AIR,7.40,14626,,320,220,17936,84,114,7313,7313,0,0,0,0
+1,2023-10-08T21:00:00Z,54362,Hametsu no Oukoku,True,AIR,7.59,21795,,316,400,40372,110,110,10897,10897,0,0,0,0
+1,2023-10-08T21:00:00Z,54431,Toaru Ossan no VRMMO Katsudouki,False,AIR,6.52,14045,,503,61,10888,70,72,7022,7022,0,0,0,0
+1,2023-10-08T21:00:00Z,54492,Kusuriya no Hitorigoto,True,NYA,,0,,0,409,67108,,,0,0,0,0,0,0
+1,2023-10-08T21:00:00Z,54616,Potion-danomi de Ikinobimasu!,False,AIR,6.61,4734,,182,26,7471,23,23,2367,2367,0,0,0,0
+1,2023-10-08T21:00:00Z,54638,Kawagoe Boys Sing,False,NYA,,0,,0,9,2783,,,0,0,0,0,0,0
+1,2023-10-08T21:00:00Z,54714,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo,True,AIR,8.19,8578,,91,461,46804,89,89,4289,4289,0,0,0,0
+1,2023-10-08T21:00:00Z,54716,Kibou no Chikara: Otona Precure '23,False,AIR,6.53,970,,79,23,3222,23,23,485,485,0,0,0,0
+1,2023-10-08T21:00:00Z,54743,Dead Mount Death Play Part 2,True,NYA,,0,,0,119,47047,,,0,0,0,0,0,0
+1,2023-10-08T21:00:00Z,54798,Kamierabi,True,AIR,5.29,4055,,706,44,11919,47,47,2027,2027,0,0,0,0
+1,2023-10-08T21:00:00Z,54803,Captain Tsubasa Season 2: Junior Youth-hen,False,AIR,7.21,2637,,71,58,4781,17,21,1318,1318,0,0,0,0
+1,2023-10-08T21:00:00Z,54852,Kikansha no Mahou wa Tokubetsu desu,True,AIR,7.06,9709,,190,98,16338,32,32,4854,4854,0,0,0,0
+1,2023-10-08T21:00:00Z,54858,Hypnosis Mic: Division Rap Battle - Rhyme Anima +,False,AIR,6.62,1542,,88,46,4832,12,12,771,771,0,0,0,0
+1,2023-10-08T21:00:00Z,54914,Bikkurimen,False,AIR,,226,,40,2,1833,8,8,113,113,0,0,0,0
+1,2023-10-08T21:00:00Z,54918,Tokyo Revengers: Tenjiku-hen,True,AIR,7.88,30568,,198,495,66593,95,95,15284,15284,0,0,0,0
+1,2023-10-08T21:00:00Z,55153,Yuzuki-san Chi no Yonkyoudai.,True,AIR,7.09,6524,,294,48,9823,44,47,3262,3262,0,0,0,0
+1,2023-10-08T21:00:00Z,55310,Atarashii Joushi wa Do Tennen,False,AIR,7.21,3883,,190,43,7848,37,37,1941,1941,0,0,0,0
+1,2023-10-08T21:00:00Z,55644,Dr. Stone: New World Part 2,True,NYA,,0,,0,323,118238,,,0,0,0,0,0,0
+1,2023-10-08T21:00:00Z,55742,Mahoutsukai no Yome Season 2 Part 2,True,AIR,7.87,13538,,74,82,34292,29,29,6769,6769,0,0,0,0
+1,2023-10-08T21:00:00Z,55775,Kizuna no Allele Season 2,False,AIR,5.92,869,,94,8,1854,9,9,434,434,0,0,0,0
+1,2023-10-08T21:00:00Z,55894,Bokura no Ame-iro Protocol,False,AIR,6.30,4049,,344,41,11170,31,31,2024,2024,0,0,0,0
+1,2023-10-08T21:00:00Z,56425,Houkago Shounen Hanako-kun,False,NYA,,0,,0,185,31048,,,0,0,0,0,0,0
+1,2023-10-08T21:00:00Z,56484,Cabeon,False,AIR,,12,,37,0,40,,,6,6,0,0,0,0
+1,2023-10-08T21:00:00Z,56485,Shasha and Milo,False,NYA,,0,,0,0,87,,,0,0,0,0,0,0
+1,2023-10-08T21:00:00Z,56487,Matsuinu,False,AIR,,30,,34,2,672,2,2,15,15,0,0,0,0
+1,2023-10-08T21:00:00Z,56504,Chickip Dancers 3rd Season,False,AIR,,14,,50,0,86,,,7,7,0,0,0,0
+1,2023-10-08T21:00:00Z,56505,Shinobanai! Crypto Ninja Sakuya,False,AIR,,29,,35,0,86,2,2,14,14,0,0,0,0
+1,2023-10-08T21:00:00Z,56566,Beyblade X,False,AIR,6.48,437,,34,10,550,8,8,218,218,0,0,0,0
+1,2023-10-08T21:00:00Z,56588,Ochibi-san,False,AIR,,38,,24,1,207,,,19,19,0,0,0,0
+2,2023-10-15T21:01:00Z,42385,The iDOLM@STER Million Live!,False,AIR,6.94,1851,,107,33,5626,40,40,3462,462,3000,0,0,0
+2,2023-10-15T21:01:00Z,44081,B-Project: Netsuretsu*Love Call,False,AIR,6.28,667,,111,20,3528,3,3,391,166,225,0,0,0
+2,2023-10-15T21:01:00Z,44583,Rail Romanesque 2,False,AIR,,459,,64,7,4671,9,9,789,114,675,0,0,0
+2,2023-10-15T21:01:00Z,49766,Under Ninja,False,AIR,6.50,12939,,1009,135,21875,115,115,11859,3234,8625,0,0,0
+2,2023-10-15T21:01:00Z,50184,Seiken Gakuin no Makentsukai,True,AIR,7.14,31957,,708,563,35311,103,129,15714,7989,7725,0,0,0
+2,2023-10-15T21:01:00Z,50583,Buta no Liver wa Kanetsu Shiro,False,AIR,6.25,9547,,896,41,12345,103,103,10111,2386,7725,0,0,0
+2,2023-10-15T21:01:00Z,50586,Migi to Dali,True,AIR,6.89,11846,,730,55,10241,129,129,12636,2961,9675,0,0,0
+2,2023-10-15T21:01:00Z,50664,Saihate no Paladin: Tetsusabi no Yama no Ou,True,AIR,7.23,21408,,386,241,54081,64,64,10152,5352,4800,0,0,0
+2,2023-10-15T21:01:00Z,50695,MF Ghost,True,AIR,7.72,16040,,371,322,18202,156,200,15710,4010,11700,0,0,0
+2,2023-10-15T21:01:00Z,50995,Zenryoku Usagi (2023),False,AIR,,16,,23,1,89,,,4,4,0,0,0,0
+2,2023-10-15T21:01:00Z,51215,Seijo no Maryoku wa Bannou desu Season 2,False,AIR,7.47,17279,,254,195,31694,74,74,9869,4319,5550,0,0,0
+2,2023-10-15T21:01:00Z,51297,Ragna Crimson,True,AIR,7.72,41356,,1131,388,35251,216,302,26539,10339,16200,0,0,0
+2,2023-10-15T21:01:00Z,51304,FLCL: Grunge,False,FIN,4.79,3117,,447,176,25368,7,95,1304,779,525,0,0,0
+2,2023-10-15T21:01:00Z,51794,Nanatsu no Taizai: Mokushiroku no Yonkishi,False,AIR,7.38,6255,,176,184,32181,33,33,4038,1563,2475,0,0,0
+2,2023-10-15T21:01:00Z,51956,Paradox Live the Animation,False,AIR,7.08,6957,,608,252,14928,100,100,9239,1739,7500,0,0,0
+2,2023-10-15T21:01:00Z,52347,"Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",True,AIR,7.95,46614,,412,243,26185,246,317,30103,11653,18450,0,0,0
+2,2023-10-15T21:01:00Z,52741,Undead Unluck,True,AIR,8.05,50397,,402,458,54058,249,249,31274,12599,18675,0,0,0
+2,2023-10-15T21:01:00Z,52934,"Konyaku Haki sareta Reijou wo Hirotta Ore ga, Ikenai Koto wo Oshiekomu",True,AIR,7.16,23517,,924,203,24116,113,113,14354,5879,8475,0,0,0
+2,2023-10-15T21:01:00Z,52962,"Tearmoon Teikoku Monogatari: Dantoudai kara Hajimaru, Hime no Tensei Gyakuten Story",True,AIR,7.35,13588,,332,89,15842,105,105,11272,3397,7875,0,0,0
+2,2023-10-15T21:01:00Z,52985,Dekoboko Majo no Oyako Jijou,False,AIR,6.53,13815,,1525,73,13139,85,124,9828,3453,6375,0,0,0
+2,2023-10-15T21:01:00Z,52990,"Keikenzumi na Kimi to, Keiken Zero na Ore ga, Otsukiai suru Hanashi.",True,AIR,6.71,35881,,1407,821,52723,340,340,34470,8970,25500,0,0,0
+2,2023-10-15T21:01:00Z,52991,Sousou no Frieren,True,AIR,8.94,112384,,693,2021,81146,501,925,65671,28096,37575,0,0,0
+2,2023-10-15T21:01:00Z,53040,Kanojo mo Kanojo Season 2,True,AIR,7.38,23066,,319,206,34170,130,130,15516,5766,9750,0,0,0
+2,2023-10-15T21:01:00Z,53237,Shy,True,AIR,7.04,18015,,958,84,15089,167,167,17028,4503,12525,0,0,0
+2,2023-10-15T21:01:00Z,53262,Hoshikuzu Telepath,True,AIR,7.23,10591,,548,158,20576,71,71,7972,2647,5325,0,0,0
+2,2023-10-15T21:01:00Z,53300,Ojou to Banken-kun,False,AIR,6.25,18563,,2153,281,23464,102,179,12290,4640,7650,0,0,0
+2,2023-10-15T21:01:00Z,53439,Boushoku no Berserk,True,AIR,7.31,41151,,804,313,26611,134,162,20337,10287,10050,0,0,0
+2,2023-10-15T21:01:00Z,53494,Boukensha ni Naritai to Miyako ni Deteitta Musume ga S-Rank ni Natteta,True,AIR,6.84,22092,,1095,110,17146,81,136,11598,5523,6075,0,0,0
+2,2023-10-15T21:01:00Z,53526,Uma Musume: Pretty Derby Season 3,True,AIR,7.63,4766,,113,41,7547,73,73,6666,1191,5475,0,0,0
+2,2023-10-15T21:01:00Z,53633,Bullbuster,False,AIR,5.81,3025,,642,10,3849,55,55,4881,756,4125,0,0,0
+2,2023-10-15T21:01:00Z,53833,Watashi no Oshi wa Akuyaku Reijou.,True,AIR,7.50,25791,,690,312,22954,165,165,18822,6447,12375,0,0,0
+2,2023-10-15T21:01:00Z,53848,Megumi no Daigo: Kyuukoku no Orange,False,AIR,6.83,8654,,689,25,7174,53,78,6138,2163,3975,0,0,0
+2,2023-10-15T21:01:00Z,53879,Kamonohashi Ron no Kindan Suiri,True,AIR,7.52,29193,,805,416,37785,143,143,18023,7298,10725,0,0,0
+2,2023-10-15T21:01:00Z,54041,16bit Sensation: Another Layer,True,AIR,7.25,13239,,431,52,8533,149,149,14484,3309,11175,0,0,0
+2,2023-10-15T21:01:00Z,54103,Hikikomari Kyuuketsuki no Monmon,True,AIR,7.37,18687,,589,339,28800,138,138,15021,4671,10350,0,0,0
+2,2023-10-15T21:01:00Z,54294,Dog Signal,False,NYA,,0,,0,6,2775,,,0,0,0,0,0,0
+2,2023-10-15T21:01:00Z,54301,Overtake!,True,AIR,7.40,17853,,562,246,18248,127,164,13988,4463,9525,0,0,0
+2,2023-10-15T21:01:00Z,54362,Hametsu no Oukoku,True,AIR,7.60,42187,,834,538,45446,249,249,29221,10546,18675,0,0,0
+2,2023-10-15T21:01:00Z,54431,Toaru Ossan no VRMMO Katsudouki,False,AIR,6.40,17820,,1073,71,10917,108,110,12555,4455,8100,0,0,0
+2,2023-10-15T21:01:00Z,54492,Kusuriya no Hitorigoto,True,NYA,,0,,0,428,70415,,,0,0,0,0,0,0
+2,2023-10-15T21:01:00Z,54616,Potion-danomi de Ikinobimasu!,False,AIR,6.60,8144,,409,27,6827,59,59,6461,2036,4425,0,0,0
+2,2023-10-15T21:01:00Z,54638,Kawagoe Boys Sing,False,AIR,6.01,1260,,217,11,2430,20,20,1815,315,1500,0,0,0
+2,2023-10-15T21:01:00Z,54714,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo,True,AIR,8.13,40279,,488,622,38748,295,295,32194,10069,22125,0,0,0
+2,2023-10-15T21:01:00Z,54716,Kibou no Chikara: Otona Precure '23,False,AIR,6.73,1569,,143,24,3120,50,50,4142,392,3750,0,0,0
+2,2023-10-15T21:01:00Z,54743,Dead Mount Death Play Part 2,True,AIR,7.52,18513,,138,151,37243,25,25,6503,4628,1875,0,0,0
+2,2023-10-15T21:01:00Z,54798,Kamierabi,True,AIR,5.15,4862,,1172,49,11501,74,74,6765,1215,5550,0,0,0
+2,2023-10-15T21:01:00Z,54803,Captain Tsubasa Season 2: Junior Youth-hen,False,AIR,7.34,3407,,107,61,4547,39,42,3776,851,2925,0,0,0
+2,2023-10-15T21:01:00Z,54852,Kikansha no Mahou wa Tokubetsu desu,True,AIR,7.15,18182,,453,119,15680,72,72,9945,4545,5400,0,0,0
+2,2023-10-15T21:01:00Z,54858,Hypnosis Mic: Division Rap Battle - Rhyme Anima +,False,AIR,6.71,2288,,133,48,4591,22,22,2222,572,1650,0,0,0
+2,2023-10-15T21:01:00Z,54914,Bikkurimen,False,AIR,,266,,73,2,1802,10,10,816,66,750,0,0,0
+2,2023-10-15T21:01:00Z,54918,Tokyo Revengers: Tenjiku-hen,True,AIR,7.94,41901,,320,548,63644,167,167,23000,10475,12525,0,0,0
+2,2023-10-15T21:01:00Z,55153,Yuzuki-san Chi no Yonkyoudai.,True,AIR,7.29,9665,,500,63,9992,87,89,8941,2416,6525,0,0,0
+2,2023-10-15T21:01:00Z,55310,Atarashii Joushi wa Do Tennen,False,AIR,7.46,7624,,407,63,7906,87,87,8431,1906,6525,0,0,0
+2,2023-10-15T21:01:00Z,55644,Dr. Stone: New World Part 2,True,AIR,8.42,37471,,71,407,98871,96,96,16567,9367,7200,0,0,0
+2,2023-10-15T21:01:00Z,55742,Mahoutsukai no Yome Season 2 Part 2,True,AIR,7.87,18506,,123,92,33050,58,58,8976,4626,4350,0,0,0
+2,2023-10-15T21:01:00Z,55775,Kizuna no Allele Season 2,False,AIR,5.92,1041,,123,8,1837,17,17,1535,260,1275,0,0,0
+2,2023-10-15T21:01:00Z,55894,Bokura no Ame-iro Protocol,False,AIR,6.24,7084,,759,49,10476,61,61,6346,1771,4575,0,0,0
+2,2023-10-15T21:01:00Z,56425,Houkago Shounen Hanako-kun,False,AIR,7.37,7371,,141,225,28452,28,28,3942,1842,2100,0,0,0
+2,2023-10-15T21:01:00Z,56484,Cabeon,False,AIR,,13,,44,1,41,,,3,3,0,0,0,0
+2,2023-10-15T21:01:00Z,56485,Shasha and Milo,False,NYA,,0,,0,0,97,,,0,0,0,0,0,0
+2,2023-10-15T21:01:00Z,56487,Matsuinu,False,AIR,,55,,48,2,676,5,5,388,13,375,0,0,0
+2,2023-10-15T21:01:00Z,56504,Chickip Dancers 3rd Season,False,AIR,,19,,59,0,92,,,4,4,0,0,0,0
+2,2023-10-15T21:01:00Z,56505,Shinobanai! Crypto Ninja Sakuya,False,AIR,,43,,45,0,90,2,2,160,10,150,0,0,0
+2,2023-10-15T21:01:00Z,56566,Beyblade X,False,AIR,6.58,658,,58,12,537,10,10,914,164,750,0,0,0
+2,2023-10-15T21:01:00Z,56588,Ochibi-san,False,AIR,,127,,45,1,198,,,31,31,0,0,0,0
+3,2023-10-22T21:08:00Z,42385,The iDOLM@STER Million Live!,False,AIR,6.87,2094,,143,33,5573,14,54,16272,1047,0,15225,0,0
+3,2023-10-22T21:08:00Z,44081,B-Project: Netsuretsu*Love Call,False,AIR,6.27,755,,124,21,3514,2,5,5101,377,0,4724,0,0
+3,2023-10-22T21:08:00Z,44583,Rail Romanesque 2,False,AIR,,514,,75,6,4711,3,12,-104743,257,0,-105000,0,0
+3,2023-10-22T21:08:00Z,49766,Under Ninja,False,AIR,6.48,14369,,1395,141,21989,30,145,15584,7184,0,8400,0,0
+3,2023-10-22T21:08:00Z,50184,Seiken Gakuin no Makentsukai,True,AIR,7.08,36204,,1026,595,35901,34,163,37002,18102,0,18900,0,0
+3,2023-10-22T21:08:00Z,50583,Buta no Liver wa Kanetsu Shiro,False,AIR,6.18,10708,,1234,40,12469,44,147,8504,5354,0,3150,0,0
+3,2023-10-22T21:08:00Z,50586,Migi to Dali,True,AIR,6.90,13587,,1011,68,11360,49,178,22543,6793,0,15750,0,0
+3,2023-10-22T21:08:00Z,50664,Saihate no Paladin: Tetsusabi no Yama no Ou,True,AIR,7.20,24429,,651,251,53232,29,93,33214,12214,0,21000,0,0
+3,2023-10-22T21:08:00Z,50695,MF Ghost,True,AIR,7.71,18247,,468,344,18446,46,246,39048,9123,0,29925,0,0
+3,2023-10-22T21:08:00Z,50995,Zenryoku Usagi (2023),False,AIR,,21,,27,1,85,,,-104990,10,0,-105000,0,0
+3,2023-10-22T21:08:00Z,51215,Seijo no Maryoku wa Bannou desu Season 2,False,AIR,7.43,19459,,381,203,31237,30,104,34754,9729,0,25025,0,0
+3,2023-10-22T21:08:00Z,51297,Ragna Crimson,True,AIR,7.60,45744,,1680,415,36661,58,360,50872,22872,0,28000,0,0
+3,2023-10-22T21:08:00Z,51304,FLCL: Grunge,False,FIN,4.76,3330,,475,175,25331,0,95,-20035,1665,0,-21700,0,0
+3,2023-10-22T21:08:00Z,51794,Nanatsu no Taizai: Mokushiroku no Yonkishi,False,AIR,7.40,7922,,245,194,31892,13,46,28461,3961,0,24500,0,0
+3,2023-10-22T21:08:00Z,51956,Paradox Live the Animation,False,AIR,7.01,7741,,801,276,15520,30,130,21545,3870,0,17675,0,0
+3,2023-10-22T21:08:00Z,52347,"Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",True,AIR,7.99,55664,,593,303,28442,94,411,62657,27832,0,34825,0,0
+3,2023-10-22T21:08:00Z,52741,Undead Unluck,True,AIR,8.02,61767,,649,509,57448,92,341,66233,30883,0,35350,0,0
+3,2023-10-22T21:08:00Z,52934,"Konyaku Haki sareta Reijou wo Hirotta Ore ga, Ikenai Koto wo Oshiekomu",True,AIR,7.14,26406,,1315,220,24593,43,156,33153,13203,0,19950,0,0
+3,2023-10-22T21:08:00Z,52962,"Tearmoon Teikoku Monogatari: Dantoudai kara Hajimaru, Hime no Tensei Gyakuten Story",True,AIR,7.39,16152,,499,102,16096,46,151,32401,8076,0,24325,0,0
+3,2023-10-22T21:08:00Z,52985,Dekoboko Majo no Oyako Jijou,False,AIR,6.48,14797,,1883,77,13531,22,146,15798,7398,0,8400,0,0
+3,2023-10-22T21:08:00Z,52990,"Keikenzumi na Kimi to, Keiken Zero na Ore ga, Otsukiai suru Hanashi.",True,AIR,6.73,41311,,1924,855,52497,111,451,33430,20655,0,12775,0,0
+3,2023-10-22T21:08:00Z,52991,Sousou no Frieren,True,AIR,8.94,127063,,903,2325,85348,220,1145,114981,63531,0,51450,0,0
+3,2023-10-22T21:08:00Z,53040,Kanojo mo Kanojo Season 2,True,AIR,7.35,26623,,447,218,33579,49,179,36936,13311,0,23625,0,0
+3,2023-10-22T21:08:00Z,53237,Shy,True,AIR,6.97,19919,,1437,98,15733,50,217,26934,9959,0,16975,0,0
+3,2023-10-22T21:08:00Z,53262,Hoshikuzu Telepath,True,AIR,7.14,12559,,943,176,20573,39,110,26229,6279,0,19950,0,0
+3,2023-10-22T21:08:00Z,53300,Ojou to Banken-kun,False,AIR,6.20,19863,,2681,296,23693,40,219,13431,9931,0,3500,0,0
+3,2023-10-22T21:08:00Z,53439,Boushoku no Berserk,True,AIR,7.23,47239,,1229,345,27557,48,210,45144,23619,0,21525,0,0
+3,2023-10-22T21:08:00Z,53494,Boukensha ni Naritai to Miyako ni Deteitta Musume ga S-Rank ni Natteta,True,AIR,6.80,24364,,1459,114,17421,31,167,26182,12182,0,14000,0,0
+3,2023-10-22T21:08:00Z,53526,Uma Musume: Pretty Derby Season 3,True,AIR,7.62,5192,,132,43,7543,27,100,30946,2596,0,28350,0,0
+3,2023-10-22T21:08:00Z,53633,Bullbuster,False,AIR,5.77,3236,,804,10,4004,19,74,-2408,1618,0,-4026,0,0
+3,2023-10-22T21:08:00Z,53833,Watashi no Oshi wa Akuyaku Reijou.,True,AIR,7.49,29232,,971,347,23590,81,246,40691,14616,0,26075,0,0
+3,2023-10-22T21:08:00Z,53848,Megumi no Daigo: Kyuukoku no Orange,False,AIR,6.80,9175,,898,30,7432,22,100,18587,4587,0,14000,0,0
+3,2023-10-22T21:08:00Z,53879,Kamonohashi Ron no Kindan Suiri,True,AIR,7.50,32764,,1131,445,38814,53,196,42632,16382,0,26250,0,0
+3,2023-10-22T21:08:00Z,54041,16bit Sensation: Another Layer,True,AIR,7.22,15067,,616,63,9474,53,202,28883,7533,0,21350,0,0
+3,2023-10-22T21:08:00Z,54103,Hikikomari Kyuuketsuki no Monmon,True,AIR,7.31,22802,,916,361,29980,73,211,34326,11401,0,22925,0,0
+3,2023-10-22T21:08:00Z,54294,Dog Signal,False,AIR,,83,,7,6,2905,,,-104959,41,0,-105000,0,0
+3,2023-10-22T21:08:00Z,54301,Overtake!,True,AIR,7.39,19446,,754,254,18672,40,204,34048,9723,0,24325,0,0
+3,2023-10-22T21:08:00Z,54362,Hametsu no Oukoku,True,AIR,7.49,51542,,1365,590,48065,95,344,51846,25771,0,26075,0,0
+3,2023-10-22T21:08:00Z,54431,Toaru Ossan no VRMMO Katsudouki,False,AIR,6.33,19836,,1436,75,11158,28,138,15693,9918,0,5775,0,0
+3,2023-10-22T21:08:00Z,54492,Kusuriya no Hitorigoto,True,AIR,8.57,14804,,56,511,65298,208,208,52377,7402,0,44975,0,0
+3,2023-10-22T21:08:00Z,54616,Potion-danomi de Ikinobimasu!,False,AIR,6.56,9560,,595,30,6892,29,88,14580,4780,0,9800,0,0
+3,2023-10-22T21:08:00Z,54638,Kawagoe Boys Sing,False,AIR,5.92,1438,,320,11,2503,8,28,-681,719,0,-1400,0,0
+3,2023-10-22T21:08:00Z,54714,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo,True,AIR,8.07,50117,,882,695,39374,145,440,61283,25058,0,36225,0,0
+3,2023-10-22T21:08:00Z,54716,Kibou no Chikara: Otona Precure '23,False,AIR,6.74,1746,,190,25,3146,17,67,13823,873,0,12950,0,0
+3,2023-10-22T21:08:00Z,54743,Dead Mount Death Play Part 2,True,AIR,7.53,23179,,238,166,36259,23,48,38364,11589,0,26775,0,0
+3,2023-10-22T21:08:00Z,54798,Kamierabi,True,AIR,5.12,5139,,1477,50,11505,14,88,-12831,2569,0,-15400,0,0
+3,2023-10-22T21:08:00Z,54803,Captain Tsubasa Season 2: Junior Youth-hen,False,AIR,7.36,3813,,127,62,4472,13,55,25706,1906,0,23800,0,0
+3,2023-10-22T21:08:00Z,54852,Kikansha no Mahou wa Tokubetsu desu,True,AIR,7.20,23240,,612,139,16708,32,104,32620,11620,0,21000,0,0
+3,2023-10-22T21:08:00Z,54858,Hypnosis Mic: Division Rap Battle - Rhyme Anima +,False,AIR,6.66,2575,,157,49,4549,10,32,12837,1287,0,11550,0,0
+3,2023-10-22T21:08:00Z,54914,Bikkurimen,False,AIR,,289,,91,3,1811,3,13,-104856,144,0,-105000,0,0
+3,2023-10-22T21:08:00Z,54918,Tokyo Revengers: Tenjiku-hen,True,AIR,7.94,47625,,434,587,63032,59,226,57762,23812,0,33950,0,0
+3,2023-10-22T21:08:00Z,55153,Yuzuki-san Chi no Yonkyoudai.,True,AIR,7.41,11382,,656,75,10632,21,110,30366,5691,0,24675,0,0
+3,2023-10-22T21:08:00Z,55310,Atarashii Joushi wa Do Tennen,False,AIR,7.61,9645,,548,81,8738,37,124,32997,4822,0,28175,0,0
+3,2023-10-22T21:08:00Z,55644,Dr. Stone: New World Part 2,True,AIR,8.45,55844,,136,465,91162,101,197,70797,27922,0,42875,0,0
+3,2023-10-22T21:08:00Z,55742,Mahoutsukai no Yome Season 2 Part 2,True,AIR,7.86,21055,,168,99,32850,26,84,43077,10527,0,32550,0,0
+3,2023-10-22T21:08:00Z,55775,Kizuna no Allele Season 2,False,AIR,5.77,1113,,134,8,1869,3,20,-3470,556,0,-4026,0,0
+3,2023-10-22T21:08:00Z,55894,Bokura no Ame-iro Protocol,False,AIR,6.24,8062,,1011,61,10654,19,80,8231,4031,0,4200,0,0
+3,2023-10-22T21:08:00Z,56425,Houkago Shounen Hanako-kun,False,AIR,7.35,10897,,246,238,27334,19,47,29073,5448,0,23625,0,0
+3,2023-10-22T21:08:00Z,56484,Cabeon,False,AIR,,14,,48,1,44,,,-104993,7,0,-105000,0,0
+3,2023-10-22T21:08:00Z,56485,Shasha and Milo,False,NYA,,0,,0,0,105,,,0,0,0,0,0,0
+3,2023-10-22T21:08:00Z,56487,Matsuinu,False,AIR,,74,,57,2,677,1,6,-104963,37,0,-105000,0,0
+3,2023-10-22T21:08:00Z,56504,Chickip Dancers 3rd Season,False,AIR,,20,,65,0,99,,,-104990,10,0,-105000,0,0
+3,2023-10-22T21:08:00Z,56505,Shinobanai! Crypto Ninja Sakuya,False,AIR,,51,,52,0,90,0,2,-104975,25,0,-105000,0,0
+3,2023-10-22T21:08:00Z,56566,Beyblade X,False,AIR,6.75,785,,81,15,552,9,19,13517,392,0,13125,0,0
+3,2023-10-22T21:08:00Z,56588,Ochibi-san,False,AIR,,157,,56,1,208,,,-104922,78,0,-105000,0,0
+4,2023-10-29T21:04:00Z,42385,The iDOLM@STER Million Live!,False,AIR,7.04,2248,,169,34,5544,23,63,1611,562,1725,0,-676,0
+4,2023-10-29T21:04:00Z,44081,B-Project: Netsuretsu*Love Call,False,AIR,6.27,791,,136,21,3540,4,7,-47,197,300,0,-544,0
+4,2023-10-29T21:04:00Z,44583,Rail Romanesque 2,False,AIR,,544,,87,7,4744,3,12,13,136,225,0,-348,0
+4,2023-10-29T21:04:00Z,49766,Under Ninja,False,AIR,6.48,15212,,1728,151,22145,62,177,1541,3803,4650,0,-6912,0
+4,2023-10-29T21:04:00Z,50184,Seiken Gakuin no Makentsukai,True,AIR,6.98,39167,,1432,615,36414,77,206,9838,9791,5775,0,-5728,0
+4,2023-10-29T21:04:00Z,50583,Buta no Liver wa Kanetsu Shiro,False,AIR,6.14,11496,,1545,41,12576,81,184,2769,2874,6075,0,-6180,0
+4,2023-10-29T21:04:00Z,50586,Migi to Dali,True,AIR,6.96,14857,,1264,79,12196,106,235,6608,3714,7950,0,-5056,0
+4,2023-10-29T21:04:00Z,50664,Saihate no Paladin: Tetsusabi no Yama no Ou,True,AIR,7.18,26464,,871,266,52795,55,119,7257,6616,4125,0,-3484,0
+4,2023-10-29T21:04:00Z,50695,MF Ghost,True,AIR,7.69,19628,,596,355,18667,87,287,9048,4907,6525,0,-2384,0
+4,2023-10-29T21:04:00Z,50995,Zenryoku Usagi (2023),False,AIR,,20,,29,1,90,,,-111,5,0,0,-116,0
+4,2023-10-29T21:04:00Z,51215,Seijo no Maryoku wa Bannou desu Season 2,False,AIR,7.43,20936,,468,213,31017,53,127,7337,5234,3975,0,-1872,0
+4,2023-10-29T21:04:00Z,51297,Ragna Crimson,True,AIR,7.54,48438,,2182,436,37695,99,401,10806,12109,7425,0,-8728,0
+4,2023-10-29T21:04:00Z,51304,FLCL: Grunge,False,FIN,4.75,3451,,497,176,25342,3,98,-901,862,225,0,-1988,0
+4,2023-10-29T21:04:00Z,51794,Nanatsu no Taizai: Mokushiroku no Yonkishi,False,AIR,7.37,8824,,320,201,31930,30,63,3176,2206,2250,0,-1280,0
+4,2023-10-29T21:04:00Z,51956,Paradox Live the Animation,False,AIR,6.98,8268,,977,296,16010,50,150,1909,2067,3750,0,-3908,0
+4,2023-10-29T21:04:00Z,52347,"Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",True,AIR,8.01,63485,,791,365,30533,179,496,26132,15871,13425,0,-3164,0
+4,2023-10-29T21:04:00Z,52741,Undead Unluck,True,AIR,7.99,68932,,939,550,59954,207,456,29002,17233,15525,0,-3756,0
+4,2023-10-29T21:04:00Z,52934,"Konyaku Haki sareta Reijou wo Hirotta Ore ga, Ikenai Koto wo Oshiekomu",True,AIR,7.13,28315,,1688,236,25080,69,182,5501,7078,5175,0,-6752,0
+4,2023-10-29T21:04:00Z,52962,"Tearmoon Teikoku Monogatari: Dantoudai kara Hajimaru, Hime no Tensei Gyakuten Story",True,AIR,7.42,18030,,631,114,16325,99,204,9408,4507,7425,0,-2524,0
+4,2023-10-29T21:04:00Z,52985,Dekoboko Majo no Oyako Jijou,False,AIR,6.44,15452,,2204,83,14018,46,170,-1503,3863,3450,0,-8816,0
+4,2023-10-29T21:04:00Z,52990,"Keikenzumi na Kimi to, Keiken Zero na Ore ga, Otsukiai suru Hanashi.",True,AIR,6.75,44908,,2437,895,52580,199,539,16404,11227,14925,0,-9748,0
+4,2023-10-29T21:04:00Z,52991,Sousou no Frieren,True,AIR,8.96,140069,,1073,2736,89248,433,1358,63200,35017,32475,0,-4292,0
+4,2023-10-29T21:04:00Z,53040,Kanojo mo Kanojo Season 2,True,AIR,7.28,28859,,602,225,33315,85,215,11181,7214,6375,0,-2408,0
+4,2023-10-29T21:04:00Z,53237,Shy,True,AIR,6.90,20935,,1860,99,16109,110,277,6043,5233,8250,0,-7440,0
+4,2023-10-29T21:04:00Z,53262,Hoshikuzu Telepath,True,AIR,7.08,13348,,1258,185,20754,77,148,4080,3337,5775,0,-5032,0
+4,2023-10-29T21:04:00Z,53300,Ojou to Banken-kun,False,AIR,6.09,20592,,3223,310,23880,80,259,-1744,5148,6000,0,-12892,0
+4,2023-10-29T21:04:00Z,53439,Boushoku no Berserk,True,AIR,7.18,51756,,1616,375,28448,95,257,13600,12939,7125,0,-6464,0
+4,2023-10-29T21:04:00Z,53494,Boukensha ni Naritai to Miyako ni Deteitta Musume ga S-Rank ni Natteta,True,AIR,6.80,25966,,1744,117,17592,57,193,3790,6491,4275,0,-6976,0
+4,2023-10-29T21:04:00Z,53526,Uma Musume: Pretty Derby Season 3,True,AIR,7.65,5517,,151,46,7572,51,124,4600,1379,3825,0,-604,0
+4,2023-10-29T21:04:00Z,53633,Bullbuster,False,AIR,5.75,3360,,952,11,4080,32,87,-568,840,2400,0,-3808,0
+4,2023-10-29T21:04:00Z,53833,Watashi no Oshi wa Akuyaku Reijou.,True,AIR,7.47,31738,,1217,383,24027,139,304,13491,7934,10425,0,-4868,0
+4,2023-10-29T21:04:00Z,53848,Megumi no Daigo: Kyuukoku no Orange,False,AIR,6.79,9426,,1089,34,7599,36,114,700,2356,2700,0,-4356,0
+4,2023-10-29T21:04:00Z,53879,Kamonohashi Ron no Kindan Suiri,True,AIR,7.50,35059,,1423,462,39589,105,248,10947,8764,7875,0,-5692,0
+4,2023-10-29T21:04:00Z,54041,16bit Sensation: Another Layer,True,AIR,7.23,16257,,774,70,9988,97,246,8243,4064,7275,0,-3096,0
+4,2023-10-29T21:04:00Z,54103,Hikikomari Kyuuketsuki no Monmon,True,AIR,7.32,25283,,1157,382,30701,186,324,15642,6320,13950,0,-4628,0
+4,2023-10-29T21:04:00Z,54294,Dog Signal,False,AIR,6.20,588,,70,8,2763,9,9,542,147,675,0,-280,0
+4,2023-10-29T21:04:00Z,54301,Overtake!,True,AIR,7.39,20448,,965,268,18972,85,249,7627,5112,6375,0,-3860,0
+4,2023-10-29T21:04:00Z,54362,Hametsu no Oukoku,True,AIR,7.41,56994,,1935,625,49030,186,435,20458,14248,13950,0,-7740,0
+4,2023-10-29T21:04:00Z,54431,Toaru Ossan no VRMMO Katsudouki,False,AIR,6.33,21288,,1713,80,11344,60,170,2970,5322,4500,0,-6852,0
+4,2023-10-29T21:04:00Z,54492,Kusuriya no Hitorigoto,True,AIR,8.61,37325,,173,702,60585,390,390,37889,9331,29250,0,-692,0
+4,2023-10-29T21:04:00Z,54616,Potion-danomi de Ikinobimasu!,False,AIR,6.54,10696,,755,32,6967,55,114,3779,2674,4125,0,-3020,0
+4,2023-10-29T21:04:00Z,54638,Kawagoe Boys Sing,False,AIR,5.82,1535,,393,12,2558,21,41,386,383,1575,0,-1572,0
+4,2023-10-29T21:04:00Z,54714,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo,True,AIR,8.01,56098,,1307,763,40271,293,588,30771,14024,21975,0,-5228,0
+4,2023-10-29T21:04:00Z,54716,Kibou no Chikara: Otona Precure '23,False,AIR,6.71,1865,,221,26,3180,27,77,1607,466,2025,0,-884,0
+4,2023-10-29T21:04:00Z,54743,Dead Mount Death Play Part 2,True,AIR,7.57,26370,,330,174,35845,56,81,9472,6592,4200,0,-1320,0
+4,2023-10-29T21:04:00Z,54798,Kamierabi,True,AIR,5.05,5284,,1708,52,11486,30,104,-3261,1321,2250,0,-6832,0
+4,2023-10-29T21:04:00Z,54803,Captain Tsubasa Season 2: Junior Youth-hen,False,AIR,7.39,4044,,141,64,4469,29,71,2622,1011,2175,0,-564,0
+4,2023-10-29T21:04:00Z,54852,Kikansha no Mahou wa Tokubetsu desu,True,AIR,7.19,26715,,791,151,17387,61,133,8089,6678,4575,0,-3164,0
+4,2023-10-29T21:04:00Z,54858,Hypnosis Mic: Division Rap Battle - Rhyme Anima +,False,AIR,7.00,2739,,189,52,4569,23,45,1653,684,1725,0,-756,0
+4,2023-10-29T21:04:00Z,54914,Bikkurimen,False,AIR,5.71,385,,155,5,1759,7,17,1,96,525,0,-620,0
+4,2023-10-29T21:04:00Z,54918,Tokyo Revengers: Tenjiku-hen,True,AIR,7.95,51789,,549,615,63016,117,284,19526,12947,8775,0,-2196,0
+4,2023-10-29T21:04:00Z,55153,Yuzuki-san Chi no Yonkyoudai.,True,AIR,7.52,12619,,772,83,11144,57,146,4341,3154,4275,0,-3088,0
+4,2023-10-29T21:04:00Z,55310,Atarashii Joushi wa Do Tennen,False,AIR,7.73,11460,,643,113,9605,68,155,5393,2865,5100,0,-2572,0
+4,2023-10-29T21:04:00Z,55644,Dr. Stone: New World Part 2,True,AIR,8.44,66256,,205,502,88549,197,293,30519,16564,14775,0,-820,0
+4,2023-10-29T21:04:00Z,55742,Mahoutsukai no Yome Season 2 Part 2,True,AIR,7.85,22840,,243,110,32885,54,112,8788,5710,4050,0,-972,0
+4,2023-10-29T21:04:00Z,55775,Kizuna no Allele Season 2,False,AIR,5.80,1164,,145,7,1898,7,24,236,291,525,0,-580,0
+4,2023-10-29T21:04:00Z,55894,Bokura no Ame-iro Protocol,False,AIR,6.20,8604,,1222,65,10873,37,98,38,2151,2775,0,-4888,0
+4,2023-10-29T21:04:00Z,56425,Houkago Shounen Hanako-kun,False,AIR,7.33,12768,,319,254,27300,41,69,4991,3192,3075,0,-1276,0
+4,2023-10-29T21:04:00Z,56484,Cabeon,False,AIR,,14,,50,1,46,,,-197,3,0,0,-200,0
+4,2023-10-29T21:04:00Z,56485,Shasha and Milo,False,NYA,,0,,0,1,110,,,0,0,0,0,0,0
+4,2023-10-29T21:04:00Z,56487,Matsuinu,False,AIR,,83,,60,2,685,2,7,-70,20,150,0,-240,0
+4,2023-10-29T21:04:00Z,56504,Chickip Dancers 3rd Season,False,AIR,,20,,69,0,102,,,-271,5,0,0,-276,0
+4,2023-10-29T21:04:00Z,56505,Shinobanai! Crypto Ninja Sakuya,False,AIR,,54,,56,0,93,0,2,-211,13,0,0,-224,0
+4,2023-10-29T21:04:00Z,56566,Beyblade X,False,AIR,6.72,870,,89,15,578,15,25,986,217,1125,0,-356,0
+4,2023-10-29T21:04:00Z,56588,Ochibi-san,False,AIR,,186,,64,0,211,,,-210,46,0,0,-256,0
+5,2023-11-05T22:00:00Z,42385,The iDOLM@STER Million Live!,False,AIR,6.99,2317,,214,34,5550,11,74,1668,1158,0,0,0,510
+5,2023-11-05T22:00:00Z,44081,B-Project: Netsuretsu*Love Call,False,AIR,6.25,816,,150,22,3555,3,10,738,408,0,0,0,330
+5,2023-11-05T22:00:00Z,44583,Rail Romanesque 2,False,AIR,6.05,564,,94,7,4792,0,12,387,282,0,0,0,105
+5,2023-11-05T22:00:00Z,49766,Under Ninja,False,AIR,6.53,16315,,1978,166,23212,31,208,10647,8157,0,0,0,2490
+5,2023-11-05T22:00:00Z,50184,Seiken Gakuin no Makentsukai,True,AIR,6.88,41066,,1868,638,36912,34,240,30103,20533,0,0,0,9570
+5,2023-11-05T22:00:00Z,50583,Buta no Liver wa Kanetsu Shiro,False,AIR,6.09,12011,,1826,45,12803,25,209,6680,6005,0,0,0,675
+5,2023-11-05T22:00:00Z,50586,Migi to Dali,True,AIR,7.03,16130,,1434,89,13426,51,286,9400,8065,0,0,0,1335
+5,2023-11-05T22:00:00Z,50664,Saihate no Paladin: Tetsusabi no Yama no Ou,True,AIR,7.17,28015,,1052,271,52576,25,144,18072,14007,0,0,0,4065
+5,2023-11-05T22:00:00Z,50695,MF Ghost,True,AIR,7.70,20752,,697,374,18927,30,317,15986,10376,0,0,0,5610
+5,2023-11-05T22:00:00Z,50995,Zenryoku Usagi (2023),False,AIR,,20,,33,1,91,,,25,10,0,0,0,15
+5,2023-11-05T22:00:00Z,51215,Seijo no Maryoku wa Bannou desu Season 2,False,AIR,7.42,22236,,551,221,30919,21,148,14433,11118,0,0,0,3315
+5,2023-11-05T22:00:00Z,51297,Ragna Crimson,True,AIR,7.51,50590,,2568,481,38990,51,452,32510,25295,0,0,0,7215
+5,2023-11-05T22:00:00Z,51304,FLCL: Grunge,False,FIN,4.74,3564,,521,176,25328,4,102,4422,1782,0,0,0,2640
+5,2023-11-05T22:00:00Z,51794,Nanatsu no Taizai: Mokushiroku no Yonkishi,False,AIR,7.35,9554,,387,207,32064,13,76,7882,4777,0,0,0,3105
+5,2023-11-05T22:00:00Z,51956,Paradox Live the Animation,False,AIR,6.93,8672,,1122,303,16460,16,166,8881,4336,0,0,0,4545
+5,2023-11-05T22:00:00Z,52347,"Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",True,AIR,8.02,70711,,967,438,33562,90,586,41925,35355,0,0,0,6570
+5,2023-11-05T22:00:00Z,52741,Undead Unluck,True,AIR,7.98,74554,,1277,626,63008,87,543,46667,37277,0,0,0,9390
+5,2023-11-05T22:00:00Z,52934,"Konyaku Haki sareta Reijou wo Hirotta Ore ga, Ikenai Koto wo Oshiekomu",True,AIR,7.12,29829,,2010,258,25709,35,217,18784,14914,0,0,0,3870
+5,2023-11-05T22:00:00Z,52962,"Tearmoon Teikoku Monogatari: Dantoudai kara Hajimaru, Hime no Tensei Gyakuten Story",True,AIR,7.44,19602,,752,128,16743,41,245,11721,9801,0,0,0,1920
+5,2023-11-05T22:00:00Z,52985,Dekoboko Majo no Oyako Jijou,False,AIR,6.41,15917,,2484,84,14457,27,197,9218,7958,0,0,0,1260
+5,2023-11-05T22:00:00Z,52990,"Keikenzumi na Kimi to, Keiken Zero na Ore ga, Otsukiai suru Hanashi.",True,AIR,6.74,47855,,2887,949,53185,98,637,38162,23927,0,0,0,14235
+5,2023-11-05T22:00:00Z,52991,Sousou no Frieren,True,AIR,9.01,154134,,1256,3423,95413,384,1742,128412,77067,0,0,0,51345
+5,2023-11-05T22:00:00Z,53040,Kanojo mo Kanojo Season 2,True,AIR,7.23,30465,,781,235,33231,46,261,18757,15232,0,0,0,3525
+5,2023-11-05T22:00:00Z,53237,Shy,True,AIR,6.85,21542,,2260,108,16472,50,327,12391,10771,0,0,0,1620
+5,2023-11-05T22:00:00Z,53262,Hoshikuzu Telepath,True,AIR,7.06,13831,,1545,195,20994,35,183,9840,6915,0,0,0,2925
+5,2023-11-05T22:00:00Z,53300,Ojou to Banken-kun,False,AIR,6.02,21204,,3698,339,24112,41,300,15687,10602,0,0,0,5085
+5,2023-11-05T22:00:00Z,53439,Boushoku no Berserk,True,AIR,7.15,55471,,1962,421,29400,46,303,34050,27735,0,0,0,6315
+5,2023-11-05T22:00:00Z,53494,Boukensha ni Naritai to Miyako ni Deteitta Musume ga S-Rank ni Natteta,True,AIR,6.76,27148,,2062,126,17750,16,209,15464,13574,0,0,0,1890
+5,2023-11-05T22:00:00Z,53526,Uma Musume: Pretty Derby Season 3,True,AIR,7.63,5739,,172,50,7639,27,151,3619,2869,0,0,0,750
+5,2023-11-05T22:00:00Z,53633,Bullbuster,False,AIR,5.73,3468,,1063,11,4245,9,96,1899,1734,0,0,0,165
+5,2023-11-05T22:00:00Z,53833,Watashi no Oshi wa Akuyaku Reijou.,True,AIR,7.45,33670,,1425,419,24572,46,350,23120,16835,0,0,0,6285
+5,2023-11-05T22:00:00Z,53848,Megumi no Daigo: Kyuukoku no Orange,False,AIR,6.79,9640,,1252,35,7855,12,126,5345,4820,0,0,0,525
+5,2023-11-05T22:00:00Z,53879,Kamonohashi Ron no Kindan Suiri,True,AIR,7.48,36829,,1761,488,40600,42,290,25734,18414,0,0,0,7320
+5,2023-11-05T22:00:00Z,54041,16bit Sensation: Another Layer,True,AIR,7.20,17262,,917,80,10803,38,284,9831,8631,0,0,0,1200
+5,2023-11-05T22:00:00Z,54103,Hikikomari Kyuuketsuki no Monmon,True,AIR,7.33,27095,,1399,406,31418,61,385,19637,13547,0,0,0,6090
+5,2023-11-05T22:00:00Z,54294,Dog Signal,False,AIR,6.15,839,,119,8,2793,7,16,539,419,0,0,0,120
+5,2023-11-05T22:00:00Z,54301,Overtake!,True,AIR,7.36,21125,,1153,278,19389,39,288,14732,10562,0,0,0,4170
+5,2023-11-05T22:00:00Z,54362,Hametsu no Oukoku,True,AIR,7.26,60719,,2670,644,50363,93,528,40019,30359,0,0,0,9660
+5,2023-11-05T22:00:00Z,54431,Toaru Ossan no VRMMO Katsudouki,False,AIR,6.34,22647,,1925,89,11725,22,192,12658,11323,0,0,0,1335
+5,2023-11-05T22:00:00Z,54492,Kusuriya no Hitorigoto,True,AIR,8.63,49903,,260,897,62303,145,535,38406,24951,0,0,0,13455
+5,2023-11-05T22:00:00Z,54616,Potion-danomi de Ikinobimasu!,False,AIR,6.55,11554,,867,35,7077,26,140,6302,5777,0,0,0,525
+5,2023-11-05T22:00:00Z,54638,Kawagoe Boys Sing,False,AIR,5.76,1579,,462,12,2604,9,50,969,789,0,0,0,180
+5,2023-11-05T22:00:00Z,54714,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo,True,AIR,7.94,61135,,1754,852,41435,92,680,43347,30567,0,0,0,12780
+5,2023-11-05T22:00:00Z,54716,Kibou no Chikara: Otona Precure '23,False,AIR,6.78,1945,,262,26,3202,7,84,1362,972,0,0,0,390
+5,2023-11-05T22:00:00Z,54743,Dead Mount Death Play Part 2,True,AIR,7.59,28715,,408,180,35734,35,116,17057,14357,0,0,0,2700
+5,2023-11-05T22:00:00Z,54798,Kamierabi,True,AIR,5.04,5393,,1861,52,11481,17,121,3476,2696,0,0,0,780
+5,2023-11-05T22:00:00Z,54803,Captain Tsubasa Season 2: Junior Youth-hen,False,AIR,7.41,4285,,161,66,4433,10,81,3132,2142,0,0,0,990
+5,2023-11-05T22:00:00Z,54852,Kikansha no Mahou wa Tokubetsu desu,True,AIR,7.16,29575,,986,164,18029,24,157,17247,14787,0,0,0,2460
+5,2023-11-05T22:00:00Z,54858,Hypnosis Mic: Division Rap Battle - Rhyme Anima +,False,AIR,7.04,2863,,210,55,4602,8,53,2256,1431,0,0,0,825
+5,2023-11-05T22:00:00Z,54914,Bikkurimen,False,AIR,5.61,392,,188,5,1751,4,21,271,196,0,0,0,75
+5,2023-11-05T22:00:00Z,54918,Tokyo Revengers: Tenjiku-hen,True,AIR,7.96,55333,,680,670,63262,117,401,37716,27666,0,0,0,10050
+5,2023-11-05T22:00:00Z,55153,Yuzuki-san Chi no Yonkyoudai.,True,AIR,7.55,13458,,862,92,11627,36,182,8109,6729,0,0,0,1380
+5,2023-11-05T22:00:00Z,55310,Atarashii Joushi wa Do Tennen,False,AIR,7.76,12675,,749,132,10378,33,188,8317,6337,0,0,0,1980
+5,2023-11-05T22:00:00Z,55644,Dr. Stone: New World Part 2,True,AIR,8.42,74319,,263,554,87051,72,365,45469,37159,0,0,0,8310
+5,2023-11-05T22:00:00Z,55742,Mahoutsukai no Yome Season 2 Part 2,True,AIR,7.84,24304,,288,118,33132,23,135,13922,12152,0,0,0,1770
+5,2023-11-05T22:00:00Z,55775,Kizuna no Allele Season 2,False,AIR,5.82,1200,,160,7,1912,2,26,705,600,0,0,0,105
+5,2023-11-05T22:00:00Z,55894,Bokura no Ame-iro Protocol,False,AIR,6.17,8929,,1420,69,11146,12,110,5499,4464,0,0,0,1035
+5,2023-11-05T22:00:00Z,56425,Houkago Shounen Hanako-kun,False,FIN,7.07,14586,,384,267,27247,21,90,11298,7293,0,0,0,4005
+5,2023-11-05T22:00:00Z,56484,Cabeon,False,AIR,,14,,54,1,48,,,22,7,0,0,0,15
+5,2023-11-05T22:00:00Z,56485,Shasha and Milo,False,AIR,,2,,16,1,98,,,16,1,0,0,0,15
+5,2023-11-05T22:00:00Z,56487,Matsuinu,False,AIR,,85,,67,2,689,1,8,72,42,0,0,0,30
+5,2023-11-05T22:00:00Z,56504,Chickip Dancers 3rd Season,False,AIR,,21,,75,0,103,,,10,10,0,0,0,0
+5,2023-11-05T22:00:00Z,56505,Shinobanai! Crypto Ninja Sakuya,False,AIR,,55,,62,0,95,0,2,27,27,0,0,0,0
+5,2023-11-05T22:00:00Z,56566,Beyblade X,False,AIR,6.70,915,,97,16,601,5,30,697,457,0,0,0,240
+5,2023-11-05T22:00:00Z,56588,Ochibi-san,False,AIR,,200,,72,0,209,,,100,100,0,0,0,0
+6,2023-11-12T22:01:00Z,42385,The iDOLM@STER Million Live!,False,AIR,6.97,2366,,239,35,5559,19,82,2016,591,1425,0,0,0
+6,2023-11-12T22:01:00Z,44081,B-Project: Netsuretsu*Love Call,False,AIR,6.20,838,,160,22,3582,6,13,659,209,450,0,0,0
+6,2023-11-12T22:01:00Z,44583,Rail Romanesque 2,False,AIR,6.01,716,,98,7,4742,7,19,704,179,525,0,0,0
+6,2023-11-12T22:01:00Z,49766,Under Ninja,False,AIR,6.60,17242,,2194,174,23852,59,236,8735,4310,4425,0,0,0
+6,2023-11-12T22:01:00Z,50184,Seiken Gakuin no Makentsukai,True,AIR,6.78,42502,,2318,663,37332,50,256,14375,10625,3750,0,0,0
+6,2023-11-12T22:01:00Z,50583,Buta no Liver wa Kanetsu Shiro,False,AIR,6.06,12382,,2069,50,13006,59,243,7520,3095,4425,0,0,0
+6,2023-11-12T22:01:00Z,50586,Migi to Dali,True,AIR,7.07,17338,,1592,103,14590,85,320,10709,4334,6375,0,0,0
+6,2023-11-12T22:01:00Z,50664,Saihate no Paladin: Tetsusabi no Yama no Ou,True,AIR,7.15,29194,,1235,278,52481,56,175,11498,7298,4200,0,0,0
+6,2023-11-12T22:01:00Z,50695,MF Ghost,True,AIR,7.70,21696,,780,394,19165,76,363,11124,5424,5700,0,0,0
+6,2023-11-12T22:01:00Z,50995,Zenryoku Usagi (2023),False,AIR,,22,,35,1,93,,,5,5,0,0,0,0
+6,2023-11-12T22:01:00Z,51215,Seijo no Maryoku wa Bannou desu Season 2,False,AIR,7.42,23290,,615,228,30873,48,175,9422,5822,3600,0,0,0
+6,2023-11-12T22:01:00Z,51297,Ragna Crimson,True,AIR,7.52,52755,,2919,524,40612,102,503,20838,13188,7650,0,0,0
+6,2023-11-12T22:01:00Z,51304,FLCL: Grunge,False,FIN,4.73,3668,,544,176,25340,6,104,1367,917,450,0,0,0
+6,2023-11-12T22:01:00Z,51794,Nanatsu no Taizai: Mokushiroku no Yonkishi,False,AIR,7.32,10046,,447,210,32180,25,88,4386,2511,1875,0,0,0
+6,2023-11-12T22:01:00Z,51956,Paradox Live the Animation,False,AIR,6.92,8884,,1237,311,16755,26,176,4171,2221,1950,0,0,0
+6,2023-11-12T22:01:00Z,52347,"Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",True,AIR,8.02,77367,,1160,501,35792,129,625,29016,19341,9675,0,0,0
+6,2023-11-12T22:01:00Z,52741,Undead Unluck,True,AIR,7.96,78825,,1574,673,65205,158,614,31556,19706,11850,0,0,0
+6,2023-11-12T22:01:00Z,52934,"Konyaku Haki sareta Reijou wo Hirotta Ore ga, Ikenai Koto wo Oshiekomu",True,AIR,7.11,31028,,2279,274,26316,72,254,13157,7757,5400,0,0,0
+6,2023-11-12T22:01:00Z,52962,"Tearmoon Teikoku Monogatari: Dantoudai kara Hajimaru, Hime no Tensei Gyakuten Story",True,AIR,7.43,20916,,860,139,17096,75,279,10854,5229,5625,0,0,0
+6,2023-11-12T22:01:00Z,52985,Dekoboko Majo no Oyako Jijou,False,AIR,6.40,16281,,2708,93,14780,44,214,7370,4070,3300,0,0,0
+6,2023-11-12T22:01:00Z,52990,"Keikenzumi na Kimi to, Keiken Zero na Ore ga, Otsukiai suru Hanashi.",True,AIR,6.73,50103,,3304,980,53594,174,713,25575,12525,13050,0,0,0
+6,2023-11-12T22:01:00Z,52991,Sousou no Frieren,True,AIR,9.06,168856,,1392,4282,100992,808,2166,102814,42214,60600,0,0,0
+6,2023-11-12T22:01:00Z,53040,Kanojo mo Kanojo Season 2,True,AIR,7.18,31678,,920,242,33330,93,308,14894,7919,6975,0,0,0
+6,2023-11-12T22:01:00Z,53237,Shy,True,AIR,6.80,21885,,2653,123,16824,95,372,12596,5471,7125,0,0,0
+6,2023-11-12T22:01:00Z,53262,Hoshikuzu Telepath,True,AIR,7.04,14155,,1769,203,21241,58,206,7888,3538,4350,0,0,0
+6,2023-11-12T22:01:00Z,53300,Ojou to Banken-kun,False,AIR,5.97,21746,,4138,356,24300,88,347,12036,5436,6600,0,0,0
+6,2023-11-12T22:01:00Z,53439,Boushoku no Berserk,True,AIR,7.11,58608,,2307,456,30238,85,342,21027,14652,6375,0,0,0
+6,2023-11-12T22:01:00Z,53494,Boukensha ni Naritai to Miyako ni Deteitta Musume ga S-Rank ni Natteta,True,AIR,6.73,28098,,2338,132,17966,46,239,10474,7024,3450,0,0,0
+6,2023-11-12T22:01:00Z,53526,Uma Musume: Pretty Derby Season 3,True,AIR,7.65,5931,,188,53,7698,59,183,5907,1482,4425,0,0,0
+6,2023-11-12T22:01:00Z,53633,Bullbuster,False,AIR,5.73,3544,,1146,12,4369,24,111,2686,886,1800,0,0,0
+6,2023-11-12T22:01:00Z,53833,Watashi no Oshi wa Akuyaku Reijou.,True,AIR,7.42,35170,,1664,439,24944,97,401,16067,8792,7275,0,0,0
+6,2023-11-12T22:01:00Z,53848,Megumi no Daigo: Kyuukoku no Orange,False,AIR,6.78,9758,,1386,36,8040,27,141,4464,2439,2025,0,0,0
+6,2023-11-12T22:01:00Z,53879,Kamonohashi Ron no Kindan Suiri,True,AIR,7.45,38217,,2052,511,41331,91,339,16379,9554,6825,0,0,0
+6,2023-11-12T22:01:00Z,54041,16bit Sensation: Another Layer,True,AIR,7.20,17950,,1050,91,11386,87,333,11012,4487,6525,0,0,0
+6,2023-11-12T22:01:00Z,54103,Hikikomari Kyuuketsuki no Monmon,True,AIR,7.31,28399,,1638,430,32036,112,436,15499,7099,8400,0,0,0
+6,2023-11-12T22:01:00Z,54294,Dog Signal,False,AIR,6.16,957,,153,9,2838,14,23,1289,239,1050,0,0,0
+6,2023-11-12T22:01:00Z,54301,Overtake!,True,AIR,7.35,21646,,1296,283,19703,80,329,11411,5411,6000,0,0,0
+6,2023-11-12T22:01:00Z,54362,Hametsu no Oukoku,True,AIR,7.14,63604,,3428,674,51367,166,601,28351,15901,12450,0,0,0
+6,2023-11-12T22:01:00Z,54431,Toaru Ossan no VRMMO Katsudouki,False,AIR,6.33,23849,,2151,97,12178,46,216,9412,5962,3450,0,0,0
+6,2023-11-12T22:01:00Z,54492,Kusuriya no Hitorigoto,True,AIR,8.67,60360,,347,1077,64092,276,666,35790,15090,20700,0,0,0
+6,2023-11-12T22:01:00Z,54616,Potion-danomi de Ikinobimasu!,False,AIR,6.51,12248,,993,36,7217,59,173,7487,3062,4425,0,0,0
+6,2023-11-12T22:01:00Z,54638,Kawagoe Boys Sing,False,AIR,5.68,1612,,505,14,2681,16,57,1603,403,1200,0,0,0
+6,2023-11-12T22:01:00Z,54714,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo,True,AIR,7.91,65132,,2099,914,42491,160,748,28283,16283,12000,0,0,0
+6,2023-11-12T22:01:00Z,54716,Kibou no Chikara: Otona Precure '23,False,AIR,6.80,2011,,283,27,3254,15,92,1627,502,1125,0,0,0
+6,2023-11-12T22:01:00Z,54743,Dead Mount Death Play Part 2,True,AIR,7.57,30479,,496,190,35801,59,140,12044,7619,4425,0,0,0
+6,2023-11-12T22:01:00Z,54798,Kamierabi,True,AIR,5.02,5421,,2024,55,11556,34,138,3905,1355,2550,0,0,0
+6,2023-11-12T22:01:00Z,54803,Captain Tsubasa Season 2: Junior Youth-hen,False,AIR,7.36,4457,,181,68,4429,22,93,2764,1114,1650,0,0,0
+6,2023-11-12T22:01:00Z,54852,Kikansha no Mahou wa Tokubetsu desu,True,AIR,7.14,31641,,1164,179,18581,48,181,11510,7910,3600,0,0,0
+6,2023-11-12T22:01:00Z,54858,Hypnosis Mic: Division Rap Battle - Rhyme Anima +,False,AIR,7.07,2957,,229,58,4656,19,64,2164,739,1425,0,0,0
+6,2023-11-12T22:01:00Z,54914,Bikkurimen,False,AIR,5.63,411,,205,5,1774,8,25,702,102,600,0,0,0
+6,2023-11-12T22:01:00Z,54918,Tokyo Revengers: Tenjiku-hen,True,AIR,7.96,58392,,791,715,63598,148,432,25698,14598,11100,0,0,0
+6,2023-11-12T22:01:00Z,55153,Yuzuki-san Chi no Yonkyoudai.,True,AIR,7.56,14163,,948,99,12149,71,217,8865,3540,5325,0,0,0
+6,2023-11-12T22:01:00Z,55310,Atarashii Joushi wa Do Tennen,False,AIR,7.80,13698,,836,147,11028,83,238,9649,3424,6225,0,0,0
+6,2023-11-12T22:01:00Z,55644,Dr. Stone: New World Part 2,True,AIR,8.41,80777,,307,601,86475,132,425,30094,20194,9900,0,0,0
+6,2023-11-12T22:01:00Z,55742,Mahoutsukai no Yome Season 2 Part 2,True,AIR,7.84,25482,,320,122,33375,67,179,11395,6370,5025,0,0,0
+6,2023-11-12T22:01:00Z,55775,Kizuna no Allele Season 2,False,AIR,5.85,1215,,173,8,1940,11,35,1128,303,825,0,0,0
+6,2023-11-12T22:01:00Z,55894,Bokura no Ame-iro Protocol,False,AIR,6.14,9217,,1564,70,11449,35,133,4929,2304,2625,0,0,0
+6,2023-11-12T22:01:00Z,56425,Houkago Shounen Hanako-kun,False,FIN,7.06,15712,,423,283,27507,23,92,5653,3928,1725,0,0,0
+6,2023-11-12T22:01:00Z,56484,Cabeon,False,AIR,,14,,55,1,49,,,3,3,0,0,0,0
+6,2023-11-12T22:01:00Z,56485,Shasha and Milo,False,AIR,,3,,22,1,99,,,0,0,0,0,0,0
+6,2023-11-12T22:01:00Z,56487,Matsuinu,False,AIR,,89,,71,2,693,2,9,172,22,150,0,0,0
+6,2023-11-12T22:01:00Z,56504,Chickip Dancers 3rd Season,False,AIR,,22,,82,0,104,,,5,5,0,0,0,0
+6,2023-11-12T22:01:00Z,56505,Shinobanai! Crypto Ninja Sakuya,False,AIR,,60,,69,0,97,0,2,15,15,0,0,0,0
+6,2023-11-12T22:01:00Z,56566,Beyblade X,False,AIR,6.74,938,,102,16,628,12,37,1134,234,900,0,0,0
+6,2023-11-12T22:01:00Z,56588,Ochibi-san,False,AIR,,210,,78,0,218,,,52,52,0,0,0,0
+7,2023-11-19T22:10:00Z,42385,The iDOLM@STER Million Live!,False,AIR,6.93,2402,,262,35,5581,13,95,17476,1201,0,16275,0,0
+7,2023-11-19T22:10:00Z,44081,B-Project: Netsuretsu*Love Call,False,AIR,6.24,867,,168,22,3603,2,15,4633,433,0,4200,0,0
+7,2023-11-19T22:10:00Z,44583,Rail Romanesque 2,False,AIR,6.06,768,,101,7,4748,0,19,1433,384,0,1049,0,0
+7,2023-11-19T22:10:00Z,49766,Under Ninja,False,AIR,6.61,17869,,2370,183,24193,23,259,19609,8934,0,10675,0,0
+7,2023-11-19T22:10:00Z,50184,Seiken Gakuin no Makentsukai,True,AIR,6.72,43778,,2743,681,37735,22,278,34489,21889,0,12600,0,0
+7,2023-11-19T22:10:00Z,50583,Buta no Liver wa Kanetsu Shiro,False,AIR,6.04,12644,,2269,53,13144,28,271,7022,6322,0,700,0,0
+7,2023-11-19T22:10:00Z,50586,Migi to Dali,True,AIR,7.12,18378,,1731,117,15621,30,350,28789,9189,0,19600,0,0
+7,2023-11-19T22:10:00Z,50664,Saihate no Paladin: Tetsusabi no Yama no Ou,True,AIR,7.15,30200,,1376,283,52455,27,202,35225,15100,0,20125,0,0
+7,2023-11-19T22:10:00Z,50695,MF Ghost,True,AIR,7.67,22390,,855,402,19329,48,411,40420,11195,0,29225,0,0
+7,2023-11-19T22:10:00Z,50995,Zenryoku Usagi (2023),False,AIR,,22,,37,1,94,,,-104989,11,0,-105000,0,0
+7,2023-11-19T22:10:00Z,51215,Seijo no Maryoku wa Bannou desu Season 2,False,AIR,7.41,24164,,675,236,30934,34,209,36757,12082,0,24675,0,0
+7,2023-11-19T22:10:00Z,51297,Ragna Crimson,True,AIR,7.52,55059,,3254,563,42256,61,564,54129,27529,0,26600,0,0
+7,2023-11-19T22:10:00Z,51304,FLCL: Grunge,False,FIN,4.72,3760,,556,176,25366,1,105,-20520,1880,0,-22400,0,0
+7,2023-11-19T22:10:00Z,51794,Nanatsu no Taizai: Mokushiroku no Yonkishi,False,AIR,7.31,10437,,490,222,32287,-1,87,28143,5218,0,22925,0,0
+7,2023-11-19T22:10:00Z,51956,Paradox Live the Animation,False,AIR,6.90,9117,,1315,325,17076,11,187,20308,4558,0,15750,0,0
+7,2023-11-19T22:10:00Z,52347,"Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",True,AIR,8.01,82636,,1335,551,37408,77,702,76493,41318,0,35175,0,0
+7,2023-11-19T22:10:00Z,52741,Undead Unluck,True,AIR,7.94,82101,,1887,714,67006,65,679,75000,41050,0,33950,0,0
+7,2023-11-19T22:10:00Z,52934,"Konyaku Haki sareta Reijou wo Hirotta Ore ga, Ikenai Koto wo Oshiekomu",True,AIR,7.08,32144,,2538,289,26879,29,283,34972,16072,0,18900,0,0
+7,2023-11-19T22:10:00Z,52962,"Tearmoon Teikoku Monogatari: Dantoudai kara Hajimaru, Hime no Tensei Gyakuten Story",True,AIR,7.42,21918,,985,145,17326,44,323,35809,10959,0,24850,0,0
+7,2023-11-19T22:10:00Z,52985,Dekoboko Majo no Oyako Jijou,False,AIR,6.39,16593,,2888,95,15110,27,241,15121,8296,0,6825,0,0
+7,2023-11-19T22:10:00Z,52990,"Keikenzumi na Kimi to, Keiken Zero na Ore ga, Otsukiai suru Hanashi.",True,AIR,6.74,52117,,3675,1005,54087,87,800,39008,26058,0,12950,0,0
+7,2023-11-19T22:10:00Z,52991,Sousou no Frieren,True,AIR,9.09,183883,,1555,5219,106260,268,2434,146016,91941,0,54075,0,0
+7,2023-11-19T22:10:00Z,53040,Kanojo mo Kanojo Season 2,True,AIR,7.15,32728,,1049,252,33387,40,348,36489,16364,0,20125,0,0
+7,2023-11-19T22:10:00Z,53237,Shy,True,AIR,6.76,22152,,3027,132,17200,42,414,24376,11076,0,13300,0,0
+7,2023-11-19T22:10:00Z,53262,Hoshikuzu Telepath,True,AIR,7.04,14471,,1944,209,21533,23,229,25435,7235,0,18200,0,0
+7,2023-11-19T22:10:00Z,53300,Ojou to Banken-kun,False,AIR,5.92,22188,,4547,372,24476,26,373,9694,11094,0,-1400,0,0
+7,2023-11-19T22:10:00Z,53439,Boushoku no Berserk,True,AIR,7.07,61323,,2639,486,30898,38,380,49386,30661,0,18725,0,0
+7,2023-11-19T22:10:00Z,53494,Boukensha ni Naritai to Miyako ni Deteitta Musume ga S-Rank ni Natteta,True,AIR,6.70,28858,,2594,138,18170,20,259,26679,14429,0,12250,0,0
+7,2023-11-19T22:10:00Z,53526,Uma Musume: Pretty Derby Season 3,True,AIR,7.63,6088,,200,52,7770,29,212,31569,3044,0,28525,0,0
+7,2023-11-19T22:10:00Z,53633,Bullbuster,False,AIR,5.70,3596,,1197,12,4434,9,120,-3452,1798,0,-5250,0,0
+7,2023-11-19T22:10:00Z,53833,Watashi no Oshi wa Akuyaku Reijou.,True,AIR,7.40,36345,,1898,461,25346,45,446,42672,18172,0,24500,0,0
+7,2023-11-19T22:10:00Z,53848,Megumi no Daigo: Kyuukoku no Orange,False,AIR,6.77,9862,,1488,38,8198,11,152,18406,4931,0,13475,0,0
+7,2023-11-19T22:10:00Z,53879,Kamonohashi Ron no Kindan Suiri,True,AIR,7.43,39261,,2319,526,41954,35,374,44655,19630,0,25025,0,0
+7,2023-11-19T22:10:00Z,54041,16bit Sensation: Another Layer,True,AIR,7.19,18540,,1170,95,11861,64,397,30095,9270,0,20825,0,0
+7,2023-11-19T22:10:00Z,54103,Hikikomari Kyuuketsuki no Monmon,True,AIR,7.30,29361,,1873,452,32479,58,494,37430,14680,0,22750,0,0
+7,2023-11-19T22:10:00Z,54294,Dog Signal,False,AIR,6.13,1038,,178,11,2896,1,24,2794,519,0,2275,0,0
+7,2023-11-19T22:10:00Z,54301,Overtake!,True,AIR,7.34,21999,,1423,293,19974,27,356,34449,10999,0,23450,0,0
+7,2023-11-19T22:10:00Z,54362,Hametsu no Oukoku,True,AIR,7.05,65741,,4155,699,52196,66,667,51245,32870,0,18375,0,0
+7,2023-11-19T22:10:00Z,54431,Toaru Ossan no VRMMO Katsudouki,False,AIR,6.30,24801,,2341,102,12499,21,237,17650,12400,0,5250,0,0
+7,2023-11-19T22:10:00Z,54492,Kusuriya no Hitorigoto,True,AIR,8.68,69830,,414,1272,66072,107,773,81815,34915,0,46900,0,0
+7,2023-11-19T22:10:00Z,54616,Potion-danomi de Ikinobimasu!,False,AIR,6.46,12955,,1121,41,7375,29,202,14527,6477,0,8050,0,0
+7,2023-11-19T22:10:00Z,54638,Kawagoe Boys Sing,False,AIR,5.63,1643,,537,15,2725,4,61,-5654,821,0,-6475,0,0
+7,2023-11-19T22:10:00Z,54714,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo,True,AIR,7.88,68718,,2477,1005,43697,127,875,67259,34359,0,32900,0,0
+7,2023-11-19T22:10:00Z,54716,Kibou no Chikara: Otona Precure '23,False,AIR,6.79,2052,,311,27,3294,6,98,14851,1026,0,13825,0,0
+7,2023-11-19T22:10:00Z,54743,Dead Mount Death Play Part 2,True,AIR,7.56,32016,,587,206,35807,27,167,43308,16008,0,27300,0,0
+7,2023-11-19T22:10:00Z,54798,Kamierabi,True,AIR,5.01,5456,,2129,54,11618,11,149,-14597,2728,0,-17325,0,0
+7,2023-11-19T22:10:00Z,54803,Captain Tsubasa Season 2: Junior Youth-hen,False,AIR,7.40,4568,,196,73,4433,9,102,26784,2284,0,24500,0,0
+7,2023-11-19T22:10:00Z,54852,Kikansha no Mahou wa Tokubetsu desu,True,AIR,7.12,33482,,1342,191,18963,31,212,36341,16741,0,19600,0,0
+7,2023-11-19T22:10:00Z,54858,Hypnosis Mic: Division Rap Battle - Rhyme Anima +,False,AIR,7.09,3033,,241,59,4680,8,72,20591,1516,0,19075,0,0
+7,2023-11-19T22:10:00Z,54914,Bikkurimen,False,AIR,5.60,416,,222,5,1787,3,28,-6793,208,0,-7001,0,0
+7,2023-11-19T22:10:00Z,54918,Tokyo Revengers: Tenjiku-hen,True,AIR,7.94,60947,,872,747,63947,54,486,64423,30473,0,33950,0,0
+7,2023-11-19T22:10:00Z,55153,Yuzuki-san Chi no Yonkyoudai.,True,AIR,7.59,14835,,1016,108,12613,30,247,35242,7417,0,27825,0,0
+7,2023-11-19T22:10:00Z,55310,Atarashii Joushi wa Do Tennen,False,AIR,7.86,14799,,947,170,11651,52,290,39949,7399,0,32550,0,0
+7,2023-11-19T22:10:00Z,55644,Dr. Stone: New World Part 2,True,AIR,8.39,86072,,363,642,86185,84,509,84861,43036,0,41825,0,0
+7,2023-11-19T22:10:00Z,55742,Mahoutsukai no Yome Season 2 Part 2,True,AIR,7.84,26480,,356,135,33647,38,217,45440,13240,0,32200,0,0
+7,2023-11-19T22:10:00Z,55775,Kizuna no Allele Season 2,False,AIR,5.82,1234,,180,8,1966,3,38,-2533,617,0,-3150,0,0
+7,2023-11-19T22:10:00Z,55894,Bokura no Ame-iro Protocol,False,AIR,6.11,9427,,1673,73,11688,18,151,6638,4713,0,1925,0,0
+7,2023-11-19T22:10:00Z,56425,Houkago Shounen Hanako-kun,False,FIN,7.05,16592,,469,292,27685,1,93,26671,8296,0,18375,0,0
+7,2023-11-19T22:10:00Z,56484,Cabeon,False,AIR,,14,,57,1,52,,,-104993,7,0,-105000,0,0
+7,2023-11-19T22:10:00Z,56485,Shasha and Milo,False,AIR,,5,,24,1,100,,,-104998,2,0,-105000,0,0
+7,2023-11-19T22:10:00Z,56487,Matsuinu,False,AIR,,95,,74,1,701,1,10,-104953,47,0,-105000,0,0
+7,2023-11-19T22:10:00Z,56504,Chickip Dancers 3rd Season,False,AIR,,23,,85,0,107,,,-104989,11,0,-105000,0,0
+7,2023-11-19T22:10:00Z,56505,Shinobanai! Crypto Ninja Sakuya,False,AIR,,59,,72,0,103,0,2,-104971,29,0,-105000,0,0
+7,2023-11-19T22:10:00Z,56566,Beyblade X,False,AIR,6.73,978,,105,16,652,5,42,13264,489,0,12775,0,0
+7,2023-11-19T22:10:00Z,56588,Ochibi-san,False,AIR,,219,,84,1,228,,,-104891,109,0,-105000,0,0
+8,2023-11-26T22:01:00Z,42385,The iDOLM@STER Million Live!,False,AIR,6.93,2442,,275,35,5587,19,101,935,610,1425,0,-1100,0
+8,2023-11-26T22:01:00Z,44081,B-Project: Netsuretsu*Love Call,False,AIR,6.22,883,,172,23,3621,3,16,-243,220,225,0,-688,0
+8,2023-11-26T22:01:00Z,44583,Rail Romanesque 2,False,AIR,6.07,785,,106,7,4771,1,20,-153,196,75,0,-424,0
+8,2023-11-26T22:01:00Z,49766,Under Ninja,False,AIR,6.64,18334,,2552,189,24488,45,281,-2250,4583,3375,0,-10208,0
+8,2023-11-26T22:01:00Z,50184,Seiken Gakuin no Makentsukai,True,AIR,6.66,44963,,3090,701,38233,44,300,2180,11240,3300,0,-12360,0
+8,2023-11-26T22:01:00Z,50583,Buta no Liver wa Kanetsu Shiro,False,AIR,6.03,12923,,2446,54,13279,62,305,-1904,3230,4650,0,-9784,0
+8,2023-11-26T22:01:00Z,50586,Migi to Dali,True,AIR,7.15,19261,,1868,130,16431,58,378,1693,4815,4350,0,-7472,0
+8,2023-11-26T22:01:00Z,50664,Saihate no Paladin: Tetsusabi no Yama no Ou,True,AIR,7.16,31014,,1494,287,52516,50,225,5527,7753,3750,0,-5976,0
+8,2023-11-26T22:01:00Z,50695,MF Ghost,True,AIR,7.68,23075,,917,410,19493,106,469,10050,5768,7950,0,-3668,0
+8,2023-11-26T22:01:00Z,50995,Zenryoku Usagi (2023),False,AIR,,25,,38,1,93,,,-146,6,0,0,-152,0
+8,2023-11-26T22:01:00Z,51215,Seijo no Maryoku wa Bannou desu Season 2,False,AIR,7.40,25010,,732,235,30968,60,235,7824,6252,4500,0,-2928,0
+8,2023-11-26T22:01:00Z,51297,Ragna Crimson,True,AIR,7.52,57073,,3515,598,43474,109,612,8383,14268,8175,0,-14060,0
+8,2023-11-26T22:01:00Z,51304,FLCL: Grunge,False,FIN,4.73,3859,,569,175,25367,1,105,-1237,964,75,0,-2276,0
+8,2023-11-26T22:01:00Z,51794,Nanatsu no Taizai: Mokushiroku no Yonkishi,False,AIR,7.27,10821,,544,226,32480,4,92,829,2705,300,0,-2176,0
+8,2023-11-26T22:01:00Z,51956,Paradox Live the Animation,False,AIR,6.89,9284,,1385,334,17334,36,212,-519,2321,2700,0,-5540,0
+8,2023-11-26T22:01:00Z,52347,"Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",True,AIR,8.00,87204,,1547,610,38706,142,767,26263,21801,10650,0,-6188,0
+8,2023-11-26T22:01:00Z,52741,Undead Unluck,True,AIR,7.91,84884,,2205,755,68784,149,763,23576,21221,11175,0,-8820,0
+8,2023-11-26T22:01:00Z,52934,"Konyaku Haki sareta Reijou wo Hirotta Ore ga, Ikenai Koto wo Oshiekomu",True,AIR,7.07,33018,,2791,302,27403,55,309,1215,8254,4125,0,-11164,0
+8,2023-11-26T22:01:00Z,52962,"Tearmoon Teikoku Monogatari: Dantoudai kara Hajimaru, Hime no Tensei Gyakuten Story",True,AIR,7.42,22882,,1063,152,17553,84,363,7768,5720,6300,0,-4252,0
+8,2023-11-26T22:01:00Z,52985,Dekoboko Majo no Oyako Jijou,False,AIR,6.40,16915,,3028,96,15443,48,262,-4284,4228,3600,0,-12112,0
+8,2023-11-26T22:01:00Z,52990,"Keikenzumi na Kimi to, Keiken Zero na Ore ga, Otsukiai suru Hanashi.",True,AIR,6.73,53903,,4050,1022,54486,154,867,8825,13475,11550,0,-16200,0
+8,2023-11-26T22:01:00Z,52991,Sousou no Frieren,True,AIR,9.11,204449,,1882,7130,112943,696,2862,95784,51112,52200,0,-7528,0
+8,2023-11-26T22:01:00Z,53040,Kanojo mo Kanojo Season 2,True,AIR,7.13,33585,,1180,257,33504,98,406,11026,8396,7350,0,-4720,0
+8,2023-11-26T22:01:00Z,53237,Shy,True,AIR,6.72,22355,,3344,138,17549,83,455,-1563,5588,6225,0,-13376,0
+8,2023-11-26T22:01:00Z,53262,Hoshikuzu Telepath,True,AIR,7.02,14691,,2144,213,21784,48,254,-1304,3672,3600,0,-8576,0
+8,2023-11-26T22:01:00Z,53300,Ojou to Banken-kun,False,AIR,5.85,22490,,4939,378,24617,67,414,-9109,5622,5025,0,-19756,0
+8,2023-11-26T22:01:00Z,53439,Boushoku no Berserk,True,AIR,7.03,63696,,2989,519,31464,79,421,9893,15924,5925,0,-11956,0
+8,2023-11-26T22:01:00Z,53494,Boukensha ni Naritai to Miyako ni Deteitta Musume ga S-Rank ni Natteta,True,AIR,6.69,29565,,2820,140,18358,42,281,-739,7391,3150,0,-11280,0
+8,2023-11-26T22:01:00Z,53526,Uma Musume: Pretty Derby Season 3,True,AIR,7.62,6225,,218,52,7834,46,229,4134,1556,3450,0,-872,0
+8,2023-11-26T22:01:00Z,53633,Bullbuster,False,AIR,5.69,3648,,1242,13,4495,16,127,-2856,912,1200,0,-4968,0
+8,2023-11-26T22:01:00Z,53833,Watashi no Oshi wa Akuyaku Reijou.,True,AIR,7.38,37478,,2112,484,25694,113,514,9396,9369,8475,0,-8448,0
+8,2023-11-26T22:01:00Z,53848,Megumi no Daigo: Kyuukoku no Orange,False,AIR,6.77,9957,,1576,42,8314,22,163,-2165,2489,1650,0,-6304,0
+8,2023-11-26T22:01:00Z,53879,Kamonohashi Ron no Kindan Suiri,True,AIR,7.43,40206,,2532,543,42524,71,410,5248,10051,5325,0,-10128,0
+8,2023-11-26T22:01:00Z,54041,16bit Sensation: Another Layer,True,AIR,7.17,18955,,1313,109,12238,126,459,8936,4738,9450,0,-5252,0
+8,2023-11-26T22:01:00Z,54103,Hikikomari Kyuuketsuki no Monmon,True,AIR,7.31,30326,,2062,463,33044,113,549,7808,7581,8475,0,-8248,0
+8,2023-11-26T22:01:00Z,54294,Dog Signal,False,AIR,6.16,1083,,195,12,2951,7,30,15,270,525,0,-780,0
+8,2023-11-26T22:01:00Z,54301,Overtake!,True,AIR,7.35,22306,,1539,301,20226,73,402,4895,5576,5475,0,-6156,0
+8,2023-11-26T22:01:00Z,54362,Hametsu no Oukoku,True,AIR,6.96,67323,,4898,722,52849,121,722,6313,16830,9075,0,-19592,0
+8,2023-11-26T22:01:00Z,54431,Toaru Ossan no VRMMO Katsudouki,False,AIR,6.30,25654,,2524,111,12763,48,264,-83,6413,3600,0,-10096,0
+8,2023-11-26T22:01:00Z,54492,Kusuriya no Hitorigoto,True,AIR,8.71,77873,,472,1497,67931,261,927,37155,19468,19575,0,-1888,0
+8,2023-11-26T22:01:00Z,54616,Potion-danomi de Ikinobimasu!,False,AIR,6.46,13489,,1222,43,7482,46,219,1934,3372,3450,0,-4888,0
+8,2023-11-26T22:01:00Z,54638,Kawagoe Boys Sing,False,AIR,5.61,1670,,572,15,2770,12,69,-971,417,900,0,-2288,0
+8,2023-11-26T22:01:00Z,54714,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo,True,AIR,7.84,72037,,2854,1063,44912,246,994,25043,18009,18450,0,-11416,0
+8,2023-11-26T22:01:00Z,54716,Kibou no Chikara: Otona Precure '23,False,AIR,6.78,2087,,323,28,3340,12,104,129,521,900,0,-1292,0
+8,2023-11-26T22:01:00Z,54743,Dead Mount Death Play Part 2,True,AIR,7.56,33353,,666,218,35903,58,198,10024,8338,4350,0,-2664,0
+8,2023-11-26T22:01:00Z,54798,Kamierabi,True,AIR,5.01,5511,,2201,54,11677,22,160,-5777,1377,1650,0,-8804,0
+8,2023-11-26T22:01:00Z,54803,Captain Tsubasa Season 2: Junior Youth-hen,False,AIR,7.40,4672,,208,78,4436,29,122,2511,1168,2175,0,-832,0
+8,2023-11-26T22:01:00Z,54852,Kikansha no Mahou wa Tokubetsu desu,True,AIR,7.11,35233,,1484,200,19508,54,235,6922,8808,4050,0,-5936,0
+8,2023-11-26T22:01:00Z,54858,Hypnosis Mic: Division Rap Battle - Rhyme Anima +,False,AIR,7.08,3119,,252,63,4710,17,81,1046,779,1275,0,-1008,0
+8,2023-11-26T22:01:00Z,54914,Bikkurimen,False,AIR,5.54,422,,235,5,1789,7,32,-310,105,525,0,-940,0
+8,2023-11-26T22:01:00Z,54918,Tokyo Revengers: Tenjiku-hen,True,AIR,7.91,63127,,1005,778,64279,122,554,20911,15781,9150,0,-4020,0
+8,2023-11-26T22:01:00Z,55153,Yuzuki-san Chi no Yonkyoudai.,True,AIR,7.62,15481,,1063,119,13198,53,270,3593,3870,3975,0,-4252,0
+8,2023-11-26T22:01:00Z,55310,Atarashii Joushi wa Do Tennen,False,AIR,7.87,15674,,1048,194,12223,78,316,5576,3918,5850,0,-4192,0
+8,2023-11-26T22:01:00Z,55644,Dr. Stone: New World Part 2,True,AIR,8.39,90839,,410,690,85909,165,590,33444,22709,12375,0,-1640,0
+8,2023-11-26T22:01:00Z,55742,Mahoutsukai no Yome Season 2 Part 2,True,AIR,7.85,27457,,380,144,33822,79,258,11269,6864,5925,0,-1520,0
+8,2023-11-26T22:01:00Z,55775,Kizuna no Allele Season 2,False,AIR,5.81,1253,,184,9,1989,10,45,327,313,750,0,-736,0
+8,2023-11-26T22:01:00Z,55894,Bokura no Ame-iro Protocol,False,AIR,6.08,9598,,1798,76,11891,39,172,-1868,2399,2925,0,-7192,0
+8,2023-11-26T22:01:00Z,56425,Houkago Shounen Hanako-kun,False,FIN,7.05,17245,,493,294,27957,1,93,2414,4311,75,0,-1972,0
+8,2023-11-26T22:01:00Z,56484,Cabeon,False,AIR,,15,,58,1,52,,,-229,3,0,0,-232,0
+8,2023-11-26T22:01:00Z,56485,Shasha and Milo,False,AIR,,7,,29,1,99,,,-115,1,0,0,-116,0
+8,2023-11-26T22:01:00Z,56487,Matsuinu,False,AIR,,101,,75,1,707,2,11,-125,25,150,0,-300,0
+8,2023-11-26T22:01:00Z,56504,Chickip Dancers 3rd Season,False,AIR,,27,,87,0,108,,,-342,6,0,0,-348,0
+8,2023-11-26T22:01:00Z,56505,Shinobanai! Crypto Ninja Sakuya,False,AIR,,63,,73,1,103,0,2,-277,15,0,0,-292,0
+8,2023-11-26T22:01:00Z,56566,Beyblade X,False,AIR,6.69,997,,114,16,673,11,48,618,249,825,0,-456,0
+8,2023-11-26T22:01:00Z,56588,Ochibi-san,False,AIR,,228,,87,2,232,1,1,-216,57,75,0,-348,0
+9,2023-12-03T22:00:00Z,42385,The iDOLM@STER Million Live!,False,AIR,6.96,2484,,291,35,5599,12,113,1767,1242,0,0,0,525
+9,2023-12-03T22:00:00Z,44081,B-Project: Netsuretsu*Love Call,False,AIR,6.17,897,,184,25,3633,2,18,823,448,0,0,0,375
+9,2023-12-03T22:00:00Z,44583,Rail Romanesque 2,False,AIR,5.98,851,,112,7,4778,2,22,530,425,0,0,0,105
+9,2023-12-03T22:00:00Z,49766,Under Ninja,False,AIR,6.65,18797,,2710,200,24785,26,307,12398,9398,0,0,0,3000
+9,2023-12-03T22:00:00Z,50184,Seiken Gakuin no Makentsukai,True,AIR,6.61,45980,,3445,713,38437,17,317,33685,22990,0,0,0,10695
+9,2023-12-03T22:00:00Z,50583,Buta no Liver wa Kanetsu Shiro,False,AIR,6.02,13147,,2608,56,13494,8,313,7413,6573,0,0,0,840
+9,2023-12-03T22:00:00Z,50586,Migi to Dali,True,AIR,7.19,20446,,1993,148,17383,42,420,12443,10223,0,0,0,2220
+9,2023-12-03T22:00:00Z,50664,Saihate no Paladin: Tetsusabi no Yama no Ou,True,AIR,7.16,31820,,1621,293,52543,22,247,20305,15910,0,0,0,4395
+9,2023-12-03T22:00:00Z,50695,MF Ghost,True,AIR,7.69,23779,,985,438,19694,36,505,18459,11889,0,0,0,6570
+9,2023-12-03T22:00:00Z,50995,Zenryoku Usagi (2023),False,AIR,,25,,40,1,93,,,27,12,0,0,0,15
+9,2023-12-03T22:00:00Z,51215,Seijo no Maryoku wa Bannou desu Season 2,False,AIR,7.38,25824,,799,244,30935,24,259,16572,12912,0,0,0,3660
+9,2023-12-03T22:00:00Z,51297,Ragna Crimson,True,AIR,7.53,59153,,3716,632,44730,35,647,39056,29576,0,0,0,9480
+9,2023-12-03T22:00:00Z,51304,FLCL: Grunge,False,FIN,4.73,3955,,582,175,25398,1,106,4602,1977,0,0,0,2625
+9,2023-12-03T22:00:00Z,51794,Nanatsu no Taizai: Mokushiroku no Yonkishi,False,AIR,7.26,11128,,591,228,32682,12,104,8984,5564,0,0,0,3420
+9,2023-12-03T22:00:00Z,51956,Paradox Live the Animation,False,AIR,6.88,9441,,1467,340,17524,16,228,9820,4720,0,0,0,5100
+9,2023-12-03T22:00:00Z,52347,"Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",True,AIR,7.99,91565,,1768,649,40087,54,821,55517,45782,0,0,0,9735
+9,2023-12-03T22:00:00Z,52741,Undead Unluck,True,AIR,7.90,87584,,2553,792,70567,80,843,55672,43792,0,0,0,11880
+9,2023-12-03T22:00:00Z,52934,"Konyaku Haki sareta Reijou wo Hirotta Ore ga, Ikenai Koto wo Oshiekomu",True,AIR,7.05,33904,,3018,310,27796,28,337,21602,16952,0,0,0,4650
+9,2023-12-03T22:00:00Z,52962,"Tearmoon Teikoku Monogatari: Dantoudai kara Hajimaru, Hime no Tensei Gyakuten Story",True,AIR,7.41,23740,,1143,168,17819,42,405,14390,11870,0,0,0,2520
+9,2023-12-03T22:00:00Z,52985,Dekoboko Majo no Oyako Jijou,False,AIR,6.40,17171,,3176,98,15701,22,284,10055,8585,0,0,0,1470
+9,2023-12-03T22:00:00Z,52990,"Keikenzumi na Kimi to, Keiken Zero na Ore ga, Otsukiai suru Hanashi.",True,AIR,6.71,55498,,4403,1059,54820,77,944,43634,27749,0,0,0,15885
+9,2023-12-03T22:00:00Z,52991,Sousou no Frieren,True,AIR,9.12,220472,,2085,8122,117735,384,3246,232066,110236,0,0,0,121830
+9,2023-12-03T22:00:00Z,53040,Kanojo mo Kanojo Season 2,True,AIR,7.11,34474,,1282,267,33603,33,439,21242,17237,0,0,0,4005
+9,2023-12-03T22:00:00Z,53237,Shy,True,AIR,6.68,22516,,3607,140,17865,36,491,13358,11258,0,0,0,2100
+9,2023-12-03T22:00:00Z,53262,Hoshikuzu Telepath,True,AIR,7.01,14900,,2227,217,22040,35,289,10705,7450,0,0,0,3255
+9,2023-12-03T22:00:00Z,53300,Ojou to Banken-kun,False,AIR,5.77,22856,,5247,387,24755,23,437,17233,11428,0,0,0,5805
+9,2023-12-03T22:00:00Z,53439,Boushoku no Berserk,True,AIR,7.01,66033,,3296,547,31954,30,451,41221,33016,0,0,0,8205
+9,2023-12-03T22:00:00Z,53494,Boukensha ni Naritai to Miyako ni Deteitta Musume ga S-Rank ni Natteta,True,AIR,6.66,30230,,3026,140,18490,24,305,17215,15115,0,0,0,2100
+9,2023-12-03T22:00:00Z,53526,Uma Musume: Pretty Derby Season 3,True,AIR,7.63,6394,,229,52,7880,28,257,3977,3197,0,0,0,780
+9,2023-12-03T22:00:00Z,53633,Bullbuster,False,AIR,5.68,3677,,1297,13,4562,16,143,2033,1838,0,0,0,195
+9,2023-12-03T22:00:00Z,53833,Watashi no Oshi wa Akuyaku Reijou.,True,AIR,7.36,38497,,2220,505,25993,70,584,26823,19248,0,0,0,7575
+9,2023-12-03T22:00:00Z,53848,Megumi no Daigo: Kyuukoku no Orange,False,AIR,6.76,10028,,1672,42,8424,11,174,5644,5014,0,0,0,630
+9,2023-12-03T22:00:00Z,53879,Kamonohashi Ron no Kindan Suiri,True,AIR,7.42,41263,,2754,561,43156,47,457,29046,20631,0,0,0,8415
+9,2023-12-03T22:00:00Z,54041,16bit Sensation: Another Layer,True,AIR,7.17,19397,,1435,116,12656,50,509,11438,9698,0,0,0,1740
+9,2023-12-03T22:00:00Z,54103,Hikikomari Kyuuketsuki no Monmon,True,AIR,7.31,31334,,2159,491,33604,25,574,23032,15667,0,0,0,7365
+9,2023-12-03T22:00:00Z,54294,Dog Signal,False,AIR,6.23,1147,,212,13,3026,1,31,768,573,0,0,0,195
+9,2023-12-03T22:00:00Z,54301,Overtake!,True,AIR,7.37,22723,,1667,310,20530,56,458,16011,11361,0,0,0,4650
+9,2023-12-03T22:00:00Z,54362,Hametsu no Oukoku,True,AIR,6.87,68639,,5719,740,53138,49,771,45419,34319,0,0,0,11100
+9,2023-12-03T22:00:00Z,54431,Toaru Ossan no VRMMO Katsudouki,False,AIR,6.29,26502,,2700,120,12964,22,286,15051,13251,0,0,0,1800
+9,2023-12-03T22:00:00Z,54492,Kusuriya no Hitorigoto,True,AIR,8.73,85739,,543,1747,70106,116,1043,69074,42869,0,0,0,26205
+9,2023-12-03T22:00:00Z,54616,Potion-danomi de Ikinobimasu!,False,AIR,6.43,13980,,1333,46,7578,22,241,7680,6990,0,0,0,690
+9,2023-12-03T22:00:00Z,54638,Kawagoe Boys Sing,False,AIR,5.58,1664,,611,15,2833,8,77,1057,832,0,0,0,225
+9,2023-12-03T22:00:00Z,54714,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo,True,AIR,7.82,75366,,3207,1123,46008,107,1101,54528,37683,0,0,0,16845
+9,2023-12-03T22:00:00Z,54716,Kibou no Chikara: Otona Precure '23,False,AIR,6.77,2130,,340,29,3392,3,107,1500,1065,0,0,0,435
+9,2023-12-03T22:00:00Z,54743,Dead Mount Death Play Part 2,True,AIR,7.55,34566,,754,228,36046,16,214,20703,17283,0,0,0,3420
+9,2023-12-03T22:00:00Z,54798,Kamierabi,True,AIR,5.01,5576,,2276,57,11743,10,170,3643,2788,0,0,0,855
+9,2023-12-03T22:00:00Z,54803,Captain Tsubasa Season 2: Junior Youth-hen,False,AIR,7.41,4798,,219,80,4445,11,133,3599,2399,0,0,0,1200
+9,2023-12-03T22:00:00Z,54852,Kikansha no Mahou wa Tokubetsu desu,True,AIR,7.10,37248,,1590,218,20223,28,263,21894,18624,0,0,0,3270
+9,2023-12-03T22:00:00Z,54858,Hypnosis Mic: Division Rap Battle - Rhyme Anima +,False,AIR,7.08,3201,,261,64,4731,12,93,2560,1600,0,0,0,960
+9,2023-12-03T22:00:00Z,54914,Bikkurimen,False,AIR,5.51,439,,244,5,1797,2,34,294,219,0,0,0,75
+9,2023-12-03T22:00:00Z,54918,Tokyo Revengers: Tenjiku-hen,True,AIR,7.91,65493,,1109,827,64433,96,650,45151,32746,0,0,0,12405
+9,2023-12-03T22:00:00Z,55153,Yuzuki-san Chi no Yonkyoudai.,True,AIR,7.66,16154,,1112,133,14037,22,292,10072,8077,0,0,0,1995
+9,2023-12-03T22:00:00Z,55310,Atarashii Joushi wa Do Tennen,False,AIR,7.88,16541,,1065,220,12789,32,348,11570,8270,0,0,0,3300
+9,2023-12-03T22:00:00Z,55644,Dr. Stone: New World Part 2,True,AIR,8.41,95538,,443,737,85699,124,714,58824,47769,0,0,0,11055
+9,2023-12-03T22:00:00Z,55742,Mahoutsukai no Yome Season 2 Part 2,True,AIR,7.84,28386,,403,150,34077,19,277,16443,14193,0,0,0,2250
+9,2023-12-03T22:00:00Z,55775,Kizuna no Allele Season 2,False,AIR,5.75,1271,,192,10,2010,4,49,785,635,0,0,0,150
+9,2023-12-03T22:00:00Z,55894,Bokura no Ame-iro Protocol,False,AIR,6.05,9805,,1901,79,12014,34,206,6087,4902,0,0,0,1185
+9,2023-12-03T22:00:00Z,56425,Houkago Shounen Hanako-kun,False,FIN,7.05,17824,,529,309,28204,2,95,13547,8912,0,0,0,4635
+9,2023-12-03T22:00:00Z,56484,Cabeon,False,AIR,,14,,60,1,52,,,22,7,0,0,0,15
+9,2023-12-03T22:00:00Z,56485,Shasha and Milo,False,AIR,,7,,31,1,101,,,18,3,0,0,0,15
+9,2023-12-03T22:00:00Z,56487,Matsuinu,False,AIR,,111,,78,2,715,2,13,85,55,0,0,0,30
+9,2023-12-03T22:00:00Z,56504,Chickip Dancers 3rd Season,False,AIR,,29,,90,0,110,,,14,14,0,0,0,0
+9,2023-12-03T22:00:00Z,56505,Shinobanai! Crypto Ninja Sakuya,False,AIR,,66,,75,1,105,0,2,48,33,0,0,0,15
+9,2023-12-03T22:00:00Z,56566,Beyblade X,False,AIR,6.70,1033,,118,16,690,5,53,756,516,0,0,0,240
+9,2023-12-03T22:00:00Z,56588,Ochibi-san,False,AIR,,232,,90,2,240,0,1,146,116,0,0,0,30
+10,2023-12-10T22:00:00Z,42385,The iDOLM@STER Million Live!,False,AIR,6.93,2539,,305,37,5619,22,123,18559,634,1650,16275,0,0
+10,2023-12-10T22:00:00Z,44081,B-Project: Netsuretsu*Love Call,False,AIR,6.20,919,,191,25,3673,3,19,3954,229,225,3500,0,0
+10,2023-12-10T22:00:00Z,44583,Rail Romanesque 2,False,AIR,5.95,878,,122,7,4813,6,26,-206,219,450,-875,0,0
+10,2023-12-10T22:00:00Z,49766,Under Ninja,False,AIR,6.67,19239,,2866,217,25126,46,327,19984,4809,3450,11725,0,0
+10,2023-12-10T22:00:00Z,50184,Seiken Gakuin no Makentsukai,True,AIR,6.56,47082,,3837,724,38758,35,335,24194,11770,2625,9799,0,0
+10,2023-12-10T22:00:00Z,50583,Buta no Liver wa Kanetsu Shiro,False,AIR,6.00,13411,,2748,60,13700,35,340,5977,3352,2625,0,0,0
+10,2023-12-10T22:00:00Z,50586,Migi to Dali,True,AIR,7.22,21272,,2108,165,18018,69,447,31843,5318,5175,21350,0,0
+10,2023-12-10T22:00:00Z,50664,Saihate no Paladin: Tetsusabi no Yama no Ou,True,AIR,7.17,32580,,1733,301,52539,45,270,31995,8145,3375,20475,0,0
+10,2023-12-10T22:00:00Z,50695,MF Ghost,True,AIR,7.68,24410,,1049,450,19853,69,538,40677,6102,5175,29400,0,0
+10,2023-12-10T22:00:00Z,50995,Zenryoku Usagi (2023),False,AIR,,26,,46,1,95,,,-104994,6,0,-105000,0,0
+10,2023-12-10T22:00:00Z,51215,Seijo no Maryoku wa Bannou desu Season 2,False,AIR,7.36,26511,,870,249,30929,51,286,34252,6627,3825,23800,0,0
+10,2023-12-10T22:00:00Z,51297,Ragna Crimson,True,AIR,7.53,60830,,3949,665,45850,82,694,48132,15207,6150,26775,0,0
+10,2023-12-10T22:00:00Z,51304,FLCL: Grunge,False,FIN,4.72,4037,,593,175,25422,1,106,-21316,1009,75,-22400,0,0
+10,2023-12-10T22:00:00Z,51794,Nanatsu no Taizai: Mokushiroku no Yonkishi,False,AIR,7.23,11454,,655,238,32836,27,119,26413,2863,2025,21525,0,0
+10,2023-12-10T22:00:00Z,51956,Paradox Live the Animation,False,AIR,6.88,9584,,1535,346,17743,35,247,20421,2396,2625,15400,0,0
+10,2023-12-10T22:00:00Z,52347,"Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",True,AIR,7.99,95144,,1996,711,41196,132,899,68511,23786,9900,34825,0,0
+10,2023-12-10T22:00:00Z,52741,Undead Unluck,True,AIR,7.89,89876,,2879,823,72040,160,923,67544,22469,12000,33075,0,0
+10,2023-12-10T22:00:00Z,52934,"Konyaku Haki sareta Reijou wo Hirotta Ore ga, Ikenai Koto wo Oshiekomu",True,AIR,7.06,34727,,3211,316,28216,54,363,31281,8681,4050,18550,0,0
+10,2023-12-10T22:00:00Z,52962,"Tearmoon Teikoku Monogatari: Dantoudai kara Hajimaru, Hime no Tensei Gyakuten Story",True,AIR,7.41,24454,,1223,179,18086,70,433,36038,6113,5250,24675,0,0
+10,2023-12-10T22:00:00Z,52985,Dekoboko Majo no Oyako Jijou,False,AIR,6.48,16400,,3320,102,15911,44,306,15800,4100,3300,8400,0,0
+10,2023-12-10T22:00:00Z,52990,"Keikenzumi na Kimi to, Keiken Zero na Ore ga, Otsukiai suru Hanashi.",True,AIR,6.69,56818,,4787,1081,55078,150,1017,37529,14204,11250,12075,0,0
+10,2023-12-10T22:00:00Z,52991,Sousou no Frieren,True,AIR,9.13,234275,,2276,9052,121852,381,3243,141918,58568,28575,54775,0,0
+10,2023-12-10T22:00:00Z,53040,Kanojo mo Kanojo Season 2,True,AIR,7.09,35239,,1405,273,33727,87,493,34409,8809,6525,19075,0,0
+10,2023-12-10T22:00:00Z,53237,Shy,True,AIR,6.66,22705,,3844,144,18123,91,546,24051,5676,6825,11550,0,0
+10,2023-12-10T22:00:00Z,53262,Hoshikuzu Telepath,True,AIR,7.01,15116,,2360,230,22287,69,323,26629,3779,5175,17675,0,0
+10,2023-12-10T22:00:00Z,53300,Ojou to Banken-kun,False,AIR,5.73,23062,,5569,398,24913,46,460,4490,5765,3450,-4725,0,0
+10,2023-12-10T22:00:00Z,53439,Boushoku no Berserk,True,AIR,6.97,68088,,3595,568,32365,63,484,38722,17022,4725,16975,0,0
+10,2023-12-10T22:00:00Z,53494,Boukensha ni Naritai to Miyako ni Deteitta Musume ga S-Rank ni Natteta,True,AIR,6.64,30853,,3243,153,18627,40,321,21913,7713,3000,11200,0,0
+10,2023-12-10T22:00:00Z,53526,Uma Musume: Pretty Derby Season 3,True,AIR,7.63,6523,,248,52,7947,48,277,33755,1630,3600,28525,0,0
+10,2023-12-10T22:00:00Z,53633,Bullbuster,False,AIR,5.67,3711,,1347,13,4606,22,149,-3198,927,1650,-5775,0,0
+10,2023-12-10T22:00:00Z,53833,Watashi no Oshi wa Akuyaku Reijou.,True,AIR,7.34,39457,,2372,530,26313,124,638,42614,9864,9300,23450,0,0
+10,2023-12-10T22:00:00Z,53848,Megumi no Daigo: Kyuukoku no Orange,False,AIR,6.75,10084,,1766,44,8547,23,186,17371,2521,1725,13125,0,0
+10,2023-12-10T22:00:00Z,53879,Kamonohashi Ron no Kindan Suiri,True,AIR,7.41,42153,,2945,575,43678,94,504,42263,10538,7050,24675,0,0
+10,2023-12-10T22:00:00Z,54041,16bit Sensation: Another Layer,True,AIR,7.17,19828,,1527,121,13100,123,582,34657,4957,9225,20475,0,0
+10,2023-12-10T22:00:00Z,54103,Hikikomari Kyuuketsuki no Monmon,True,AIR,7.30,32185,,2303,505,34056,61,610,35371,8046,4575,22750,0,0
+10,2023-12-10T22:00:00Z,54294,Dog Signal,False,AIR,6.23,1182,,237,13,3073,4,34,4620,295,300,4025,0,0
+10,2023-12-10T22:00:00Z,54301,Overtake!,True,AIR,7.36,23024,,1762,317,20768,84,486,35856,5756,6300,23800,0,0
+10,2023-12-10T22:00:00Z,54362,Hametsu no Oukoku,True,AIR,6.77,69745,,6507,755,53578,134,856,40961,17436,10050,13475,0,0
+10,2023-12-10T22:00:00Z,54431,Toaru Ossan no VRMMO Katsudouki,False,AIR,6.29,27321,,2875,126,13207,39,303,14830,6830,2925,5075,0,0
+10,2023-12-10T22:00:00Z,54492,Kusuriya no Hitorigoto,True,AIR,8.74,92580,,616,1937,72290,211,1138,86920,23145,15825,47950,0,0
+10,2023-12-10T22:00:00Z,54616,Potion-danomi de Ikinobimasu!,False,AIR,6.42,14469,,1445,47,7669,39,258,13892,3617,2925,7350,0,0
+10,2023-12-10T22:00:00Z,54638,Kawagoe Boys Sing,False,AIR,5.58,1673,,636,15,2894,15,84,-5807,418,1125,-7350,0,0
+10,2023-12-10T22:00:00Z,54714,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo,True,AIR,7.80,77883,,3549,1180,46787,230,1224,68220,19470,17250,31500,0,0
+10,2023-12-10T22:00:00Z,54716,Kibou no Chikara: Otona Precure '23,False,AIR,6.75,2162,,353,29,3435,7,111,14190,540,525,13125,0,0
+10,2023-12-10T22:00:00Z,54743,Dead Mount Death Play Part 2,True,AIR,7.55,35696,,832,239,36239,40,238,39049,8924,3000,27125,0,0
+10,2023-12-10T22:00:00Z,54798,Kamierabi,True,AIR,5.02,5620,,2352,60,11786,18,178,-14395,1405,1350,-17150,0,0
+10,2023-12-10T22:00:00Z,54803,Captain Tsubasa Season 2: Junior Youth-hen,False,AIR,7.41,4895,,228,80,4465,20,142,27398,1223,1500,24675,0,0
+10,2023-12-10T22:00:00Z,54852,Kikansha no Mahou wa Tokubetsu desu,True,AIR,7.11,39035,,1718,228,20683,56,291,33383,9758,4200,19425,0,0
+10,2023-12-10T22:00:00Z,54858,Hypnosis Mic: Division Rap Battle - Rhyme Anima +,False,AIR,7.07,3283,,270,67,4775,18,99,20895,820,1350,18725,0,0
+10,2023-12-10T22:00:00Z,54914,Bikkurimen,False,AIR,5.43,444,,258,5,1815,3,35,-9639,111,225,-9975,0,0
+10,2023-12-10T22:00:00Z,54918,Tokyo Revengers: Tenjiku-hen,True,AIR,7.94,67657,,1211,894,64743,181,735,64439,16914,13575,33950,0,0
+10,2023-12-10T22:00:00Z,55153,Yuzuki-san Chi no Yonkyoudai.,True,AIR,7.68,16737,,1160,145,14621,49,319,37259,4184,3675,29400,0,0
+10,2023-12-10T22:00:00Z,55310,Atarashii Joushi wa Do Tennen,False,AIR,7.89,17292,,1129,232,13263,62,378,42048,4323,4650,33075,0,0
+10,2023-12-10T22:00:00Z,55644,Dr. Stone: New World Part 2,True,AIR,8.43,99886,,484,798,85561,226,816,84446,24971,16950,42525,0,0
+10,2023-12-10T22:00:00Z,55742,Mahoutsukai no Yome Season 2 Part 2,True,AIR,7.86,29154,,434,168,34350,51,309,43663,7288,3825,32550,0,0
+10,2023-12-10T22:00:00Z,55775,Kizuna no Allele Season 2,False,AIR,5.76,1295,,199,10,2043,9,54,-3202,323,675,-4200,0,0
+10,2023-12-10T22:00:00Z,55894,Bokura no Ame-iro Protocol,False,AIR,6.04,10081,,1965,83,12418,45,217,6595,2520,3375,700,0,0
+10,2023-12-10T22:00:00Z,56425,Houkago Shounen Hanako-kun,False,FIN,7.05,18308,,562,323,28477,3,96,23177,4577,225,18375,0,0
+10,2023-12-10T22:00:00Z,56484,Cabeon,False,AIR,,15,,63,1,55,,,-104997,3,0,-105000,0,0
+10,2023-12-10T22:00:00Z,56485,Shasha and Milo,False,AIR,,8,,37,2,103,,,-104998,2,0,-105000,0,0
+10,2023-12-10T22:00:00Z,56487,Matsuinu,False,AIR,,113,,88,2,720,3,14,-104747,28,225,-105000,0,0
+10,2023-12-10T22:00:00Z,56504,Chickip Dancers 3rd Season,False,AIR,,31,,95,0,114,,,-104993,7,0,-105000,0,0
+10,2023-12-10T22:00:00Z,56505,Shinobanai! Crypto Ninja Sakuya,False,AIR,,70,,83,1,114,0,2,-104983,17,0,-105000,0,0
+10,2023-12-10T22:00:00Z,56566,Beyblade X,False,AIR,6.70,1060,,127,18,701,9,57,13190,265,675,12250,0,0
+10,2023-12-10T22:00:00Z,56588,Ochibi-san,False,AIR,,240,,101,2,245,0,1,-104940,60,0,-105000,0,0
+11,2023-12-17T22:04:00Z,42385,The iDOLM@STER Million Live!,False,AIR,6.92,2568,,312,37,5636,13,136,36,1284,0,0,-1248,0
+11,2023-12-17T22:04:00Z,44081,B-Project: Netsuretsu*Love Call,False,AIR,6.21,943,,196,26,3692,1,20,-313,471,0,0,-784,0
+11,2023-12-17T22:04:00Z,44583,Rail Romanesque 2,False,AIR,5.94,898,,124,8,4832,0,26,-47,449,0,0,-496,0
+11,2023-12-17T22:04:00Z,49766,Under Ninja,False,AIR,6.67,19661,,3000,225,25385,27,354,-2170,9830,0,0,-12000,0
+11,2023-12-17T22:04:00Z,50184,Seiken Gakuin no Makentsukai,True,FIN,6.42,49294,,4198,735,38707,35,370,7855,24647,0,0,-16792,0
+11,2023-12-17T22:04:00Z,50583,Buta no Liver wa Kanetsu Shiro,False,AIR,5.97,13535,,2898,60,13851,44,384,-4825,6767,0,0,-11592,0
+11,2023-12-17T22:04:00Z,50586,Migi to Dali,True,AIR,7.26,22120,,2231,186,18715,46,493,2136,11060,0,0,-8924,0
+11,2023-12-17T22:04:00Z,50664,Saihate no Paladin: Tetsusabi no Yama no Ou,True,AIR,7.19,33376,,1864,305,52588,33,303,9232,16688,0,0,-7456,0
+11,2023-12-17T22:04:00Z,50695,MF Ghost,True,FIN,7.75,25395,,1110,468,19982,45,583,8257,12697,0,0,-4440,0
+11,2023-12-17T22:04:00Z,50995,Zenryoku Usagi (2023),False,AIR,,27,,48,1,95,,,-179,13,0,0,-192,0
+11,2023-12-17T22:04:00Z,51215,Seijo no Maryoku wa Bannou desu Season 2,False,AIR,7.35,27220,,933,255,30964,19,305,9878,13610,0,0,-3732,0
+11,2023-12-17T22:04:00Z,51297,Ragna Crimson,True,AIR,7.53,62478,,4179,689,47027,30,724,14523,31239,0,0,-16716,0
+11,2023-12-17T22:04:00Z,51304,FLCL: Grunge,False,FIN,4.72,4102,,610,175,25429,0,106,-389,2051,0,0,-2440,0
+11,2023-12-17T22:04:00Z,51794,Nanatsu no Taizai: Mokushiroku no Yonkishi,False,AIR,7.22,11787,,705,246,32996,14,133,3073,5893,0,0,-2820,0
+11,2023-12-17T22:04:00Z,51956,Paradox Live the Animation,False,AIR,6.86,9724,,1600,350,17923,16,263,-1538,4862,0,0,-6400,0
+11,2023-12-17T22:04:00Z,52347,"Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",True,AIR,7.99,98713,,2279,764,42403,98,997,40240,49356,0,0,-9116,0
+11,2023-12-17T22:04:00Z,52741,Undead Unluck,True,AIR,7.88,92637,,3213,846,73281,71,994,33466,46318,0,0,-12852,0
+11,2023-12-17T22:04:00Z,52934,"Konyaku Haki sareta Reijou wo Hirotta Ore ga, Ikenai Koto wo Oshiekomu",True,AIR,7.05,35524,,3416,328,28624,22,385,4098,17762,0,0,-13664,0
+11,2023-12-17T22:04:00Z,52962,"Tearmoon Teikoku Monogatari: Dantoudai kara Hajimaru, Hime no Tensei Gyakuten Story",True,AIR,7.39,25236,,1299,179,18358,31,464,7422,12618,0,0,-5196,0
+11,2023-12-17T22:04:00Z,52985,Dekoboko Majo no Oyako Jijou,False,FIN,6.82,19255,,3522,107,15979,20,326,-4461,9627,0,0,-14088,0
+11,2023-12-17T22:04:00Z,52990,"Keikenzumi na Kimi to, Keiken Zero na Ore ga, Otsukiai suru Hanashi.",True,AIR,6.65,58188,,5137,1100,55275,68,1085,8546,29094,0,0,-20548,0
+11,2023-12-17T22:04:00Z,52991,Sousou no Frieren,True,AIR,9.14,246741,,2494,9983,125841,299,3542,113394,123370,0,0,-9976,0
+11,2023-12-17T22:04:00Z,53040,Kanojo mo Kanojo Season 2,True,AIR,7.07,36056,,1532,278,33811,41,534,11900,18028,0,0,-6128,0
+11,2023-12-17T22:04:00Z,53237,Shy,True,AIR,6.64,22856,,4075,147,18334,51,597,-4872,11428,0,0,-16300,0
+11,2023-12-17T22:04:00Z,53262,Hoshikuzu Telepath,True,AIR,6.99,15270,,2478,234,22496,26,349,-2277,7635,0,0,-9912,0
+11,2023-12-17T22:04:00Z,53300,Ojou to Banken-kun,False,AIR,5.67,23305,,5883,406,25004,22,482,-11880,11652,0,0,-23532,0
+11,2023-12-17T22:04:00Z,53439,Boushoku no Berserk,True,FIN,6.93,72681,,3912,587,32518,70,554,20692,36340,0,0,-15648,0
+11,2023-12-17T22:04:00Z,53494,Boukensha ni Naritai to Miyako ni Deteitta Musume ga S-Rank ni Natteta,True,AIR,6.65,31673,,3437,157,18744,18,339,2088,15836,0,0,-13748,0
+11,2023-12-17T22:04:00Z,53526,Uma Musume: Pretty Derby Season 3,True,AIR,7.61,6659,,259,52,8003,22,299,2293,3329,0,0,-1036,0
+11,2023-12-17T22:04:00Z,53633,Bullbuster,False,AIR,5.66,3723,,1399,15,4663,13,162,-3735,1861,0,0,-5596,0
+11,2023-12-17T22:04:00Z,53833,Watashi no Oshi wa Akuyaku Reijou.,True,AIR,7.33,40368,,2550,561,26602,73,711,9984,20184,0,0,-10200,0
+11,2023-12-17T22:04:00Z,53848,Megumi no Daigo: Kyuukoku no Orange,False,AIR,6.75,10148,,1866,48,8663,11,197,-2390,5074,0,0,-7464,0
+11,2023-12-17T22:04:00Z,53879,Kamonohashi Ron no Kindan Suiri,True,AIR,7.41,43000,,3151,598,44267,37,541,8896,21500,0,0,-12604,0
+11,2023-12-17T22:04:00Z,54041,16bit Sensation: Another Layer,True,AIR,7.15,20184,,1621,124,13447,68,650,3608,10092,0,0,-6484,0
+11,2023-12-17T22:04:00Z,54103,Hikikomari Kyuuketsuki no Monmon,True,AIR,7.29,32916,,2450,515,34542,61,671,6658,16458,0,0,-9800,0
+11,2023-12-17T22:04:00Z,54294,Dog Signal,False,AIR,6.24,1211,,253,14,3132,6,40,-407,605,0,0,-1012,0
+11,2023-12-17T22:04:00Z,54301,Overtake!,True,FIN,7.51,23704,,1866,329,21019,27,513,4388,11852,0,0,-7464,0
+11,2023-12-17T22:04:00Z,54362,Hametsu no Oukoku,True,AIR,6.65,70823,,7321,766,53886,54,910,6127,35411,0,0,-29284,0
+11,2023-12-17T22:04:00Z,54431,Toaru Ossan no VRMMO Katsudouki,False,AIR,6.30,28174,,3038,131,13386,26,329,1935,14087,0,0,-12152,0
+11,2023-12-17T22:04:00Z,54492,Kusuriya no Hitorigoto,True,AIR,8.75,99558,,693,2174,74632,114,1252,47007,49779,0,0,-2772,0
+11,2023-12-17T22:04:00Z,54616,Potion-danomi de Ikinobimasu!,False,AIR,6.40,14952,,1529,50,7737,17,275,1360,7476,0,0,-6116,0
+11,2023-12-17T22:04:00Z,54638,Kawagoe Boys Sing,False,AIR,5.56,1697,,664,15,2935,5,89,-1808,848,0,0,-2656,0
+11,2023-12-17T22:04:00Z,54714,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo,True,AIR,7.79,80529,,3896,1261,47595,147,1371,24680,40264,0,0,-15584,0
+11,2023-12-17T22:04:00Z,54716,Kibou no Chikara: Otona Precure '23,False,AIR,6.75,2201,,363,32,3486,6,117,-352,1100,0,0,-1452,0
+11,2023-12-17T22:04:00Z,54743,Dead Mount Death Play Part 2,True,AIR,7.54,36828,,936,245,36452,19,257,14670,18414,0,0,-3744,0
+11,2023-12-17T22:04:00Z,54798,Kamierabi,True,AIR,5.03,5686,,2422,63,11898,8,186,-6845,2843,0,0,-9688,0
+11,2023-12-17T22:04:00Z,54803,Captain Tsubasa Season 2: Junior Youth-hen,False,AIR,7.41,5008,,241,80,4468,12,154,1540,2504,0,0,-964,0
+11,2023-12-17T22:04:00Z,54852,Kikansha no Mahou wa Tokubetsu desu,True,AIR,7.07,40820,,1845,241,21142,20,311,13030,20410,0,0,-7380,0
+11,2023-12-17T22:04:00Z,54858,Hypnosis Mic: Division Rap Battle - Rhyme Anima +,False,AIR,7.05,3338,,285,71,4812,8,107,529,1669,0,0,-1140,0
+11,2023-12-17T22:04:00Z,54914,Bikkurimen,False,AIR,5.38,450,,270,5,1829,2,37,-855,225,0,0,-1080,0
+11,2023-12-17T22:04:00Z,54918,Tokyo Revengers: Tenjiku-hen,True,AIR,7.93,69917,,1329,924,64896,84,819,29642,34958,0,0,-5316,0
+11,2023-12-17T22:04:00Z,55153,Yuzuki-san Chi no Yonkyoudai.,True,AIR,7.70,17292,,1225,157,15144,23,342,3746,8646,0,0,-4900,0
+11,2023-12-17T22:04:00Z,55310,Atarashii Joushi wa Do Tennen,False,AIR,7.90,18002,,1167,255,13783,29,407,4333,9001,0,0,-4668,0
+11,2023-12-17T22:04:00Z,55644,Dr. Stone: New World Part 2,True,AIR,8.44,104364,,545,857,85252,101,917,50002,52182,0,0,-2180,0
+11,2023-12-17T22:04:00Z,55742,Mahoutsukai no Yome Season 2 Part 2,True,AIR,7.87,29946,,455,176,34515,40,349,13153,14973,0,0,-1820,0
+11,2023-12-17T22:04:00Z,55775,Kizuna no Allele Season 2,False,AIR,5.76,1322,,205,10,2057,3,57,-159,661,0,0,-820,0
+11,2023-12-17T22:04:00Z,55894,Bokura no Ame-iro Protocol,False,AIR,6.02,10215,,2063,88,12621,15,232,-3145,5107,0,0,-8252,0
+11,2023-12-17T22:04:00Z,56425,Houkago Shounen Hanako-kun,False,FIN,7.05,18806,,591,329,28698,0,96,7039,9403,0,0,-2364,0
+11,2023-12-17T22:04:00Z,56484,Cabeon,False,AIR,,14,,65,1,55,,,-253,7,0,0,-260,0
+11,2023-12-17T22:04:00Z,56485,Shasha and Milo,False,AIR,,9,,40,2,100,,,-156,4,0,0,-160,0
+11,2023-12-17T22:04:00Z,56487,Matsuinu,False,AIR,,118,,96,2,724,1,15,-325,59,0,0,-384,0
+11,2023-12-17T22:04:00Z,56504,Chickip Dancers 3rd Season,False,AIR,,32,,98,1,115,,,-376,16,0,0,-392,0
+11,2023-12-17T22:04:00Z,56505,Shinobanai! Crypto Ninja Sakuya,False,AIR,,74,,87,1,118,0,2,-311,37,0,0,-348,0
+11,2023-12-17T22:04:00Z,56566,Beyblade X,False,AIR,6.68,1078,,139,18,718,5,62,-17,539,0,0,-556,0
+11,2023-12-17T22:04:00Z,56588,Ochibi-san,False,AIR,,248,,105,2,256,0,1,-296,124,0,0,-420,0
+12,2023-12-24T22:01:00Z,42385,The iDOLM@STER Million Live!,False,FIN,6.95,2682,,327,41,5641,29,152,3460,670,2175,0,0,615
+12,2023-12-24T22:01:00Z,44081,B-Project: Netsuretsu*Love Call,False,FIN,6.35,1007,,207,26,3696,4,23,941,251,300,0,0,390
+12,2023-12-24T22:01:00Z,44583,Rail Romanesque 2,False,AIR,5.91,926,,130,8,4862,5,31,726,231,375,0,0,120
+12,2023-12-24T22:01:00Z,49766,Under Ninja,False,FIN,6.94,21510,,3252,250,25586,104,431,16927,5377,7800,0,0,3750
+12,2023-12-24T22:01:00Z,50184,Seiken Gakuin no Makentsukai,True,FIN,6.26,54821,,4839,748,37647,73,408,30400,13705,5475,0,0,11220
+12,2023-12-24T22:01:00Z,50583,Buta no Liver wa Kanetsu Shiro,False,AIR,5.96,13754,,3126,61,13895,71,411,9678,3438,5325,0,0,915
+12,2023-12-24T22:01:00Z,50586,Migi to Dali,True,AIR,7.28,23019,,2427,203,19350,82,529,14949,5754,6150,0,0,3045
+12,2023-12-24T22:01:00Z,50664,Saihate no Paladin: Tetsusabi no Yama no Ou,True,FIN,7.39,36564,,2066,318,51890,73,343,19386,9141,5475,0,0,4770
+12,2023-12-24T22:01:00Z,50695,MF Ghost,True,FIN,7.65,27822,,1192,502,19750,81,619,20560,6955,6075,0,0,7530
+12,2023-12-24T22:01:00Z,50995,Zenryoku Usagi (2023),False,AIR,,30,,52,1,96,,,22,7,0,0,0,15
+12,2023-12-24T22:01:00Z,51215,Seijo no Maryoku wa Bannou desu Season 2,False,FIN,7.41,31318,,1058,276,29977,93,379,18944,7829,6975,0,0,4140
+12,2023-12-24T22:01:00Z,51297,Ragna Crimson,True,AIR,7.53,64527,,4594,719,47935,42,736,30066,16131,3150,0,0,10785
+12,2023-12-24T22:01:00Z,51304,FLCL: Grunge,False,FIN,4.71,4184,,627,175,25414,0,106,3671,1046,0,0,0,2625
+12,2023-12-24T22:01:00Z,51794,Nanatsu no Taizai: Mokushiroku no Yonkishi,False,AIR,7.19,12125,,801,249,33119,21,140,8341,3031,1575,0,0,3735
+12,2023-12-24T22:01:00Z,51956,Paradox Live the Animation,False,AIR,6.87,9896,,1691,359,18126,34,281,10409,2474,2550,0,0,5385
+12,2023-12-24T22:01:00Z,52347,"Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",True,AIR,7.99,103486,,2608,804,43602,149,1048,49106,25871,11175,0,0,12060
+12,2023-12-24T22:01:00Z,52741,Undead Unluck,True,AIR,7.86,95414,,3764,881,74463,113,1036,45543,23853,8475,0,0,13215
+12,2023-12-24T22:01:00Z,52934,"Konyaku Haki sareta Reijou wo Hirotta Ore ga, Ikenai Koto wo Oshiekomu",True,FIN,7.21,40181,,3828,354,28402,92,455,22255,10045,6900,0,0,5310
+12,2023-12-24T22:01:00Z,52962,"Tearmoon Teikoku Monogatari: Dantoudai kara Hajimaru, Hime no Tensei Gyakuten Story",True,FIN,7.36,28279,,1423,193,18332,79,512,15889,7069,5925,0,0,2895
+12,2023-12-24T22:01:00Z,52985,Dekoboko Majo no Oyako Jijou,False,FIN,6.82,20010,,3777,115,16061,27,333,8752,5002,2025,0,0,1725
+12,2023-12-24T22:01:00Z,52990,"Keikenzumi na Kimi to, Keiken Zero na Ore ga, Otsukiai suru Hanashi.",True,FIN,6.77,63688,,5706,1151,54456,201,1218,48262,15922,15075,0,0,17265
+12,2023-12-24T22:01:00Z,52991,Sousou no Frieren,True,AIR,9.14,260015,,2717,10967,129707,464,3707,264308,65003,34800,0,0,164505
+12,2023-12-24T22:01:00Z,53040,Kanojo mo Kanojo Season 2,True,FIN,7.05,38999,,1729,283,33305,100,593,21494,9749,7500,0,0,4245
+12,2023-12-24T22:01:00Z,53237,Shy,True,FIN,6.78,24189,,4507,155,18484,105,651,16247,6047,7875,0,0,2325
+12,2023-12-24T22:01:00Z,53262,Hoshikuzu Telepath,True,AIR,6.99,15501,,2675,243,22652,59,382,11945,3875,4425,0,0,3645
+12,2023-12-24T22:01:00Z,53300,Ojou to Banken-kun,False,FIN,5.70,24490,,6437,418,24779,62,522,17042,6122,4650,0,0,6270
+12,2023-12-24T22:01:00Z,53439,Boushoku no Berserk,True,FIN,6.81,85146,,4359,626,30944,116,600,39376,21286,8700,0,0,9390
+12,2023-12-24T22:01:00Z,53494,Boukensha ni Naritai to Miyako ni Deteitta Musume ga S-Rank ni Natteta,True,FIN,6.78,35777,,3841,169,18376,50,371,15229,8944,3750,0,0,2535
+12,2023-12-24T22:01:00Z,53526,Uma Musume: Pretty Derby Season 3,True,AIR,7.60,6821,,282,53,8078,54,331,6550,1705,4050,0,0,795
+12,2023-12-24T22:01:00Z,53633,Bullbuster,False,FIN,6.13,4067,,1476,15,4691,32,181,3641,1016,2400,0,0,225
+12,2023-12-24T22:01:00Z,53833,Watashi no Oshi wa Akuyaku Reijou.,True,FIN,7.41,46096,,2803,668,26106,168,806,34144,11524,12600,0,0,10020
+12,2023-12-24T22:01:00Z,53848,Megumi no Daigo: Kyuukoku no Orange,False,AIR,6.71,10146,,2049,49,8806,18,204,4621,2536,1350,0,0,735
+12,2023-12-24T22:01:00Z,53879,Kamonohashi Ron no Kindan Suiri,True,AIR,7.40,43965,,3442,629,44624,62,566,25076,10991,4650,0,0,9435
+12,2023-12-24T22:01:00Z,54041,16bit Sensation: Another Layer,True,AIR,7.09,20730,,1785,135,13794,143,725,17932,5182,10725,0,0,2025
+12,2023-12-24T22:01:00Z,54103,Hikikomari Kyuuketsuki no Monmon,True,AIR,7.27,33781,,2748,535,34920,96,706,23670,8445,7200,0,0,8025
+12,2023-12-24T22:01:00Z,54294,Dog Signal,False,AIR,6.23,1230,,278,13,3158,8,42,1102,307,600,0,0,195
+12,2023-12-24T22:01:00Z,54301,Overtake!,True,FIN,7.57,25392,,2062,357,21214,72,558,17103,6348,5400,0,0,5355
+12,2023-12-24T22:01:00Z,54362,Hametsu no Oukoku,True,FIN,6.40,75631,,8538,781,53292,138,994,40972,18907,10350,0,0,11715
+12,2023-12-24T22:01:00Z,54431,Toaru Ossan no VRMMO Katsudouki,False,FIN,6.40,34117,,3347,144,12865,102,405,18339,8529,7650,0,0,2160
+12,2023-12-24T22:01:00Z,54492,Kusuriya no Hitorigoto,True,AIR,8.77,108130,,782,2454,77059,220,1358,80342,27032,16500,0,0,36810
+12,2023-12-24T22:01:00Z,54616,Potion-danomi de Ikinobimasu!,False,FIN,6.55,16966,,1708,55,7693,43,301,8291,4241,3225,0,0,825
+12,2023-12-24T22:01:00Z,54638,Kawagoe Boys Sing,False,AIR,5.52,1716,,701,16,2969,6,90,1119,429,450,0,0,240
+12,2023-12-24T22:01:00Z,54714,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo,True,FIN,7.94,86287,,4329,1399,48376,306,1530,65506,21571,22950,0,0,20985
+12,2023-12-24T22:01:00Z,54716,Kibou no Chikara: Otona Precure '23,False,FIN,6.80,2314,,386,34,3507,12,123,1988,578,900,0,0,510
+12,2023-12-24T22:01:00Z,54743,Dead Mount Death Play Part 2,True,AIR,7.56,38425,,1056,259,36431,43,281,16716,9606,3225,0,0,3885
+12,2023-12-24T22:01:00Z,54798,Kamierabi,True,FIN,5.77,6084,,2547,64,11941,27,205,4506,1521,2025,0,0,960
+12,2023-12-24T22:01:00Z,54803,Captain Tsubasa Season 2: Junior Youth-hen,False,AIR,7.40,5130,,264,82,4488,28,170,4612,1282,2100,0,0,1230
+12,2023-12-24T22:01:00Z,54852,Kikansha no Mahou wa Tokubetsu desu,True,FIN,7.12,46884,,2095,261,21094,53,344,19611,11721,3975,0,0,3915
+12,2023-12-24T22:01:00Z,54858,Hypnosis Mic: Division Rap Battle - Rhyme Anima +,False,AIR,7.03,3400,,303,74,4845,15,114,3085,850,1125,0,0,1110
+12,2023-12-24T22:01:00Z,54914,Bikkurimen,False,FIN,5.78,488,,287,5,1834,5,40,572,122,375,0,0,75
+12,2023-12-24T22:01:00Z,54918,Tokyo Revengers: Tenjiku-hen,True,AIR,7.93,72491,,1470,961,64877,163,898,44762,18122,12225,0,0,14415
+12,2023-12-24T22:01:00Z,55153,Yuzuki-san Chi no Yonkyoudai.,True,FIN,7.91,19194,,1322,187,15592,74,393,13153,4798,5550,0,0,2805
+12,2023-12-24T22:01:00Z,55310,Atarashii Joushi wa Do Tennen,False,FIN,8.09,19253,,1260,292,14236,67,445,14218,4813,5025,0,0,4380
+12,2023-12-24T22:01:00Z,55644,Dr. Stone: New World Part 2,True,FIN,8.38,117628,,607,932,81872,222,1038,60037,29407,16650,0,0,13980
+12,2023-12-24T22:01:00Z,55742,Mahoutsukai no Yome Season 2 Part 2,True,FIN,7.86,33180,,499,186,34142,105,414,18960,8295,7875,0,0,2790
+12,2023-12-24T22:01:00Z,55775,Kizuna no Allele Season 2,False,FIN,5.69,1439,,220,10,2058,12,66,1409,359,900,0,0,150
+12,2023-12-24T22:01:00Z,55894,Bokura no Ame-iro Protocol,False,FIN,6.18,10909,,2241,93,12726,36,253,6822,2727,2700,0,0,1395
+12,2023-12-24T22:01:00Z,56425,Houkago Shounen Hanako-kun,False,FIN,7.04,19377,,635,340,28787,0,96,9944,4844,0,0,0,5100
+12,2023-12-24T22:01:00Z,56484,Cabeon,False,AIR,,16,,68,1,54,,,19,4,0,0,0,15
+12,2023-12-24T22:01:00Z,56485,Shasha and Milo,False,AIR,,13,,44,2,103,,,33,3,0,0,0,30
+12,2023-12-24T22:01:00Z,56487,Matsuinu,False,FIN,,128,,99,2,724,2,16,212,32,150,0,0,30
+12,2023-12-24T22:01:00Z,56504,Chickip Dancers 3rd Season,False,AIR,,37,,102,1,116,,,24,9,0,0,0,15
+12,2023-12-24T22:01:00Z,56505,Shinobanai! Crypto Ninja Sakuya,False,AIR,,76,,93,0,116,0,2,19,19,0,0,0,0
+12,2023-12-24T22:01:00Z,56566,Beyblade X,False,AIR,6.71,1105,,153,18,736,11,68,1371,276,825,0,0,270
+12,2023-12-24T22:01:00Z,56588,Ochibi-san,False,AIR,,254,,110,2,259,0,1,93,63,0,0,0,30
+13,2023-12-31T22:00:00Z,42385,The iDOLM@STER Million Live!,False,FIN,6.93,2883,,354,43,5625,8,160,33649,1441,1200,32550,-2832,1290
+13,2023-12-31T22:00:00Z,44081,B-Project: Netsuretsu*Love Call,False,FIN,6.33,1030,,223,26,3705,0,23,11061,515,0,11550,-1784,780
+13,2023-12-31T22:00:00Z,44583,Rail Romanesque 2,False,FIN,5.66,1003,,136,8,4848,4,35,-11647,501,600,-11900,-1088,240
+13,2023-12-31T22:00:00Z,49766,Under Ninja,False,FIN,6.95,22809,,3544,259,25709,33,464,29022,11404,4950,33250,-28352,7770
+13,2023-12-31T22:00:00Z,50184,Seiken Gakuin no Makentsukai,True,FIN,6.23,57677,,5461,757,37141,4,412,16510,28838,600,8050,-43688,22710
+13,2023-12-31T22:00:00Z,50583,Buta no Liver wa Kanetsu Shiro,False,AIR,5.95,13880,,3428,65,13946,12,423,-18484,6940,1800,-1750,-27424,1950
+13,2023-12-31T22:00:00Z,50586,Migi to Dali,True,FIN,7.79,26676,,2655,310,20292,68,597,74248,13338,10200,62650,-21240,9300
+13,2023-12-31T22:00:00Z,50664,Saihate no Paladin: Tetsusabi no Yama no Ou,True,FIN,7.42,40242,,2300,329,50881,18,361,63991,20121,2700,49700,-18400,9870
+13,2023-12-31T22:00:00Z,50695,MF Ghost,True,FIN,7.63,29144,,1283,519,19723,2,621,77228,14572,300,57050,-10264,15570
+13,2023-12-31T22:00:00Z,50995,Zenryoku Usagi (2023),False,AIR,,31,,53,1,97,,,-210379,15,0,-210000,-424,30
+13,2023-12-31T22:00:00Z,51215,Seijo no Maryoku wa Bannou desu Season 2,False,FIN,7.40,33470,,1162,281,29485,7,386,65919,16735,1050,49000,-9296,8430
+13,2023-12-31T22:00:00Z,51297,Ragna Crimson,True,AIR,7.53,67034,,5023,749,48908,8,744,70553,33517,1200,53550,-40184,22470
+13,2023-12-31T22:00:00Z,51304,FLCL: Grunge,False,FIN,4.71,4263,,653,176,25407,0,106,-42963,2131,0,-45150,-5224,5280
+13,2023-12-31T22:00:00Z,51794,Nanatsu no Taizai: Mokushiroku no Yonkishi,False,AIR,7.17,12561,,915,257,33259,7,147,48670,6280,1050,40950,-7320,7710
+13,2023-12-31T22:00:00Z,51956,Paradox Live the Animation,False,FIN,6.90,10445,,1815,369,18301,23,304,36722,5222,3450,31500,-14520,11070
+13,2023-12-31T22:00:00Z,52347,"Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",True,AIR,7.98,109008,,2990,869,44691,64,1112,135554,54504,9600,69300,-23920,26070
+13,2023-12-31T22:00:00Z,52741,Undead Unluck,True,AIR,7.84,99212,,4379,918,75898,73,1109,117464,49606,10950,64400,-35032,27540
+13,2023-12-31T22:00:00Z,52934,"Konyaku Haki sareta Reijou wo Hirotta Ore ga, Ikenai Koto wo Oshiekomu",True,FIN,7.19,42873,,4233,365,28262,11,466,41822,21436,1650,41650,-33864,10950
+13,2023-12-31T22:00:00Z,52962,"Tearmoon Teikoku Monogatari: Dantoudai kara Hajimaru, Hime no Tensei Gyakuten Story",True,FIN,7.30,31885,,1572,205,18124,10,522,56516,15942,1500,45500,-12576,6150
+13,2023-12-31T22:00:00Z,52985,Dekoboko Majo no Oyako Jijou,False,FIN,6.81,20657,,4034,118,16174,3,336,10396,10328,450,28350,-32272,3540
+13,2023-12-31T22:00:00Z,52990,"Keikenzumi na Kimi to, Keiken Zero na Ore ga, Otsukiai suru Hanashi.",True,FIN,6.75,69038,,6259,1189,53617,23,1241,49817,34519,3450,26250,-50072,35670
+13,2023-12-31T22:00:00Z,52991,Sousou no Frieren,True,AIR,9.14,275419,,2974,11949,133505,140,3847,603287,137709,21000,109900,-23792,358470
+13,2023-12-31T22:00:00Z,53040,Kanojo mo Kanojo Season 2,True,FIN,7.03,41884,,1967,293,32726,11,604,51696,20942,1650,36050,-15736,8790
+13,2023-12-31T22:00:00Z,53237,Shy,True,FIN,6.76,24739,,4874,156,18662,6,657,5557,12369,900,26600,-38992,4680
+13,2023-12-31T22:00:00Z,53262,Hoshikuzu Telepath,True,FIN,7.22,16802,,2891,268,22700,44,426,42613,8401,6600,42700,-23128,8040
+13,2023-12-31T22:00:00Z,53300,Ojou to Banken-kun,False,FIN,5.67,25345,,6973,422,24609,5,527,-41252,12672,750,-11550,-55784,12660
+13,2023-12-31T22:00:00Z,53439,Boushoku no Berserk,True,FIN,6.78,90767,,4844,664,30332,16,616,56251,45383,2400,27300,-38752,19920
+13,2023-12-31T22:00:00Z,53494,Boukensha ni Naritai to Miyako ni Deteitta Musume ga S-Rank ni Natteta,True,FIN,6.78,38191,,4303,177,18105,10,381,18781,19095,1500,27300,-34424,5310
+13,2023-12-31T22:00:00Z,53526,Uma Musume: Pretty Derby Season 3,True,FIN,7.61,7646,,301,64,7991,45,376,66435,3823,6750,56350,-2408,1920
+13,2023-12-31T22:00:00Z,53633,Bullbuster,False,FIN,6.15,4212,,1546,15,4727,2,183,-4262,2106,300,5250,-12368,450
+13,2023-12-31T22:00:00Z,53833,Watashi no Oshi wa Akuyaku Reijou.,True,FIN,7.38,48784,,3070,705,26026,28,834,73482,24392,4200,48300,-24560,21150
+13,2023-12-31T22:00:00Z,53848,Megumi no Daigo: Kyuukoku no Orange,False,AIR,6.70,10170,,2212,51,8914,2,206,13719,5085,300,24500,-17696,1530
+13,2023-12-31T22:00:00Z,53879,Kamonohashi Ron no Kindan Suiri,True,FIN,7.44,47851,,3807,677,44609,52,618,71979,23925,7800,50400,-30456,20310
+13,2023-12-31T22:00:00Z,54041,16bit Sensation: Another Layer,True,FIN,6.99,23119,,2001,159,14146,102,827,50271,11559,15300,34650,-16008,4770
+13,2023-12-31T22:00:00Z,54103,Hikikomari Kyuuketsuki no Monmon,True,FIN,7.29,36901,,3048,589,35062,97,803,71436,18450,14550,45150,-24384,17670
+13,2023-12-31T22:00:00Z,54294,Dog Signal,False,AIR,6.23,1295,,300,13,3201,2,44,6987,647,300,8050,-2400,390
+13,2023-12-31T22:00:00Z,54301,Overtake!,True,FIN,7.55,26199,,2261,371,21353,10,568,61891,13099,1500,54250,-18088,11130
+13,2023-12-31T22:00:00Z,54362,Hametsu no Oukoku,True,FIN,6.34,80275,,9792,796,52463,19,1013,431,40137,2850,11900,-78336,23880
+13,2023-12-31T22:00:00Z,54431,Toaru Ossan no VRMMO Katsudouki,False,FIN,6.39,36577,,3634,148,12707,18,423,10006,18288,2700,13650,-29072,4440
+13,2023-12-31T22:00:00Z,54492,Kusuriya no Hitorigoto,True,AIR,8.79,119943,,914,2812,79755,86,1444,247569,59971,12900,97650,-7312,84360
+13,2023-12-31T22:00:00Z,54616,Potion-danomi de Ikinobimasu!,False,FIN,6.53,19390,,1866,56,7475,18,319,17697,9695,2700,18550,-14928,1680
+13,2023-12-31T22:00:00Z,54638,Kawagoe Boys Sing,False,AIR,5.48,1721,,743,16,3008,17,107,-20254,860,2550,-18200,-5944,480
+13,2023-12-31T22:00:00Z,54714,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo,True,FIN,7.94,99074,,4852,1612,47788,135,1665,147231,49537,20250,67900,-38816,48360
+13,2023-12-31T22:00:00Z,54716,Kibou no Chikara: Otona Precure '23,False,FIN,6.72,2444,,407,34,3528,6,129,25086,1222,900,25200,-3256,1020
+13,2023-12-31T22:00:00Z,54743,Dead Mount Death Play Part 2,True,FIN,7.51,45194,,1207,275,35125,50,331,81541,22597,7500,52850,-9656,8250
+13,2023-12-31T22:00:00Z,54798,Kamierabi,True,FIN,5.77,6248,,2669,65,11944,4,209,-23729,3124,600,-8051,-21352,1950
+13,2023-12-31T22:00:00Z,54803,Captain Tsubasa Season 2: Junior Youth-hen,False,AIR,7.37,5277,,289,84,4506,5,175,51546,2638,750,47950,-2312,2520
+13,2023-12-31T22:00:00Z,54852,Kikansha no Mahou wa Tokubetsu desu,True,FIN,7.10,54556,,2279,283,20676,21,365,59186,27278,3150,38500,-18232,8490
+13,2023-12-31T22:00:00Z,54858,Hypnosis Mic: Division Rap Battle - Rhyme Anima +,False,FIN,6.89,3557,,333,78,4858,12,126,34404,1778,1800,31150,-2664,2340
+13,2023-12-31T22:00:00Z,54914,Bikkurimen,False,FIN,5.60,529,,300,5,1846,0,40,-15986,264,0,-14000,-2400,150
+13,2023-12-31T22:00:00Z,54918,Tokyo Revengers: Tenjiku-hen,True,FIN,7.87,81381,,1623,1044,63245,145,1043,146226,40690,21750,65450,-12984,31320
+13,2023-12-31T22:00:00Z,55153,Yuzuki-san Chi no Yonkyoudai.,True,FIN,7.90,20738,,1426,202,16004,10,403,73021,10369,1500,66500,-11408,6060
+13,2023-12-31T22:00:00Z,55310,Atarashii Joushi wa Do Tennen,False,FIN,8.04,20930,,1364,322,14670,27,472,84663,10465,4050,71400,-10912,9660
+13,2023-12-31T22:00:00Z,55644,Dr. Stone: New World Part 2,True,FIN,8.36,129147,,659,978,78898,27,1065,175291,64573,4050,82600,-5272,29340
+13,2023-12-31T22:00:00Z,55742,Mahoutsukai no Yome Season 2 Part 2,True,FIN,7.85,35708,,532,202,33889,10,424,85908,17854,1500,64750,-4256,6060
+13,2023-12-31T22:00:00Z,55775,Kizuna no Allele Season 2,False,FIN,5.69,1514,,228,11,2067,2,68,-11287,757,300,-10850,-1824,330
+13,2023-12-31T22:00:00Z,55894,Bokura no Ame-iro Protocol,False,FIN,6.13,11742,,2433,93,12807,12,265,-4453,5871,1800,4550,-19464,2790
+13,2023-12-31T22:00:00Z,56425,Houkago Shounen Hanako-kun,False,FIN,7.03,20048,,692,346,28886,1,97,51068,10024,150,36050,-5536,10380
+13,2023-12-31T22:00:00Z,56484,Cabeon,False,AIR,,16,,68,1,56,,,-210506,8,0,-210000,-544,30
+13,2023-12-31T22:00:00Z,56485,Shasha and Milo,False,AIR,,13,,46,2,102,,,-210302,6,0,-210000,-368,60
+13,2023-12-31T22:00:00Z,56487,Matsuinu,False,FIN,,138,,102,2,729,0,16,-210687,69,0,-210000,-816,60
+13,2023-12-31T22:00:00Z,56504,Chickip Dancers 3rd Season,False,AIR,,38,,105,1,115,,,-210791,19,0,-210000,-840,30
+13,2023-12-31T22:00:00Z,56505,Shinobanai! Crypto Ninja Sakuya,False,FIN,,82,,95,0,124,0,2,-210719,41,0,-210000,-760,0
+13,2023-12-31T22:00:00Z,56566,Beyblade X,False,AIR,6.73,1142,,157,18,754,5,73,26155,571,750,25550,-1256,540
+13,2023-12-31T22:00:00Z,56588,Ochibi-san,False,AIR,6.16,262,,117,2,265,0,1,4855,131,0,5600,-936,60

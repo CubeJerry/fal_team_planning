@@ -1,0 +1,40 @@
+{
+  "season_slug": "summer_2026",
+  "source_type": "retrospective_sheet",
+  "source_sheet_id": "1qyQ8Akk84m5XsFHi9BrVIcFCnx1bZkNy-cpPS1oqctU",
+  "source_sheet_url": "https://docs.google.com/spreadsheets/d/1qyQ8Akk84m5XsFHi9BrVIcFCnx1bZkNy-cpPS1oqctU",
+  "is_fakefal": true,
+  "participants": 40,
+  "season_status": "ended",
+  "season_start_utc": "2026-06-28T22:00:00Z",
+  "season_end_utc": "2026-09-27T22:00:00Z",
+  "ace_threshold": 50000,
+  "disqualified_listed": [
+    "Youjo Senki II",
+    "Mushoku Tensei III: Isekai Ittara Honki Dasu",
+    "Super no Ura de Yani Suu Futari",
+    "Bleach: Sennen Kessen-hen - Kashin-tan",
+    "Otome Game Sekai wa Mob ni Kibishii Sekai desu 2",
+    "Grand Blue Season 3",
+    "ALL ONA"
+  ],
+  "weeks_recorded": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "shows_count": 63,
+  "eligible_count": 57,
+  "history_rows": 876
+}

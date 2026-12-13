@@ -1,0 +1,37 @@
+{
+  "season_slug": "spring_2026",
+  "source_type": "retrospective_sheet",
+  "source_sheet_id": "15cNJ4fdZtrfkhj33zDJTI5R7I1YeB55by5xgGtuCZ7s",
+  "source_sheet_url": "https://docs.google.com/spreadsheets/d/15cNJ4fdZtrfkhj33zDJTI5R7I1YeB55by5xgGtuCZ7s",
+  "is_fakefal": false,
+  "participants": 18727,
+  "season_status": "ended",
+  "season_start_utc": "2026-03-29T22:00:00Z",
+  "season_end_utc": "2026-06-28T22:00:00Z",
+  "ace_threshold": 55000,
+  "disqualified_listed": [
+    "Re:Zero kara Hajimeru Isekai Seikatsu 4th Season",
+    "Tensei shitara Slime Datta Ken 4th Season",
+    "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season: 2-nensei-hen 1 Gakki",
+    "[Oshi no Ko] 3rd Season",
+    "Tongari Boushi no Atelier",
+    "Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken 2",
+    "Niwatori Fighter",
+    "SPECIAL THANKS TO SAMII & PEPE"
+  ],
+  "weeks_recorded": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13
+  ],
+  "shows_count": 70,
+  "eligible_count": 64,
+  "history_rows": 700
+}

@@ -1,0 +1,41 @@
+{
+  "season_slug": "summer_2025",
+  "source_type": "retrospective_sheet",
+  "source_sheet_id": "1mpLsKGbGg6dRJvZrXkBlMc0d6JeYicW42xjIo-4vAto",
+  "source_sheet_url": "https://docs.google.com/spreadsheets/d/1mpLsKGbGg6dRJvZrXkBlMc0d6JeYicW42xjIo-4vAto",
+  "is_fakefal": false,
+  "participants": 21290,
+  "season_status": "ended",
+  "season_start_utc": "2025-06-29T22:00:00Z",
+  "season_end_utc": "2025-09-28T22:00:00Z",
+  "ace_threshold": 70000,
+  "disqualified_listed": [
+    "Sono Bisque Doll wa Koi wo Suru Season 2",
+    "Dandadan 2nd Season",
+    "Kaijuu 8-gou 2nd Season",
+    "Yofukashi no Uta Season 2",
+    "Yofukashi no Uta Season 2",
+    "Seishun Buta Yarou wa Santa Claus no Yume wo Minai",
+    "Grand Blue Season 2"
+  ],
+  "weeks_recorded": [
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "shows_count": 70,
+  "eligible_count": 64,
+  "history_rows": 1050
+}

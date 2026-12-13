@@ -1,12 +1,12 @@
 # Winter 2027 FAL — Latest MAL Pre-Season Summary
 
 ## Snapshot Overview
-- **Season Folder:** `data/winter_2027/`
+- **Season Folder:** `data/winter_2027/` (`live_api` | status: `preseason`)
 - **Latest Snapshot (UTC):** `2026-12-13T11:41:51Z`
 - **Longitudinal History Preserved:** `2` total snapshots across `1` UTC day(s) (`2026-12-13T10:43:47Z` → `2026-12-13T11:41:51Z`, span `0.04` days / `1.0` hours)
-- **Tracked Winter 2027 Entries:** `89` total (`65` eligible, `6` borderline/verify, `3` explicitly blacklisted, `15` other ineligible)
+- **Tracked Winter 2027 Entries:** `89` total (`65` eligible, `6` borderline/verify, `3` blacklisted, `15` other ineligible)
 - **Key Winter 2027 FAL Milestones:** Registration opens `2026-12-14T01:00:00Z`, closes **`2027-01-03T22:00:00Z`** (`21.4` days left), Week 1 cutoff `2027-01-10`, Ace Cap = **`55,000`** Watching+Completed.
-- **Full Longitudinal Datasets:** [`shows.csv`](https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/winter_2027/shows.csv) (metadata) | [`history.csv`](https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/winter_2027/history.csv) (slim append-only snapshots) | [`daily_growth.csv`](https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/winter_2027/daily_growth.csv) (daily time-series with DoD & cumulative deltas). Query arbitrary dates via `python scripts/query_history.py --season winter_2027 --days-ago 5`.
+- **Full Longitudinal Datasets:** [`shows.csv`](https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/winter_2027/shows.csv) (metadata) | [`history.csv`](https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/winter_2027/history.csv) (slim append-only snapshots) | [`daily_growth.csv`](https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/winter_2027/daily_growth.csv) (daily time-series). Query arbitrary dates via `python scripts/query_history.py --season winter_2027 --days-ago 5`.
 
 ## 1. Leaderboard — FAL Eligible Shows (Ranked by Plan-to-Watch)
 

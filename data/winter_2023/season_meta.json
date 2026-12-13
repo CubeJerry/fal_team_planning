@@ -1,0 +1,32 @@
+{
+  "season_slug": "winter_2023",
+  "source_type": "retrospective_sheet",
+  "source_sheet_id": "13jNW6JUUPZXWEe1mcMq2PI2phpA30QghbAja5DqmST4",
+  "source_sheet_url": "https://docs.google.com/spreadsheets/d/13jNW6JUUPZXWEe1mcMq2PI2phpA30QghbAja5DqmST4",
+  "is_fakefal": true,
+  "participants": 18,
+  "season_status": "ended",
+  "season_start_utc": "2023-01-01T22:00:00Z",
+  "season_end_utc": "2023-04-02T22:00:00Z",
+  "ace_threshold": 85000,
+  "disqualified_listed": [],
+  "weeks_recorded": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "shows_count": 50,
+  "eligible_count": 50,
+  "history_rows": 700
+}

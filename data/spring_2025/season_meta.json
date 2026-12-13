@@ -1,0 +1,38 @@
+{
+  "season_slug": "spring_2025",
+  "source_type": "retrospective_sheet",
+  "source_sheet_id": "1OPC04qrvHsLJH9AXW0xC8PXw9BdNBIpgxl1yl6RabK8",
+  "source_sheet_url": "https://docs.google.com/spreadsheets/d/1OPC04qrvHsLJH9AXW0xC8PXw9BdNBIpgxl1yl6RabK8",
+  "is_fakefal": false,
+  "participants": 23440,
+  "season_status": "ended",
+  "season_start_utc": "2025-03-30T22:00:00Z",
+  "season_end_utc": "2025-06-29T22:00:00Z",
+  "ace_threshold": 55000,
+  "disqualified_listed": [
+    "Enen no Shouboutai: San no Shou"
+  ],
+  "weeks_recorded": [
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "shows_count": 63,
+  "eligible_count": 62,
+  "history_rows": 1126
+}

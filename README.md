@@ -25,7 +25,30 @@ Twice daily via GitHub Actions, this repository collects seasonal MAL statistics
 - **Daily Longitudinal Series (CSV):** [`data/winter_2027/daily_growth.csv`](https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/winter_2027/daily_growth.csv)
 - **Archived Season Rules & Schedule:** [`docs/winter_2027_rules.md`](https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/docs/winter_2027_rules.md)
 
-*(Every future season automatically exposes the exact same files under `raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/<season_slug>/...` and is indexed in `data/index.json`.)*
+### Retrospective Historical Database (17 Seasons: Fall 2022 – Fall 2026)
+Imported from the shared community FAL / FakeFAL tracking spreadsheets cataloged on [YuukiTheFlash's MAL Blog (`eid=909159`)](https://myanimelist.net/blog.php?eid=909159) (plus the verified Fall 2025 shared sheet) into the exact same normalized `shows.csv` + `history.csv` schema for cross-season longitudinal studies:
+
+| Season | Folder | Type | Status | Snapshots | Eligible | Ace Cap | Participants |
+| :--- | :--- | :---: | :---: | :---: | :---: | ---: | ---: |
+| **Fall 2022** | [`data/fall_2022/`](data/fall_2022/) | Official FAL | Ended | 13 (W1–W13) | 44 | 85,000 | 39,086 |
+| **Winter 2023** | [`data/winter_2023/`](data/winter_2023/) | FakeFAL | Ended | 14 (W0–W13) | 50 | 85,000 | 18 |
+| **Spring 2023** | [`data/spring_2023/`](data/spring_2023/) | Official FAL | Ended | 15 (W−1–W13) | 25 | 80,000 | 35,865 |
+| **Summer 2023** | [`data/summer_2023/`](data/summer_2023/) | Official FAL | Ended | 18 (W−4–W13) | 25 | 75,000 | 30,172 |
+| **Fall 2023** | [`data/fall_2023/`](data/fall_2023/) | Official FAL | Ended | 18 (W−4–W13) | 32 | 80,000 | 24,136 |
+| **Winter 2024** | [`data/winter_2024/`](data/winter_2024/) | Official FAL | Ended | 18 (W−4–W13) | 34 | 65,000 | 23,628 |
+| **Spring 2024** | [`data/spring_2024/`](data/spring_2024/) | Official FAL | Ended | 18 (W−4–W13) | 38 | 70,000 | 27,278 |
+| **Summer 2024** | [`data/summer_2024/`](data/summer_2024/) | FakeFAL | Ended | 18 (W−4–W13) | 41 | 60,000 | 73 |
+| **Fall 2024** | [`data/fall_2024/`](data/fall_2024/) | Official FAL | Ended | 18 (W−4–W13) | 44 | 60,000 | 27,020 |
+| **Winter 2025** | [`data/winter_2025/`](data/winter_2025/) | FakeFAL | Ended | 18 (W−4–W13) | 44 | 55,000 | 57 |
+| **Spring 2025** | [`data/spring_2025/`](data/spring_2025/) | Official FAL | Ended | 18 (W−4–W13) | 62 | 55,000 | 23,440 |
+| **Summer 2025** | [`data/summer_2025/`](data/summer_2025/) | Official FAL | Ended | 15 (W−1–W13) | 64 | 70,000 | 21,290 |
+| **Fall 2025** | [`data/fall_2025/`](data/fall_2025/) | Official FAL | Ended | 14 (W0–W13) | 63 | 60,000 | 18,537 |
+| **Winter 2026** | [`data/winter_2026/`](data/winter_2026/) | FakeFAL | Ended | 14 (W0–W13) | 46 | 45,000 | 38 |
+| **Spring 2026** | [`data/spring_2026/`](data/spring_2026/) | Official FAL | Ended | 10 (W3–W13) | 64 | 55,000 | 18,727 |
+| **Summer 2026** | [`data/summer_2026/`](data/summer_2026/) | FakeFAL | Ended | 14 (W0–W13) | 57 | 50,000 | 40 |
+| **Fall 2026** | [`data/fall_2026/`](data/fall_2026/) | Official FAL | Ongoing (W11) | 13 (W−1–W11) | 58 | 50,000 | 17,025 |
+
+*(Every season—historical and future—exposes `shows.csv`, `history.csv`, `daily_growth.csv`, `latest_summary.md`, and `latest_summary.json` under `raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/<season_slug>/...`, and retrospective seasons additionally include `fal_weekly.csv` with weekly FAL discussion counts & point breakdowns plus `season_meta.json`.)*
 
 ---
 
@@ -38,24 +61,28 @@ Twice daily via GitHub Actions, this repository collects seasonal MAL statistics
 ├── config/
 │   └── seasons.json                     # Master ON/OFF switch, auto-rollover window & per-season overrides
 ├── data/
-│   ├── index.json                       # Auto-generated catalog of all tracked seasons & raw URLs
-│   └── <season_slug>/                   # Separate subfolder per season (winter_2027/, spring_2027/, ...)
+│   ├── index.json                       # Auto-generated chronological catalog of all 18+ seasons & raw URLs
+│   └── <season_slug>/                   # Separate subfolder per season (fall_2022/ .. winter_2027/, ...)
 │       ├── shows.csv                    # Normalized metadata table (1 row per mal_id; titles, studios, URLs)
-│       ├── history.csv                  # Slim append-only stats log (NEVER pruned; ~70% smaller than flat CSV)
-│       ├── daily_growth.csv             # Daily longitudinal time-series with DoD & cumulative deltas
+│       ├── history.csv                  # Slim append-only stats log (NEVER pruned; identical schema across seasons)
+│       ├── daily_growth.csv             # Daily/weekly longitudinal time-series with step & cumulative deltas
 │       ├── latest_summary.md            # Compact AI-readable leaderboard, velocity & watchlists
 │       ├── latest_summary.json          # Structured JSON summary + full snapshot timeline
-│       ├── relations_cache.json         # 7-day cached MAL Prequel relations
-│       └── fal_official_overrides.json  # Optional official FAL registration list overrides
+│       ├── fal_weekly.csv               # (Retrospective seasons) Weekly FAL status, discussions & point breakdown
+│       ├── season_meta.json             # (Retrospective seasons) Source sheet URL, Ace cap, participants & dates
+│       ├── relations_cache.json         # (Live seasons) 7-day cached MAL Prequel relations
+│       └── fal_official_overrides.json  # (Live seasons) Optional official FAL registration list overrides
 ├── docs/
 │   ├── fal_strategy_guide.md            # Evergreen distilled Moozooh FAL pre-season & in-season heuristics
 │   ├── gemini_scheduled_prompt.md       # Ready-to-paste daily Gemini Scheduled Action prompt
+│   ├── historical_calibration.md        # Empirical 2022–2026 calibration playbook
 │   └── winter_2027_rules.md             # Season-specific FAL rules archive (add <season>_rules.md as needed)
 ├── scripts/
 │   ├── season_config.py                 # Shared season config loader, auto-rollover & FAL calendar estimator
 │   ├── fetch_mal_stats.py               # Multi-season MAL stats fetcher (Tenrai v1 / Jikan v4 compatible)
 │   ├── build_summary.py                 # Joins shows.csv + history.csv -> summaries, daily_growth.csv & index.json
-│   └── query_history.py                 # Longitudinal query CLI (N days ago, date ranges, anime curves)
+│   ├── query_history.py                 # Longitudinal query CLI (N days ago, date ranges, anime curves)
+│   └── import_retrospective_sheets.py   # Zero-dependency importer for historical FAL .xlsx tracking sheets
 └── requirements.txt
 ```
 

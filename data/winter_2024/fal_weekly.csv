@@ -1,0 +1,844 @@
+fal_week,timestamp_utc,mal_id,title,fal_eligible,status,score,watching,completed,dropped,favorites,plan_to_watch,discussion,all_discussion,pts_total,pts_watching,pts_discussion,pts_score,pts_dropped,pts_favorites
+-4,2023-12-03T23:05:00Z,49613,Chiyu Mahou no Machigatta Tsukaikata,True,NYA,,0,,0,71,17003,,,,,,,,
+-4,2023-12-03T23:05:00Z,50392,Mato Seihei no Slave,True,NYA,,0,,0,531,53598,4,4,,,,,,
+-4,2023-12-03T23:05:00Z,50803,Jaku-Chara Tomozaki-kun 2nd Stage,True,NYA,,0,,0,255,49521,,,,,,,,
+-4,2023-12-03T23:05:00Z,51648,Nozomanu Fushi no Boukensha,True,NYA,,0,,0,30,10939,1,1,,,,,,
+-4,2023-12-03T23:05:00Z,51673,Shaman King: Flowers,True,NYA,,0,,0,47,18272,,,,,,,,
+-4,2023-12-03T23:05:00Z,52359,Isekai de Mofumofu Nadenade suru Tame ni Ganbattemasu.,True,NYA,,0,,0,39,11563,,,,,,,,
+-4,2023-12-03T23:05:00Z,52482,Sasaki to Pii-chan,True,NYA,,0,,0,11,5928,,,,,,,,
+-4,2023-12-03T23:05:00Z,52701,Dungeon Meshi,True,NYA,,0,,0,162,41607,8,8,,,,,,
+-4,2023-12-03T23:05:00Z,52816,Majo to Yajuu,True,NYA,,0,,0,69,18756,,,,,,,,
+-4,2023-12-03T23:05:00Z,53223,Kingdom 5th Season,True,NYA,,0,,0,126,15982,,,,,,,,
+-4,2023-12-03T23:05:00Z,53421,Dosanko Gal wa Namara Menkoi,True,NYA,,0,,0,206,28909,,,,,,,,
+-4,2023-12-03T23:05:00Z,53488,"Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita 2nd",True,NYA,,0,,0,141,31531,,,,,,,,
+-4,2023-12-03T23:05:00Z,53590,Saijaku Tamer wa Gomi Hiroi no Tabi wo Hajimemashita.,True,NYA,,0,,0,47,12782,,,,,,,,
+-4,2023-12-03T23:05:00Z,53730,"Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga.",True,NYA,,0,,0,166,20904,,,,,,,,
+-4,2023-12-03T23:05:00Z,53889,Ao no Exorcist: Shimane Illuminati-hen,True,NYA,,0,,0,148,38614,,,,,,,,
+-4,2023-12-03T23:05:00Z,54142,Cardfight!! Vanguard: Divinez,False,NYA,,0,,0,0,608,,,,,,,,
+-4,2023-12-03T23:05:00Z,54197,Chou Futsuu Ken Chiba Densetsu,False,NYA,,0,,0,1,2107,,,,,,,,
+-4,2023-12-03T23:05:00Z,54265,Kekkon Yubiwa Monogatari,True,NYA,,0,,0,77,18406,1,1,,,,,,
+-4,2023-12-03T23:05:00Z,54449,Ishura,True,NYA,,0,,0,47,12152,,,,,,,,
+-4,2023-12-03T23:05:00Z,54617,Kyuujitsu no Warumono-san,True,NYA,,0,,0,56,11067,,,,,,,,
+-4,2023-12-03T23:05:00Z,54632,Gekai Elise,True,NYA,,0,,0,75,14958,,,,,,,,
+-4,2023-12-03T23:05:00Z,54722,Mahou Shoujo ni Akogarete,True,NYA,,0,,0,79,10314,,,,,,,,
+-4,2023-12-03T23:05:00Z,54754,Hikari no Ou 2nd Season,False,NYA,,0,,0,5,5516,,,,,,,,
+-4,2023-12-03T23:05:00Z,54794,Metallic Rouge,True,NYA,,0,,0,36,14622,,,,,,,,
+-4,2023-12-03T23:05:00Z,54829,Urusei Yatsura (2022) 2nd Season,True,NYA,,0,,0,44,20922,,,,,,,,
+-4,2023-12-03T23:05:00Z,54837,Akuyaku Reijou Level 99: Watashi wa Ura-Boss desu ga Maou dewa Arimasen,True,NYA,,0,,0,90,14225,,,,,,,,
+-4,2023-12-03T23:05:00Z,54869,High Card Season 2,False,NYA,,0,,0,45,15912,,,,,,,,
+-4,2023-12-03T23:05:00Z,55129,Oroka na Tenshi wa Akuma to Odoru,True,NYA,,0,,0,55,12837,,,,,,,,
+-4,2023-12-03T23:05:00Z,55358,Bucchigiri?!,True,NYA,,0,,0,18,8948,,,,,,,,
+-4,2023-12-03T23:05:00Z,55397,Pon no Michi,True,NYA,,0,,0,27,7486,,,,,,,,
+-4,2023-12-03T23:05:00Z,55528,Yuuki Bakuhatsu Bang Bravern,False,NYA,,0,,0,3,986,,,,,,,,
+-4,2023-12-03T23:05:00Z,55636,Snack Basue,False,NYA,,0,,0,2,1014,,,,,,,,
+-4,2023-12-03T23:05:00Z,55690,Boku no Kokoro no Yabai Yatsu Season 2,True,NYA,,0,,0,345,50188,,,,,,,,
+-4,2023-12-03T23:05:00Z,55774,"Himesama ""Goumon"" no Jikan desu",True,NYA,,0,,0,14,8159,,,,,,,,
+-4,2023-12-03T23:05:00Z,55866,Yubisaki to Renren,True,NYA,,0,,0,254,32378,,,,,,,,
+-4,2023-12-03T23:05:00Z,55973,30-sai made Doutei dato Mahoutsukai ni Nareru Rashii,True,NYA,,0,,0,43,7111,,,,,,,,
+-4,2023-12-03T23:05:00Z,55998,Momochi-san Chi no Ayakashi Ouji,True,NYA,,0,,0,49,7462,,,,,,,,
+-4,2023-12-03T23:05:00Z,56242,Sengoku Youko: Yonaoshi Kyoudai-hen,True,NYA,,0,,0,31,7418,,,,,,,,
+-4,2023-12-03T23:05:00Z,56352,"Loop 7-kaime no Akuyaku Reijou wa, Moto Tekikoku de Jiyuu Kimama na Hanayome Seikatsu wo Mankitsu suru",True,NYA,,0,,0,62,9530,,,,,,,,
+-4,2023-12-03T23:05:00Z,56691,Gekkan Mousou Kagaku,False,NYA,,0,,0,3,1725,,,,,,,,
+-4,2023-12-03T23:05:00Z,56731,Synduality: Noir Part 2,False,NYA,,0,,0,18,4956,,,,,,,,
+-4,2023-12-03T23:05:00Z,56845,"Saikyou Tank no Meikyuu Kouryaku: Tairyoku 9999 no Rare Skill-mochi Tank, Yuusha Party wo Tsuihou sareru",True,NYA,,0,,0,14,4301,,,,,,,,
+-4,2023-12-03T23:05:00Z,57012,Harimaware! Koinu,False,NYA,,0,,0,0,87,,,,,,,,
+-4,2023-12-03T23:05:00Z,57150,Creature Hunters,False,excl,,0,,0,0,66,,,,,,,,
+-4,2023-12-03T23:05:00Z,57180,Yami Shibai 12,False,NYA,,0,,0,1,1180,,,,,,,,
+-4,2023-12-03T23:05:00Z,57315,"Meitou ""Isekai no Yu"" Kaitakuki: Around 40 Onsen Mania no Tensei Saki wa, Nonbiri Onsen Tengoku deshita",False,NYA,,0,,0,11,1874,,,,,,,,
+-4,2023-12-03T23:05:00Z,57436,Heart Cocktail Colorful: Fuyu-hen,False,excl,,,,,,,,,,,,,,
+-3,2023-12-10T23:01:00Z,49613,Chiyu Mahou no Machigatta Tsukaikata,True,NYA,,0,,0,76,18249,,,,,,,,
+-3,2023-12-10T23:01:00Z,50392,Mato Seihei no Slave,True,NYA,,0,,0,538,55115,5,5,,,,,,
+-3,2023-12-10T23:01:00Z,50803,Jaku-Chara Tomozaki-kun 2nd Stage,True,NYA,,0,,0,259,50488,,,,,,,,
+-3,2023-12-10T23:01:00Z,51648,Nozomanu Fushi no Boukensha,True,NYA,,0,,0,34,11857,1,1,,,,,,
+-3,2023-12-10T23:01:00Z,51673,Shaman King: Flowers,True,NYA,,0,,0,48,18529,,,,,,,,
+-3,2023-12-10T23:01:00Z,52359,Isekai de Mofumofu Nadenade suru Tame ni Ganbattemasu.,True,NYA,,0,,0,44,12172,,,,,,,,
+-3,2023-12-10T23:01:00Z,52482,Sasaki to Pii-chan,True,NYA,,0,,0,14,6555,,,,,,,,
+-3,2023-12-10T23:01:00Z,52701,Dungeon Meshi,True,NYA,,0,,0,167,43044,7,7,,,,,,
+-3,2023-12-10T23:01:00Z,52816,Majo to Yajuu,True,NYA,,0,,0,100,21724,,,,,,,,
+-3,2023-12-10T23:01:00Z,53223,Kingdom 5th Season,True,NYA,,0,,0,128,16217,,,,,,,,
+-3,2023-12-10T23:01:00Z,53421,Dosanko Gal wa Namara Menkoi,True,NYA,,0,,0,220,30344,,,,,,,,
+-3,2023-12-10T23:01:00Z,53488,"Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita 2nd",True,NYA,,0,,0,148,32704,,,,,,,,
+-3,2023-12-10T23:01:00Z,53590,Saijaku Tamer wa Gomi Hiroi no Tabi wo Hajimemashita.,True,NYA,,0,,0,50,13513,,,,,,,,
+-3,2023-12-10T23:01:00Z,53730,"Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga.",True,NYA,,0,,0,174,22082,,,,,,,,
+-3,2023-12-10T23:01:00Z,53889,Ao no Exorcist: Shimane Illuminati-hen,True,NYA,,0,,0,162,40562,,,,,,,,
+-3,2023-12-10T23:01:00Z,54142,Cardfight!! Vanguard: Divinez,False,NYA,,0,,0,0,642,,,,,,,,
+-3,2023-12-10T23:01:00Z,54197,Chou Futsuu Ken Chiba Densetsu,False,NYA,,0,,0,2,2252,,,,,,,,
+-3,2023-12-10T23:01:00Z,54265,Kekkon Yubiwa Monogatari,True,NYA,,0,,0,82,19257,1,1,,,,,,
+-3,2023-12-10T23:01:00Z,54449,Ishura,True,NYA,,0,,0,49,13253,,,,,,,,
+-3,2023-12-10T23:01:00Z,54617,Kyuujitsu no Warumono-san,True,NYA,,0,,0,59,11923,,,,,,,,
+-3,2023-12-10T23:01:00Z,54632,Gekai Elise,True,NYA,,0,,0,77,15786,,,,,,,,
+-3,2023-12-10T23:01:00Z,54722,Mahou Shoujo ni Akogarete,True,NYA,,0,,0,88,11603,,,,,,,,
+-3,2023-12-10T23:01:00Z,54754,Hikari no Ou 2nd Season,False,NYA,,0,,0,5,5689,,,,,,,,
+-3,2023-12-10T23:01:00Z,54794,Metallic Rouge,True,NYA,,0,,0,43,16934,,,,,,,,
+-3,2023-12-10T23:01:00Z,54829,Urusei Yatsura (2022) 2nd Season,True,NYA,,0,,0,44,21330,,,,,,,,
+-3,2023-12-10T23:01:00Z,54837,Akuyaku Reijou Level 99: Watashi wa Ura-Boss desu ga Maou dewa Arimasen,True,NYA,,0,,0,96,15393,,,,,,,,
+-3,2023-12-10T23:01:00Z,54869,High Card Season 2,False,NYA,,0,,0,44,16290,,,,,,,,
+-3,2023-12-10T23:01:00Z,55129,Oroka na Tenshi wa Akuma to Odoru,True,NYA,,0,,0,61,14302,,,,,,,,
+-3,2023-12-10T23:01:00Z,55358,Bucchigiri?!,True,NYA,,0,,0,25,10054,,,,,,,,
+-3,2023-12-10T23:01:00Z,55397,Pon no Michi,True,NYA,,0,,0,31,7964,,,,,,,,
+-3,2023-12-10T23:01:00Z,55528,Yuuki Bakuhatsu Bang Bravern,False,NYA,,0,,0,4,1092,,,,,,,,
+-3,2023-12-10T23:01:00Z,55636,Snack Basue,False,NYA,,0,,0,3,1154,,,,,,,,
+-3,2023-12-10T23:01:00Z,55690,Boku no Kokoro no Yabai Yatsu Season 2,True,NYA,,0,,0,352,51521,,,,,,,,
+-3,2023-12-10T23:01:00Z,55774,"Himesama ""Goumon"" no Jikan desu",True,NYA,,0,,0,15,8877,,,,,,,,
+-3,2023-12-10T23:01:00Z,55866,Yubisaki to Renren,True,NYA,,0,,0,260,33758,,,,,,,,
+-3,2023-12-10T23:01:00Z,55973,30-sai made Doutei dato Mahoutsukai ni Nareru Rashii,True,NYA,,0,,0,46,7792,,,,,,,,
+-3,2023-12-10T23:01:00Z,55998,Momochi-san Chi no Ayakashi Ouji,True,NYA,,0,,0,51,8313,,,,,,,,
+-3,2023-12-10T23:01:00Z,56242,Sengoku Youko: Yonaoshi Kyoudai-hen,True,NYA,,0,,0,35,8189,,,,,,,,
+-3,2023-12-10T23:01:00Z,56352,"Loop 7-kaime no Akuyaku Reijou wa, Moto Tekikoku de Jiyuu Kimama na Hanayome Seikatsu wo Mankitsu suru",True,NYA,,0,,0,69,10600,,,,,,,,
+-3,2023-12-10T23:01:00Z,56691,Gekkan Mousou Kagaku,False,NYA,,0,,0,3,1964,,,,,,,,
+-3,2023-12-10T23:01:00Z,56731,Synduality: Noir Part 2,False,NYA,,0,,0,19,5163,,,,,,,,
+-3,2023-12-10T23:01:00Z,56845,"Saikyou Tank no Meikyuu Kouryaku: Tairyoku 9999 no Rare Skill-mochi Tank, Yuusha Party wo Tsuihou sareru",True,NYA,,0,,0,17,5143,,,,,,,,
+-3,2023-12-10T23:01:00Z,57012,Harimaware! Koinu,False,NYA,,0,,0,0,103,,,,,,,,
+-3,2023-12-10T23:01:00Z,57150,Creature Hunters,False,excl,,0,,0,0,84,,,,,,,,
+-3,2023-12-10T23:01:00Z,57180,Yami Shibai 12,False,NYA,,0,,0,1,1307,,,,,,,,
+-3,2023-12-10T23:01:00Z,57315,"Meitou ""Isekai no Yu"" Kaitakuki: Around 40 Onsen Mania no Tensei Saki wa, Nonbiri Onsen Tengoku deshita",False,NYA,,0,,0,12,2785,,,,,,,,
+-3,2023-12-10T23:01:00Z,57436,Heart Cocktail Colorful: Fuyu-hen,False,excl,,1,,0,0,72,,,,,,,,
+-2,2023-12-17T23:04:00Z,49613,Chiyu Mahou no Machigatta Tsukaikata,True,NYA,,0,,0,81,19496,,,,,,,,
+-2,2023-12-17T23:04:00Z,50392,Mato Seihei no Slave,True,NYA,,0,,0,552,57212,6,6,,,,,,
+-2,2023-12-17T23:04:00Z,50803,Jaku-Chara Tomozaki-kun 2nd Stage,True,NYA,,0,,0,268,51720,,,,,,,,
+-2,2023-12-17T23:04:00Z,51648,Nozomanu Fushi no Boukensha,True,NYA,,0,,0,40,13093,1,1,,,,,,
+-2,2023-12-17T23:04:00Z,51673,Shaman King: Flowers,True,NYA,,0,,0,49,18901,,,,,,,,
+-2,2023-12-17T23:04:00Z,52359,Isekai de Mofumofu Nadenade suru Tame ni Ganbattemasu.,True,NYA,,0,,0,50,13015,,,,,,,,
+-2,2023-12-17T23:04:00Z,52482,Sasaki to Pii-chan,True,NYA,,0,,0,14,7320,,,,,,,,
+-2,2023-12-17T23:04:00Z,52701,Dungeon Meshi,True,NYA,,0,,0,169,45439,7,7,,,,,,
+-2,2023-12-17T23:04:00Z,52816,Majo to Yajuu,True,NYA,,0,,0,127,24549,,,,,,,,
+-2,2023-12-17T23:04:00Z,53223,Kingdom 5th Season,True,NYA,,0,,0,130,16536,,,,,,,,
+-2,2023-12-17T23:04:00Z,53421,Dosanko Gal wa Namara Menkoi,True,NYA,,0,,0,232,32379,,,,,,,,
+-2,2023-12-17T23:04:00Z,53488,"Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita 2nd",True,NYA,,0,,0,157,34305,,,,,,,,
+-2,2023-12-17T23:04:00Z,53590,Saijaku Tamer wa Gomi Hiroi no Tabi wo Hajimemashita.,True,NYA,,0,,0,52,14317,,,,,,,,
+-2,2023-12-17T23:04:00Z,53730,"Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga.",True,NYA,,0,,0,189,23447,,,,,,,,
+-2,2023-12-17T23:04:00Z,53889,Ao no Exorcist: Shimane Illuminati-hen,True,NYA,,0,,0,175,43001,,,,,,,,
+-2,2023-12-17T23:04:00Z,54142,Cardfight!! Vanguard: Divinez,False,NYA,,0,,0,0,669,,,,,,,,
+-2,2023-12-17T23:04:00Z,54197,Chou Futsuu Ken Chiba Densetsu,False,NYA,,0,,0,2,2419,,,,,,,,
+-2,2023-12-17T23:04:00Z,54265,Kekkon Yubiwa Monogatari,True,NYA,,0,,0,94,20786,1,1,,,,,,
+-2,2023-12-17T23:04:00Z,54449,Ishura,True,NYA,,0,,0,54,14214,,,,,,,,
+-2,2023-12-17T23:04:00Z,54617,Kyuujitsu no Warumono-san,True,NYA,,0,,0,66,12996,,,,,,,,
+-2,2023-12-17T23:04:00Z,54632,Gekai Elise,True,NYA,,0,,0,81,17036,,,,,,,,
+-2,2023-12-17T23:04:00Z,54722,Mahou Shoujo ni Akogarete,True,NYA,,0,,0,92,12800,,,,,,,,
+-2,2023-12-17T23:04:00Z,54754,Hikari no Ou 2nd Season,False,NYA,,0,,0,5,5854,,,,,,,,
+-2,2023-12-17T23:04:00Z,54794,Metallic Rouge,True,NYA,,0,,0,48,19021,,,,,,,,
+-2,2023-12-17T23:04:00Z,54829,Urusei Yatsura (2022) 2nd Season,True,NYA,,0,,0,48,21904,,,,,,,,
+-2,2023-12-17T23:04:00Z,54837,Akuyaku Reijou Level 99: Watashi wa Ura-Boss desu ga Maou dewa Arimasen,True,NYA,,0,,0,105,16790,,,,,,,,
+-2,2023-12-17T23:04:00Z,54869,High Card Season 2,False,NYA,,0,,0,48,16750,,,,,,,,
+-2,2023-12-17T23:04:00Z,55129,Oroka na Tenshi wa Akuma to Odoru,True,NYA,,0,,0,70,15994,,,,,,,,
+-2,2023-12-17T23:04:00Z,55358,Bucchigiri?!,True,NYA,,0,,0,28,11186,,,,,,,,
+-2,2023-12-17T23:04:00Z,55397,Pon no Michi,True,NYA,,0,,0,32,8567,,,,,,,,
+-2,2023-12-17T23:04:00Z,55528,Yuuki Bakuhatsu Bang Bravern,False,NYA,,0,,0,5,1198,,,,,,,,
+-2,2023-12-17T23:04:00Z,55636,Snack Basue,False,NYA,,0,,0,3,1360,,,,,,,,
+-2,2023-12-17T23:04:00Z,55690,Boku no Kokoro no Yabai Yatsu Season 2,True,NYA,,0,,0,368,53331,,,,,,,,
+-2,2023-12-17T23:04:00Z,55774,"Himesama ""Goumon"" no Jikan desu",True,NYA,,0,,0,18,9816,,,,,,,,
+-2,2023-12-17T23:04:00Z,55866,Yubisaki to Renren,True,NYA,,0,,0,276,36188,,,,,,,,
+-2,2023-12-17T23:04:00Z,55973,30-sai made Doutei dato Mahoutsukai ni Nareru Rashii,True,NYA,,0,,0,55,8630,,,,,,,,
+-2,2023-12-17T23:04:00Z,55998,Momochi-san Chi no Ayakashi Ouji,True,NYA,,0,,0,54,9313,,,,,,,,
+-2,2023-12-17T23:04:00Z,56242,Sengoku Youko: Yonaoshi Kyoudai-hen,True,NYA,,0,,0,40,9276,,,,,,,,
+-2,2023-12-17T23:04:00Z,56352,"Loop 7-kaime no Akuyaku Reijou wa, Moto Tekikoku de Jiyuu Kimama na Hanayome Seikatsu wo Mankitsu suru",True,NYA,,0,,0,75,11872,,,,,,,,
+-2,2023-12-17T23:04:00Z,56691,Gekkan Mousou Kagaku,False,NYA,,0,,0,3,2270,,,,,,,,
+-2,2023-12-17T23:04:00Z,56731,Synduality: Noir Part 2,False,NYA,,0,,0,21,5408,,,,,,,,
+-2,2023-12-17T23:04:00Z,56845,"Saikyou Tank no Meikyuu Kouryaku: Tairyoku 9999 no Rare Skill-mochi Tank, Yuusha Party wo Tsuihou sareru",True,NYA,,0,,0,19,6139,,,,,,,,
+-2,2023-12-17T23:04:00Z,57012,Harimaware! Koinu,False,NYA,,0,,0,0,118,,,,,,,,
+-2,2023-12-17T23:04:00Z,57150,Creature Hunters,False,excl,,0,,0,0,98,,,,,,,,
+-2,2023-12-17T23:04:00Z,57180,Yami Shibai 12,False,NYA,,0,,0,1,1459,,,,,,,,
+-2,2023-12-17T23:04:00Z,57315,"Meitou ""Isekai no Yu"" Kaitakuki: Around 40 Onsen Mania no Tensei Saki wa, Nonbiri Onsen Tengoku deshita",False,NYA,,0,,0,13,3901,,,,,,,,
+-2,2023-12-17T23:04:00Z,57436,Heart Cocktail Colorful: Fuyu-hen,False,excl,,13,,7,1,81,,,,,,,,
+-1,2023-12-24T23:01:00Z,49613,Chiyu Mahou no Machigatta Tsukaikata,True,NYA,,0,,0,100,22970,,,,,,,,
+-1,2023-12-24T23:01:00Z,50392,Mato Seihei no Slave,True,NYA,,0,,0,581,62767,8,8,,,,,,
+-1,2023-12-24T23:01:00Z,50803,Jaku-Chara Tomozaki-kun 2nd Stage,True,NYA,,0,,0,286,55100,,,,,,,,
+-1,2023-12-24T23:01:00Z,51648,Nozomanu Fushi no Boukensha,True,NYA,,0,,0,51,15570,1,1,,,,,,
+-1,2023-12-24T23:01:00Z,51673,Shaman King: Flowers,True,NYA,,0,,0,53,19830,,,,,,,,
+-1,2023-12-24T23:01:00Z,52359,Isekai de Mofumofu Nadenade suru Tame ni Ganbattemasu.,True,NYA,,0,,0,58,14584,,,,,,,,
+-1,2023-12-24T23:01:00Z,52482,Sasaki to Pii-chan,True,NYA,,0,,0,18,9021,,,,,,,,
+-1,2023-12-24T23:01:00Z,52701,Dungeon Meshi,True,NYA,,0,,0,179,50447,7,7,,,,,,
+-1,2023-12-24T23:01:00Z,52816,Majo to Yajuu,True,NYA,,0,,0,149,31446,,,,,,,,
+-1,2023-12-24T23:01:00Z,53223,Kingdom 5th Season,True,NYA,,0,,0,135,17174,,,,,,,,
+-1,2023-12-24T23:01:00Z,53421,Dosanko Gal wa Namara Menkoi,True,NYA,,0,,0,249,37402,,,,,,,,
+-1,2023-12-24T23:01:00Z,53488,"Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita 2nd",True,NYA,,0,,0,172,39015,,,,,,,,
+-1,2023-12-24T23:01:00Z,53590,Saijaku Tamer wa Gomi Hiroi no Tabi wo Hajimemashita.,True,NYA,,0,,0,56,16185,,,,,,,,
+-1,2023-12-24T23:01:00Z,53730,"Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga.",True,NYA,,0,,0,211,26913,,,,,,,,
+-1,2023-12-24T23:01:00Z,53889,Ao no Exorcist: Shimane Illuminati-hen,True,NYA,,0,,0,190,49855,,,,,,,,
+-1,2023-12-24T23:01:00Z,54142,Cardfight!! Vanguard: Divinez,False,NYA,,0,,0,1,719,,,,,,,,
+-1,2023-12-24T23:01:00Z,54197,Chou Futsuu Ken Chiba Densetsu,False,NYA,,0,,0,3,2846,,,,,,,,
+-1,2023-12-24T23:01:00Z,54265,Kekkon Yubiwa Monogatari,True,NYA,,0,,0,111,23984,1,1,,,,,,
+-1,2023-12-24T23:01:00Z,54449,Ishura,True,NYA,,0,,0,63,16546,,,,,,,,
+-1,2023-12-24T23:01:00Z,54617,Kyuujitsu no Warumono-san,True,NYA,,0,,0,83,15248,,,,,,,,
+-1,2023-12-24T23:01:00Z,54632,Gekai Elise,True,NYA,,0,,0,92,19204,,,,,,,,
+-1,2023-12-24T23:01:00Z,54722,Mahou Shoujo ni Akogarete,True,NYA,,0,,0,105,15142,,,,,,,,
+-1,2023-12-24T23:01:00Z,54754,Hikari no Ou 2nd Season,False,NYA,,0,,0,5,6220,,,,,,,,
+-1,2023-12-24T23:01:00Z,54794,Metallic Rouge,True,NYA,,0,,0,95,24966,,,,,,,,
+-1,2023-12-24T23:01:00Z,54829,Urusei Yatsura (2022) 2nd Season,True,NYA,,0,,0,49,23242,,,,,,,,
+-1,2023-12-24T23:01:00Z,54837,Akuyaku Reijou Level 99: Watashi wa Ura-Boss desu ga Maou dewa Arimasen,True,NYA,,0,,0,122,20735,,,,,,,,
+-1,2023-12-24T23:01:00Z,54869,High Card Season 2,False,NYA,,0,,0,51,17812,,,,,,,,
+-1,2023-12-24T23:01:00Z,55129,Oroka na Tenshi wa Akuma to Odoru,True,NYA,,0,,0,78,19805,,,,,,,,
+-1,2023-12-24T23:01:00Z,55358,Bucchigiri?!,True,NYA,,0,,0,36,13217,,,,,,,,
+-1,2023-12-24T23:01:00Z,55397,Pon no Michi,True,NYA,,0,,0,35,9853,,,,,,,,
+-1,2023-12-24T23:01:00Z,55528,Yuuki Bakuhatsu Bang Bravern,False,NYA,,0,,0,6,1513,,,,,,,,
+-1,2023-12-24T23:01:00Z,55636,Snack Basue,False,NYA,,0,,0,3,1760,,,,,,,,
+-1,2023-12-24T23:01:00Z,55690,Boku no Kokoro no Yabai Yatsu Season 2,True,NYA,,0,,0,405,57629,,,,,,,,
+-1,2023-12-24T23:01:00Z,55774,"Himesama ""Goumon"" no Jikan desu",True,NYA,,0,,0,22,11686,,,,,,,,
+-1,2023-12-24T23:01:00Z,55866,Yubisaki to Renren,True,NYA,,0,,0,296,40451,,,,,,,,
+-1,2023-12-24T23:01:00Z,55973,30-sai made Doutei dato Mahoutsukai ni Nareru Rashii,True,NYA,,0,,0,62,10248,,,,,,,,
+-1,2023-12-24T23:01:00Z,55998,Momochi-san Chi no Ayakashi Ouji,True,NYA,,0,,0,67,11317,,,,,,,,
+-1,2023-12-24T23:01:00Z,56242,Sengoku Youko: Yonaoshi Kyoudai-hen,True,NYA,,0,,0,45,11292,,,,,,,,
+-1,2023-12-24T23:01:00Z,56352,"Loop 7-kaime no Akuyaku Reijou wa, Moto Tekikoku de Jiyuu Kimama na Hanayome Seikatsu wo Mankitsu suru",True,NYA,,0,,0,86,14566,,,,,,,,
+-1,2023-12-24T23:01:00Z,56691,Gekkan Mousou Kagaku,False,NYA,,0,,0,3,2837,,,,,,,,
+-1,2023-12-24T23:01:00Z,56731,Synduality: Noir Part 2,False,NYA,,0,,0,23,5900,,,,,,,,
+-1,2023-12-24T23:01:00Z,56845,"Saikyou Tank no Meikyuu Kouryaku: Tairyoku 9999 no Rare Skill-mochi Tank, Yuusha Party wo Tsuihou sareru",True,NYA,,0,,0,24,8505,,,,,,,,
+-1,2023-12-24T23:01:00Z,57012,Harimaware! Koinu,False,NYA,,0,,0,1,167,,,,,,,,
+-1,2023-12-24T23:01:00Z,57150,Creature Hunters,False,excl,,0,,0,1,143,,,,,,,,
+-1,2023-12-24T23:01:00Z,57180,Yami Shibai 12,False,NYA,,0,,0,2,1728,,,,,,,,
+-1,2023-12-24T23:01:00Z,57436,Heart Cocktail Colorful: Fuyu-hen,False,excl,,19,,14,1,147,,,,,,,,
+0,2024-01-03T22:04:00Z,49613,Chiyu Mahou no Machigatta Tsukaikata,True,NYA,,0,,0,118,27268,,,,,,,,
+0,2024-01-03T22:04:00Z,50392,Mato Seihei no Slave,True,PRE,,1603,,26,640,71456,8,8,,,,,,
+0,2024-01-03T22:04:00Z,50803,Jaku-Chara Tomozaki-kun 2nd Stage,True,AIR,7.24,5755,,52,322,56530,27,27,,,,,,
+0,2024-01-03T22:04:00Z,51648,Nozomanu Fushi no Boukensha,True,NYA,,0,,0,66,19401,1,1,,,,,,
+0,2024-01-03T22:04:00Z,51673,Shaman King: Flowers,True,NYA,,0,,0,60,21027,,,,,,,,
+0,2024-01-03T22:04:00Z,52359,Isekai de Mofumofu Nadenade suru Tame ni Ganbattemasu.,True,PRE,,7021,,168,90,16714,94,94,,,,,,
+0,2024-01-03T22:04:00Z,52482,Sasaki to Pii-chan,True,NYA,,0,,0,24,12150,,,,,,,,
+0,2024-01-03T22:04:00Z,52701,Dungeon Meshi,True,PRE,,1607,,32,197,58854,11,11,,,,,,
+0,2024-01-03T22:04:00Z,52816,Majo to Yajuu,True,PRE,,1015,,18,196,41377,,,,,,,,
+0,2024-01-03T22:04:00Z,53223,Kingdom 5th Season,True,NYA,,0,,0,148,18221,,,,,,,,
+0,2024-01-03T22:04:00Z,53421,Dosanko Gal wa Namara Menkoi,True,NYA,,0,,0,288,45588,,,,,,,,
+0,2024-01-03T22:04:00Z,53488,"Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita 2nd",True,NYA,,0,,0,209,45981,,,,,,,,
+0,2024-01-03T22:04:00Z,53590,Saijaku Tamer wa Gomi Hiroi no Tabi wo Hajimemashita.,True,NYA,,0,,0,75,19316,,,,,,,,
+0,2024-01-03T22:04:00Z,53730,"Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga.",True,NYA,,0,,0,243,32442,,,,,,,,
+0,2024-01-03T22:04:00Z,53889,Ao no Exorcist: Shimane Illuminati-hen,True,NYA,,0,,0,238,60485,,,,,,,,
+0,2024-01-03T22:04:00Z,54142,Cardfight!! Vanguard: Divinez,False,NYA,,0,,0,1,823,,,,,,,,
+0,2024-01-03T22:04:00Z,54197,Chou Futsuu Ken Chiba Densetsu,False,NYA,,0,,0,3,3531,,,,,,,,
+0,2024-01-03T22:04:00Z,54265,Kekkon Yubiwa Monogatari,True,NYA,,0,,0,125,28589,2,2,,,,,,
+0,2024-01-03T22:04:00Z,54449,Ishura,True,AIR,6.86,4280,,99,99,20014,41,41,,,,,,
+0,2024-01-03T22:04:00Z,54617,Kyuujitsu no Warumono-san,True,NYA,,0,,0,111,19157,,,,,,,,
+0,2024-01-03T22:04:00Z,54632,Gekai Elise,True,NYA,,0,,0,127,23309,,,,,,,,
+0,2024-01-03T22:04:00Z,54722,Mahou Shoujo ni Akogarete,True,AIR,7.67,3497,,61,143,18038,59,59,,,,,,
+0,2024-01-03T22:04:00Z,54754,Hikari no Ou 2nd Season,False,NYA,,0,,0,6,6790,,,,,,,,
+0,2024-01-03T22:04:00Z,54794,Metallic Rouge,True,NYA,,0,,0,127,32225,,,,,,,,
+0,2024-01-03T22:04:00Z,54829,Urusei Yatsura (2022) 2nd Season,True,NYA,,0,,0,57,25275,,,,,,,,
+0,2024-01-03T22:04:00Z,54837,Akuyaku Reijou Level 99: Watashi wa Ura-Boss desu ga Maou dewa Arimasen,True,NYA,,0,,0,162,27103,,,,,,,,
+0,2024-01-03T22:04:00Z,54869,High Card Season 2,False,NYA,,0,,0,60,19699,,,,,,,,
+0,2024-01-03T22:04:00Z,55129,Oroka na Tenshi wa Akuma to Odoru,True,NYA,,0,,0,135,28393,,,,,,,,
+0,2024-01-03T22:04:00Z,55358,Bucchigiri?!,True,NYA,,0,,0,46,16822,,,,,,,,
+0,2024-01-03T22:04:00Z,55397,Pon no Michi,True,NYA,,0,,0,47,12236,,,,,,,,
+0,2024-01-03T22:04:00Z,55528,Yuuki Bakuhatsu Bang Bravern,False,NYA,,0,,0,7,1973,,,,,,,,
+0,2024-01-03T22:04:00Z,55636,Snack Basue,False,NYA,,0,,0,5,2451,,,,,,,,
+0,2024-01-03T22:04:00Z,55690,Boku no Kokoro no Yabai Yatsu Season 2,True,PRE,,1513,,45,478,64266,,,,,,,,
+0,2024-01-03T22:04:00Z,55774,"Himesama ""Goumon"" no Jikan desu",True,NYA,,0,,0,32,14881,,,,,,,,
+0,2024-01-03T22:04:00Z,55866,Yubisaki to Renren,True,NYA,,0,,0,345,47293,8,8,,,,,,
+0,2024-01-03T22:04:00Z,55973,30-sai made Doutei dato Mahoutsukai ni Nareru Rashii,True,NYA,,0,,0,76,13054,,,,,,,,
+0,2024-01-03T22:04:00Z,55998,Momochi-san Chi no Ayakashi Ouji,True,NYA,,0,,0,82,14558,,,,,,,,
+0,2024-01-03T22:04:00Z,56242,Sengoku Youko: Yonaoshi Kyoudai-hen,True,NYA,,0,,0,50,14693,,,,,,,,
+0,2024-01-03T22:04:00Z,56352,"Loop 7-kaime no Akuyaku Reijou wa, Moto Tekikoku de Jiyuu Kimama na Hanayome Seikatsu wo Mankitsu suru",True,NYA,,0,,0,105,19293,,,,,,,,
+0,2024-01-03T22:04:00Z,56691,Gekkan Mousou Kagaku,False,NYA,,0,,0,4,3797,,,,,,,,
+0,2024-01-03T22:04:00Z,56731,Synduality: Noir Part 2,False,NYA,,0,,0,24,6681,,,,,,,,
+0,2024-01-03T22:04:00Z,56845,"Saikyou Tank no Meikyuu Kouryaku: Tairyoku 9999 no Rare Skill-mochi Tank, Yuusha Party wo Tsuihou sareru",True,NYA,,0,,0,35,12494,,,,,,,,
+0,2024-01-03T22:04:00Z,57012,Harimaware! Koinu,False,NYA,,0,,0,2,241,,,,,,,,
+0,2024-01-03T22:04:00Z,57150,Creature Hunters,False,excl,,0,,0,1,201,,,,,,,,
+0,2024-01-03T22:04:00Z,57180,Yami Shibai 12,False,NYA,,0,,0,3,2131,,,,,,,,
+0,2024-01-03T22:04:00Z,57436,Heart Cocktail Colorful: Fuyu-hen,False,excl,,31,,29,1,181,,,,,,,,
+1,2024-01-07T21:50:00Z,49613,Chiyu Mahou no Machigatta Tsukaikata,True,AIR,7.51,23422,,110,154,23480,83,83,11711,11711,0,0,0,0
+1,2024-01-07T21:50:00Z,50392,Mato Seihei no Slave,True,AIR,7.25,34160,,692,748,60162,159,167,17080,17080,0,0,0,0
+1,2024-01-07T21:50:00Z,50803,Jaku-Chara Tomozaki-kun 2nd Stage,True,AIR,7.35,21376,,214,348,49415,26,53,10688,10688,0,0,0,0
+1,2024-01-07T21:50:00Z,51648,Nozomanu Fushi no Boukensha,True,PRE,,10324,,118,100,23602,50,51,0,0,0,0,0,0
+1,2024-01-07T21:50:00Z,51673,Shaman King: Flowers,True,NYA,,0,,0,61,21669,,,0,0,0,0,0,0
+1,2024-01-07T21:50:00Z,52359,Isekai de Mofumofu Nadenade suru Tame ni Ganbattemasu.,True,AIR,7.23,11929,,307,118,17420,39,133,5964,5964,0,0,0,0
+1,2024-01-07T21:50:00Z,52482,Sasaki to Pii-chan,True,AIR,7.70,14526,,176,47,11201,105,105,7263,7263,0,0,0,0
+1,2024-01-07T21:50:00Z,52701,Dungeon Meshi,True,AIR,7.70,37574,,333,285,48163,156,167,18787,18787,0,0,0,0
+1,2024-01-07T21:50:00Z,52816,Majo to Yajuu,True,PRE,,1763,,25,215,45864,,,0,0,0,0,0,0
+1,2024-01-07T21:50:00Z,53223,Kingdom 5th Season,True,NYA*,,304,,0,163,18849,,,152,152,0,0,0,0
+1,2024-01-07T21:50:00Z,53421,Dosanko Gal wa Namara Menkoi,True,NYA,,0,,0,313,49925,,,0,0,0,0,0,0
+1,2024-01-07T21:50:00Z,53488,"Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita 2nd",True,AIR,7.15,6026,,63,229,45991,23,23,3013,3013,0,0,0,0
+1,2024-01-07T21:50:00Z,53590,Saijaku Tamer wa Gomi Hiroi no Tabi wo Hajimemashita.,True,NYA,,0,,0,82,21382,,,0,0,0,0,0,0
+1,2024-01-07T21:50:00Z,53730,"Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga.",True,AIR,6.59,20935,,515,298,26240,118,118,10467,10467,0,0,0,0
+1,2024-01-07T21:50:00Z,53889,Ao no Exorcist: Shimane Illuminati-hen,True,AIR,7.52,15238,,108,276,56739,73,73,7619,7619,0,0,0,0
+1,2024-01-07T21:50:00Z,54142,Cardfight!! Vanguard: Divinez,False,NYA,,0,,0,2,927,,,0,0,0,0,0,0
+1,2024-01-07T21:50:00Z,54197,Chou Futsuu Ken Chiba Densetsu,False,AIR,,234,,31,5,3468,,,117,117,0,0,0,0
+1,2024-01-07T21:50:00Z,54265,Kekkon Yubiwa Monogatari,True,AIR,6.95,13983,,333,156,25510,60,62,6991,6991,0,0,0,0
+1,2024-01-07T21:50:00Z,54449,Ishura,True,AIR,7.10,19468,,473,145,20002,82,123,9734,9734,0,0,0,0
+1,2024-01-07T21:50:00Z,54617,Kyuujitsu no Warumono-san,True,AIR,6.86,1513,,41,152,21646,7,7,756,756,0,0,0,0
+1,2024-01-07T21:50:00Z,54632,Gekai Elise,True,NYA,,0,,0,136,25162,,,0,0,0,0,0,0
+1,2024-01-07T21:50:00Z,54722,Mahou Shoujo ni Akogarete,True,AIR,7.59,22834,,564,221,18181,144,203,11417,11417,0,0,0,0
+1,2024-01-07T21:50:00Z,54754,Hikari no Ou 2nd Season,False,NYA,,0,,0,6,7083,,,0,0,0,0,0,0
+1,2024-01-07T21:50:00Z,54794,Metallic Rouge,True,PRE,,1427,,14,135,35691,,,0,0,0,0,0,0
+1,2024-01-07T21:50:00Z,54829,Urusei Yatsura (2022) 2nd Season,True,NYA,,0,,0,62,26361,,,0,0,0,0,0,0
+1,2024-01-07T21:50:00Z,54837,Akuyaku Reijou Level 99: Watashi wa Ura-Boss desu ga Maou dewa Arimasen,True,NYA,,0,,0,178,30035,,,0,0,0,0,0,0
+1,2024-01-07T21:50:00Z,54869,High Card Season 2,False,NYA,,0,,0,67,20728,,,0,0,0,0,0,0
+1,2024-01-07T21:50:00Z,55129,Oroka na Tenshi wa Akuma to Odoru,True,NYA,,0,,0,144,32050,,,0,0,0,0,0,0
+1,2024-01-07T21:50:00Z,55358,Bucchigiri?!,True,NYA,,0,,0,50,18856,,,0,0,0,0,0,0
+1,2024-01-07T21:50:00Z,55397,Pon no Michi,True,AIR,6.52,4626,,349,58,10988,58,58,2313,2313,0,0,0,0
+1,2024-01-07T21:50:00Z,55528,Yuuki Bakuhatsu Bang Bravern,False,NYA,,0,,0,7,2217,,,0,0,0,0,0,0
+1,2024-01-07T21:50:00Z,55636,Snack Basue,False,NYA,,0,,0,7,2763,,,0,0,0,0,0,0
+1,2024-01-07T21:50:00Z,55690,Boku no Kokoro no Yabai Yatsu Season 2,True,AIR,8.70,22429,,115,579,53583,127,127,11214,11214,0,0,0,0
+1,2024-01-07T21:50:00Z,55774,"Himesama ""Goumon"" no Jikan desu",True,NYA,,0,,0,36,16790,,,0,0,0,0,0,0
+1,2024-01-07T21:50:00Z,55866,Yubisaki to Renren,True,AIR,8.29,22562,,179,451,42005,165,173,11281,11281,0,0,0,0
+1,2024-01-07T21:50:00Z,55973,30-sai made Doutei dato Mahoutsukai ni Nareru Rashii,True,NYA,,0,,0,82,14410,,,0,0,0,0,0,0
+1,2024-01-07T21:50:00Z,55998,Momochi-san Chi no Ayakashi Ouji,True,AIR,6.55,7808,,522,100,12558,52,52,3904,3904,0,0,0,0
+1,2024-01-07T21:50:00Z,56242,Sengoku Youko: Yonaoshi Kyoudai-hen,True,NYA,,0,,0,53,16322,,,0,0,0,0,0,0
+1,2024-01-07T21:50:00Z,56352,"Loop 7-kaime no Akuyaku Reijou wa, Moto Tekikoku de Jiyuu Kimama na Hanayome Seikatsu wo Mankitsu suru",True,AIR,7.60,5797,,56,141,19734,26,26,2898,2898,0,0,0,0
+1,2024-01-07T21:50:00Z,56691,Gekkan Mousou Kagaku,False,NYA,,0,,0,4,4248,,,0,0,0,0,0,0
+1,2024-01-07T21:50:00Z,56731,Synduality: Noir Part 2,False,NYA,,0,,0,25,7115,,,0,0,0,0,0,0
+1,2024-01-07T21:50:00Z,56845,"Saikyou Tank no Meikyuu Kouryaku: Tairyoku 9999 no Rare Skill-mochi Tank, Yuusha Party wo Tsuihou sareru",True,AIR,6.76,10615,,192,37,11334,45,45,5307,5307,0,0,0,0
+1,2024-01-07T21:50:00Z,57012,Harimaware! Koinu,False,AIR,,14,,22,2,243,,,7,7,0,0,0,0
+1,2024-01-07T21:50:00Z,57150,Creature Hunters,False,excl,,0,,0,1,217,,,0,0,0,0,0,0
+1,2024-01-07T21:50:00Z,57180,Yami Shibai 12,False,NYA,,0,,0,4,2333,,,0,0,0,0,0,0
+1,2024-01-07T21:50:00Z,57436,Heart Cocktail Colorful: Fuyu-hen,False,excl,,33,,32,1,187,,,16,16,0,0,0,0
+2,2024-01-14T22:00:00Z,49613,Chiyu Mahou no Machigatta Tsukaikata,True,AIR,7.59,38901,,279,186,23694,161,161,21800,9725,12075,0,0,0
+2,2024-01-14T22:00:00Z,50392,Mato Seihei no Slave,True,AIR,7.15,48421,,1541,812,59438,304,312,34905,12105,22800,0,0,0
+2,2024-01-14T22:00:00Z,50803,Jaku-Chara Tomozaki-kun 2nd Stage,True,AIR,7.28,28611,,433,359,47521,88,115,13752,7152,6600,0,0,0
+2,2024-01-14T22:00:00Z,51648,Nozomanu Fushi no Boukensha,True,AIR,7.39,26667,,338,129,19306,126,127,16116,6666,9450,0,0,0
+2,2024-01-14T22:00:00Z,51673,Shaman King: Flowers,True,AIR,6.92,4082,,126,70,19145,22,22,2670,1020,1650,0,0,0
+2,2024-01-14T22:00:00Z,52359,Isekai de Mofumofu Nadenade suru Tame ni Ganbattemasu.,True,AIR,7.37,20309,,664,140,15808,94,188,12127,5077,7050,0,0,0
+2,2024-01-14T22:00:00Z,52482,Sasaki to Pii-chan,True,AIR,7.71,23998,,457,67,12785,200,200,20999,5999,15000,0,0,0
+2,2024-01-14T22:00:00Z,52701,Dungeon Meshi,True,AIR,7.71,57416,,838,358,46821,290,301,36104,14354,21750,0,0,0
+2,2024-01-14T22:00:00Z,52816,Majo to Yajuu,True,AIR,7.41,24455,,429,281,40013,114,114,14663,6113,8550,0,0,0
+2,2024-01-14T22:00:00Z,53223,Kingdom 5th Season,True,AIR,8.43,2908,,38,182,17499,22,22,2377,727,1650,0,0,0
+2,2024-01-14T22:00:00Z,53421,Dosanko Gal wa Namara Menkoi,True,AIR,7.37,33403,,666,376,38578,147,147,19375,8350,11025,0,0,0
+2,2024-01-14T22:00:00Z,53488,"Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita 2nd",True,AIR,7.24,25389,,313,243,38319,62,62,10997,6347,4650,0,0,0
+2,2024-01-14T22:00:00Z,53590,Saijaku Tamer wa Gomi Hiroi no Tabi wo Hajimemashita.,True,AIR,7.24,12107,,237,102,18604,81,81,9101,3026,6075,0,0,0
+2,2024-01-14T22:00:00Z,53730,"Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga.",True,AIR,6.56,30818,,1060,317,25573,198,198,22554,7704,14850,0,0,0
+2,2024-01-14T22:00:00Z,53889,Ao no Exorcist: Shimane Illuminati-hen,True,AIR,7.47,29969,,344,317,53881,140,140,17992,7492,10500,0,0,0
+2,2024-01-14T22:00:00Z,54142,Cardfight!! Vanguard: Divinez,False,AIR,,392,,52,4,819,5,5,473,98,375,0,0,0
+2,2024-01-14T22:00:00Z,54197,Chou Futsuu Ken Chiba Densetsu,False,AIR,5.41,503,,186,5,3296,5,5,500,125,375,0,0,0
+2,2024-01-14T22:00:00Z,54265,Kekkon Yubiwa Monogatari,True,AIR,6.80,24638,,995,182,24557,120,122,15159,6159,9000,0,0,0
+2,2024-01-14T22:00:00Z,54449,Ishura,True,AIR,6.95,25465,,1232,165,21300,177,218,19641,6366,13275,0,0,0
+2,2024-01-14T22:00:00Z,54617,Kyuujitsu no Warumono-san,True,AIR,7.16,15520,,613,188,19246,75,75,9505,3880,5625,0,0,0
+2,2024-01-14T22:00:00Z,54632,Gekai Elise,True,AIR,7.16,13717,,316,174,20451,73,73,8904,3429,5475,0,0,0
+2,2024-01-14T22:00:00Z,54722,Mahou Shoujo ni Akogarete,True,AIR,7.56,33040,,1107,290,20098,292,351,30160,8260,21900,0,0,0
+2,2024-01-14T22:00:00Z,54754,Hikari no Ou 2nd Season,False,AIR,6.44,739,,23,8,6840,9,9,859,184,675,0,0,0
+2,2024-01-14T22:00:00Z,54794,Metallic Rouge,True,AIR,7.23,22099,,506,183,29791,172,172,18424,5524,12900,0,0,0
+2,2024-01-14T22:00:00Z,54829,Urusei Yatsura (2022) 2nd Season,True,AIR,7.77,7979,,87,71,21490,54,54,6044,1994,4050,0,0,0
+2,2024-01-14T22:00:00Z,54837,Akuyaku Reijou Level 99: Watashi wa Ura-Boss desu ga Maou dewa Arimasen,True,AIR,7.31,22319,,322,216,23837,99,99,13004,5579,7425,0,0,0
+2,2024-01-14T22:00:00Z,54869,High Card Season 2,False,AIR,7.25,7740,,129,73,16568,26,26,3885,1935,1950,0,0,0
+2,2024-01-14T22:00:00Z,55129,Oroka na Tenshi wa Akuma to Odoru,True,AIR,6.66,20882,,925,167,25504,87,87,11745,5220,6525,0,0,0
+2,2024-01-14T22:00:00Z,55358,Bucchigiri?!,True,AIR,7.56,7910,,106,96,17948,60,60,6477,1977,4500,0,0,0
+2,2024-01-14T22:00:00Z,55397,Pon no Michi,True,AIR,6.47,6984,,776,69,10915,91,91,8571,1746,6825,0,0,0
+2,2024-01-14T22:00:00Z,55528,Yuuki Bakuhatsu Bang Bravern,False,AIR,6.63,1283,,115,12,2340,45,45,3695,320,3375,0,0,0
+2,2024-01-14T22:00:00Z,55636,Snack Basue,False,AIR,5.46,1543,,356,7,2410,31,31,2710,385,2325,0,0,0
+2,2024-01-14T22:00:00Z,55690,Boku no Kokoro no Yabai Yatsu Season 2,True,AIR,8.69,41991,,222,701,46707,256,256,29697,10497,19200,0,0,0
+2,2024-01-14T22:00:00Z,55774,"Himesama ""Goumon"" no Jikan desu",True,AIR,7.01,13277,,674,51,12867,97,97,10594,3319,7275,0,0,0
+2,2024-01-14T22:00:00Z,55866,Yubisaki to Renren,True,AIR,8.33,47872,,552,636,42824,350,358,38218,11968,26250,0,0,0
+2,2024-01-14T22:00:00Z,55973,30-sai made Doutei dato Mahoutsukai ni Nareru Rashii,True,AIR,7.64,9211,,364,131,11987,68,68,7402,2302,5100,0,0,0
+2,2024-01-14T22:00:00Z,55998,Momochi-san Chi no Ayakashi Ouji,True,AIR,6.49,11819,,1110,111,12394,85,85,9329,2954,6375,0,0,0
+2,2024-01-14T22:00:00Z,56242,Sengoku Youko: Yonaoshi Kyoudai-hen,True,AIR,7.05,11677,,457,71,13237,67,67,7944,2919,5025,0,0,0
+2,2024-01-14T22:00:00Z,56352,"Loop 7-kaime no Akuyaku Reijou wa, Moto Tekikoku de Jiyuu Kimama na Hanayome Seikatsu wo Mankitsu suru",True,AIR,7.81,27700,,247,203,18201,129,129,16600,6925,9675,0,0,0
+2,2024-01-14T22:00:00Z,56691,Gekkan Mousou Kagaku,False,AIR,5.50,2206,,539,7,3454,20,20,2051,551,1500,0,0,0
+2,2024-01-14T22:00:00Z,56731,Synduality: Noir Part 2,False,AIR,7.06,3060,,76,27,5608,16,16,1965,765,1200,0,0,0
+2,2024-01-14T22:00:00Z,56845,"Saikyou Tank no Meikyuu Kouryaku: Tairyoku 9999 no Rare Skill-mochi Tank, Yuusha Party wo Tsuihou sareru",True,AIR,6.71,20150,,695,49,10716,79,79,10962,5037,5925,0,0,0
+2,2024-01-14T22:00:00Z,57012,Harimaware! Koinu,False,AIR,,39,,56,2,275,,,9,9,0,0,0,0
+2,2024-01-14T22:00:00Z,57150,Creature Hunters,False,excl,,0,,0,1,236,,,0,0,0,0,0,0
+2,2024-01-14T22:00:00Z,57180,Yami Shibai 12,False,AIR,,63,,7,6,2504,,,15,15,0,0,0,0
+2,2024-01-14T22:00:00Z,57315,"Meitou ""Isekai no Yu"" Kaitakuki: Around 40 Onsen Mania no Tensei Saki wa, Nonbiri Onsen Tengoku deshita",False,AIR,6.25,1275,,52,53,13074,3,3,543,318,225,0,0,0
+2,2024-01-14T22:00:00Z,57436,Heart Cocktail Colorful: Fuyu-hen,False,excl,,35,,40,1,189,,,8,8,0,0,0,0
+3,2024-01-21T22:00:00Z,49613,Chiyu Mahou no Machigatta Tsukaikata,True,AIR,7.62,48668,,431,221,25092,64,225,52684,24334,0,28350,0,0
+3,2024-01-21T22:00:00Z,50392,Mato Seihei no Slave,True,AIR,7.05,54497,,2193,852,60274,94,406,45623,27248,0,18375,0,0
+3,2024-01-21T22:00:00Z,50803,Jaku-Chara Tomozaki-kun 2nd Stage,True,AIR,7.25,32116,,659,373,47083,29,144,37933,16058,0,21875,0,0
+3,2024-01-21T22:00:00Z,51648,Nozomanu Fushi no Boukensha,True,AIR,7.43,32904,,466,151,19885,45,172,41477,16452,0,25025,0,0
+3,2024-01-21T22:00:00Z,51673,Shaman King: Flowers,True,AIR,6.95,5290,,177,77,18700,18,40,19270,2645,0,16625,0,0
+3,2024-01-21T22:00:00Z,52359,Isekai de Mofumofu Nadenade suru Tame ni Ganbattemasu.,True,AIR,7.33,23185,,953,162,16149,34,222,34867,11592,0,23275,0,0
+3,2024-01-21T22:00:00Z,52482,Sasaki to Pii-chan,True,AIR,7.64,28116,,735,76,14290,77,277,42758,14058,0,28700,0,0
+3,2024-01-21T22:00:00Z,52701,Dungeon Meshi,True,AIR,7.71,67411,,1288,404,47708,121,422,63630,33705,0,29925,0,0
+3,2024-01-21T22:00:00Z,52816,Majo to Yajuu,True,AIR,7.32,33539,,944,319,40199,68,182,39869,16769,0,23100,0,0
+3,2024-01-21T22:00:00Z,53223,Kingdom 5th Season,True,AIR,8.64,5634,,75,199,16271,28,50,49017,2817,0,46200,0,0
+3,2024-01-21T22:00:00Z,53421,Dosanko Gal wa Namara Menkoi,True,AIR,7.35,41572,,1143,425,38753,101,248,44411,20786,0,23625,0,0
+3,2024-01-21T22:00:00Z,53488,"Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita 2nd",True,AIR,7.18,29927,,571,259,37990,32,94,35613,14963,0,20650,0,0
+3,2024-01-21T22:00:00Z,53590,Saijaku Tamer wa Gomi Hiroi no Tabi wo Hajimemashita.,True,AIR,7.24,17834,,518,128,18056,51,132,30617,8917,0,21700,0,0
+3,2024-01-21T22:00:00Z,53730,"Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga.",True,AIR,6.50,35538,,1528,341,25937,60,258,26519,17769,0,8750,0,0
+3,2024-01-21T22:00:00Z,53889,Ao no Exorcist: Shimane Illuminati-hen,True,AIR,7.41,34631,,575,341,54650,49,189,41990,17315,0,24675,0,0
+3,2024-01-21T22:00:00Z,54142,Cardfight!! Vanguard: Divinez,False,AIR,6.51,592,,76,4,808,3,8,9221,296,0,8925,0,0
+3,2024-01-21T22:00:00Z,54197,Chou Futsuu Ken Chiba Densetsu,False,AIR,5.29,562,,254,5,3299,0,5,-12144,281,0,-12425,0,0
+3,2024-01-21T22:00:00Z,54265,Kekkon Yubiwa Monogatari,True,AIR,6.70,28193,,1567,199,24931,44,166,26346,14096,0,12250,0,0
+3,2024-01-21T22:00:00Z,54449,Ishura,True,AIR,6.80,27091,,2067,181,22063,54,272,27545,13545,0,14000,0,0
+3,2024-01-21T22:00:00Z,54617,Kyuujitsu no Warumono-san,True,AIR,7.14,18861,,1030,212,19889,32,107,29380,9430,0,19950,0,0
+3,2024-01-21T22:00:00Z,54632,Gekai Elise,True,AIR,7.20,18306,,508,187,20210,40,113,30153,9153,0,21000,0,0
+3,2024-01-21T22:00:00Z,54722,Mahou Shoujo ni Akogarete,True,AIR,7.60,39121,,1490,369,21985,134,485,47560,19560,0,28000,0,0
+3,2024-01-21T22:00:00Z,54754,Hikari no Ou 2nd Season,False,AIR,6.56,2947,,112,9,5565,20,29,11272,1473,0,9799,0,0
+3,2024-01-21T22:00:00Z,54794,Metallic Rouge,True,AIR,7.20,28280,,1033,213,30101,130,302,35140,14140,0,21000,0,0
+3,2024-01-21T22:00:00Z,54829,Urusei Yatsura (2022) 2nd Season,True,AIR,7.77,10617,,122,77,20403,32,86,36283,5308,0,30975,0,0
+3,2024-01-21T22:00:00Z,54837,Akuyaku Reijou Level 99: Watashi wa Ura-Boss desu ga Maou dewa Arimasen,True,AIR,7.47,31435,,432,258,24247,96,195,41442,15717,0,25725,0,0
+3,2024-01-21T22:00:00Z,54869,High Card Season 2,False,AIR,7.26,9331,,201,78,16320,18,44,26715,4665,0,22050,0,0
+3,2024-01-21T22:00:00Z,55129,Oroka na Tenshi wa Akuma to Odoru,True,AIR,6.51,24589,,1944,178,25941,59,146,21219,12294,0,8925,0,0
+3,2024-01-21T22:00:00Z,55358,Bucchigiri?!,True,AIR,7.59,17736,,363,146,17996,99,159,36693,8868,0,27825,0,0
+3,2024-01-21T22:00:00Z,55397,Pon no Michi,True,AIR,6.39,7584,,1118,76,11253,22,113,10617,3792,0,6825,0,0
+3,2024-01-21T22:00:00Z,55528,Yuuki Bakuhatsu Bang Bravern,False,AIR,7.05,2732,,264,21,2500,59,104,19741,1366,0,18375,0,0
+3,2024-01-21T22:00:00Z,55636,Snack Basue,False,AIR,5.43,2026,,586,10,2324,15,46,-8962,1013,0,-9975,0,0
+3,2024-01-21T22:00:00Z,55690,Boku no Kokoro no Yabai Yatsu Season 2,True,AIR,8.71,49708,,286,800,46332,138,394,72279,24854,0,47425,0,0
+3,2024-01-21T22:00:00Z,55774,"Himesama ""Goumon"" no Jikan desu",True,AIR,6.91,15470,,1232,63,13117,57,154,23660,7735,0,15925,0,0
+3,2024-01-21T22:00:00Z,55866,Yubisaki to Renren,True,AIR,8.30,59253,,873,739,45718,117,475,69876,29626,0,40250,0,0
+3,2024-01-21T22:00:00Z,55973,30-sai made Doutei dato Mahoutsukai ni Nareru Rashii,True,AIR,7.67,13046,,585,158,11958,38,106,35748,6523,0,29225,0,0
+3,2024-01-21T22:00:00Z,55998,Momochi-san Chi no Ayakashi Ouji,True,AIR,6.45,13227,,1542,118,12739,20,105,14488,6613,0,7875,0,0
+3,2024-01-21T22:00:00Z,56242,Sengoku Youko: Yonaoshi Kyoudai-hen,True,AIR,6.98,13782,,869,73,13308,49,116,24041,6891,0,17150,0,0
+3,2024-01-21T22:00:00Z,56352,"Loop 7-kaime no Akuyaku Reijou wa, Moto Tekikoku de Jiyuu Kimama na Hanayome Seikatsu wo Mankitsu suru",True,AIR,7.87,35934,,346,254,19697,78,207,50692,17967,0,32725,0,0
+3,2024-01-21T22:00:00Z,56691,Gekkan Mousou Kagaku,False,AIR,5.25,2437,,914,8,3421,11,31,-11907,1218,0,-13125,0,0
+3,2024-01-21T22:00:00Z,56731,Synduality: Noir Part 2,False,AIR,7.08,3746,,106,30,5679,16,32,20773,1873,0,18900,0,0
+3,2024-01-21T22:00:00Z,56845,"Saikyou Tank no Meikyuu Kouryaku: Tairyoku 9999 no Rare Skill-mochi Tank, Yuusha Party wo Tsuihou sareru",True,AIR,6.61,23310,,1190,54,11045,29,108,22330,11655,0,10675,0,0
+3,2024-01-21T22:00:00Z,57012,Harimaware! Koinu,False,AIR,,70,,74,3,288,,,-104965,35,0,-105000,0,0
+3,2024-01-21T22:00:00Z,57150,Creature Hunters,False,excl,,0,,0,1,255,,,-105000,0,0,-105000,0,0
+3,2024-01-21T22:00:00Z,57180,Yami Shibai 12,False,AIR,6.17,850,,61,6,2125,12,12,3400,425,0,2975,0,0
+3,2024-01-21T22:00:00Z,57315,"Meitou ""Isekai no Yu"" Kaitakuki: Around 40 Onsen Mania no Tensei Saki wa, Nonbiri Onsen Tengoku deshita",False,AIR,6.07,4559,,269,62,12485,21,24,3504,2279,0,1225,0,0
+3,2024-01-21T22:00:00Z,57436,Heart Cocktail Colorful: Fuyu-hen,False,excl,,36,,48,1,196,,,-104982,18,0,-105000,0,0
+4,2024-01-28T22:00:00Z,49613,Chiyu Mahou no Machigatta Tsukaikata,True,AIR,7.62,56539,,636,254,26713,125,286,20965,14134,9375,0,-2544,0
+4,2024-01-28T22:00:00Z,50392,Mato Seihei no Slave,True,AIR,6.99,58467,,2846,892,61606,177,489,16507,14616,13275,0,-11384,0
+4,2024-01-28T22:00:00Z,50803,Jaku-Chara Tomozaki-kun 2nd Stage,True,AIR,7.20,34332,,893,387,46987,73,188,10486,8583,5475,0,-3572,0
+4,2024-01-28T22:00:00Z,51648,Nozomanu Fushi no Boukensha,True,AIR,7.45,37496,,610,175,21011,108,235,15034,9374,8100,0,-2440,0
+4,2024-01-28T22:00:00Z,51673,Shaman King: Flowers,True,AIR,6.93,5759,,217,78,18612,30,52,2821,1439,2250,0,-868,0
+4,2024-01-28T22:00:00Z,52359,Isekai de Mofumofu Nadenade suru Tame ni Ganbattemasu.,True,AIR,7.28,24877,,1239,173,16521,76,264,6963,6219,5700,0,-4956,0
+4,2024-01-28T22:00:00Z,52482,Sasaki to Pii-chan,True,AIR,7.56,31426,,1096,87,16513,138,338,13822,7856,10350,0,-4384,0
+4,2024-01-28T22:00:00Z,52701,Dungeon Meshi,True,AIR,7.71,75078,,1695,473,49645,229,530,29164,18769,17175,0,-6780,0
+4,2024-01-28T22:00:00Z,52816,Majo to Yajuu,True,AIR,7.25,37990,,1526,352,41661,122,236,12543,9497,9150,0,-6104,0
+4,2024-01-28T22:00:00Z,53223,Kingdom 5th Season,True,AIR,8.67,6670,,103,211,16102,50,72,5005,1667,3750,0,-412,0
+4,2024-01-28T22:00:00Z,53421,Dosanko Gal wa Namara Menkoi,True,AIR,7.30,47117,,1632,456,39726,179,326,18676,11779,13425,0,-6528,0
+4,2024-01-28T22:00:00Z,53488,"Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita 2nd",True,AIR,7.11,32948,,879,267,37792,57,119,8996,8237,4275,0,-3516,0
+4,2024-01-28T22:00:00Z,53590,Saijaku Tamer wa Gomi Hiroi no Tabi wo Hajimemashita.,True,AIR,7.24,20938,,758,144,18741,118,199,11052,5234,8850,0,-3032,0
+4,2024-01-28T22:00:00Z,53730,"Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga.",True,AIR,6.43,38505,,1974,359,26211,109,307,9905,9626,8175,0,-7896,0
+4,2024-01-28T22:00:00Z,53889,Ao no Exorcist: Shimane Illuminati-hen,True,AIR,7.38,37368,,802,378,55604,94,234,13184,9342,7050,0,-3208,0
+4,2024-01-28T22:00:00Z,54142,Cardfight!! Vanguard: Divinez,False,AIR,6.58,664,,92,4,823,5,10,173,166,375,0,-368,0
+4,2024-01-28T22:00:00Z,54197,Chou Futsuu Ken Chiba Densetsu,False,AIR,5.15,592,,297,6,3316,0,5,-1040,148,0,0,-1188,0
+4,2024-01-28T22:00:00Z,54265,Kekkon Yubiwa Monogatari,True,AIR,6.61,30602,,2096,205,25425,81,203,5341,7650,6075,0,-8384,0
+4,2024-01-28T22:00:00Z,54449,Ishura,True,AIR,6.69,27877,,2769,188,23186,97,315,3168,6969,7275,0,-11076,0
+4,2024-01-28T22:00:00Z,54617,Kyuujitsu no Warumono-san,True,AIR,7.11,20480,,1422,225,20753,64,139,4232,5120,4800,0,-5688,0
+4,2024-01-28T22:00:00Z,54632,Gekai Elise,True,AIR,7.25,21200,,702,209,20505,80,153,8492,5300,6000,0,-2808,0
+4,2024-01-28T22:00:00Z,54722,Mahou Shoujo ni Akogarete,True,AIR,7.61,43710,,1720,440,23971,239,590,21972,10927,17925,0,-6880,0
+4,2024-01-28T22:00:00Z,54754,Hikari no Ou 2nd Season,False,AIR,6.49,3374,,181,8,5344,29,38,2294,843,2175,0,-724,0
+4,2024-01-28T22:00:00Z,54794,Metallic Rouge,True,AIR,7.11,31486,,1656,229,32074,224,396,18047,7871,16800,0,-6624,0
+4,2024-01-28T22:00:00Z,54829,Urusei Yatsura (2022) 2nd Season,True,AIR,7.75,11650,,165,86,20201,64,118,7052,2912,4800,0,-660,0
+4,2024-01-28T22:00:00Z,54837,Akuyaku Reijou Level 99: Watashi wa Ura-Boss desu ga Maou dewa Arimasen,True,AIR,7.49,37501,,593,292,24996,165,264,19378,9375,12375,0,-2372,0
+4,2024-01-28T22:00:00Z,54869,High Card Season 2,False,AIR,7.25,10169,,259,81,16395,31,57,3831,2542,2325,0,-1036,0
+4,2024-01-28T22:00:00Z,55129,Oroka na Tenshi wa Akuma to Odoru,True,AIR,6.44,26790,,2679,193,26447,98,185,3331,6697,7350,0,-10716,0
+4,2024-01-28T22:00:00Z,55358,Bucchigiri?!,True,AIR,7.51,22653,,744,182,19682,181,241,16262,5663,13575,0,-2976,0
+4,2024-01-28T22:00:00Z,55397,Pon no Michi,True,AIR,6.34,7886,,1360,84,11603,52,143,431,1971,3900,0,-5440,0
+4,2024-01-28T22:00:00Z,55528,Yuuki Bakuhatsu Bang Bravern,False,AIR,7.16,3677,,364,30,3014,100,145,6963,919,7500,0,-1456,0
+4,2024-01-28T22:00:00Z,55636,Snack Basue,False,AIR,5.46,2186,,712,10,2403,29,60,-127,546,2175,0,-2848,0
+4,2024-01-28T22:00:00Z,55690,Boku no Kokoro no Yabai Yatsu Season 2,True,AIR,8.73,55364,,350,913,46513,264,520,32241,13841,19800,0,-1400,0
+4,2024-01-28T22:00:00Z,55774,"Himesama ""Goumon"" no Jikan desu",True,AIR,6.85,16766,,1696,72,13812,99,196,4832,4191,7425,0,-6784,0
+4,2024-01-28T22:00:00Z,55866,Yubisaki to Renren,True,AIR,8.28,67022,,1185,849,48329,239,597,29940,16755,17925,0,-4740,0
+4,2024-01-28T22:00:00Z,55973,30-sai made Doutei dato Mahoutsukai ni Nareru Rashii,True,AIR,7.66,15213,,664,181,12447,76,144,6847,3803,5700,0,-2656,0
+4,2024-01-28T22:00:00Z,55998,Momochi-san Chi no Ayakashi Ouji,True,AIR,6.40,13974,,1906,123,13101,37,122,-1356,3493,2775,0,-7624,0
+4,2024-01-28T22:00:00Z,56242,Sengoku Youko: Yonaoshi Kyoudai-hen,True,AIR,6.88,14594,,1308,74,13944,89,156,5091,3648,6675,0,-5232,0
+4,2024-01-28T22:00:00Z,56352,"Loop 7-kaime no Akuyaku Reijou wa, Moto Tekikoku de Jiyuu Kimama na Hanayome Seikatsu wo Mankitsu suru",True,AIR,7.88,41975,,490,305,21476,139,268,18958,10493,10425,0,-1960,0
+4,2024-01-28T22:00:00Z,56691,Gekkan Mousou Kagaku,False,AIR,5.13,2456,,1158,8,3482,22,42,-2368,614,1650,0,-4632,0
+4,2024-01-28T22:00:00Z,56731,Synduality: Noir Part 2,False,AIR,7.09,4105,,129,34,5684,29,45,2685,1026,2175,0,-516,0
+4,2024-01-28T22:00:00Z,56845,"Saikyou Tank no Meikyuu Kouryaku: Tairyoku 9999 no Rare Skill-mochi Tank, Yuusha Party wo Tsuihou sareru",True,AIR,6.52,25088,,1717,60,11344,53,132,3379,6272,3975,0,-6868,0
+4,2024-01-28T22:00:00Z,57012,Harimaware! Koinu,False,AIR,,77,,83,5,298,,,-313,19,0,0,-332,0
+4,2024-01-28T22:00:00Z,57150,Creature Hunters,False,excl,,0,,0,1,270,,,0,0,0,0,0,0
+4,2024-01-28T22:00:00Z,57180,Yami Shibai 12,False,AIR,6.04,1056,,73,6,2116,23,23,1697,264,1725,0,-292,0
+4,2024-01-28T22:00:00Z,57315,"Meitou ""Isekai no Yu"" Kaitakuki: Around 40 Onsen Mania no Tensei Saki wa, Nonbiri Onsen Tengoku deshita",False,AIR,5.89,6038,,443,70,12371,36,39,2437,1509,2700,0,-1772,0
+4,2024-01-28T22:00:00Z,57436,Heart Cocktail Colorful: Fuyu-hen,False,excl,,38,,51,1,197,,,-195,9,0,0,-204,0
+5,2024-02-04T22:00:00Z,49613,Chiyu Mahou no Machigatta Tsukaikata,True,AIR,7.60,62655,,815,282,27944,60,346,35557,31327,0,0,0,4230
+5,2024-02-04T22:00:00Z,50392,Mato Seihei no Slave,True,AIR,6.94,61094,,3403,929,62447,59,548,44482,30547,0,0,0,13935
+5,2024-02-04T22:00:00Z,50803,Jaku-Chara Tomozaki-kun 2nd Stage,True,AIR,7.18,35886,,1084,401,47076,65,253,23958,17943,0,0,0,6015
+5,2024-02-04T22:00:00Z,51648,Nozomanu Fushi no Boukensha,True,AIR,7.47,41169,,713,194,21836,49,284,23494,20584,0,0,0,2910
+5,2024-02-04T22:00:00Z,51673,Shaman King: Flowers,True,AIR,6.89,6116,,272,83,18584,7,59,4303,3058,0,0,0,1245
+5,2024-02-04T22:00:00Z,52359,Isekai de Mofumofu Nadenade suru Tame ni Ganbattemasu.,True,AIR,7.24,26154,,1440,185,16838,39,303,15852,13077,0,0,0,2775
+5,2024-02-04T22:00:00Z,52482,Sasaki to Pii-chan,True,AIR,7.49,33462,,1405,96,17402,79,417,18171,16731,0,0,0,1440
+5,2024-02-04T22:00:00Z,52701,Dungeon Meshi,True,AIR,7.71,80683,,2085,527,50703,90,620,48246,40341,0,0,0,7905
+5,2024-02-04T22:00:00Z,52816,Majo to Yajuu,True,AIR,7.21,40421,,2082,377,42669,61,297,25865,20210,0,0,0,5655
+5,2024-02-04T22:00:00Z,53223,Kingdom 5th Season,True,AIR,8.68,7379,,121,222,16101,23,95,7019,3689,0,0,0,3330
+5,2024-02-04T22:00:00Z,53421,Dosanko Gal wa Namara Menkoi,True,AIR,7.28,51237,,2007,493,40737,74,400,33013,25618,0,0,0,7395
+5,2024-02-04T22:00:00Z,53488,"Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita 2nd",True,AIR,7.04,34760,,1246,272,37916,20,139,21460,17380,0,0,0,4080
+5,2024-02-04T22:00:00Z,53590,Saijaku Tamer wa Gomi Hiroi no Tabi wo Hajimemashita.,True,AIR,7.26,23325,,978,153,19366,52,251,13957,11662,0,0,0,2295
+5,2024-02-04T22:00:00Z,53730,"Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga.",True,AIR,6.38,40600,,2387,369,26655,43,350,25835,20300,0,0,0,5535
+5,2024-02-04T22:00:00Z,53889,Ao no Exorcist: Shimane Illuminati-hen,True,AIR,7.36,39387,,1003,395,56444,41,275,25618,19693,0,0,0,5925
+5,2024-02-04T22:00:00Z,54142,Cardfight!! Vanguard: Divinez,False,AIR,6.56,708,,108,4,854,3,13,414,354,0,0,0,60
+5,2024-02-04T22:00:00Z,54197,Chou Futsuu Ken Chiba Densetsu,False,AIR,5.03,597,,327,7,3352,0,5,403,298,0,0,0,105
+5,2024-02-04T22:00:00Z,54265,Kekkon Yubiwa Monogatari,True,AIR,6.55,32161,,2532,216,25902,36,239,19320,16080,0,0,0,3240
+5,2024-02-04T22:00:00Z,54449,Ishura,True,AIR,6.62,28318,,3340,196,23852,37,352,17099,14159,0,0,0,2940
+5,2024-02-04T22:00:00Z,54617,Kyuujitsu no Warumono-san,True,AIR,7.13,22141,,1727,238,21999,21,160,14640,11070,0,0,0,3570
+5,2024-02-04T22:00:00Z,54632,Gekai Elise,True,AIR,7.29,23231,,846,225,20784,43,196,14990,11615,0,0,0,3375
+5,2024-02-04T22:00:00Z,54722,Mahou Shoujo ni Akogarete,True,AIR,7.59,46990,,2013,506,25177,105,695,31085,23495,0,0,0,7590
+5,2024-02-04T22:00:00Z,54754,Hikari no Ou 2nd Season,False,AIR,6.38,3583,,236,10,5315,14,52,1941,1791,0,0,0,150
+5,2024-02-04T22:00:00Z,54794,Metallic Rouge,True,AIR,7.02,32634,,2342,249,33081,72,468,20052,16317,0,0,0,3735
+5,2024-02-04T22:00:00Z,54829,Urusei Yatsura (2022) 2nd Season,True,AIR,7.73,12283,,200,84,20185,39,157,7401,6141,0,0,0,1260
+5,2024-02-04T22:00:00Z,54837,Akuyaku Reijou Level 99: Watashi wa Ura-Boss desu ga Maou dewa Arimasen,True,AIR,7.49,41931,,735,323,25629,70,334,25810,20965,0,0,0,4845
+5,2024-02-04T22:00:00Z,54869,High Card Season 2,False,AIR,7.23,10758,,322,83,16503,15,72,6624,5379,0,0,0,1245
+5,2024-02-04T22:00:00Z,55129,Oroka na Tenshi wa Akuma to Odoru,True,AIR,6.38,27994,,3340,201,27062,42,227,17012,13997,0,0,0,3015
+5,2024-02-04T22:00:00Z,55358,Bucchigiri?!,True,AIR,7.40,25495,,1133,196,20525,35,276,15687,12747,0,0,0,2940
+5,2024-02-04T22:00:00Z,55397,Pon no Michi,True,AIR,6.32,8037,,1519,87,11948,23,166,5323,4018,0,0,0,1305
+5,2024-02-04T22:00:00Z,55528,Yuuki Bakuhatsu Bang Bravern,False,AIR,7.15,4146,,439,35,3318,21,166,2598,2073,0,0,0,525
+5,2024-02-04T22:00:00Z,55636,Snack Basue,False,AIR,5.44,2261,,812,10,2450,8,68,1280,1130,0,0,0,150
+5,2024-02-04T22:00:00Z,55690,Boku no Kokoro no Yabai Yatsu Season 2,True,AIR,8.72,59702,,383,1022,47039,108,628,45181,29851,0,0,0,15330
+5,2024-02-04T22:00:00Z,55774,"Himesama ""Goumon"" no Jikan desu",True,AIR,6.84,17507,,2009,79,14298,34,230,9938,8753,0,0,0,1185
+5,2024-02-04T22:00:00Z,55866,Yubisaki to Renren,True,AIR,8.28,72846,,1535,968,50683,91,688,50943,36423,0,0,0,14520
+5,2024-02-04T22:00:00Z,55973,30-sai made Doutei dato Mahoutsukai ni Nareru Rashii,True,AIR,7.63,16678,,774,191,12707,31,175,11204,8339,0,0,0,2865
+5,2024-02-04T22:00:00Z,55998,Momochi-san Chi no Ayakashi Ouji,True,AIR,6.39,14406,,2179,136,13444,12,134,9243,7203,0,0,0,2040
+5,2024-02-04T22:00:00Z,56242,Sengoku Youko: Yonaoshi Kyoudai-hen,True,AIR,6.81,15009,,1632,79,14167,34,190,8689,7504,0,0,0,1185
+5,2024-02-04T22:00:00Z,56352,"Loop 7-kaime no Akuyaku Reijou wa, Moto Tekikoku de Jiyuu Kimama na Hanayome Seikatsu wo Mankitsu suru",True,AIR,7.87,46366,,622,340,22590,49,317,28283,23183,0,0,0,5100
+5,2024-02-04T22:00:00Z,56691,Gekkan Mousou Kagaku,False,AIR,5.12,2476,,1299,8,3561,7,49,1358,1238,0,0,0,120
+5,2024-02-04T22:00:00Z,56731,Synduality: Noir Part 2,False,AIR,7.12,4362,,145,35,5800,14,59,2706,2181,0,0,0,525
+5,2024-02-04T22:00:00Z,56845,"Saikyou Tank no Meikyuu Kouryaku: Tairyoku 9999 no Rare Skill-mochi Tank, Yuusha Party wo Tsuihou sareru",True,AIR,6.44,26367,,2166,68,11705,34,166,14203,13183,0,0,0,1020
+5,2024-02-04T22:00:00Z,57012,Harimaware! Koinu,False,AIR,,86,,88,5,303,,,118,43,0,0,0,75
+5,2024-02-04T22:00:00Z,57150,Creature Hunters,False,excl,,0,,0,1,282,,,15,0,0,0,0,15
+5,2024-02-04T22:00:00Z,57180,Yami Shibai 12,False,AIR,6.06,1153,,84,9,2142,13,36,711,576,0,0,0,135
+5,2024-02-04T22:00:00Z,57315,"Meitou ""Isekai no Yu"" Kaitakuki: Around 40 Onsen Mania no Tensei Saki wa, Nonbiri Onsen Tengoku deshita",False,AIR,5.67,6742,,602,80,12567,13,52,4571,3371,0,0,0,1200
+5,2024-02-04T22:00:00Z,57436,Heart Cocktail Colorful: Fuyu-hen,False,excl,,39,,54,1,204,,,34,19,0,0,0,15
+6,2024-02-11T22:01:00Z,49613,Chiyu Mahou no Machigatta Tsukaikata,True,AIR,7.57,68092,,995,314,29169,122,408,26173,17023,9150,0,0,0
+6,2024-02-11T22:01:00Z,50392,Mato Seihei no Slave,True,AIR,6.90,63244,,3924,974,63570,147,636,26836,15811,11025,0,0,0
+6,2024-02-11T22:01:00Z,50803,Jaku-Chara Tomozaki-kun 2nd Stage,True,AIR,7.15,37173,,1241,410,47163,100,288,16793,9293,7500,0,0,0
+6,2024-02-11T22:01:00Z,51648,Nozomanu Fushi no Boukensha,True,AIR,7.47,44531,,813,223,22778,95,330,18257,11132,7125,0,0,0
+6,2024-02-11T22:01:00Z,51673,Shaman King: Flowers,True,AIR,6.87,6368,,303,84,18585,17,69,2867,1592,1275,0,0,0
+6,2024-02-11T22:01:00Z,52359,Isekai de Mofumofu Nadenade suru Tame ni Ganbattemasu.,True,AIR,7.21,27195,,1642,206,17074,74,338,12348,6798,5550,0,0,0
+6,2024-02-11T22:01:00Z,52482,Sasaki to Pii-chan,True,AIR,7.43,35130,,1690,110,18679,131,469,18607,8782,9825,0,0,0
+6,2024-02-11T22:01:00Z,52701,Dungeon Meshi,True,AIR,7.72,85886,,2435,591,52835,177,707,34746,21471,13275,0,0,0
+6,2024-02-11T22:01:00Z,52816,Majo to Yajuu,True,AIR,7.18,42401,,2526,403,43559,127,363,20125,10600,9525,0,0,0
+6,2024-02-11T22:01:00Z,53223,Kingdom 5th Season,True,AIR,8.71,7958,,126,241,16158,49,121,5664,1989,3675,0,0,0
+6,2024-02-11T22:01:00Z,53421,Dosanko Gal wa Namara Menkoi,True,AIR,7.25,54425,,2350,525,41830,148,474,24706,13606,11100,0,0,0
+6,2024-02-11T22:01:00Z,53488,"Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita 2nd",True,AIR,6.98,36143,,1562,290,38067,44,163,12335,9035,3300,0,0,0
+6,2024-02-11T22:01:00Z,53590,Saijaku Tamer wa Gomi Hiroi no Tabi wo Hajimemashita.,True,AIR,7.29,25438,,1145,172,19913,89,288,13034,6359,6675,0,0,0
+6,2024-02-11T22:01:00Z,53730,"Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga.",True,AIR,6.34,42449,,2794,393,27013,88,395,17212,10612,6600,0,0,0
+6,2024-02-11T22:01:00Z,53889,Ao no Exorcist: Shimane Illuminati-hen,True,AIR,7.33,40871,,1206,420,57183,93,327,17192,10217,6975,0,0,0
+6,2024-02-11T22:01:00Z,54142,Cardfight!! Vanguard: Divinez,False,AIR,6.60,755,,117,4,868,6,16,638,188,450,0,0,0
+6,2024-02-11T22:01:00Z,54197,Chou Futsuu Ken Chiba Densetsu,False,AIR,5.06,619,,349,7,3377,0,5,154,154,0,0,0,0
+6,2024-02-11T22:01:00Z,54265,Kekkon Yubiwa Monogatari,True,AIR,6.49,33538,,2940,233,26558,74,277,13934,8384,5550,0,0,0
+6,2024-02-11T22:01:00Z,54449,Ishura,True,AIR,6.57,29000,,3754,213,25237,82,397,13400,7250,6150,0,0,0
+6,2024-02-11T22:01:00Z,54617,Kyuujitsu no Warumono-san,True,AIR,7.14,23356,,1959,260,22928,39,178,8764,5839,2925,0,0,0
+6,2024-02-11T22:01:00Z,54632,Gekai Elise,True,AIR,7.33,25046,,962,238,21142,83,236,12486,6261,6225,0,0,0
+6,2024-02-11T22:01:00Z,54722,Mahou Shoujo ni Akogarete,True,AIR,7.54,49645,,2316,557,26721,194,784,26961,12411,14550,0,0,0
+6,2024-02-11T22:01:00Z,54754,Hikari no Ou 2nd Season,False,AIR,6.31,3709,,297,10,5288,26,64,2877,927,1950,0,0,0
+6,2024-02-11T22:01:00Z,54794,Metallic Rouge,True,AIR,6.95,33623,,2982,263,34582,167,563,20930,8405,12525,0,0,0
+6,2024-02-11T22:01:00Z,54829,Urusei Yatsura (2022) 2nd Season,True,AIR,7.72,12716,,231,86,20261,81,199,9254,3179,6075,0,0,0
+6,2024-02-11T22:01:00Z,54837,Akuyaku Reijou Level 99: Watashi wa Ura-Boss desu ga Maou dewa Arimasen,True,AIR,7.48,45637,,878,351,26256,124,388,20709,11409,9300,0,0,0
+6,2024-02-11T22:01:00Z,54869,High Card Season 2,False,AIR,7.19,11212,,389,84,16645,36,93,5503,2803,2700,0,0,0
+6,2024-02-11T22:01:00Z,55129,Oroka na Tenshi wa Akuma to Odoru,True,AIR,6.41,29214,,3795,211,27899,99,284,14728,7303,7425,0,0,0
+6,2024-02-11T22:01:00Z,55358,Bucchigiri?!,True,AIR,7.30,27634,,1532,213,21649,108,349,15008,6908,8100,0,0,0
+6,2024-02-11T22:01:00Z,55397,Pon no Michi,True,AIR,6.28,8175,,1662,93,12270,37,180,4818,2043,2775,0,0,0
+6,2024-02-11T22:01:00Z,55528,Yuuki Bakuhatsu Bang Bravern,False,AIR,7.14,4760,,499,38,4205,54,199,5240,1190,4050,0,0,0
+6,2024-02-11T22:01:00Z,55636,Snack Basue,False,AIR,5.47,2331,,884,10,2472,13,73,1557,582,975,0,0,0
+6,2024-02-11T22:01:00Z,55690,Boku no Kokoro no Yabai Yatsu Season 2,True,AIR,8.74,63224,,438,1144,47725,273,793,36281,15806,20475,0,0,0
+6,2024-02-11T22:01:00Z,55774,"Himesama ""Goumon"" no Jikan desu",True,AIR,6.81,18058,,2274,83,14680,68,264,9614,4514,5100,0,0,0
+6,2024-02-11T22:01:00Z,55866,Yubisaki to Renren,True,AIR,8.29,78435,,1799,1106,53769,208,805,35208,19608,15600,0,0,0
+6,2024-02-11T22:01:00Z,55973,30-sai made Doutei dato Mahoutsukai ni Nareru Rashii,True,AIR,7.63,18014,,859,209,13262,62,206,9153,4503,4650,0,0,0
+6,2024-02-11T22:01:00Z,55998,Momochi-san Chi no Ayakashi Ouji,True,AIR,6.34,14774,,2431,145,13636,25,147,5568,3693,1875,0,0,0
+6,2024-02-11T22:01:00Z,56242,Sengoku Youko: Yonaoshi Kyoudai-hen,True,AIR,6.76,15283,,1912,83,14532,70,226,9070,3820,5250,0,0,0
+6,2024-02-11T22:01:00Z,56352,"Loop 7-kaime no Akuyaku Reijou wa, Moto Tekikoku de Jiyuu Kimama na Hanayome Seikatsu wo Mankitsu suru",True,AIR,7.87,50367,,741,378,24136,116,384,21291,12591,8700,0,0,0
+6,2024-02-11T22:01:00Z,56691,Gekkan Mousou Kagaku,False,AIR,5.10,2514,,1400,8,3625,12,54,1528,628,900,0,0,0
+6,2024-02-11T22:01:00Z,56731,Synduality: Noir Part 2,False,AIR,7.11,4549,,165,40,5899,32,77,3537,1137,2400,0,0,0
+6,2024-02-11T22:01:00Z,56845,"Saikyou Tank no Meikyuu Kouryaku: Tairyoku 9999 no Rare Skill-mochi Tank, Yuusha Party wo Tsuihou sareru",True,AIR,6.36,27314,,2615,74,11991,60,192,11328,6828,4500,0,0,0
+6,2024-02-11T22:01:00Z,57012,Harimaware! Koinu,False,AIR,,86,,93,5,310,,,21,21,0,0,0,0
+6,2024-02-11T22:01:00Z,57150,Creature Hunters,False,excl,,0,,0,1,283,,,0,0,0,0,0,0
+6,2024-02-11T22:01:00Z,57180,Yami Shibai 12,False,AIR,6.01,1229,,94,9,2151,23,46,2032,307,1725,0,0,0
+6,2024-02-11T22:01:00Z,57315,"Meitou ""Isekai no Yu"" Kaitakuki: Around 40 Onsen Mania no Tensei Saki wa, Nonbiri Onsen Tengoku deshita",False,AIR,5.55,7118,,757,84,12658,21,60,3354,1779,1575,0,0,0
+6,2024-02-11T22:01:00Z,57436,Heart Cocktail Colorful: Fuyu-hen,False,excl,,41,,56,1,206,,,10,10,0,0,0,0
+7,2024-02-18T22:00:00Z,49613,Chiyu Mahou no Machigatta Tsukaikata,True,AIR,7.55,73222,,1207,344,30079,46,454,63736,36611,0,27125,0,0
+7,2024-02-18T22:00:00Z,50392,Mato Seihei no Slave,True,AIR,6.88,65295,,4349,1004,64381,61,697,48047,32647,0,15400,0,0
+7,2024-02-18T22:00:00Z,50803,Jaku-Chara Tomozaki-kun 2nd Stage,True,AIR,7.15,38495,,1389,430,47335,45,333,39372,19247,0,20125,0,0
+7,2024-02-18T22:00:00Z,51648,Nozomanu Fushi no Boukensha,True,AIR,7.47,47760,,926,245,23464,29,359,49605,23880,0,25725,0,0
+7,2024-02-18T22:00:00Z,51673,Shaman King: Flowers,True,AIR,6.87,6594,,338,94,18620,16,85,18522,3297,0,15225,0,0
+7,2024-02-18T22:00:00Z,52359,Isekai de Mofumofu Nadenade suru Tame ni Ganbattemasu.,True,AIR,7.16,28048,,1897,221,17309,25,363,34324,14024,0,20300,0,0
+7,2024-02-18T22:00:00Z,52482,Sasaki to Pii-chan,True,AIR,7.39,36440,,1958,116,19329,49,518,42545,18220,0,24325,0,0
+7,2024-02-18T22:00:00Z,52701,Dungeon Meshi,True,AIR,7.74,90700,,2737,667,54097,93,800,75800,45350,0,30450,0,0
+7,2024-02-18T22:00:00Z,52816,Majo to Yajuu,True,AIR,7.18,44225,,2938,432,44553,49,412,42762,22112,0,20650,0,0
+7,2024-02-18T22:00:00Z,53223,Kingdom 5th Season,True,AIR,8.72,8591,,137,258,16225,21,142,51895,4295,0,47600,0,0
+7,2024-02-18T22:00:00Z,53421,Dosanko Gal wa Namara Menkoi,True,AIR,7.22,57231,,2693,560,42680,83,557,49965,28615,0,21350,0,0
+7,2024-02-18T22:00:00Z,53488,"Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita 2nd",True,AIR,6.92,37396,,1877,297,38277,23,186,34798,18698,0,16100,0,0
+7,2024-02-18T22:00:00Z,53590,Saijaku Tamer wa Gomi Hiroi no Tabi wo Hajimemashita.,True,AIR,7.35,27505,,1294,202,20314,47,335,37377,13752,0,23625,0,0
+7,2024-02-18T22:00:00Z,53730,"Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga.",True,AIR,6.34,44386,,3128,409,27592,43,438,28143,22193,0,5950,0,0
+7,2024-02-18T22:00:00Z,53889,Ao no Exorcist: Shimane Illuminati-hen,True,AIR,7.30,42251,,1403,432,57936,35,362,43875,21125,0,22750,0,0
+7,2024-02-18T22:00:00Z,54142,Cardfight!! Vanguard: Divinez,False,AIR,6.63,789,,120,4,882,2,18,11419,394,0,11025,0,0
+7,2024-02-18T22:00:00Z,54197,Chou Futsuu Ken Chiba Densetsu,False,AIR,5.04,627,,365,7,3385,0,5,-16487,313,0,-16800,0,0
+7,2024-02-18T22:00:00Z,54265,Kekkon Yubiwa Monogatari,True,AIR,6.45,34989,,3327,248,27233,38,315,25369,17494,0,7875,0,0
+7,2024-02-18T22:00:00Z,54449,Ishura,True,AIR,6.55,29656,,4105,229,26208,36,433,24453,14828,0,9625,0,0
+7,2024-02-18T22:00:00Z,54617,Kyuujitsu no Warumono-san,True,AIR,7.15,24376,,2176,283,23679,18,196,32313,12188,0,20125,0,0
+7,2024-02-18T22:00:00Z,54632,Gekai Elise,True,AIR,7.33,26858,,1075,259,21470,44,280,36704,13429,0,23275,0,0
+7,2024-02-18T22:00:00Z,54722,Mahou Shoujo ni Akogarete,True,AIR,7.52,52144,,2588,600,28033,109,893,52672,26072,0,26600,0,0
+7,2024-02-18T22:00:00Z,54754,Hikari no Ou 2nd Season,False,AIR,6.29,3779,,347,10,5307,13,77,6964,1889,0,5075,0,0
+7,2024-02-18T22:00:00Z,54794,Metallic Rouge,True,AIR,6.87,34274,,3589,277,35289,85,648,32362,17137,0,15225,0,0
+7,2024-02-18T22:00:00Z,54829,Urusei Yatsura (2022) 2nd Season,True,AIR,7.70,13098,,263,88,20388,42,241,36299,6549,0,29750,0,0
+7,2024-02-18T22:00:00Z,54837,Akuyaku Reijou Level 99: Watashi wa Ura-Boss desu ga Maou dewa Arimasen,True,AIR,7.48,49150,,991,379,27052,47,435,50475,24575,0,25900,0,0
+7,2024-02-18T22:00:00Z,54869,High Card Season 2,False,AIR,7.16,11651,,449,89,16772,15,108,26125,5825,0,20300,0,0
+7,2024-02-18T22:00:00Z,55129,Oroka na Tenshi wa Akuma to Odoru,True,AIR,6.40,30439,,4193,222,28633,44,328,22219,15219,0,7000,0,0
+7,2024-02-18T22:00:00Z,55358,Bucchigiri?!,True,AIR,7.20,29423,,1881,235,22603,54,403,35711,14711,0,21000,0,0
+7,2024-02-18T22:00:00Z,55397,Pon no Michi,True,AIR,6.24,8260,,1793,96,12528,23,203,8330,4130,0,4200,0,0
+7,2024-02-18T22:00:00Z,55528,Yuuki Bakuhatsu Bang Bravern,False,AIR,7.16,5176,,572,43,4536,18,217,22888,2588,0,20300,0,0
+7,2024-02-18T22:00:00Z,55636,Snack Basue,False,AIR,5.54,2405,,937,11,2525,9,82,-6848,1202,0,-8050,0,0
+7,2024-02-18T22:00:00Z,55690,Boku no Kokoro no Yabai Yatsu Season 2,True,AIR,8.80,66974,,492,1351,48343,210,1003,82487,33487,0,49000,0,0
+7,2024-02-18T22:00:00Z,55774,"Himesama ""Goumon"" no Jikan desu",True,AIR,6.80,18538,,2525,92,15202,33,297,23269,9269,0,14000,0,0
+7,2024-02-18T22:00:00Z,55866,Yubisaki to Renren,True,AIR,8.29,83581,,2121,1249,56028,111,916,81865,41790,0,40075,0,0
+7,2024-02-18T22:00:00Z,55973,30-sai made Doutei dato Mahoutsukai ni Nareru Rashii,True,AIR,7.65,19285,,930,228,13605,27,233,38517,9642,0,28875,0,0
+7,2024-02-18T22:00:00Z,55998,Momochi-san Chi no Ayakashi Ouji,True,AIR,6.31,15049,,2668,154,13918,13,160,12948,7524,0,5424,0,0
+7,2024-02-18T22:00:00Z,56242,Sengoku Youko: Yonaoshi Kyoudai-hen,True,AIR,6.72,15489,,2148,85,14827,29,255,20344,7744,0,12600,0,0
+7,2024-02-18T22:00:00Z,56352,"Loop 7-kaime no Akuyaku Reijou wa, Moto Tekikoku de Jiyuu Kimama na Hanayome Seikatsu wo Mankitsu suru",True,AIR,7.85,54177,,923,428,25370,52,436,59463,27088,0,32375,0,0
+7,2024-02-18T22:00:00Z,56691,Gekkan Mousou Kagaku,False,AIR,5.07,2542,,1473,8,3667,5,59,-15004,1271,0,-16275,0,0
+7,2024-02-18T22:00:00Z,56731,Synduality: Noir Part 2,False,AIR,7.14,4745,,178,43,5976,20,97,22322,2372,0,19950,0,0
+7,2024-02-18T22:00:00Z,56845,"Saikyou Tank no Meikyuu Kouryaku: Tairyoku 9999 no Rare Skill-mochi Tank, Yuusha Party wo Tsuihou sareru",True,AIR,6.31,28179,,3007,77,12295,12,204,19513,14089,0,5424,0,0
+7,2024-02-18T22:00:00Z,57012,Harimaware! Koinu,False,AIR,,89,,96,5,317,,,-104956,44,0,-105000,0,0
+7,2024-02-18T22:00:00Z,57150,Creature Hunters,False,excl,,0,,0,1,289,,,-105000,0,0,-105000,0,0
+7,2024-02-18T22:00:00Z,57180,Yami Shibai 12,False,AIR,6.02,1290,,100,12,2167,8,54,994,645,0,349,0,0
+7,2024-02-18T22:00:00Z,57315,"Meitou ""Isekai no Yu"" Kaitakuki: Around 40 Onsen Mania no Tensei Saki wa, Nonbiri Onsen Tengoku deshita",False,AIR,5.50,7357,,900,86,12813,5,65,-5072,3678,0,-8750,0,0
+7,2024-02-18T22:00:00Z,57436,Heart Cocktail Colorful: Fuyu-hen,False,excl,,41,,58,1,204,,,-104980,20,0,-105000,0,0
+8,2024-02-25T22:01:00Z,49613,Chiyu Mahou no Machigatta Tsukaikata,True,AIR,7.51,77487,,1454,371,30831,99,507,20980,19371,7425,0,-5816,0
+8,2024-02-25T22:01:00Z,50392,Mato Seihei no Slave,True,AIR,6.87,67075,,4753,1034,65033,127,763,7281,16768,9525,0,-19012,0
+8,2024-02-25T22:01:00Z,50803,Jaku-Chara Tomozaki-kun 2nd Stage,True,AIR,7.19,39795,,1539,445,47488,125,413,13167,9948,9375,0,-6156,0
+8,2024-02-25T22:01:00Z,51648,Nozomanu Fushi no Boukensha,True,AIR,7.46,50526,,1033,263,24169,81,411,14574,12631,6075,0,-4132,0
+8,2024-02-25T22:01:00Z,51673,Shaman King: Flowers,True,AIR,6.86,6763,,364,95,18697,27,96,2259,1690,2025,0,-1456,0
+8,2024-02-25T22:01:00Z,52359,Isekai de Mofumofu Nadenade suru Tame ni Ganbattemasu.,True,AIR,7.12,28815,,2124,235,17537,47,385,2232,7203,3525,0,-8496,0
+8,2024-02-25T22:01:00Z,52482,Sasaki to Pii-chan,True,AIR,7.35,37443,,2238,124,19932,101,570,7983,9360,7575,0,-8952,0
+8,2024-02-25T22:01:00Z,52701,Dungeon Meshi,True,AIR,7.76,95444,,3042,738,55564,184,891,25493,23861,13800,0,-12168,0
+8,2024-02-25T22:01:00Z,52816,Majo to Yajuu,True,AIR,7.17,45593,,3199,459,45333,63,426,3327,11398,4725,0,-12796,0
+8,2024-02-25T22:01:00Z,53223,Kingdom 5th Season,True,AIR,8.73,9056,,149,265,16318,43,164,4893,2264,3225,0,-596,0
+8,2024-02-25T22:01:00Z,53421,Dosanko Gal wa Namara Menkoi,True,AIR,7.20,59540,,3035,594,43342,150,624,13995,14885,11250,0,-12140,0
+8,2024-02-25T22:01:00Z,53488,"Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita 2nd",True,AIR,6.87,38338,,2151,305,38476,45,208,4355,9584,3375,0,-8604,0
+8,2024-02-25T22:01:00Z,53590,Saijaku Tamer wa Gomi Hiroi no Tabi wo Hajimemashita.,True,AIR,7.38,29405,,1436,226,20749,93,381,8582,7351,6975,0,-5744,0
+8,2024-02-25T22:01:00Z,53730,"Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga.",True,AIR,6.34,46413,,3437,420,28050,85,480,4230,11603,6375,0,-13748,0
+8,2024-02-25T22:01:00Z,53889,Ao no Exorcist: Shimane Illuminati-hen,True,AIR,7.29,43387,,1584,454,58635,80,407,10510,10846,6000,0,-6336,0
+8,2024-02-25T22:01:00Z,54142,Cardfight!! Vanguard: Divinez,False,AIR,6.62,809,,122,4,909,3,19,-61,202,225,0,-488,0
+8,2024-02-25T22:01:00Z,54197,Chou Futsuu Ken Chiba Densetsu,False,AIR,4.99,637,,384,7,3426,0,5,-1377,159,0,0,-1536,0
+8,2024-02-25T22:01:00Z,54265,Kekkon Yubiwa Monogatari,True,AIR,6.41,36096,,3652,254,27678,66,343,-634,9024,4950,0,-14608,0
+8,2024-02-25T22:01:00Z,54449,Ishura,True,AIR,6.55,30171,,4425,238,26746,85,482,-3783,7542,6375,0,-17700,0
+8,2024-02-25T22:01:00Z,54617,Kyuujitsu no Warumono-san,True,AIR,7.15,25460,,2346,306,24554,42,220,131,6365,3150,0,-9384,0
+8,2024-02-25T22:01:00Z,54632,Gekai Elise,True,AIR,7.34,28435,,1165,274,21769,73,309,7923,7108,5475,0,-4660,0
+8,2024-02-25T22:01:00Z,54722,Mahou Shoujo ni Akogarete,True,AIR,7.52,54534,,2811,664,29062,196,980,17089,13633,14700,0,-11244,0
+8,2024-02-25T22:01:00Z,54754,Hikari no Ou 2nd Season,False,AIR,6.22,3849,,391,11,5318,24,88,1198,962,1800,0,-1564,0
+8,2024-02-25T22:01:00Z,54794,Metallic Rouge,True,AIR,6.81,34632,,4164,285,36011,152,715,3402,8658,11400,0,-16656,0
+8,2024-02-25T22:01:00Z,54829,Urusei Yatsura (2022) 2nd Season,True,AIR,7.70,13472,,289,96,20488,89,288,8887,3368,6675,0,-1156,0
+8,2024-02-25T22:01:00Z,54837,Akuyaku Reijou Level 99: Watashi wa Ura-Boss desu ga Maou dewa Arimasen,True,AIR,7.48,52644,,1103,405,27756,97,485,16024,13161,7275,0,-4412,0
+8,2024-02-25T22:01:00Z,54869,High Card Season 2,False,AIR,7.14,12013,,496,92,16909,32,125,3419,3003,2400,0,-1984,0
+8,2024-02-25T22:01:00Z,55129,Oroka na Tenshi wa Akuma to Odoru,True,AIR,6.39,31468,,4532,231,29257,76,360,-4561,7867,5700,0,-18128,0
+8,2024-02-25T22:01:00Z,55358,Bucchigiri?!,True,AIR,7.15,30828,,2187,248,23283,64,413,3759,7707,4800,0,-8748,0
+8,2024-02-25T22:01:00Z,55397,Pon no Michi,True,AIR,6.22,8357,,1905,100,12756,40,220,-2531,2089,3000,0,-7620,0
+8,2024-02-25T22:01:00Z,55528,Yuuki Bakuhatsu Bang Bravern,False,AIR,7.21,5521,,606,48,4852,46,245,2406,1380,3450,0,-2424,0
+8,2024-02-25T22:01:00Z,55636,Snack Basue,False,AIR,5.56,2474,,977,13,2620,22,95,-1640,618,1650,0,-3908,0
+8,2024-02-25T22:01:00Z,55690,Boku no Kokoro no Yabai Yatsu Season 2,True,AIR,8.81,70395,,550,1527,48982,318,1111,39248,17598,23850,0,-2200,0
+8,2024-02-25T22:01:00Z,55774,"Himesama ""Goumon"" no Jikan desu",True,AIR,6.79,19000,,2755,99,15707,64,328,-1470,4750,4800,0,-11020,0
+8,2024-02-25T22:01:00Z,55866,Yubisaki to Renren,True,AIR,8.30,88218,,2388,1374,57723,197,1002,27277,22054,14775,0,-9552,0
+8,2024-02-25T22:01:00Z,55973,30-sai made Doutei dato Mahoutsukai ni Nareru Rashii,True,AIR,7.65,20252,,999,242,13912,54,260,5117,5063,4050,0,-3996,0
+8,2024-02-25T22:01:00Z,55998,Momochi-san Chi no Ayakashi Ouji,True,AIR,6.29,15339,,2859,160,14187,20,167,-6102,3834,1500,0,-11436,0
+8,2024-02-25T22:01:00Z,56242,Sengoku Youko: Yonaoshi Kyoudai-hen,True,AIR,6.75,15727,,2350,93,15162,88,314,1131,3931,6600,0,-9400,0
+8,2024-02-25T22:01:00Z,56352,"Loop 7-kaime no Akuyaku Reijou wa, Moto Tekikoku de Jiyuu Kimama na Hanayome Seikatsu wo Mankitsu suru",True,AIR,7.84,57655,,1091,484,26468,93,477,17024,14413,6975,0,-4364,0
+8,2024-02-25T22:01:00Z,56691,Gekkan Mousou Kagaku,False,AIR,5.04,2552,,1555,8,3741,10,64,-4832,638,750,0,-6220,0
+8,2024-02-25T22:01:00Z,56731,Synduality: Noir Part 2,False,AIR,7.15,4911,,191,46,6045,34,111,3013,1227,2550,0,-764,0
+8,2024-02-25T22:01:00Z,56845,"Saikyou Tank no Meikyuu Kouryaku: Tairyoku 9999 no Rare Skill-mochi Tank, Yuusha Party wo Tsuihou sareru",True,AIR,6.26,29001,,3369,80,12537,32,224,-3826,7250,2400,0,-13476,0
+8,2024-02-25T22:01:00Z,57012,Harimaware! Koinu,False,AIR,,92,,100,5,328,,,-377,23,0,0,-400,0
+8,2024-02-25T22:01:00Z,57150,Creature Hunters,False,excl,,0,,0,1,300,,,0,0,0,0,0,0
+8,2024-02-25T22:01:00Z,57180,Yami Shibai 12,False,AIR,5.97,1366,,104,12,2197,16,62,1125,341,1200,0,-416,0
+8,2024-02-25T22:01:00Z,57315,"Meitou ""Isekai no Yu"" Kaitakuki: Around 40 Onsen Mania no Tensei Saki wa, Nonbiri Onsen Tengoku deshita",False,AIR,5.45,7643,,988,91,13036,8,68,-1442,1910,600,0,-3952,0
+8,2024-02-25T22:01:00Z,57436,Heart Cocktail Colorful: Fuyu-hen,False,excl,,44,,60,1,205,,,-229,11,0,0,-240,0
+9,2024-03-03T22:02:00Z,49613,Chiyu Mahou no Machigatta Tsukaikata,True,AIR,7.49,81440,,1710,395,31697,73,580,46645,40720,0,0,0,5925
+9,2024-03-03T22:02:00Z,50392,Mato Seihei no Slave,True,AIR,6.85,68749,,5126,1082,65823,58,821,50604,34374,0,0,0,16230
+9,2024-03-03T22:02:00Z,50803,Jaku-Chara Tomozaki-kun 2nd Stage,True,AIR,7.22,41024,,1656,458,47692,57,470,27382,20512,0,0,0,6870
+9,2024-03-03T22:02:00Z,51648,Nozomanu Fushi no Boukensha,True,AIR,7.45,52955,,1193,286,24827,44,455,30767,26477,0,0,0,4290
+9,2024-03-03T22:02:00Z,51673,Shaman King: Flowers,True,AIR,6.84,6941,,385,97,18729,11,107,4925,3470,0,0,0,1455
+9,2024-03-03T22:02:00Z,52359,Isekai de Mofumofu Nadenade suru Tame ni Ganbattemasu.,True,AIR,7.09,29469,,2338,242,17757,32,417,18364,14734,0,0,0,3630
+9,2024-03-03T22:02:00Z,52482,Sasaki to Pii-chan,True,AIR,7.30,38338,,2501,129,20422,48,618,21104,19169,0,0,0,1935
+9,2024-03-03T22:02:00Z,52701,Dungeon Meshi,True,AIR,7.78,99572,,3307,796,56764,75,966,61726,49786,0,0,0,11940
+9,2024-03-03T22:02:00Z,52816,Majo to Yajuu,True,AIR,7.16,46910,,3495,495,46258,33,459,30880,23455,0,0,0,7425
+9,2024-03-03T22:02:00Z,53223,Kingdom 5th Season,True,AIR,8.75,9529,,160,277,16447,17,181,8919,4764,0,0,0,4155
+9,2024-03-03T22:02:00Z,53421,Dosanko Gal wa Namara Menkoi,True,AIR,7.18,61514,,3347,634,44022,66,690,40267,30757,0,0,0,9510
+9,2024-03-03T22:02:00Z,53488,"Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita 2nd",True,AIR,6.85,39399,,2385,316,38702,46,254,24439,19699,0,0,0,4740
+9,2024-03-03T22:02:00Z,53590,Saijaku Tamer wa Gomi Hiroi no Tabi wo Hajimemashita.,True,AIR,7.41,31197,,1564,249,21235,32,413,19333,15598,0,0,0,3735
+9,2024-03-03T22:02:00Z,53730,"Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga.",True,AIR,6.33,48079,,3723,432,28502,42,522,30519,24039,0,0,0,6480
+9,2024-03-03T22:02:00Z,53889,Ao no Exorcist: Shimane Illuminati-hen,True,AIR,7.26,44411,,1743,472,59300,29,436,29285,22205,0,0,0,7080
+9,2024-03-03T22:02:00Z,54142,Cardfight!! Vanguard: Divinez,False,AIR,6.71,846,,123,4,922,1,20,483,423,0,0,0,60
+9,2024-03-03T22:02:00Z,54197,Chou Futsuu Ken Chiba Densetsu,False,AIR,4.92,654,,396,7,3450,0,5,432,327,0,0,0,105
+9,2024-03-03T22:02:00Z,54265,Kekkon Yubiwa Monogatari,True,AIR,6.37,37039,,3979,259,28138,35,378,22404,18519,0,0,0,3885
+9,2024-03-03T22:02:00Z,54449,Ishura,True,AIR,6.53,30715,,4711,247,27474,37,519,19062,15357,0,0,0,3705
+9,2024-03-03T22:02:00Z,54617,Kyuujitsu no Warumono-san,True,AIR,7.15,26252,,2564,321,25264,22,242,17941,13126,0,0,0,4815
+9,2024-03-03T22:02:00Z,54632,Gekai Elise,True,AIR,7.35,29713,,1256,284,22127,33,342,19116,14856,0,0,0,4260
+9,2024-03-03T22:02:00Z,54722,Mahou Shoujo ni Akogarete,True,AIR,7.52,56515,,3029,707,29972,79,1059,38862,28257,0,0,0,10605
+9,2024-03-03T22:02:00Z,54754,Hikari no Ou 2nd Season,False,AIR,6.18,3933,,414,12,5350,14,102,2146,1966,0,0,0,180
+9,2024-03-03T22:02:00Z,54794,Metallic Rouge,True,AIR,6.75,34936,,4695,291,36581,46,761,21833,17468,0,0,0,4365
+9,2024-03-03T22:02:00Z,54829,Urusei Yatsura (2022) 2nd Season,True,AIR,7.71,13783,,299,100,20605,36,324,8391,6891,0,0,0,1500
+9,2024-03-03T22:02:00Z,54837,Akuyaku Reijou Level 99: Watashi wa Ura-Boss desu ga Maou dewa Arimasen,True,AIR,7.46,55568,,1242,428,28377,67,552,34204,27784,0,0,0,6420
+9,2024-03-03T22:02:00Z,54869,High Card Season 2,False,AIR,7.12,12302,,564,95,17056,26,151,7576,6151,0,0,0,1425
+9,2024-03-03T22:02:00Z,55129,Oroka na Tenshi wa Akuma to Odoru,True,AIR,6.40,32474,,4836,240,29846,28,388,19837,16237,0,0,0,3600
+9,2024-03-03T22:02:00Z,55358,Bucchigiri?!,True,AIR,7.08,31961,,2490,261,23905,25,438,19895,15980,0,0,0,3915
+9,2024-03-03T22:02:00Z,55397,Pon no Michi,True,AIR,6.21,8454,,2001,109,12940,18,238,5862,4227,0,0,0,1635
+9,2024-03-03T22:02:00Z,55528,Yuuki Bakuhatsu Bang Bravern,False,AIR,7.22,5775,,647,51,5105,32,277,3652,2887,0,0,0,765
+9,2024-03-03T22:02:00Z,55636,Snack Basue,False,AIR,5.58,2513,,1020,13,2685,11,106,1451,1256,0,0,0,195
+9,2024-03-03T22:02:00Z,55690,Boku no Kokoro no Yabai Yatsu Season 2,True,AIR,8.81,73601,,597,1663,49706,98,1209,61745,36800,0,0,0,24945
+9,2024-03-03T22:02:00Z,55774,"Himesama ""Goumon"" no Jikan desu",True,AIR,6.79,19417,,2945,102,16095,30,358,11238,9708,0,0,0,1530
+9,2024-03-03T22:02:00Z,55866,Yubisaki to Renren,True,AIR,8.30,91841,,2620,1477,59226,80,1082,68075,45920,0,0,0,22155
+9,2024-03-03T22:02:00Z,55973,30-sai made Doutei dato Mahoutsukai ni Nareru Rashii,True,AIR,7.66,21174,,1086,262,14237,51,311,14517,10587,0,0,0,3930
+9,2024-03-03T22:02:00Z,55998,Momochi-san Chi no Ayakashi Ouji,True,AIR,6.27,15547,,3019,163,14426,10,177,10218,7773,0,0,0,2445
+9,2024-03-03T22:02:00Z,56242,Sengoku Youko: Yonaoshi Kyoudai-hen,True,AIR,6.75,15884,,2530,105,15539,30,344,9517,7942,0,0,0,1575
+9,2024-03-03T22:02:00Z,56352,"Loop 7-kaime no Akuyaku Reijou wa, Moto Tekikoku de Jiyuu Kimama na Hanayome Seikatsu wo Mankitsu suru",True,AIR,7.82,60657,,1255,523,27355,48,525,38173,30328,0,0,0,7845
+9,2024-03-03T22:02:00Z,56691,Gekkan Mousou Kagaku,False,AIR,5.03,2582,,1597,8,3797,8,72,1411,1291,0,0,0,120
+9,2024-03-03T22:02:00Z,56731,Synduality: Noir Part 2,False,AIR,7.13,5030,,203,47,6154,12,123,3220,2515,0,0,0,705
+9,2024-03-03T22:02:00Z,56845,"Saikyou Tank no Meikyuu Kouryaku: Tairyoku 9999 no Rare Skill-mochi Tank, Yuusha Party wo Tsuihou sareru",True,AIR,6.24,29710,,3696,82,12765,23,247,16085,14855,0,0,0,1230
+9,2024-03-03T22:02:00Z,57012,Harimaware! Koinu,False,AIR,,91,,101,5,333,,,120,45,0,0,0,75
+9,2024-03-03T22:02:00Z,57150,Creature Hunters,False,excl,,0,,0,1,306,,,15,0,0,0,0,15
+9,2024-03-03T22:02:00Z,57180,Yami Shibai 12,False,AIR,5.89,1411,,111,13,2214,8,70,900,705,0,0,0,195
+9,2024-03-03T22:02:00Z,57315,"Meitou ""Isekai no Yu"" Kaitakuki: Around 40 Onsen Mania no Tensei Saki wa, Nonbiri Onsen Tengoku deshita",False,AIR,5.41,7930,,1071,95,13184,5,73,5390,3965,0,0,0,1425
+9,2024-03-03T22:02:00Z,57436,Heart Cocktail Colorful: Fuyu-hen,False,excl,,47,,64,1,203,,,38,23,0,0,0,15
+10,2024-03-10T22:01:00Z,49613,Chiyu Mahou no Machigatta Tsukaikata,True,AIR,7.46,84997,,1926,424,32502,133,640,56774,21249,9975,25550,0,0
+10,2024-03-10T22:01:00Z,50392,Mato Seihei no Slave,True,AIR,6.84,70207,,5561,1100,66514,105,868,40126,17551,7875,14700,0,0
+10,2024-03-10T22:01:00Z,50803,Jaku-Chara Tomozaki-kun 2nd Stage,True,AIR,7.22,42202,,1788,470,47847,102,515,39550,10550,7650,21350,0,0
+10,2024-03-10T22:01:00Z,51648,Nozomanu Fushi no Boukensha,True,AIR,7.43,55202,,1325,303,25474,80,491,44825,13800,6000,25025,0,0
+10,2024-03-10T22:01:00Z,51673,Shaman King: Flowers,True,AIR,6.80,7095,,421,98,18758,26,122,17723,1773,1950,14000,0,0
+10,2024-03-10T22:01:00Z,52359,Isekai de Mofumofu Nadenade suru Tame ni Ganbattemasu.,True,AIR,7.06,30156,,2534,260,17928,56,441,30289,7539,4200,18550,0,0
+10,2024-03-10T22:01:00Z,52482,Sasaki to Pii-chan,True,AIR,7.25,39118,,2763,133,20863,103,673,39379,9779,7725,21875,0,0
+10,2024-03-10T22:01:00Z,52701,Dungeon Meshi,True,AIR,7.81,103368,,3575,873,57918,161,1052,69592,25842,12075,31675,0,0
+10,2024-03-10T22:01:00Z,52816,Majo to Yajuu,True,AIR,7.16,48075,,3801,512,47114,67,493,37343,12018,5025,20300,0,0
+10,2024-03-10T22:01:00Z,53223,Kingdom 5th Season,True,AIR,8.77,9972,,170,288,16529,45,209,54343,2493,3375,48475,0,0
+10,2024-03-10T22:01:00Z,53421,Dosanko Gal wa Namara Menkoi,True,AIR,7.16,63294,,3662,657,44465,129,753,45798,15823,9675,20300,0,0
+10,2024-03-10T22:01:00Z,53488,"Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita 2nd",True,AIR,6.83,40355,,2619,325,38834,70,278,29863,10088,5250,14525,0,0
+10,2024-03-10T22:01:00Z,53590,Saijaku Tamer wa Gomi Hiroi no Tabi wo Hajimemashita.,True,AIR,7.43,32720,,1676,266,21590,74,455,38755,8180,5550,25025,0,0
+10,2024-03-10T22:01:00Z,53730,"Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga.",True,AIR,6.31,49580,,4036,440,28867,81,561,23894,12395,6075,5424,0,0
+10,2024-03-10T22:01:00Z,53889,Ao no Exorcist: Shimane Illuminati-hen,True,AIR,7.25,45508,,1901,480,59802,74,481,38802,11377,5550,21875,0,0
+10,2024-03-10T22:01:00Z,54142,Cardfight!! Vanguard: Divinez,False,AIR,6.72,865,,129,5,949,3,22,13041,216,225,12600,0,0
+10,2024-03-10T22:01:00Z,54197,Chou Futsuu Ken Chiba Densetsu,False,AIR,4.92,658,,406,7,3468,0,5,-18736,164,0,-18900,0,0
+10,2024-03-10T22:01:00Z,54265,Kekkon Yubiwa Monogatari,True,AIR,6.33,37894,,4291,270,28498,75,418,20873,9473,5625,5775,0,0
+10,2024-03-10T22:01:00Z,54449,Ishura,True,AIR,6.52,31108,,4975,251,28083,81,563,22951,7777,6075,9099,0,0
+10,2024-03-10T22:01:00Z,54617,Kyuujitsu no Warumono-san,True,AIR,7.15,26997,,2759,341,25944,39,259,29799,6749,2925,20125,0,0
+10,2024-03-10T22:01:00Z,54632,Gekai Elise,True,AIR,7.35,30874,,1360,303,22383,66,375,36293,7718,4950,23625,0,0
+10,2024-03-10T22:01:00Z,54722,Mahou Shoujo ni Akogarete,True,AIR,7.53,58424,,3263,770,30868,188,1168,55481,14606,14100,26775,0,0
+10,2024-03-10T22:01:00Z,54754,Hikari no Ou 2nd Season,False,AIR,6.17,3992,,450,12,5343,24,112,5773,998,1800,2975,0,0
+10,2024-03-10T22:01:00Z,54794,Metallic Rouge,True,AIR,6.69,35203,,5160,289,37274,100,815,28375,8800,7500,12075,0,0
+10,2024-03-10T22:01:00Z,54829,Urusei Yatsura (2022) 2nd Season,True,AIR,7.73,14079,,317,105,20748,78,366,39644,3519,5850,30275,0,0
+10,2024-03-10T22:01:00Z,54837,Akuyaku Reijou Level 99: Watashi wa Ura-Boss desu ga Maou dewa Arimasen,True,AIR,7.44,58041,,1373,454,28898,106,591,47660,14510,7950,25200,0,0
+10,2024-03-10T22:01:00Z,54869,High Card Season 2,False,AIR,7.11,12579,,603,97,17218,41,166,25644,3144,3075,19425,0,0
+10,2024-03-10T22:01:00Z,55129,Oroka na Tenshi wa Akuma to Odoru,True,AIR,6.40,33407,,5106,247,30341,51,411,19176,8351,3825,7000,0,0
+10,2024-03-10T22:01:00Z,55358,Bucchigiri?!,True,AIR,7.00,32848,,2850,274,24491,56,469,29912,8212,4200,17500,0,0
+10,2024-03-10T22:01:00Z,55397,Pon no Michi,True,AIR,6.23,8515,,2091,114,13126,33,253,8628,2128,2475,4025,0,0
+10,2024-03-10T22:01:00Z,55528,Yuuki Bakuhatsu Bang Bravern,False,AIR,7.31,6016,,682,59,5352,69,314,29604,1504,5175,22925,0,0
+10,2024-03-10T22:01:00Z,55636,Snack Basue,False,AIR,5.62,2583,,1038,13,2730,18,113,-4655,645,1350,-6650,0,0
+10,2024-03-10T22:01:00Z,55690,Boku no Kokoro no Yabai Yatsu Season 2,True,AIR,8.81,76527,,649,1791,50307,189,1300,82481,19131,14175,49175,0,0
+10,2024-03-10T22:01:00Z,55774,"Himesama ""Goumon"" no Jikan desu",True,AIR,6.79,19831,,3119,108,16565,59,387,23207,4957,4425,13825,0,0
+10,2024-03-10T22:01:00Z,55866,Yubisaki to Renren,True,AIR,8.30,94982,,2910,1587,60642,160,1162,75995,23745,12000,40250,0,0
+10,2024-03-10T22:01:00Z,55973,30-sai made Doutei dato Mahoutsukai ni Nareru Rashii,True,AIR,7.65,22119,,1151,281,14575,82,342,40554,5529,6150,28875,0,0
+10,2024-03-10T22:01:00Z,55998,Momochi-san Chi no Ayakashi Ouji,True,AIR,6.26,15773,,3191,167,14652,18,185,9843,3943,1350,4550,0,0
+10,2024-03-10T22:01:00Z,56242,Sengoku Youko: Yonaoshi Kyoudai-hen,True,AIR,6.74,16014,,2691,112,15817,57,371,21228,4003,4275,12950,0,0
+10,2024-03-10T22:01:00Z,56352,"Loop 7-kaime no Akuyaku Reijou wa, Moto Tekikoku de Jiyuu Kimama na Hanayome Seikatsu wo Mankitsu suru",True,AIR,7.81,63449,,1396,561,28180,104,581,55337,15862,7800,31675,0,0
+10,2024-03-10T22:01:00Z,56691,Gekkan Mousou Kagaku,False,AIR,5.03,2615,,1648,8,3829,22,86,-14672,653,1650,-16975,0,0
+10,2024-03-10T22:01:00Z,56731,Synduality: Noir Part 2,False,AIR,7.12,5162,,223,49,6209,33,144,23365,1290,2475,19600,0,0
+10,2024-03-10T22:01:00Z,56845,"Saikyou Tank no Meikyuu Kouryaku: Tairyoku 9999 no Rare Skill-mochi Tank, Yuusha Party wo Tsuihou sareru",True,AIR,6.21,30381,,3971,91,12984,40,264,14270,7595,3000,3675,0,0
+10,2024-03-10T22:01:00Z,57012,Harimaware! Koinu,False,AIR,,96,,105,5,344,,,-104976,24,0,-105000,0,0
+10,2024-03-10T22:01:00Z,57150,Creature Hunters,False,excl,,0,,0,1,308,,,-105000,0,0,-105000,0,0
+10,2024-03-10T22:01:00Z,57180,Yami Shibai 12,False,AIR,5.89,1455,,117,13,2248,18,80,-213,363,1350,-1926,0,0
+10,2024-03-10T22:01:00Z,57315,"Meitou ""Isekai no Yu"" Kaitakuki: Around 40 Onsen Mania no Tensei Saki wa, Nonbiri Onsen Tengoku deshita",False,AIR,5.39,8112,,1153,100,13313,8,76,-8047,2028,600,-10675,0,0
+10,2024-03-10T22:01:00Z,57436,Heart Cocktail Colorful: Fuyu-hen,False,excl,,48,,67,1,206,,,-104988,12,0,-105000,0,0
+11,2024-03-17T22:01:00Z,49613,Chiyu Mahou no Machigatta Tsukaikata,True,AIR,7.46,88700,,2154,458,33119,62,702,35734,44350,0,0,-8616,0
+11,2024-03-17T22:01:00Z,50392,Mato Seihei no Slave,True,AIR,6.82,71807,,5930,1128,67104,51,919,12183,35903,0,0,-23720,0
+11,2024-03-17T22:01:00Z,50803,Jaku-Chara Tomozaki-kun 2nd Stage,True,AIR,7.21,43424,,1901,484,47983,34,549,14108,21712,0,0,-7604,0
+11,2024-03-17T22:01:00Z,51648,Nozomanu Fushi no Boukensha,True,AIR,7.42,57544,,1438,321,26011,49,540,23020,28772,0,0,-5752,0
+11,2024-03-17T22:01:00Z,51673,Shaman King: Flowers,True,AIR,6.79,7216,,449,103,18801,12,134,1812,3608,0,0,-1796,0
+11,2024-03-17T22:01:00Z,52359,Isekai de Mofumofu Nadenade suru Tame ni Ganbattemasu.,True,FIN,6.99,32053,,2731,266,17894,42,483,5102,16026,0,0,-10924,0
+11,2024-03-17T22:01:00Z,52482,Sasaki to Pii-chan,True,AIR,7.21,39899,,3007,143,21212,35,708,7921,19949,0,0,-12028,0
+11,2024-03-17T22:01:00Z,52701,Dungeon Meshi,True,AIR,7.86,107736,,3827,986,59241,142,1194,38560,53868,0,0,-15308,0
+11,2024-03-17T22:01:00Z,52816,Majo to Yajuu,True,AIR,7.16,49178,,4084,540,47932,52,545,8253,24589,0,0,-16336,0
+11,2024-03-17T22:01:00Z,53223,Kingdom 5th Season,True,AIR,8.80,10483,,178,304,16681,41,250,4529,5241,0,0,-712,0
+11,2024-03-17T22:01:00Z,53421,Dosanko Gal wa Namara Menkoi,True,AIR,7.14,64969,,3971,677,44973,58,811,16600,32484,0,0,-15884,0
+11,2024-03-17T22:01:00Z,53488,"Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita 2nd",True,AIR,6.80,41373,,2844,328,39023,23,301,9310,20686,0,0,-11376,0
+11,2024-03-17T22:01:00Z,53590,Saijaku Tamer wa Gomi Hiroi no Tabi wo Hajimemashita.,True,AIR,7.44,34258,,1778,275,21927,34,489,10017,17129,0,0,-7112,0
+11,2024-03-17T22:01:00Z,53730,"Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga.",True,AIR,6.30,51106,,4322,445,29127,48,609,8265,25553,0,0,-17288,0
+11,2024-03-17T22:01:00Z,53889,Ao no Exorcist: Shimane Illuminati-hen,True,AIR,7.23,46781,,2063,488,60273,37,518,15138,23390,0,0,-8252,0
+11,2024-03-17T22:01:00Z,54142,Cardfight!! Vanguard: Divinez,False,AIR,6.78,899,,133,6,967,5,27,-83,449,0,0,-532,0
+11,2024-03-17T22:01:00Z,54197,Chou Futsuu Ken Chiba Densetsu,False,AIR,4.93,666,,423,7,3499,0,5,-1359,333,0,0,-1692,0
+11,2024-03-17T22:01:00Z,54265,Kekkon Yubiwa Monogatari,True,AIR,6.30,38766,,4612,272,28827,41,459,935,19383,0,0,-18448,0
+11,2024-03-17T22:01:00Z,54449,Ishura,True,AIR,6.50,31542,,5211,257,28510,61,624,-5073,15771,0,0,-20844,0
+11,2024-03-17T22:01:00Z,54617,Kyuujitsu no Warumono-san,True,AIR,7.14,27749,,2931,352,26631,36,295,2150,13874,0,0,-11724,0
+11,2024-03-17T22:01:00Z,54632,Gekai Elise,True,AIR,7.33,32043,,1468,314,22665,29,404,10149,16021,0,0,-5872,0
+11,2024-03-17T22:01:00Z,54722,Mahou Shoujo ni Akogarete,True,AIR,7.53,60403,,3466,807,31785,96,1264,16337,30201,0,0,-13864,0
+11,2024-03-17T22:01:00Z,54754,Hikari no Ou 2nd Season,False,AIR,6.07,3914,,476,12,5345,21,133,53,1957,0,0,-1904,0
+11,2024-03-17T22:01:00Z,54794,Metallic Rouge,True,AIR,6.64,35429,,5601,303,37831,39,854,-4690,17714,0,0,-22404,0
+11,2024-03-17T22:01:00Z,54829,Urusei Yatsura (2022) 2nd Season,True,AIR,7.75,14351,,339,108,20892,54,420,5819,7175,0,0,-1356,0
+11,2024-03-17T22:01:00Z,54837,Akuyaku Reijou Level 99: Watashi wa Ura-Boss desu ga Maou dewa Arimasen,True,AIR,7.42,60587,,1505,465,29332,45,636,24273,30293,0,0,-6020,0
+11,2024-03-17T22:01:00Z,54869,High Card Season 2,False,AIR,7.12,12861,,660,105,17379,23,189,3790,6430,0,0,-2640,0
+11,2024-03-17T22:01:00Z,55129,Oroka na Tenshi wa Akuma to Odoru,True,AIR,6.43,34440,,5382,260,30924,36,447,-4308,17220,0,0,-21528,0
+11,2024-03-17T22:01:00Z,55358,Bucchigiri?!,True,AIR,6.93,33536,,3193,288,24828,30,499,3996,16768,0,0,-12772,0
+11,2024-03-17T22:01:00Z,55397,Pon no Michi,True,AIR,6.22,8578,,2198,113,13336,18,271,-4503,4289,0,0,-8792,0
+11,2024-03-17T22:01:00Z,55528,Yuuki Bakuhatsu Bang Bravern,False,AIR,7.38,6305,,713,67,5586,24,338,300,3152,0,0,-2852,0
+11,2024-03-17T22:01:00Z,55636,Snack Basue,False,AIR,5.61,2629,,1064,12,2777,5,118,-2942,1314,0,0,-4256,0
+11,2024-03-17T22:01:00Z,55690,Boku no Kokoro no Yabai Yatsu Season 2,True,AIR,8.81,79635,,710,1928,50960,120,1420,36977,39817,0,0,-2840,0
+11,2024-03-17T22:01:00Z,55774,"Himesama ""Goumon"" no Jikan desu",True,AIR,6.80,20214,,3300,117,16944,31,418,-3093,10107,0,0,-13200,0
+11,2024-03-17T22:01:00Z,55866,Yubisaki to Renren,True,AIR,8.30,98162,,3176,1700,62138,80,1242,36377,49081,0,0,-12704,0
+11,2024-03-17T22:01:00Z,55973,30-sai made Doutei dato Mahoutsukai ni Nareru Rashii,True,AIR,7.63,22976,,1238,292,14930,15,357,6536,11488,0,0,-4952,0
+11,2024-03-17T22:01:00Z,55998,Momochi-san Chi no Ayakashi Ouji,True,AIR,6.25,16043,,3336,168,14890,8,193,-5323,8021,0,0,-13344,0
+11,2024-03-17T22:01:00Z,56242,Sengoku Youko: Yonaoshi Kyoudai-hen,True,AIR,6.75,16183,,2823,119,16072,38,409,-3201,8091,0,0,-11292,0
+11,2024-03-17T22:01:00Z,56352,"Loop 7-kaime no Akuyaku Reijou wa, Moto Tekikoku de Jiyuu Kimama na Hanayome Seikatsu wo Mankitsu suru",True,AIR,7.78,66174,,1551,591,29116,36,617,26883,33087,0,0,-6204,0
+11,2024-03-17T22:01:00Z,56691,Gekkan Mousou Kagaku,False,AIR,5.03,2644,,1688,8,3881,9,95,-5430,1322,0,0,-6752,0
+11,2024-03-17T22:01:00Z,56731,Synduality: Noir Part 2,False,AIR,7.12,5291,,237,50,6316,13,157,1697,2645,0,0,-948,0
+11,2024-03-17T22:01:00Z,56845,"Saikyou Tank no Meikyuu Kouryaku: Tairyoku 9999 no Rare Skill-mochi Tank, Yuusha Party wo Tsuihou sareru",True,AIR,6.18,31146,,4208,93,13199,15,279,-1259,15573,0,0,-16832,0
+11,2024-03-17T22:01:00Z,57012,Harimaware! Koinu,False,AIR,,98,,108,7,350,,,-383,49,0,0,-432,0
+11,2024-03-17T22:01:00Z,57150,Creature Hunters,False,excl,,0,,0,1,312,,,0,0,0,0,0,0
+11,2024-03-17T22:01:00Z,57180,Yami Shibai 12,False,AIR,5.86,1490,,126,13,2271,7,87,241,745,0,0,-504,0
+11,2024-03-17T22:01:00Z,57315,"Meitou ""Isekai no Yu"" Kaitakuki: Around 40 Onsen Mania no Tensei Saki wa, Nonbiri Onsen Tengoku deshita",False,AIR,5.37,8277,,1242,102,13486,6,82,-830,4138,0,0,-4968,0
+11,2024-03-17T22:01:00Z,57436,Heart Cocktail Colorful: Fuyu-hen,False,excl,,48,,68,1,208,,,-248,24,0,0,-272,0
+12,2024-03-24T22:01:00Z,49613,Chiyu Mahou no Machigatta Tsukaikata,True,AIR,7.46,94016,,2490,499,33605,119,759,39914,23504,8925,0,0,7485
+12,2024-03-24T22:01:00Z,50392,Mato Seihei no Slave,True,FIN,6.84,78994,,6526,1177,66329,161,1029,49478,19748,12075,0,0,17655
+12,2024-03-24T22:01:00Z,50803,Jaku-Chara Tomozaki-kun 2nd Stage,True,AIR,7.17,44742,,2155,496,47987,94,609,25675,11185,7050,0,0,7440
+12,2024-03-24T22:01:00Z,51648,Nozomanu Fushi no Boukensha,True,FIN,7.47,69196,,1610,400,25483,133,624,33274,17299,9975,0,0,6000
+12,2024-03-24T22:01:00Z,51673,Shaman King: Flowers,True,AIR,6.79,7368,,488,103,18840,23,145,5112,1842,1725,0,0,1545
+12,2024-03-24T22:01:00Z,52359,Isekai de Mofumofu Nadenade suru Tame ni Ganbattemasu.,True,FIN,6.83,36183,,3039,294,17354,69,510,18630,9045,5175,0,0,4410
+12,2024-03-24T22:01:00Z,52482,Sasaki to Pii-chan,True,FIN,6.91,44120,,3432,155,21182,99,772,20780,11030,7425,0,0,2325
+12,2024-03-24T22:01:00Z,52701,Dungeon Meshi,True,AIR,7.92,113840,,4229,1118,60838,281,1333,66305,28460,21075,0,0,16770
+12,2024-03-24T22:01:00Z,52816,Majo to Yajuu,True,AIR,7.17,50450,,4514,573,48609,98,591,28557,12612,7350,0,0,8595
+12,2024-03-24T22:01:00Z,53223,Kingdom 5th Season,True,AIR,8.82,11092,,199,326,16882,74,283,13213,2773,5550,0,0,4890
+12,2024-03-24T22:01:00Z,53421,Dosanko Gal wa Namara Menkoi,True,AIR,7.13,66943,,4448,705,45332,149,902,38485,16735,11175,0,0,10575
+12,2024-03-24T22:01:00Z,53488,"Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita 2nd",True,FIN,6.78,43830,,3235,335,38763,62,340,20632,10957,4650,0,0,5025
+12,2024-03-24T22:01:00Z,53590,Saijaku Tamer wa Gomi Hiroi no Tabi wo Hajimemashita.,True,AIR,7.44,36216,,1977,290,22241,61,516,17979,9054,4575,0,0,4350
+12,2024-03-24T22:01:00Z,53730,"Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga.",True,FIN,6.41,59746,,4831,473,28135,154,715,33581,14936,11550,0,0,7095
+12,2024-03-24T22:01:00Z,53889,Ao no Exorcist: Shimane Illuminati-hen,True,FIN,7.08,48882,,2350,509,60287,84,565,26155,12220,6300,0,0,7635
+12,2024-03-24T22:01:00Z,54142,Cardfight!! Vanguard: Divinez,False,AIR,6.82,935,,140,6,981,6,28,773,233,450,0,0,90
+12,2024-03-24T22:01:00Z,54197,Chou Futsuu Ken Chiba Densetsu,False,AIR,4.85,678,,442,9,3500,0,5,304,169,0,0,0,135
+12,2024-03-24T22:01:00Z,54265,Kekkon Yubiwa Monogatari,True,FIN,6.21,41764,,5134,285,28786,86,504,21166,10441,6450,0,0,4275
+12,2024-03-24T22:01:00Z,54449,Ishura,True,FIN,6.63,34436,,5704,280,28603,111,674,21134,8609,8325,0,0,4200
+12,2024-03-24T22:01:00Z,54617,Kyuujitsu no Warumono-san,True,FIN,7.31,28794,,3202,367,27209,60,319,17203,7198,4500,0,0,5505
+12,2024-03-24T22:01:00Z,54632,Gekai Elise,True,AIR,7.30,33538,,1615,330,22856,68,443,18434,8384,5100,0,0,4950
+12,2024-03-24T22:01:00Z,54722,Mahou Shoujo ni Akogarete,True,AIR,7.55,63268,,3771,866,32784,179,1347,42232,15817,13425,0,0,12990
+12,2024-03-24T22:01:00Z,54754,Hikari no Ou 2nd Season,False,FIN,5.93,4480,,525,12,5288,29,141,3475,1120,2175,0,0,180
+12,2024-03-24T22:01:00Z,54794,Metallic Rouge,True,AIR,6.58,35514,,6292,310,38225,69,884,18703,8878,5175,0,0,4650
+12,2024-03-24T22:01:00Z,54829,Urusei Yatsura (2022) 2nd Season,True,AIR,7.75,14671,,390,111,21012,87,453,11857,3667,6525,0,0,1665
+12,2024-03-24T22:01:00Z,54837,Akuyaku Reijou Level 99: Watashi wa Ura-Boss desu ga Maou dewa Arimasen,True,AIR,7.40,63896,,1671,492,29646,125,716,32729,15974,9375,0,0,7380
+12,2024-03-24T22:01:00Z,54869,High Card Season 2,False,AIR,7.09,13208,,746,107,17467,42,208,8057,3302,3150,0,0,1605
+12,2024-03-24T22:01:00Z,55129,Oroka na Tenshi wa Akuma to Odoru,True,AIR,6.46,35616,,5824,269,31484,68,479,18039,8904,5100,0,0,4035
+12,2024-03-24T22:01:00Z,55358,Bucchigiri?!,True,AIR,6.85,34258,,3728,293,25097,56,525,17159,8564,4200,0,0,4395
+12,2024-03-24T22:01:00Z,55397,Pon no Michi,True,FIN,6.51,9007,,2361,116,13453,37,290,6766,2251,2775,0,0,1740
+12,2024-03-24T22:01:00Z,55528,Yuuki Bakuhatsu Bang Bravern,False,AIR,7.45,6718,,760,73,6055,46,360,6224,1679,3450,0,0,1095
+12,2024-03-24T22:01:00Z,55636,Snack Basue,False,AIR,5.65,2689,,1125,12,2824,10,123,1602,672,750,0,0,180
+12,2024-03-24T22:01:00Z,55690,Boku no Kokoro no Yabai Yatsu Season 2,True,AIR,8.80,83202,,789,2086,51309,238,1538,69940,20800,17850,0,0,31290
+12,2024-03-24T22:01:00Z,55774,"Himesama ""Goumon"" no Jikan desu",True,AIR,6.81,20661,,3617,125,17397,61,448,11615,5165,4575,0,0,1875
+12,2024-03-24T22:01:00Z,55866,Yubisaki to Renren,True,FIN,8.33,105289,,3596,1897,62879,202,1364,69927,26322,15150,0,0,28455
+12,2024-03-24T22:01:00Z,55973,30-sai made Doutei dato Mahoutsukai ni Nareru Rashii,True,AIR,7.63,24101,,1351,313,15228,49,391,14395,6025,3675,0,0,4695
+12,2024-03-24T22:01:00Z,55998,Momochi-san Chi no Ayakashi Ouji,True,FIN,6.43,16988,,3618,178,15005,21,206,8492,4247,1575,0,0,2670
+12,2024-03-24T22:01:00Z,56242,Sengoku Youko: Yonaoshi Kyoudai-hen,True,AIR,6.74,16357,,3119,120,16236,62,433,10539,4089,4650,0,0,1800
+12,2024-03-24T22:01:00Z,56352,"Loop 7-kaime no Akuyaku Reijou wa, Moto Tekikoku de Jiyuu Kimama na Hanayome Seikatsu wo Mankitsu suru",True,FIN,7.67,71687,,1792,644,29528,71,652,32906,17921,5325,0,0,9660
+12,2024-03-24T22:01:00Z,56691,Gekkan Mousou Kagaku,False,AIR,5.01,2672,,1760,8,3922,16,102,1988,668,1200,0,0,120
+12,2024-03-24T22:01:00Z,56731,Synduality: Noir Part 2,False,AIR,7.13,5482,,258,51,6373,28,172,4235,1370,2100,0,0,765
+12,2024-03-24T22:01:00Z,56845,"Saikyou Tank no Meikyuu Kouryaku: Tairyoku 9999 no Rare Skill-mochi Tank, Yuusha Party wo Tsuihou sareru",True,FIN,6.14,34435,,4746,96,12971,51,315,13873,8608,3825,0,0,1440
+12,2024-03-24T22:01:00Z,57012,Harimaware! Koinu,False,AIR,,102,,112,7,355,,,130,25,0,0,0,105
+12,2024-03-24T22:01:00Z,57150,Creature Hunters,False,excl,,0,,0,1,314,,,15,0,0,0,0,15
+12,2024-03-24T22:01:00Z,57180,Yami Shibai 12,False,AIR,5.87,1534,,136,13,2280,11,91,1403,383,825,0,0,195
+12,2024-03-24T22:01:00Z,57315,"Meitou ""Isekai no Yu"" Kaitakuki: Around 40 Onsen Mania no Tensei Saki wa, Nonbiri Onsen Tengoku deshita",False,AIR,5.34,8431,,1389,105,13631,9,85,4357,2107,675,0,0,1575
+12,2024-03-24T22:01:00Z,57436,Heart Cocktail Colorful: Fuyu-hen,False,excl,,51,,70,1,208,,,27,12,0,0,0,15
+13,2024-03-31T22:00:00Z,49613,Chiyu Mahou no Machigatta Tsukaikata,True,FIN,7.57,110409,,2948,610,32741,94,853,118970,55204,14100,54950,-23584,18300
+13,2024-03-31T22:00:00Z,50392,Mato Seihei no Slave,True,FIN,6.83,83766,,7229,1206,65702,19,1048,52131,41883,2850,29050,-57832,36180
+13,2024-03-31T22:00:00Z,50803,Jaku-Chara Tomozaki-kun 2nd Stage,True,FIN,7.07,50533,,2477,517,46937,106,715,74310,25266,15900,37450,-19816,15510
+13,2024-03-31T22:00:00Z,51648,Nozomanu Fushi no Boukensha,True,FIN,7.44,77823,,1797,447,25236,16,640,90745,38911,2400,50400,-14376,13410
+13,2024-03-31T22:00:00Z,51673,Shaman King: Flowers,True,AIR,6.74,7566,,537,105,18837,11,156,30187,3783,1650,25900,-4296,3150
+13,2024-03-31T22:00:00Z,52359,Isekai de Mofumofu Nadenade suru Tame ni Ganbattemasu.,True,FIN,6.79,38112,,3419,301,17116,9,519,29734,19056,1350,27650,-27352,9030
+13,2024-03-31T22:00:00Z,52482,Sasaki to Pii-chan,True,FIN,6.87,47232,,3963,163,21128,25,797,31002,23616,3750,30450,-31704,4890
+13,2024-03-31T22:00:00Z,52701,Dungeon Meshi,True,AIR,7.97,120538,,4634,1273,62595,129,1462,149687,60269,19350,68950,-37072,38190
+13,2024-03-31T22:00:00Z,52816,Majo to Yajuu,True,AIR,7.17,51842,,5098,578,49192,47,638,50477,25921,7050,40950,-40784,17340
+13,2024-03-31T22:00:00Z,53223,Kingdom 5th Season,True,FIN,8.80,12487,,223,354,16810,55,338,121329,6243,8250,98000,-1784,10620
+13,2024-03-31T22:00:00Z,53421,Dosanko Gal wa Namara Menkoi,True,FIN,7.05,76241,,5075,741,44392,117,1019,74050,38120,17550,36750,-40600,22230
+13,2024-03-31T22:00:00Z,53488,"Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita 2nd",True,FIN,6.77,48941,,3777,346,37657,20,360,34584,24470,3000,26950,-30216,10380
+13,2024-03-31T22:00:00Z,53590,Saijaku Tamer wa Gomi Hiroi no Tabi wo Hajimemashita.,True,FIN,7.56,44186,,2222,332,21939,75,591,80127,22093,11250,54600,-17776,9960
+13,2024-03-31T22:00:00Z,53730,"Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga.",True,FIN,6.40,64822,,5502,492,27465,22,737,20455,32411,3300,14000,-44016,14760
+13,2024-03-31T22:00:00Z,53889,Ao no Exorcist: Shimane Illuminati-hen,True,FIN,7.02,51477,,2709,517,60136,23,588,58726,25738,3450,35700,-21672,15510
+13,2024-03-31T22:00:00Z,54142,Cardfight!! Vanguard: Divinez,False,AIR,6.85,976,,144,6,998,3,31,29716,488,450,29750,-1152,180
+13,2024-03-31T22:00:00Z,54197,Chou Futsuu Ken Chiba Densetsu,False,FIN,5.37,708,,462,10,3497,0,5,-25092,354,0,-22050,-3696,300
+13,2024-03-31T22:00:00Z,54265,Kekkon Yubiwa Monogatari,True,FIN,6.13,45370,,5785,299,28454,19,523,-7225,22685,2850,4550,-46280,8970
+13,2024-03-31T22:00:00Z,54449,Ishura,True,FIN,6.64,35731,,6278,291,28727,3,677,-779,17865,450,22400,-50224,8730
+13,2024-03-31T22:00:00Z,54617,Kyuujitsu no Warumono-san,True,FIN,7.30,31342,,3565,398,27645,32,351,49391,15671,4800,45500,-28520,11940
+13,2024-03-31T22:00:00Z,54632,Gekai Elise,True,FIN,7.22,40499,,1823,351,22344,57,500,67445,20249,8550,42700,-14584,10530
+13,2024-03-31T22:00:00Z,54722,Mahou Shoujo ni Akogarete,True,FIN,7.73,71804,,4150,1066,32902,145,1492,116982,35902,21750,60550,-33200,31980
+13,2024-03-31T22:00:00Z,54754,Hikari no Ou 2nd Season,False,FIN,5.90,4656,,578,11,5268,3,144,-5016,2328,450,-3500,-4624,330
+13,2024-03-31T22:00:00Z,54794,Metallic Rouge,True,AIR,6.50,35668,,7148,316,38609,37,921,-6820,17834,5550,17500,-57184,9480
+13,2024-03-31T22:00:00Z,54829,Urusei Yatsura (2022) 2nd Season,True,AIR,7.75,15068,,441,116,21133,31,484,73386,7534,4650,61250,-3528,3480
+13,2024-03-31T22:00:00Z,54837,Akuyaku Reijou Level 99: Watashi wa Ura-Boss desu ga Maou dewa Arimasen,True,FIN,7.16,79291,,1910,546,28300,98,814,96045,39645,14700,40600,-15280,16380
+13,2024-03-31T22:00:00Z,54869,High Card Season 2,False,FIN,6.97,14675,,866,114,17255,17,225,40329,7337,2550,33950,-6928,3420
+13,2024-03-31T22:00:00Z,55129,Oroka na Tenshi wa Akuma to Odoru,True,FIN,6.87,41817,,6404,296,31326,61,540,18156,20908,9150,30450,-51232,8880
+13,2024-03-31T22:00:00Z,55358,Bucchigiri?!,True,AIR,6.77,34992,,4367,305,25349,32,557,23460,17496,4800,26950,-34936,9150
+13,2024-03-31T22:00:00Z,55397,Pon no Michi,True,FIN,6.50,9349,,2558,118,13567,14,304,7350,4674,2100,17500,-20464,3540
+13,2024-03-31T22:00:00Z,55528,Yuuki Bakuhatsu Bang Bravern,False,FIN,7.76,7771,,827,109,6600,43,403,68589,3885,6450,61600,-6616,3270
+13,2024-03-31T22:00:00Z,55636,Snack Basue,False,AIR,5.72,2766,,1191,14,2875,10,133,-16026,1383,1500,-9801,-9528,420
+13,2024-03-31T22:00:00Z,55690,Boku no Kokoro no Yabai Yatsu Season 2,True,FIN,8.92,93641,,874,2775,50406,263,1801,264728,46820,39450,102200,-6992,83250
+13,2024-03-31T22:00:00Z,55774,"Himesama ""Goumon"" no Jikan desu",True,FIN,7.30,23499,,3997,145,17788,53,501,37573,11749,7950,45500,-31976,4350
+13,2024-03-31T22:00:00Z,55866,Yubisaki to Renren,True,FIN,8.30,113331,,4096,2081,63016,47,1411,173877,56665,7050,80500,-32768,62430
+13,2024-03-31T22:00:00Z,55973,30-sai made Doutei dato Mahoutsukai ni Nareru Rashii,True,FIN,7.69,26845,,1493,367,15240,54,445,79738,13422,8100,59150,-11944,11010
+13,2024-03-31T22:00:00Z,55998,Momochi-san Chi no Ayakashi Ouji,True,FIN,6.44,17679,,3969,185,15053,6,212,-1063,8839,900,15400,-31752,5550
+13,2024-03-31T22:00:00Z,56242,Sengoku Youko: Yonaoshi Kyoudai-hen,True,AIR,6.73,16548,,3411,122,16504,33,466,15146,8274,4950,25550,-27288,3660
+13,2024-03-31T22:00:00Z,56352,"Loop 7-kaime no Akuyaku Reijou wa, Moto Tekikoku de Jiyuu Kimama na Hanayome Seikatsu wo Mankitsu suru",True,FIN,7.54,82586,,2166,718,29077,42,694,105705,41293,6300,53900,-17328,21540
+13,2024-03-31T22:00:00Z,56691,Gekkan Mousou Kagaku,False,FIN,5.45,2874,,1866,9,3975,10,112,-30971,1437,1500,-19250,-14928,270
+13,2024-03-31T22:00:00Z,56731,Synduality: Noir Part 2,False,FIN,7.01,6324,,283,61,6325,26,198,41978,3162,3900,35350,-2264,1830
+13,2024-03-31T22:00:00Z,56845,"Saikyou Tank no Meikyuu Kouryaku: Tairyoku 9999 no Rare Skill-mochi Tank, Yuusha Party wo Tsuihou sareru",True,FIN,6.11,38430,,5466,101,12477,10,325,-16133,19215,1500,3850,-43728,3030
+13,2024-03-31T22:00:00Z,57012,Harimaware! Koinu,False,FIN,,118,,114,7,357,,,-210643,59,0,-210000,-912,210
+13,2024-03-31T22:00:00Z,57150,Creature Hunters,False,excl,,0,,0,1,317,,,-209970,0,0,-210000,0,30
+13,2024-03-31T22:00:00Z,57180,Yami Shibai 12,False,AIR,5.82,1584,,146,13,2298,9,100,-4936,792,1350,-6300,-1168,390
+13,2024-03-31T22:00:00Z,57315,"Meitou ""Isekai no Yu"" Kaitakuki: Around 40 Onsen Mania no Tensei Saki wa, Nonbiri Onsen Tengoku deshita",False,FIN,5.31,8735,,1634,107,13593,3,88,-29195,4367,450,-24150,-13072,3210
+13,2024-03-31T22:00:00Z,57436,Heart Cocktail Colorful: Fuyu-hen,False,excl,,56,,70,1,213,,,-210502,28,0,-210000,-560,30

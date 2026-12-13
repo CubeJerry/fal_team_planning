@@ -1,0 +1,877 @@
+fal_week,timestamp_utc,mal_id,title,fal_eligible,status,score,watching,completed,dropped,favorites,plan_to_watch,discussion,all_discussion,pts_total,pts_watching,pts_discussion,pts_score,pts_dropped,pts_favorites
+0,2026-06-28T22:01:00Z,46488,Tai-Ari deshita. Ojousama wa Kakutou Game nante Shinai,True,NYA,,0,,0,51,23829,4,4,,,,,,
+0,2026-06-28T22:01:00Z,49233,Youjo Senki II,False,NYA,,0,,0,3472,217252,,,,,,,,
+0,2026-06-28T22:01:00Z,54000,Otome Game Sekai wa Mob ni Kibishii Sekai desu 2,False,NYA,,0,,0,454,76575,,,,,,,,
+0,2026-06-28T22:01:00Z,56613,Azur Lane: Bisoku Zenshin! Ni!!,True,NYA,,0,,0,16,5458,,,,,,,,
+0,2026-06-28T22:01:00Z,56735,"Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken",True,NYA,,0,,0,58,19475,,,,,,,,
+0,2026-06-28T22:01:00Z,56736,Saikyou Degarashi Ouji no Anyaku Teii Arasoi,True,NYA,,0,,0,28,11659,,,,,,,,
+0,2026-06-28T22:01:00Z,58878,Sayonara Lara,True,NYA,,0,,0,24,15886,,,,,,,,
+0,2026-06-28T22:01:00Z,58929,Koukaku Kidoutai (TV),True,NYA,,0,,0,103,41089,,,,,,,,
+0,2026-06-28T22:01:00Z,59193,Mushoku Tensei III: Isekai Ittara Honki Dasu,False,NYA,,0,,0,1933,208913,,,,,,,,
+0,2026-06-28T22:01:00Z,59741,Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru,True,NYA,,0,,0,101,28494,2,2,,,,,,
+0,2026-06-28T22:01:00Z,60059,Nige Jouzu no Wakagimi 2nd Season,True,NYA,,0,,0,37,35199,,,,,,,,
+0,2026-06-28T22:01:00Z,60522,"Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu II",True,PRE,,685,,22,161,56126,,,,,,,,
+0,2026-06-28T22:01:00Z,60552,Kabushikigaisha Magi-Lumière 2nd Season,True,NYA,,0,,0,8,8304,,,,,,,,
+0,2026-06-28T22:01:00Z,60636,Bleach: Sennen Kessen-hen - Kashin-tan,False,NYA,,0,,0,633,101580,13,13,,,,,,
+0,2026-06-28T22:01:00Z,60637,Mahou Shoujo Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance,True,NYA,,0,,0,20,8226,,,,,,,,
+0,2026-06-28T22:01:00Z,61048,Neko to Ryuu,True,AIR,7.40,3088,,68,27,11121,40,40,,,,,,
+0,2026-06-28T22:01:00Z,61126,Kimi ga Shinu made Koi wo Shitai,True,NYA,,0,,0,289,51189,6,6,,,,,,
+0,2026-06-28T22:01:00Z,61169,Black Torch,True,NYA,,0,,0,107,33551,,,,,,,,
+0,2026-06-28T22:01:00Z,61240,Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den,True,NYA,,0,,0,57,23788,,,,,,,,
+0,2026-06-28T22:01:00Z,61280,Kore Kaite Shine,True,NYA,,0,,0,1,4701,,,,,,,,
+0,2026-06-28T22:01:00Z,61483,Tenmaku no Jaadugar,True,NYA,,0,,0,61,24085,,,,,,,,
+0,2026-06-28T22:01:00Z,61686,"Heroine? Seijo? Iie, All Works Maid desu (Hokori)!",True,AIR,7.09,6049,,157,27,8720,54,54,,,,,,
+0,2026-06-28T22:01:00Z,61814,Oni no Hanayome,True,NYA,,0,,0,26,10008,,,,,,,,
+0,2026-06-28T22:01:00Z,61897,"Katainaka no Ossan, Kensei ni Naru II",True,NYA,,0,,0,64,43792,,,,,,,,
+0,2026-06-28T22:01:00Z,62051,Grow Up Show: Himawari no Circus-dan,True,NYA,,0,,0,0,4621,,,,,,,,
+0,2026-06-28T22:01:00Z,62076,Super no Ura de Yani Suu Futari,False,AIR,8.53,52640,,313,843,67960,199,199,,,,,,
+0,2026-06-28T22:01:00Z,62078,Ryoumin 0-nin Start no Henkyou Ryoushu-sama,True,NYA,,0,,0,16,11253,,,,,,,,
+0,2026-06-28T22:01:00Z,62080,Mujikaku Seijo wa Kyou mo Muishiki ni Chikara wo Tare Nagasu,True,NYA,,0,,0,15,9357,,,,,,,,
+0,2026-06-28T22:01:00Z,62102,Ibitte Konai Gibo to Gishi,True,NYA,,0,,0,6,6361,,,,,,,,
+0,2026-06-28T22:01:00Z,62289,Buchigire Reijou wa Houfuku wo Chikaimashita. Madousho no Chikara de Sokoku wo Tatakitsubushimasu,True,NYA,,0,,0,16,11574,,,,,,,,
+0,2026-06-28T22:01:00Z,62322,Lv999 no Murabito,True,NYA,,0,,0,52,15373,,,,,,,,
+0,2026-06-28T22:01:00Z,62430,BanG Dream! Yume∞Mita,True,NYA,,0,,0,13,4717,,,,,,,,
+0,2026-06-28T22:01:00Z,62435,Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha,True,NYA,,0,,0,12,10785,,,,,,,,
+0,2026-06-28T22:01:00Z,62476,Tefuda ga Oome no Victoria,True,NYA,,0,,0,7,7270,,,,,,,,
+0,2026-06-28T22:01:00Z,62513,Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou,True,PRE,,682,,16,99,48804,,,,,,,,
+0,2026-06-28T22:01:00Z,62535,Hanaori-san wa Tensei shitemo Kenka ga Shitai,True,NYA,,0,,0,10,10998,,,,,,,,
+0,2026-06-28T22:01:00Z,62542,Grand Blue Season 3,False,NYA,,0,,0,185,64721,,,,,,,,
+0,2026-06-28T22:01:00Z,62617,Koko wa Ore ni Makasete Saki ni Ike to Itte kara 10-nen ga Tattara Densetsu ni Natteita.,True,NYA,,0,,0,34,15308,,,,,,,,
+0,2026-06-28T22:01:00Z,62683,Let's Go Kaiki-gumi,True,NYA,,0,,0,7,3625,,,,,,,,
+0,2026-06-28T22:01:00Z,62811,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season,True,NYA,,0,,0,165,44431,,,,,,,,
+0,2026-06-28T22:01:00Z,62856,Nijusseiki Denki Mokuroku: Eureka Evrika,True,PRE,,417,,9,98,35290,,,,,,,,
+0,2026-06-28T22:01:00Z,62876,"Saijo no Osewa: Takane no Hanadarake na Meimonkou de, Gakuin Ichi no Ojousama (Seikatsu Nouryoku Kaimu) wo Kagenagara Osewa suru Koto ni Narimashita",True,NYA,,0,,0,64,18506,,,,,,,,
+0,2026-06-28T22:01:00Z,62883,Bungou Stray Dogs Wan! 2,True,NYA,,0,,0,29,8291,,,,,,,,
+0,2026-06-28T22:01:00Z,62936,"Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",True,NYA,,0,,0,51,18254,,,,,,,,
+0,2026-06-28T22:01:00Z,63061,Uchi no Otouto-domo ga Sumimasen,True,NYA,,0,,0,5,5567,,,,,,,,
+0,2026-06-28T22:01:00Z,63082,Reiwa no Dara-san,True,NYA,,0,,0,12,5941,,,,,,,,
+0,2026-06-28T22:01:00Z,63100,Tetsunabe no Jan!,True,NYA,,0,,0,3,4256,,,,,,,,
+0,2026-06-28T22:01:00Z,63150,Otome Kaijuu Caraméliser,True,NYA,,0,,0,35,16478,,,,,,,,
+0,2026-06-28T22:01:00Z,63316,Dogulwang,True,PRE,,322,,15,68,15876,5,5,,,,,,
+0,2026-06-28T22:01:00Z,63324,Iwamoto-senpai no Suisen,True,NYA,,0,,0,5,4944,,,,,,,,
+0,2026-06-28T22:01:00Z,63347,World Is Dancing,True,NYA,,0,,0,32,15497,,,,,,,,
+0,2026-06-28T22:01:00Z,63403,Yani Neko,True,NYA,,0,,0,87,27643,,,,,,,,
+0,2026-06-28T22:01:00Z,63468,Ushiro no Shoumen Kamui-san,True,NYA,,0,,0,7,3449,,,,,,,,
+0,2026-06-28T22:01:00Z,63489,Sora wa Akai Kawa no Hotori,True,NYA,,0,,0,15,8991,,,,,,,,
+0,2026-06-28T22:01:00Z,63508,"Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku",True,AIR,6.82,8342,,118,57,12310,39,39,,,,,,
+0,2026-06-28T22:01:00Z,63514,Perfect Addiction,True,NYA,,0,,0,15,3788,,,,,,,,
+0,2026-06-28T22:01:00Z,63537,"""Kimi wo Aisuru Ki wa Nai"" to Itta Jiki Koushaku-sama ga Nazeka Dekiai shitekimasu",True,NYA,,0,,0,19,7758,,,,,,,,
+0,2026-06-28T22:01:00Z,63752,Suterare Seijo no Isekai Gohan Tabi: Kakure Skill de Camping Car wo Shoukan shimashita,True,NYA,,0,,0,7,6496,,,,,,,,
+0,2026-06-28T22:01:00Z,63780,Hanazakari no Kimitachi e 2nd Season,True,NYA,,0,,0,9,7105,,,,,,,,
+0,2026-06-28T22:01:00Z,63802,Mebius Dust,True,NYA,,0,,0,2,3203,,,,,,,,
+0,2026-06-28T22:01:00Z,63817,Hell Mode: Yarikomizuki no Gamer wa Hai Settei no Isekai de Musou suru 2nd Season,True,NYA,,0,,0,63,24392,,,,,,,,
+0,2026-06-28T22:01:00Z,63832,Seihantai na Kimi to Boku 2nd Season,True,NYA,,0,,0,77,49503,,,,,,,,
+0,2026-06-28T22:01:00Z,63878,Migawari Reijou wo Sukutta no wa Reikoku Mujihi na Koori no Ouji no Ai deshita,True,NYA,,0,,0,11,4229,,,,,,,,
+1,2026-07-05T22:00:00Z,46488,Tai-Ari deshita. Ojousama wa Kakutou Game nante Shinai,True,PRE,,508,,14,54,25447,5,5,0,0,0,0,0,0
+1,2026-07-05T22:00:00Z,49233,Youjo Senki II,False,PRE,,1487,,21,3535,221514,,,0,0,0,0,0,0
+1,2026-07-05T22:00:00Z,54000,Otome Game Sekai wa Mob ni Kibishii Sekai desu 2,False,NYA,,0,,0,476,80594,,,0,0,0,0,0,0
+1,2026-07-05T22:00:00Z,56613,Azur Lane: Bisoku Zenshin! Ni!!,True,AIR,,546,,20,17,5445,8,8,273,273,0,0,0,0
+1,2026-07-05T22:00:00Z,56735,"Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken",True,NYA,,0,,0,70,23501,,,0,0,0,0,0,0
+1,2026-07-05T22:00:00Z,56736,Saikyou Degarashi Ouji no Anyaku Teii Arasoi,True,NYA,,0,,0,34,13639,,,0,0,0,0,0,0
+1,2026-07-05T22:00:00Z,58878,Sayonara Lara,True,AIR,7.53,2485,,23,31,16211,37,37,1242,1242,0,0,0,0
+1,2026-07-05T22:00:00Z,58929,Koukaku Kidoutai (TV),True,NYA,,0,,0,114,45747,,,0,0,0,0,0,0
+1,2026-07-05T22:00:00Z,59193,Mushoku Tensei III: Isekai Ittara Honki Dasu,False,AIR,9.02,41801,,114,2267,189774,235,235,20900,20900,0,0,0,0
+1,2026-07-05T22:00:00Z,59741,Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru,True,AIR,7.11,16977,,351,139,27712,155,155,8488,8488,0,0,0,0
+1,2026-07-05T22:00:00Z,60059,Nige Jouzu no Wakagimi 2nd Season,True,NYA,,0,,0,42,37652,,,0,0,0,0,0,0
+1,2026-07-05T22:00:00Z,60522,"Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu II",True,AIR,7.16,13613,,190,179,51870,49,49,6806,6806,0,0,0,0
+1,2026-07-05T22:00:00Z,60552,Kabushikigaisha Magi-Lumière 2nd Season,True,AIR,6.96,1959,,32,10,7446,26,26,979,979,0,0,0,0
+1,2026-07-05T22:00:00Z,60636,Bleach: Sennen Kessen-hen - Kashin-tan,False,NYA,,0,,0,674,106541,27,27,0,0,0,0,0,0
+1,2026-07-05T22:00:00Z,60637,Mahou Shoujo Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance,True,AIR,7.03,1922,,93,25,7966,30,30,961,961,0,0,0,0
+1,2026-07-05T22:00:00Z,61048,Neko to Ryuu,True,AIR,7.59,9916,,213,43,11651,115,115,4958,4958,0,0,0,0
+1,2026-07-05T22:00:00Z,61126,Kimi ga Shinu made Koi wo Shitai,True,NYA,,0,,0,300,54569,11,11,0,0,0,0,0,0
+1,2026-07-05T22:00:00Z,61169,Black Torch,True,AIR,7.36,13301,,159,128,33023,71,71,6650,6650,0,0,0,0
+1,2026-07-05T22:00:00Z,61240,Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den,True,NYA,,0,,0,66,26935,,,0,0,0,0,0,0
+1,2026-07-05T22:00:00Z,61280,Kore Kaite Shine,True,AIR,7.41,4046,,108,5,4281,56,56,2023,2023,0,0,0,0
+1,2026-07-05T22:00:00Z,61483,Tenmaku no Jaadugar,True,AIR,8.17,8549,,140,120,23621,112,112,4274,4274,0,0,0,0
+1,2026-07-05T22:00:00Z,61686,"Heroine? Seijo? Iie, All Works Maid desu (Hokori)!",True,AIR,7.03,11010,,408,38,9372,111,111,5505,5505,0,0,0,0
+1,2026-07-05T22:00:00Z,61814,Oni no Hanayome,True,AIR,6.96,4355,,141,40,10052,45,45,2177,2177,0,0,0,0
+1,2026-07-05T22:00:00Z,61897,"Katainaka no Ossan, Kensei ni Naru II",True,PRE,,477,,13,72,47126,,,0,0,0,0,0,0
+1,2026-07-05T22:00:00Z,62051,Grow Up Show: Himawari no Circus-dan,True,AIR,7.11,2663,,94,0,4370,44,44,1331,1331,0,0,0,0
+1,2026-07-05T22:00:00Z,62076,Super no Ura de Yani Suu Futari,False,AIR,8.50,66167,,440,981,74303,231,231,33083,33083,0,0,0,0
+1,2026-07-05T22:00:00Z,62078,Ryoumin 0-nin Start no Henkyou Ryoushu-sama,True,AIR,7.07,10291,,180,19,10887,74,74,5145,5145,0,0,0,0
+1,2026-07-05T22:00:00Z,62080,Mujikaku Seijo wa Kyou mo Muishiki ni Chikara wo Tare Nagasu,True,AIR,6.49,7901,,262,27,8480,54,54,3950,3950,0,0,0,0
+1,2026-07-05T22:00:00Z,62102,Ibitte Konai Gibo to Gishi,True,NYA,,0,,0,9,7352,,,0,0,0,0,0,0
+1,2026-07-05T22:00:00Z,62289,Buchigire Reijou wa Houfuku wo Chikaimashita. Madousho no Chikara de Sokoku wo Tatakitsubushimasu,True,NYA,,0,,0,19,13313,,,0,0,0,0,0,0
+1,2026-07-05T22:00:00Z,62322,Lv999 no Murabito,True,AIR,6.72,14104,,331,77,14016,89,89,7052,7052,0,0,0,0
+1,2026-07-05T22:00:00Z,62430,BanG Dream! Yume∞Mita,True,AIR,7.52,2657,,113,23,3930,46,46,1328,1328,0,0,0,0
+1,2026-07-05T22:00:00Z,62435,Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha,True,AIR,6.18,3738,,102,17,11317,32,32,1869,1869,0,0,0,0
+1,2026-07-05T22:00:00Z,62476,Tefuda ga Oome no Victoria,True,NYA,,0,,0,12,8818,,,0,0,0,0,0,0
+1,2026-07-05T22:00:00Z,62513,Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou,True,PRE,,1767,,36,116,51993,1,1,0,0,0,0,0,0
+1,2026-07-05T22:00:00Z,62535,Hanaori-san wa Tensei shitemo Kenka ga Shitai,True,NYA,,0,,0,16,12909,,,0,0,0,0,0,0
+1,2026-07-05T22:00:00Z,62542,Grand Blue Season 3,False,NYA,,0,,0,207,69434,,,0,0,0,0,0,0
+1,2026-07-05T22:00:00Z,62617,Koko wa Ore ni Makasete Saki ni Ike to Itte kara 10-nen ga Tattara Densetsu ni Natteita.,True,AIR,6.88,11674,,176,43,14083,44,44,5837,5837,0,0,0,0
+1,2026-07-05T22:00:00Z,62683,Let's Go Kaiki-gumi,True,AIR,6.15,1180,,140,11,3811,20,20,590,590,0,0,0,0
+1,2026-07-05T22:00:00Z,62811,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season,True,AIR,8.24,6492,,48,183,43418,67,67,3246,3246,0,0,0,0
+1,2026-07-05T22:00:00Z,62856,Nijusseiki Denki Mokuroku: Eureka Evrika,True,AIR,7.55,4826,,65,110,36430,30,30,2413,2413,0,0,0,0
+1,2026-07-05T22:00:00Z,62876,"Saijo no Osewa: Takane no Hanadarake na Meimonkou de, Gakuin Ichi no Ojousama (Seikatsu Nouryoku Kaimu) wo Kagenagara Osewa suru Koto ni Narimashita",True,AIR,7.27,8519,,123,74,17624,71,71,4259,4259,0,0,0,0
+1,2026-07-05T22:00:00Z,62883,Bungou Stray Dogs Wan! 2,True,AIR,7.12,2137,,66,33,7129,10,10,1068,1068,0,0,0,0
+1,2026-07-05T22:00:00Z,62936,"Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",True,NYA,,0,,0,71,21620,,,0,0,0,0,0,0
+1,2026-07-05T22:00:00Z,63061,Uchi no Otouto-domo ga Sumimasen,True,AIR,6.98,3522,,157,9,5193,36,36,1761,1761,0,0,0,0
+1,2026-07-05T22:00:00Z,63082,Reiwa no Dara-san,True,AIR,6.62,5321,,281,22,5939,77,77,2660,2660,0,0,0,0
+1,2026-07-05T22:00:00Z,63100,Tetsunabe no Jan!,True,AIR,6.87,1705,,72,6,4451,20,20,852,852,0,0,0,0
+1,2026-07-05T22:00:00Z,63150,Otome Kaijuu Caraméliser,True,AIR,7.67,13372,,153,58,15832,111,111,6686,6686,0,0,0,0
+1,2026-07-05T22:00:00Z,63316,Dogulwang,True,PRE,,748,,24,80,18154,6,6,0,0,0,0,0,0
+1,2026-07-05T22:00:00Z,63324,Iwamoto-senpai no Suisen,True,AIR,6.20,2084,,219,13,4980,23,23,1042,1042,0,0,0,0
+1,2026-07-05T22:00:00Z,63347,World Is Dancing,True,AIR,7.36,7623,,224,45,14711,79,79,3811,3811,0,0,0,0
+1,2026-07-05T22:00:00Z,63403,Yani Neko,True,AIR,7.03,18901,,622,148,28874,193,193,9450,9450,0,0,0,0
+1,2026-07-05T22:00:00Z,63468,Ushiro no Shoumen Kamui-san,True,AIR,5.99,2190,,123,17,4239,34,34,1095,1095,0,0,0,0
+1,2026-07-05T22:00:00Z,63489,Sora wa Akai Kawa no Hotori,True,NYA,,0,,0,17,10234,,,0,0,0,0,0,0
+1,2026-07-05T22:00:00Z,63508,"Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku",True,AIR,6.74,17296,,326,67,12954,103,103,8648,8648,0,0,0,0
+1,2026-07-05T22:00:00Z,63514,Perfect Addiction,True,NYA,,0,,0,17,4711,,,0,0,0,0,0,0
+1,2026-07-05T22:00:00Z,63537,"""Kimi wo Aisuru Ki wa Nai"" to Itta Jiki Koushaku-sama ga Nazeka Dekiai shitekimasu",True,AIR,6.60,3507,,140,24,7518,19,19,1753,1753,0,0,0,0
+1,2026-07-05T22:00:00Z,63752,Suterare Seijo no Isekai Gohan Tabi: Kakure Skill de Camping Car wo Shoukan shimashita,True,NYA,,0,,0,8,7814,,,0,0,0,0,0,0
+1,2026-07-05T22:00:00Z,63780,Hanazakari no Kimitachi e 2nd Season,True,AIR,7.06,3463,,103,18,5838,34,34,1731,1731,0,0,0,0
+1,2026-07-05T22:00:00Z,63802,Mebius Dust,True,NYA,,0,,0,2,3825,,,0,0,0,0,0,0
+1,2026-07-05T22:00:00Z,63817,Hell Mode: Yarikomizuki no Gamer wa Hai Settei no Isekai de Musou suru 2nd Season,True,AIR,7.22,9965,,68,77,21211,32,32,4982,4982,0,0,0,0
+1,2026-07-05T22:00:00Z,63832,Seihantai na Kimi to Boku 2nd Season,True,AIR,8.29,11038,,49,99,48746,72,72,5519,5519,0,0,0,0
+1,2026-07-05T22:00:00Z,63878,Migawari Reijou wo Sukutta no wa Reikoku Mujihi na Koori no Ouji no Ai deshita,True,NYA,,0,,0,14,5063,,,0,0,0,0,0,0
+2,2026-07-12T22:01:00Z,46488,Tai-Ari deshita. Ojousama wa Kakutou Game nante Shinai,True,AIR,7.43,11766,,304,70,21948,84,84,9241,2941,6300,0,0,0
+2,2026-07-12T22:01:00Z,49233,Youjo Senki II,False,AIR,8.44,31946,,132,3601,202972,124,124,17286,7986,9300,0,0,0
+2,2026-07-12T22:01:00Z,54000,Otome Game Sekai wa Mob ni Kibishii Sekai desu 2,False,AIR,6.80,17130,,303,497,71607,103,103,12007,4282,7725,0,0,0
+2,2026-07-12T22:01:00Z,56613,Azur Lane: Bisoku Zenshin! Ni!!,True,AIR,6.71,2008,,93,17,4866,26,26,2452,502,1950,0,0,0
+2,2026-07-12T22:01:00Z,56735,"Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken",True,AIR,7.10,15338,,327,91,19968,67,67,8859,3834,5025,0,0,0
+2,2026-07-12T22:01:00Z,56736,Saikyou Degarashi Ouji no Anyaku Teii Arasoi,True,AIR,6.56,10468,,418,42,11348,43,43,5842,2617,3225,0,0,0
+2,2026-07-12T22:01:00Z,58878,Sayonara Lara,True,AIR,7.76,11695,,174,49,15924,128,128,12523,2923,9600,0,0,0
+2,2026-07-12T22:01:00Z,58929,Koukaku Kidoutai (TV),True,AIR,8.02,23602,,236,185,38572,230,230,23150,5900,17250,0,0,0
+2,2026-07-12T22:01:00Z,59193,Mushoku Tensei III: Isekai Ittara Honki Dasu,False,AIR,8.94,89739,,342,2653,167445,465,465,57309,22434,34875,0,0,0
+2,2026-07-12T22:01:00Z,59741,Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru,True,AIR,7.04,26992,,757,161,28211,265,265,26623,6748,19875,0,0,0
+2,2026-07-12T22:01:00Z,60059,Nige Jouzu no Wakagimi 2nd Season,True,NYA,,0,,0,46,39462,,,0,0,0,0,0,0
+2,2026-07-12T22:01:00Z,60522,"Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu II",True,AIR,7.07,24869,,418,192,47587,59,59,10642,6217,4425,0,0,0
+2,2026-07-12T22:01:00Z,60552,Kabushikigaisha Magi-Lumière 2nd Season,True,AIR,7.08,3611,,101,10,6722,39,39,3827,902,2925,0,0,0
+2,2026-07-12T22:01:00Z,60636,Bleach: Sennen Kessen-hen - Kashin-tan,False,PRE,,2438,,28,725,109142,29,29,0,0,0,0,0,0
+2,2026-07-12T22:01:00Z,60637,Mahou Shoujo Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance,True,AIR,7.12,3848,,233,28,7868,63,63,5687,962,4725,0,0,0
+2,2026-07-12T22:01:00Z,61048,Neko to Ryuu,True,AIR,7.67,14485,,397,55,12458,165,165,15996,3621,12375,0,0,0
+2,2026-07-12T22:01:00Z,61126,Kimi ga Shinu made Koi wo Shitai,True,AIR,7.79,17248,,262,347,46759,92,92,11212,4312,6900,0,0,0
+2,2026-07-12T22:01:00Z,61169,Black Torch,True,AIR,7.39,28401,,494,150,32301,141,141,17675,7100,10575,0,0,0
+2,2026-07-12T22:01:00Z,61240,Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den,True,AIR,7.50,3974,,52,79,26711,27,27,3018,993,2025,0,0,0
+2,2026-07-12T22:01:00Z,61280,Kore Kaite Shine,True,AIR,7.47,6441,,241,9,4439,96,96,8810,1610,7200,0,0,0
+2,2026-07-12T22:01:00Z,61483,Tenmaku no Jaadugar,True,AIR,8.41,22375,,358,230,24975,235,235,23218,5593,17625,0,0,0
+2,2026-07-12T22:01:00Z,61686,"Heroine? Seijo? Iie, All Works Maid desu (Hokori)!",True,AIR,7.11,14099,,612,40,9868,161,161,15599,3524,12075,0,0,0
+2,2026-07-12T22:01:00Z,61814,Oni no Hanayome,True,AIR,7.07,9825,,346,59,10471,107,107,10481,2456,8025,0,0,0
+2,2026-07-12T22:01:00Z,61897,"Katainaka no Ossan, Kensei ni Naru II",True,AIR,7.39,18053,,121,82,38752,39,39,7438,4513,2925,0,0,0
+2,2026-07-12T22:01:00Z,62051,Grow Up Show: Himawari no Circus-dan,True,AIR,7.15,4958,,266,1,4224,77,77,7014,1239,5775,0,0,0
+2,2026-07-12T22:01:00Z,62076,Super no Ura de Yani Suu Futari,False,AIR,8.44,86763,,622,1117,74771,291,291,43515,21690,21825,0,0,0
+2,2026-07-12T22:01:00Z,62078,Ryoumin 0-nin Start no Henkyou Ryoushu-sama,True,AIR,7.03,17180,,472,30,11314,141,141,14870,4295,10575,0,0,0
+2,2026-07-12T22:01:00Z,62080,Mujikaku Seijo wa Kyou mo Muishiki ni Chikara wo Tare Nagasu,True,AIR,6.55,11543,,463,27,8775,91,91,9710,2885,6825,0,0,0
+2,2026-07-12T22:01:00Z,62102,Ibitte Konai Gibo to Gishi,True,AIR,6.91,4745,,231,14,6609,54,54,5236,1186,4050,0,0,0
+2,2026-07-12T22:01:00Z,62289,Buchigire Reijou wa Houfuku wo Chikaimashita. Madousho no Chikara de Sokoku wo Tatakitsubushimasu,True,AIR,7.08,10762,,220,24,10678,74,74,8240,2690,5550,0,0,0
+2,2026-07-12T22:01:00Z,62322,Lv999 no Murabito,True,AIR,6.58,20337,,747,81,14195,125,125,14459,5084,9375,0,0,0
+2,2026-07-12T22:01:00Z,62430,BanG Dream! Yume∞Mita,True,AIR,7.54,3765,,188,31,3859,85,85,7316,941,6375,0,0,0
+2,2026-07-12T22:01:00Z,62435,Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha,True,AIR,6.09,12363,,547,20,10277,77,77,8865,3090,5775,0,0,0
+2,2026-07-12T22:01:00Z,62476,Tefuda ga Oome no Victoria,True,AIR,7.19,6976,,195,15,7513,51,51,5569,1744,3825,0,0,0
+2,2026-07-12T22:01:00Z,62513,Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou,True,AIR,7.68,22517,,118,130,41554,65,65,10504,5629,4875,0,0,0
+2,2026-07-12T22:01:00Z,62535,Hanaori-san wa Tensei shitemo Kenka ga Shitai,True,AIR,7.07,6315,,186,21,12002,52,52,5478,1578,3900,0,0,0
+2,2026-07-12T22:01:00Z,62542,Grand Blue Season 3,False,AIR,8.40,26474,,134,241,55028,59,59,11043,6618,4425,0,0,0
+2,2026-07-12T22:01:00Z,62617,Koko wa Ore ni Makasete Saki ni Ike to Itte kara 10-nen ga Tattara Densetsu ni Natteita.,True,AIR,6.84,19408,,408,48,14047,81,81,10927,4852,6075,0,0,0
+2,2026-07-12T22:01:00Z,62683,Let's Go Kaiki-gumi,True,AIR,6.20,2974,,503,12,3429,52,52,4643,743,3900,0,0,0
+2,2026-07-12T22:01:00Z,62811,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season,True,AIR,8.22,24323,,217,215,34628,173,173,19055,6080,12975,0,0,0
+2,2026-07-12T22:01:00Z,62856,Nijusseiki Denki Mokuroku: Eureka Evrika,True,AIR,7.72,20735,,333,141,33871,109,109,13358,5183,8175,0,0,0
+2,2026-07-12T22:01:00Z,62876,"Saijo no Osewa: Takane no Hanadarake na Meimonkou de, Gakuin Ichi no Ojousama (Seikatsu Nouryoku Kaimu) wo Kagenagara Osewa suru Koto ni Narimashita",True,AIR,7.28,18618,,357,80,17096,145,145,15529,4654,10875,0,0,0
+2,2026-07-12T22:01:00Z,62883,Bungou Stray Dogs Wan! 2,True,AIR,7.28,3029,,112,34,6829,15,15,1882,757,1125,0,0,0
+2,2026-07-12T22:01:00Z,62936,"Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",True,AIR,7.82,20849,,222,122,21216,121,121,14287,5212,9075,0,0,0
+2,2026-07-12T22:01:00Z,63061,Uchi no Otouto-domo ga Sumimasen,True,AIR,7.00,5742,,348,12,5248,71,71,6760,1435,5325,0,0,0
+2,2026-07-12T22:01:00Z,63082,Reiwa no Dara-san,True,AIR,6.64,7607,,558,25,6453,121,121,10976,1901,9075,0,0,0
+2,2026-07-12T22:01:00Z,63100,Tetsunabe no Jan!,True,AIR,7.06,5214,,256,7,4162,58,58,5653,1303,4350,0,0,0
+2,2026-07-12T22:01:00Z,63150,Otome Kaijuu Caraméliser,True,AIR,7.70,21336,,365,77,16912,203,203,20559,5334,15225,0,0,0
+2,2026-07-12T22:01:00Z,63316,Dogulwang,True,AIR,6.90,12008,,341,95,15333,59,59,7427,3002,4425,0,0,0
+2,2026-07-12T22:01:00Z,63324,Iwamoto-senpai no Suisen,True,AIR,6.07,3539,,564,13,4787,48,48,4484,884,3600,0,0,0
+2,2026-07-12T22:01:00Z,63347,World Is Dancing,True,AIR,7.53,10639,,426,54,15535,151,151,13984,2659,11325,0,0,0
+2,2026-07-12T22:01:00Z,63403,Yani Neko,True,AIR,7.12,37649,,1541,240,32219,394,394,38962,9412,29550,0,0,0
+2,2026-07-12T22:01:00Z,63468,Ushiro no Shoumen Kamui-san,True,AIR,6.16,4317,,284,35,5026,67,67,6104,1079,5025,0,0,0
+2,2026-07-12T22:01:00Z,63489,Sora wa Akai Kawa no Hotori,True,AIR,6.54,5222,,359,23,8454,69,69,6480,1305,5175,0,0,0
+2,2026-07-12T22:01:00Z,63508,"Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku",True,AIR,6.70,23464,,548,72,13687,177,177,19141,5866,13275,0,0,0
+2,2026-07-12T22:01:00Z,63514,Perfect Addiction,True,AIR,6.10,988,,110,23,4503,9,9,922,247,675,0,0,0
+2,2026-07-12T22:01:00Z,63537,"""Kimi wo Aisuru Ki wa Nai"" to Itta Jiki Koushaku-sama ga Nazeka Dekiai shitekimasu",True,AIR,6.64,7052,,346,25,7070,46,46,5213,1763,3450,0,0,0
+2,2026-07-12T22:01:00Z,63752,Suterare Seijo no Isekai Gohan Tabi: Kakure Skill de Camping Car wo Shoukan shimashita,True,AIR,6.71,6259,,248,16,6569,25,25,3439,1564,1875,0,0,0
+2,2026-07-12T22:01:00Z,63780,Hanazakari no Kimitachi e 2nd Season,True,AIR,7.14,5012,,165,22,5658,53,53,5228,1253,3975,0,0,0
+2,2026-07-12T22:01:00Z,63802,Mebius Dust,True,AIR,5.76,1738,,335,2,3158,31,31,2759,434,2325,0,0,0
+2,2026-07-12T22:01:00Z,63817,Hell Mode: Yarikomizuki no Gamer wa Hai Settei no Isekai de Musou suru 2nd Season,True,AIR,7.30,16299,,129,85,19934,60,60,8574,4074,4500,0,0,0
+2,2026-07-12T22:01:00Z,63832,Seihantai na Kimi to Boku 2nd Season,True,AIR,8.36,34534,,147,137,39849,169,169,21308,8633,12675,0,0,0
+2,2026-07-12T22:01:00Z,63878,Migawari Reijou wo Sukutta no wa Reikoku Mujihi na Koori no Ouji no Ai deshita,True,AIR,5.63,1088,,217,14,4499,11,11,1097,272,825,0,0,0
+3,2026-07-19T22:00:00Z,46488,Tai-Ari deshita. Ojousama wa Kakutou Game nante Shinai,True,AIR,7.49,14811,,489,80,22120,58,142,33480,7405,0,26075,0,0
+3,2026-07-19T22:00:00Z,49233,Youjo Senki II,False,blck,8.43,42433,,233,3644,198502,91,215,63741,21216,0,42525,0,0
+3,2026-07-19T22:00:00Z,54000,Otome Game Sekai wa Mob ni Kibishii Sekai desu 2,False,blck,6.75,22651,,545,507,69551,52,155,24450,11325,0,13125,0,0
+3,2026-07-19T22:00:00Z,56613,Azur Lane: Bisoku Zenshin! Ni!!,True,AIR,6.70,2312,,107,17,4802,10,36,13406,1156,0,12250,0,0
+3,2026-07-19T22:00:00Z,56735,"Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken",True,AIR,7.13,19863,,598,101,20939,57,124,29706,9931,0,19775,0,0
+3,2026-07-19T22:00:00Z,56736,Saikyou Degarashi Ouji no Anyaku Teii Arasoi,True,AIR,6.47,12862,,744,45,11441,25,68,14656,6431,0,8225,0,0
+3,2026-07-19T22:00:00Z,58878,Sayonara Lara,True,AIR,7.80,15388,,306,62,17434,72,200,39194,7694,0,31500,0,0
+3,2026-07-19T22:00:00Z,58929,Koukaku Kidoutai (TV),True,AIR,7.97,30387,,466,206,39201,132,362,49668,15193,0,34475,0,0
+3,2026-07-19T22:00:00Z,59193,Mushoku Tensei III: Isekai Ittara Honki Dasu,False,blck,8.85,108115,,533,2780,161428,205,670,103932,54057,0,49875,0,0
+3,2026-07-19T22:00:00Z,59741,Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru,True,AIR,6.92,31892,,1153,170,28865,122,387,32046,15946,0,16100,0,0
+3,2026-07-19T22:00:00Z,60059,Nige Jouzu no Wakagimi 2nd Season,True,AIR,7.56,8233,,71,49,34491,45,45,31416,4116,0,27300,0,0
+3,2026-07-19T22:00:00Z,60522,"Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu II",True,AIR,6.97,29331,,725,197,46654,45,104,31640,14665,0,16975,0,0
+3,2026-07-19T22:00:00Z,60552,Kabushikigaisha Magi-Lumière 2nd Season,True,AIR,7.13,4161,,128,10,6594,22,61,21855,2080,0,19775,0,0
+3,2026-07-19T22:00:00Z,60636,Bleach: Sennen Kessen-hen - Kashin-tan,False,blck,,3218,,39,750,110793,0,29,-103391,1609,0,-105000,0,0
+3,2026-07-19T22:00:00Z,60637,Mahou Shoujo Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance,True,AIR,7.14,4474,,307,31,7986,26,89,22187,2237,0,19950,0,0
+3,2026-07-19T22:00:00Z,61048,Neko to Ryuu,True,AIR,7.68,16620,,549,61,13090,43,208,37710,8310,0,29400,0,0
+3,2026-07-19T22:00:00Z,61126,Kimi ga Shinu made Koi wo Shitai,True,AIR,7.83,22316,,481,389,46892,72,164,43183,11158,0,32025,0,0
+3,2026-07-19T22:00:00Z,61169,Black Torch,True,AIR,7.30,34659,,943,171,33446,75,216,40079,17329,0,22750,0,0
+3,2026-07-19T22:00:00Z,61240,Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den,True,AIR,7.69,15574,,205,101,24114,66,93,37362,7787,0,29575,0,0
+3,2026-07-19T22:00:00Z,61280,Kore Kaite Shine,True,AIR,7.54,7452,,333,17,4880,54,,30676,3726,0,26950,0,0
+3,2026-07-19T22:00:00Z,61483,Tenmaku no Jaadugar,True,AIR,8.42,28058,,469,278,27078,89,324,56379,14029,0,42350,0,0
+3,2026-07-19T22:00:00Z,61686,"Heroine? Seijo? Iie, All Works Maid desu (Hokori)!",True,AIR,7.11,15673,,748,46,10250,42,203,27261,7836,0,19425,0,0
+3,2026-07-19T22:00:00Z,61814,Oni no Hanayome,True,AIR,7.07,12352,,513,67,10991,56,163,24901,6176,0,18725,0,0
+3,2026-07-19T22:00:00Z,61897,"Katainaka no Ossan, Kensei ni Naru II",True,AIR,7.35,23480,,203,87,37218,33,72,35365,11740,0,23625,0,0
+3,2026-07-19T22:00:00Z,62051,Grow Up Show: Himawari no Circus-dan,True,AIR,7.13,5699,,389,4,4653,37,114,22624,2849,0,19775,0,0
+3,2026-07-19T22:00:00Z,62076,Super no Ura de Yani Suu Futari,False,blck,8.41,98943,,785,1197,75867,43,334,91646,49471,0,42175,0,0
+3,2026-07-19T22:00:00Z,62078,Ryoumin 0-nin Start no Henkyou Ryoushu-sama,True,AIR,7.02,20264,,664,33,11921,51,192,27982,10132,0,17850,0,0
+3,2026-07-19T22:00:00Z,62080,Mujikaku Seijo wa Kyou mo Muishiki ni Chikara wo Tare Nagasu,True,AIR,6.59,13249,,614,30,9007,28,119,16949,6624,0,10325,0,0
+3,2026-07-19T22:00:00Z,62102,Ibitte Konai Gibo to Gishi,True,AIR,6.91,6305,,463,18,6715,29,83,19077,3152,0,15925,0,0
+3,2026-07-19T22:00:00Z,62289,Buchigire Reijou wa Houfuku wo Chikaimashita. Madousho no Chikara de Sokoku wo Tatakitsubushimasu,True,AIR,7.11,13754,,366,27,10881,55,129,26302,6877,0,19425,0,0
+3,2026-07-19T22:00:00Z,62322,Lv999 no Murabito,True,AIR,6.48,23195,,1179,88,14558,29,154,19997,11597,0,8400,0,0
+3,2026-07-19T22:00:00Z,62430,BanG Dream! Yume∞Mita,True,AIR,7.55,4294,,220,34,3935,32,150,29272,2147,0,27125,0,0
+3,2026-07-19T22:00:00Z,62435,Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha,True,AIR,6.01,14896,,903,24,10531,31,108,7623,7448,0,175,0,0
+3,2026-07-19T22:00:00Z,62476,Tefuda ga Oome no Victoria,True,AIR,7.33,9112,,295,16,7769,32,83,27831,4556,0,23275,0,0
+3,2026-07-19T22:00:00Z,62513,Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou,True,AIR,7.71,29361,,181,141,39449,71,136,44605,14680,0,29925,0,0
+3,2026-07-19T22:00:00Z,62535,Hanaori-san wa Tensei shitemo Kenka ga Shitai,True,AIR,7.04,11650,,498,29,12293,42,94,24025,5825,0,18200,0,0
+3,2026-07-19T22:00:00Z,62542,Grand Blue Season 3,False,blck,8.42,32828,,182,257,53398,51,110,58764,16414,0,42350,0,0
+3,2026-07-19T22:00:00Z,62617,Koko wa Ore ni Makasete Saki ni Ike to Itte kara 10-nen ga Tattara Densetsu ni Natteita.,True,AIR,6.76,22591,,698,55,14452,32,113,24595,11295,0,13300,0,0
+3,2026-07-19T22:00:00Z,62683,Let's Go Kaiki-gumi,True,AIR,6.21,3341,,667,11,3611,27,79,5345,1670,0,3675,0,0
+3,2026-07-19T22:00:00Z,62811,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season,True,AIR,8.17,28713,,343,224,33582,70,243,52331,14356,0,37975,0,0
+3,2026-07-19T22:00:00Z,62856,Nijusseiki Denki Mokuroku: Eureka Evrika,True,AIR,7.75,25980,,531,164,35320,63,172,43615,12990,0,30625,0,0
+3,2026-07-19T22:00:00Z,62876,"Saijo no Osewa: Takane no Hanadarake na Meimonkou de, Gakuin Ichi no Ojousama (Seikatsu Nouryoku Kaimu) wo Kagenagara Osewa suru Koto ni Narimashita",True,AIR,7.29,22581,,534,90,17986,59,204,33865,11290,0,22575,0,0
+3,2026-07-19T22:00:00Z,62883,Bungou Stray Dogs Wan! 2,True,AIR,7.25,3492,,135,34,6722,4,19,23621,1746,0,21875,0,0
+3,2026-07-19T22:00:00Z,62936,"Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",True,AIR,7.93,26790,,413,173,23021,102,223,47170,13395,0,33775,0,0
+3,2026-07-19T22:00:00Z,63061,Uchi no Otouto-domo ga Sumimasen,True,AIR,7.01,6689,,501,15,5582,26,97,21019,3344,0,17675,0,0
+3,2026-07-19T22:00:00Z,63082,Reiwa no Dara-san,True,AIR,6.69,8664,,730,27,6916,55,176,16407,4332,0,12075,0,0
+3,2026-07-19T22:00:00Z,63100,Tetsunabe no Jan!,True,AIR,7.12,6489,,383,8,4579,26,84,22844,3244,0,19600,0,0
+3,2026-07-19T22:00:00Z,63150,Otome Kaijuu Caraméliser,True,AIR,7.68,25342,,586,95,18246,85,288,42071,12671,0,29400,0,0
+3,2026-07-19T22:00:00Z,63316,Dogulwang,True,AIR,6.84,16028,,631,103,15248,31,90,22714,8014,0,14700,0,0
+3,2026-07-19T22:00:00Z,63324,Iwamoto-senpai no Suisen,True,AIR,5.98,3755,,800,13,4882,10,58,1527,1877,0,-350,0,0
+3,2026-07-19T22:00:00Z,63347,World Is Dancing,True,AIR,7.49,11771,,630,62,16532,36,187,31960,5885,0,26075,0,0
+3,2026-07-19T22:00:00Z,63403,Yani Neko,True,AIR,7.10,47832,,2235,306,34934,155,549,43166,23916,0,19250,0,0
+3,2026-07-19T22:00:00Z,63468,Ushiro no Shoumen Kamui-san,True,AIR,6.17,5228,,381,41,5515,28,95,5589,2614,0,2975,0,0
+3,2026-07-19T22:00:00Z,63489,Sora wa Akai Kawa no Hotori,True,AIR,6.31,6159,,732,24,8384,54,123,8504,3079,0,5425,0,0
+3,2026-07-19T22:00:00Z,63508,"Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku",True,AIR,6.65,26784,,767,81,14531,63,240,24767,13392,0,11375,0,0
+3,2026-07-19T22:00:00Z,63514,Perfect Addiction,True,AIR,6.11,1377,,164,23,4538,6,15,2613,688,0,1925,0,0
+3,2026-07-19T22:00:00Z,63537,"""Kimi wo Aisuru Ki wa Nai"" to Itta Jiki Koushaku-sama ga Nazeka Dekiai shitekimasu",True,AIR,6.69,8310,,469,28,7189,20,66,16230,4155,0,12075,0,0
+3,2026-07-19T22:00:00Z,63752,Suterare Seijo no Isekai Gohan Tabi: Kakure Skill de Camping Car wo Shoukan shimashita,True,AIR,6.65,7656,,417,18,6732,25,50,15203,3828,0,11375,0,0
+3,2026-07-19T22:00:00Z,63780,Hanazakari no Kimitachi e 2nd Season,True,AIR,7.25,6005,,189,24,5511,17,70,24877,3002,0,21875,0,0
+3,2026-07-19T22:00:00Z,63802,Mebius Dust,True,AIR,5.70,2068,,567,2,3028,15,46,-4216,1034,0,-5250,0,0
+3,2026-07-19T22:00:00Z,63817,Hell Mode: Yarikomizuki no Gamer wa Hai Settei no Isekai de Musou suru 2nd Season,True,AIR,7.26,18981,,201,87,19751,28,88,31540,9490,0,22050,0,0
+3,2026-07-19T22:00:00Z,63832,Seihantai na Kimi to Boku 2nd Season,True,AIR,8.38,41686,,206,155,39144,85,254,62493,20843,0,41650,0,0
+3,2026-07-19T22:00:00Z,63878,Migawari Reijou wo Sukutta no wa Reikoku Mujihi na Koori no Ouji no Ai deshita,True,AIR,5.67,1357,,309,13,4497,3,14,-5097,678,0,-5775,0,0
+4,2026-07-26T21:05:00Z,46488,Tai-Ari deshita. Ojousama wa Kakutou Game nante Shinai,True,AIR,7.50,16415,,662,89,22502,111,198,9780,4103,8325,0,-2648,0
+4,2026-07-26T21:05:00Z,56613,Azur Lane: Bisoku Zenshin! Ni!!,True,AIR,6.84,2485,,126,17,4805,,46,117,621,0,0,-504,0
+4,2026-07-26T21:05:00Z,56735,"Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken",True,AIR,7.10,22250,,892,111,21705,97,167,9269,5562,7275,0,-3568,0
+4,2026-07-26T21:05:00Z,56736,Saikyou Degarashi Ouji no Anyaku Teii Arasoi,True,AIR,6.42,14288,,1002,46,11561,47,90,3089,3572,3525,0,-4008,0
+4,2026-07-26T21:05:00Z,58878,Sayonara Lara,True,AIR,7.84,17768,,515,85,19060,156,280,14082,4442,11700,0,-2060,0
+4,2026-07-26T21:05:00Z,58929,Koukaku Kidoutai (TV),True,AIR,7.96,33987,,675,223,39989,236,464,23496,8496,17700,0,-2700,0
+4,2026-07-26T21:05:00Z,59741,Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru,True,AIR,6.86,35218,,1533,183,29520,191,458,16997,8804,14325,0,-6132,0
+4,2026-07-26T21:05:00Z,60059,Nige Jouzu no Wakagimi 2nd Season,True,AIR,7.64,12898,,142,53,32052,72,74,8056,3224,5400,0,-568,0
+4,2026-07-26T21:05:00Z,60522,"Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu II",True,AIR,6.86,31787,,1097,203,46339,88,150,10158,7946,6600,0,-4388,0
+4,2026-07-26T21:05:00Z,60552,Kabushikigaisha Magi-Lumière 2nd Season,True,AIR,7.16,4423,,158,10,6604,,78,473,1105,0,0,-632,0
+4,2026-07-26T21:05:00Z,60637,Mahou Shoujo Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance,True,AIR,7.14,4803,,375,35,8136,,106,-300,1200,0,0,-1500,0
+4,2026-07-26T21:05:00Z,61048,Neko to Ryuu,True,AIR,7.68,18037,,673,64,13523,83,248,8042,4509,6225,0,-2692,0
+4,2026-07-26T21:05:00Z,61126,Kimi ga Shinu made Koi wo Shitai,True,AIR,7.83,25122,,731,405,47341,126,220,12806,6280,9450,0,-2924,0
+4,2026-07-26T21:05:00Z,61169,Black Torch,True,AIR,7.24,38724,,1431,180,34788,125,266,13332,9681,9375,0,-5724,0
+4,2026-07-26T21:05:00Z,61240,Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den,True,AIR,7.84,20947,,307,127,24394,131,156,13833,5236,9825,0,-1228,0
+4,2026-07-26T21:05:00Z,61280,Kore Kaite Shine,True,AIR,7.59,8192,,419,21,5246,98,197,7722,2048,7350,0,-1676,0
+4,2026-07-26T21:05:00Z,61483,Tenmaku no Jaadugar,True,AIR,8.42,31422,,595,314,28553,149,377,16650,7855,11175,0,-2380,0
+4,2026-07-26T21:05:00Z,61686,"Heroine? Seijo? Iie, All Works Maid desu (Hokori)!",True,AIR,7.13,16759,,864,48,10593,75,240,6358,4189,5625,0,-3456,0
+4,2026-07-26T21:05:00Z,61814,Oni no Hanayome,True,AIR,7.08,14103,,665,74,11521,102,209,8515,3525,7650,0,-2660,0
+4,2026-07-26T21:05:00Z,61897,"Katainaka no Ossan, Kensei ni Naru II",True,AIR,7.28,26526,,301,93,36616,65,104,10302,6631,4875,0,-1204,0
+4,2026-07-26T21:05:00Z,62051,Grow Up Show: Himawari no Circus-dan,True,AIR,7.18,6196,,493,8,5050,74,154,5127,1549,5550,0,-1972,0
+4,2026-07-26T21:05:00Z,62078,Ryoumin 0-nin Start no Henkyou Ryoushu-sama,True,AIR,6.99,22076,,879,37,12320,85,224,8378,5519,6375,0,-3516,0
+4,2026-07-26T21:05:00Z,62080,Mujikaku Seijo wa Kyou mo Muishiki ni Chikara wo Tare Nagasu,True,AIR,6.60,14389,,772,31,9275,,155,509,3597,0,0,-3088,0
+4,2026-07-26T21:05:00Z,62102,Ibitte Konai Gibo to Gishi,True,AIR,6.84,6980,,661,21,6874,,98,-899,1745,0,0,-2644,0
+4,2026-07-26T21:05:00Z,62289,Buchigire Reijou wa Houfuku wo Chikaimashita. Madousho no Chikara de Sokoku wo Tatakitsubushimasu,True,AIR,7.06,15520,,582,29,11200,118,193,10402,3880,8850,0,-2328,0
+4,2026-07-26T21:05:00Z,62322,Lv999 no Murabito,True,AIR,6.37,24991,,1567,91,14807,56,185,4179,6247,4200,0,-6268,0
+4,2026-07-26T21:05:00Z,62430,BanG Dream! Yume∞Mita,True,AIR,7.52,4642,,250,37,3993,,147,160,1160,0,0,-1000,0
+4,2026-07-26T21:05:00Z,62435,Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha,True,AIR,5.92,16297,,1323,23,10667,61,139,3357,4074,4575,0,-5292,0
+4,2026-07-26T21:05:00Z,62476,Tefuda ga Oome no Victoria,True,AIR,7.37,10434,,395,19,8112,,125,1028,2608,0,0,-1580,0
+4,2026-07-26T21:05:00Z,62513,Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou,True,AIR,7.72,33131,,249,146,38763,107,174,15311,8282,8025,0,-996,0
+4,2026-07-26T21:05:00Z,62535,Hanaori-san wa Tensei shitemo Kenka ga Shitai,True,AIR,7.02,13541,,785,39,12663,79,132,6170,3385,5925,0,-3140,0
+4,2026-07-26T21:05:00Z,62617,Koko wa Ore ni Makasete Saki ni Ike to Itte kara 10-nen ga Tattara Densetsu ni Natteita.,True,AIR,6.69,24549,,1046,58,14791,52,135,5853,6137,3900,0,-4184,0
+4,2026-07-26T21:05:00Z,62683,Let's Go Kaiki-gumi,True,AIR,6.28,3561,,788,13,3745,,99,-2262,890,0,0,-3152,0
+4,2026-07-26T21:05:00Z,62811,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season,True,AIR,8.14,32021,,455,245,32939,157,327,17960,8005,11775,0,-1820,0
+4,2026-07-26T21:05:00Z,62856,Nijusseiki Denki Mokuroku: Eureka Evrika,True,AIR,7.76,29388,,740,191,36499,134,245,14437,7347,10050,0,-2960,0
+4,2026-07-26T21:05:00Z,62876,"Saijo no Osewa: Takane no Hanadarake na Meimonkou de, Gakuin Ichi no Ojousama (Seikatsu Nouryoku Kaimu) wo Kagenagara Osewa suru Koto ni Narimashita",True,AIR,7.28,25022,,729,93,18597,96,243,10539,6255,7200,0,-2916,0
+4,2026-07-26T21:05:00Z,62883,Bungou Stray Dogs Wan! 2,True,AIR,7.28,3781,,150,36,6675,,25,345,945,0,0,-600,0
+4,2026-07-26T21:05:00Z,62936,"Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",True,AIR,7.93,30086,,613,197,24379,202,325,20219,7521,15150,0,-2452,0
+4,2026-07-26T21:05:00Z,63061,Uchi no Otouto-domo ga Sumimasen,True,AIR,7.01,7326,,614,20,5842,,122,-625,1831,0,0,-2456,0
+4,2026-07-26T21:05:00Z,63082,Reiwa no Dara-san,True,AIR,6.73,9306,,866,32,7320,,216,-1138,2326,0,0,-3464,0
+4,2026-07-26T21:05:00Z,63100,Tetsunabe no Jan!,True,AIR,7.18,7298,,473,11,4814,,112,-68,1824,0,0,-1892,0
+4,2026-07-26T21:05:00Z,63150,Otome Kaijuu Caraméliser,True,AIR,7.67,27948,,823,108,19201,138,344,14045,6987,10350,0,-3292,0
+4,2026-07-26T21:05:00Z,63316,Dogulwang,True,AIR,6.80,18738,,903,110,15345,64,125,5872,4684,4800,0,-3612,0
+4,2026-07-26T21:05:00Z,63324,Iwamoto-senpai no Suisen,True,AIR,5.90,3806,,1017,13,4960,,69,-3117,951,0,0,-4068,0
+4,2026-07-26T21:05:00Z,63347,World Is Dancing,True,AIR,7.46,12371,,789,70,17020,74,229,5486,3092,5550,0,-3156,0
+4,2026-07-26T21:05:00Z,63403,Yani Neko,True,AIR,7.07,54539,,2960,367,37038,295,690,23919,13634,22125,0,-11840,0
+4,2026-07-26T21:05:00Z,63468,Ushiro no Shoumen Kamui-san,True,AIR,6.16,5856,,452,43,6108,,111,-344,1464,0,0,-1808,0
+4,2026-07-26T21:05:00Z,63489,Sora wa Akai Kawa no Hotori,True,AIR,6.13,6475,,1100,25,8491,104,176,5018,1618,7800,0,-4400,0
+4,2026-07-26T21:05:00Z,63508,"Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku",True,AIR,6.59,29393,,1011,89,15391,122,303,12454,7348,9150,0,-4044,0
+4,2026-07-26T21:05:00Z,63514,Perfect Addiction,True,AIR,6.14,1630,,193,24,4631,,23,-365,407,0,0,-772,0
+4,2026-07-26T21:05:00Z,63537,"""Kimi wo Aisuru Ki wa Nai"" to Itta Jiki Koushaku-sama ga Nazeka Dekiai shitekimasu",True,AIR,6.74,9204,,552,29,7346,40,86,3093,2301,3000,0,-2208,0
+4,2026-07-26T21:05:00Z,63752,Suterare Seijo no Isekai Gohan Tabi: Kakure Skill de Camping Car wo Shoukan shimashita,True,AIR,6.63,8388,,581,22,6915,,65,-227,2097,0,0,-2324,0
+4,2026-07-26T21:05:00Z,63780,Hanazakari no Kimitachi e 2nd Season,True,AIR,7.32,6664,,212,28,5498,,81,818,1666,0,0,-848,0
+4,2026-07-26T21:05:00Z,63802,Mebius Dust,True,AIR,5.54,2117,,759,3,3024,,54,-2507,529,0,0,-3036,0
+4,2026-07-26T21:05:00Z,63817,Hell Mode: Yarikomizuki no Gamer wa Hai Settei no Isekai de Musou suru 2nd Season,True,AIR,7.26,20851,,267,90,19734,44,104,7444,5212,3300,0,-1068,0
+4,2026-07-26T21:05:00Z,63832,Seihantai na Kimi to Boku 2nd Season,True,AIR,8.38,47013,,252,176,38837,175,343,23870,11753,13125,0,-1008,0
+4,2026-07-26T21:05:00Z,63878,Migawari Reijou wo Sukutta no wa Reikoku Mujihi na Koori no Ouji no Ai deshita,True,AIR,5.65,1484,,352,13,4572,,15,-1037,371,0,0,-1408,0
+5,2026-08-02T22:01:00Z,46488,Tai-Ari deshita. Ojousama wa Kakutou Game nante Shinai,True,AIR,7.52,17538,,822,103,23112,55,253,10314,8769,0,0,0,1545
+5,2026-08-02T22:01:00Z,49233,Youjo Senki II,False,AIR,8.35,52534,,438,3701,195568,80,382,81782,26267,0,0,0,55515
+5,2026-08-02T22:01:00Z,54000,Otome Game Sekai wa Mob ni Kibishii Sekai desu 2,False,AIR,6.68,28494,,963,526,67918,41,235,22137,14247,0,0,0,7890
+5,2026-08-02T22:01:00Z,56613,Azur Lane: Bisoku Zenshin! Ni!!,True,AIR,6.80,2582,,144,19,4830,8,54,1576,1291,0,0,0,285
+5,2026-08-02T22:01:00Z,56735,"Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken",True,AIR,7.07,24467,,1160,128,23027,55,222,14153,12233,0,0,0,1920
+5,2026-08-02T22:01:00Z,56736,Saikyou Degarashi Ouji no Anyaku Teii Arasoi,True,AIR,6.37,15328,,1219,49,11824,20,110,8399,7664,0,0,0,735
+5,2026-08-02T22:01:00Z,58878,Sayonara Lara,True,AIR,7.87,19598,,649,106,20401,60,340,11389,9799,0,0,0,1590
+5,2026-08-02T22:01:00Z,58929,Koukaku Kidoutai (TV),True,AIR,7.96,36454,,881,251,41245,83,547,21992,18227,0,0,0,3765
+5,2026-08-02T22:01:00Z,59193,Mushoku Tensei III: Isekai Ittara Honki Dasu,False,AIR,8.70,130671,,872,3004,155352,114,1062,110395,65335,0,0,0,45060
+5,2026-08-02T22:01:00Z,59741,Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru,True,AIR,6.83,38057,,1798,196,30023,91,549,21968,19028,0,0,0,2940
+5,2026-08-02T22:01:00Z,60059,Nige Jouzu no Wakagimi 2nd Season,True,AIR,7.64,14939,,221,54,31311,23,97,8279,7469,0,0,0,810
+5,2026-08-02T22:01:00Z,60522,"Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu II",True,AIR,6.79,33665,,1448,208,46133,37,187,19952,16832,0,0,0,3120
+5,2026-08-02T22:01:00Z,60552,Kabushikigaisha Magi-Lumière 2nd Season,True,AIR,7.16,4612,,184,10,6632,17,95,2456,2306,0,0,0,150
+5,2026-08-02T22:01:00Z,60636,Bleach: Sennen Kessen-hen - Kashin-tan,False,AIR,9.04,38735,,135,988,91269,78,227,34187,19367,0,0,0,14820
+5,2026-08-02T22:01:00Z,60637,Mahou Shoujo Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance,True,AIR,7.11,5005,,430,35,8314,13,119,3027,2502,0,0,0,525
+5,2026-08-02T22:01:00Z,61048,Neko to Ryuu,True,AIR,7.68,18984,,793,69,13864,32,280,10527,9492,0,0,0,1035
+5,2026-08-02T22:01:00Z,61126,Kimi ga Shinu made Koi wo Shitai,True,AIR,7.79,26987,,942,426,47973,52,272,19883,13493,0,0,0,6390
+5,2026-08-02T22:01:00Z,61169,Black Torch,True,AIR,7.16,41422,,1960,194,35598,44,310,23621,20711,0,0,0,2910
+5,2026-08-02T22:01:00Z,61240,Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den,True,AIR,7.93,25212,,383,158,25016,73,229,14976,12606,0,0,0,2370
+5,2026-08-02T22:01:00Z,61280,Kore Kaite Shine,True,AIR,7.64,8735,,476,27,5693,42,239,4772,4367,0,0,0,405
+5,2026-08-02T22:01:00Z,61483,Tenmaku no Jaadugar,True,AIR,8.44,34076,,702,360,30620,65,442,22438,17038,0,0,0,5400
+5,2026-08-02T22:01:00Z,61686,"Heroine? Seijo? Iie, All Works Maid desu (Hokori)!",True,AIR,7.13,17609,,981,50,10832,44,284,9554,8804,0,0,0,750
+5,2026-08-02T22:01:00Z,61814,Oni no Hanayome,True,AIR,7.05,15522,,826,81,12007,53,262,8976,7761,0,0,0,1215
+5,2026-08-02T22:01:00Z,61897,"Katainaka no Ossan, Kensei ni Naru II",True,AIR,7.25,28636,,413,100,36344,35,139,15818,14318,0,0,0,1500
+5,2026-08-02T22:01:00Z,62051,Grow Up Show: Himawari no Circus-dan,True,AIR,7.21,6547,,578,9,5314,34,188,3408,3273,0,0,0,135
+5,2026-08-02T22:01:00Z,62076,Super no Ura de Yani Suu Futari,False,AIR,8.37,113113,,1053,1349,78990,52,440,76791,56556,0,0,0,20235
+5,2026-08-02T22:01:00Z,62078,Ryoumin 0-nin Start no Henkyou Ryoushu-sama,True,AIR,6.97,23576,,1080,42,12628,37,261,12418,11788,0,0,0,630
+5,2026-08-02T22:01:00Z,62080,Mujikaku Seijo wa Kyou mo Muishiki ni Chikara wo Tare Nagasu,True,AIR,6.58,15253,,891,35,9421,22,177,8151,7626,0,0,0,525
+5,2026-08-02T22:01:00Z,62102,Ibitte Konai Gibo to Gishi,True,AIR,6.81,7451,,821,22,7038,17,115,4055,3725,0,0,0,330
+5,2026-08-02T22:01:00Z,62289,Buchigire Reijou wa Houfuku wo Chikaimashita. Madousho no Chikara de Sokoku wo Tatakitsubushimasu,True,AIR,7.00,16748,,777,30,11397,47,240,8824,8374,0,0,0,450
+5,2026-08-02T22:01:00Z,62322,Lv999 no Murabito,True,AIR,6.30,26288,,2009,94,15064,24,209,14554,13144,0,0,0,1410
+5,2026-08-02T22:01:00Z,62430,BanG Dream! Yume∞Mita,True,AIR,7.55,4955,,285,46,4116,41,188,3167,2477,0,0,0,690
+5,2026-08-02T22:01:00Z,62435,Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha,True,AIR,5.85,17408,,1670,26,11002,38,177,9094,8704,0,0,0,390
+5,2026-08-02T22:01:00Z,62476,Tefuda ga Oome no Victoria,True,AIR,7.35,11364,,488,25,8401,58,183,6057,5682,0,0,0,375
+5,2026-08-02T22:01:00Z,62513,Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou,True,AIR,7.73,35769,,306,159,38461,59,233,20269,17884,0,0,0,2385
+5,2026-08-02T22:01:00Z,62535,Hanaori-san wa Tensei shitemo Kenka ga Shitai,True,AIR,7.02,14784,,1022,40,13132,28,160,7992,7392,0,0,0,600
+5,2026-08-02T22:01:00Z,62542,Grand Blue Season 3,False,AIR,8.38,39465,,294,281,52616,23,207,23947,19732,0,0,0,4215
+5,2026-08-02T22:01:00Z,62617,Koko wa Ore ni Makasete Saki ni Ike to Itte kara 10-nen ga Tattara Densetsu ni Natteita.,True,AIR,6.63,26148,,1384,59,15101,26,161,13959,13074,0,0,0,885
+5,2026-08-02T22:01:00Z,62683,Let's Go Kaiki-gumi,True,AIR,6.30,3723,,850,16,3848,18,117,2101,1861,0,0,0,240
+5,2026-08-02T22:01:00Z,62811,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season,True,AIR,8.14,34367,,568,265,32696,91,418,21158,17183,0,0,0,3975
+5,2026-08-02T22:01:00Z,62856,Nijusseiki Denki Mokuroku: Eureka Evrika,True,AIR,7.73,32298,,976,228,38630,82,327,19569,16149,0,0,0,3420
+5,2026-08-02T22:01:00Z,62876,"Saijo no Osewa: Takane no Hanadarake na Meimonkou de, Gakuin Ichi no Ojousama (Seikatsu Nouryoku Kaimu) wo Kagenagara Osewa suru Koto ni Narimashita",True,AIR,7.25,26806,,936,99,19254,46,289,14888,13403,0,0,0,1485
+5,2026-08-02T22:01:00Z,62883,Bungou Stray Dogs Wan! 2,True,AIR,7.29,3985,,167,38,6678,3,28,2562,1992,0,0,0,570
+5,2026-08-02T22:01:00Z,62936,"Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",True,AIR,7.94,32887,,760,214,26022,76,401,19653,16443,0,0,0,3210
+5,2026-08-02T22:01:00Z,63061,Uchi no Otouto-domo ga Sumimasen,True,AIR,7.01,7726,,701,23,6056,24,146,4208,3863,0,0,0,345
+5,2026-08-02T22:01:00Z,63082,Reiwa no Dara-san,True,AIR,6.77,9842,,980,37,7855,38,254,5476,4921,0,0,0,555
+5,2026-08-02T22:01:00Z,63100,Tetsunabe no Jan!,True,AIR,7.20,7851,,553,12,5182,31,143,4105,3925,0,0,0,180
+5,2026-08-02T22:01:00Z,63150,Otome Kaijuu Caraméliser,True,AIR,7.63,29824,,1049,123,20186,81,425,16757,14912,0,0,0,1845
+5,2026-08-02T22:01:00Z,63316,Dogulwang,True,AIR,6.76,20849,,1145,113,15578,24,149,12119,10424,0,0,0,1695
+5,2026-08-02T22:01:00Z,63324,Iwamoto-senpai no Suisen,True,AIR,5.86,3828,,1158,14,5057,13,82,2124,1914,0,0,0,210
+5,2026-08-02T22:01:00Z,63347,World Is Dancing,True,AIR,7.43,12745,,957,72,17580,43,272,7452,6372,0,0,0,1080
+5,2026-08-02T22:01:00Z,63403,Yani Neko,True,AIR,7.05,59712,,3557,411,38741,119,809,36021,29856,0,0,0,6165
+5,2026-08-02T22:01:00Z,63468,Ushiro no Shoumen Kamui-san,True,AIR,6.19,6462,,522,50,6708,28,139,3981,3231,0,0,0,750
+5,2026-08-02T22:01:00Z,63489,Sora wa Akai Kawa no Hotori,True,AIR,6.03,6676,,1323,28,8560,39,215,3758,3338,0,0,0,420
+5,2026-08-02T22:01:00Z,63508,"Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku",True,AIR,6.55,31775,,1212,97,16192,57,360,17342,15887,0,0,0,1455
+5,2026-08-02T22:01:00Z,63514,Perfect Addiction,True,AIR,6.13,1827,,224,24,4696,1,24,1273,913,0,0,0,360
+5,2026-08-02T22:01:00Z,63537,"""Kimi wo Aisuru Ki wa Nai"" to Itta Jiki Koushaku-sama ga Nazeka Dekiai shitekimasu",True,AIR,6.76,9834,,625,32,7492,18,104,5397,4917,0,0,0,480
+5,2026-08-02T22:01:00Z,63752,Suterare Seijo no Isekai Gohan Tabi: Kakure Skill de Camping Car wo Shoukan shimashita,True,AIR,6.60,8894,,714,22,7134,13,78,4777,4447,0,0,0,330
+5,2026-08-02T22:01:00Z,63780,Hanazakari no Kimitachi e 2nd Season,True,AIR,7.35,7150,,236,31,5512,13,94,4040,3575,0,0,0,465
+5,2026-08-02T22:01:00Z,63802,Mebius Dust,True,AIR,5.43,2124,,867,3,3060,8,62,1107,1062,0,0,0,45
+5,2026-08-02T22:01:00Z,63817,Hell Mode: Yarikomizuki no Gamer wa Hai Settei no Isekai de Musou suru 2nd Season,True,AIR,7.24,22418,,330,93,19764,23,127,12604,11209,0,0,0,1395
+5,2026-08-02T22:01:00Z,63832,Seihantai na Kimi to Boku 2nd Season,True,AIR,8.40,51056,,296,203,39008,95,438,28573,25528,0,0,0,3045
+5,2026-08-02T22:01:00Z,63878,Migawari Reijou wo Sukutta no wa Reikoku Mujihi na Koori no Ouji no Ai deshita,True,AIR,5.62,1571,,393,15,4623,2,17,1010,785,0,0,0,225
+6,2026-08-09T22:01:00Z,46488,Tai-Ari deshita. Ojousama wa Kakutou Game nante Shinai,True,AIR,7.52,18538,,919,111,23626,91,289,11459,4634,6825,0,0,0
+6,2026-08-09T22:01:00Z,49233,Youjo Senki II,False,AIR,8.32,55670,,543,3724,194873,151,453,25242,13917,11325,0,0,0
+6,2026-08-09T22:01:00Z,54000,Otome Game Sekai wa Mob ni Kibishii Sekai desu 2,False,AIR,6.68,30407,,1091,539,67649,71,265,12926,7601,5325,0,0,0
+6,2026-08-09T22:01:00Z,56613,Azur Lane: Bisoku Zenshin! Ni!!,True,AIR,6.81,2665,,156,19,4853,14,60,1716,666,1050,0,0,0
+6,2026-08-09T22:01:00Z,56735,"Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken",True,AIR,7.04,26042,,1379,134,23821,94,261,13560,6510,7050,0,0,0
+6,2026-08-09T22:01:00Z,56736,Saikyou Degarashi Ouji no Anyaku Teii Arasoi,True,AIR,6.35,16197,,1389,51,12063,41,131,7124,4049,3075,0,0,0
+6,2026-08-09T22:01:00Z,58878,Sayonara Lara,True,AIR,7.90,21122,,750,124,21594,104,384,13080,5280,7800,0,0,0
+6,2026-08-09T22:01:00Z,58929,Koukaku Kidoutai (TV),True,AIR,7.94,38429,,1048,270,42453,153,617,21082,9607,11475,0,0,0
+6,2026-08-09T22:01:00Z,59193,Mushoku Tensei III: Isekai Ittara Honki Dasu,False,AIR,8.66,138383,,1000,3109,153713,236,1184,52295,34595,17700,0,0,0
+6,2026-08-09T22:01:00Z,59741,Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru,True,AIR,6.84,40752,,2016,211,30700,180,638,23688,10188,13500,0,0,0
+6,2026-08-09T22:01:00Z,60059,Nige Jouzu no Wakagimi 2nd Season,True,AIR,7.62,16195,,305,58,30989,36,110,6748,4048,2700,0,0,0
+6,2026-08-09T22:01:00Z,60522,"Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu II",True,AIR,6.69,35009,,1850,216,46042,75,225,14377,8752,5625,0,0,0
+6,2026-08-09T22:01:00Z,60552,Kabushikigaisha Magi-Lumière 2nd Season,True,AIR,7.15,4738,,212,10,6670,35,113,3809,1184,2625,0,0,0
+6,2026-08-09T22:01:00Z,60636,Bleach: Sennen Kessen-hen - Kashin-tan,False,AIR,9.02,46540,,181,1072,88353,151,300,22960,11635,11325,0,0,0
+6,2026-08-09T22:01:00Z,60637,Mahou Shoujo Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance,True,AIR,7.09,5238,,477,37,8443,29,135,3484,1309,2175,0,0,0
+6,2026-08-09T22:01:00Z,61048,Neko to Ryuu,True,AIR,7.71,19853,,885,85,14201,88,336,11563,4963,6600,0,0,0
+6,2026-08-09T22:01:00Z,61126,Kimi ga Shinu made Koi wo Shitai,True,AIR,7.75,28341,,1170,445,48548,95,315,14210,7085,7125,0,0,0
+6,2026-08-09T22:01:00Z,61169,Black Torch,True,AIR,7.09,43314,,2500,209,36378,85,351,17203,10828,6375,0,0,0
+6,2026-08-09T22:01:00Z,61240,Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den,True,AIR,8.02,28985,,452,198,25824,159,315,19171,7246,11925,0,0,0
+6,2026-08-09T22:01:00Z,61280,Kore Kaite Shine,True,AIR,7.66,9194,,539,33,6061,83,280,8523,2298,6225,0,0,0
+6,2026-08-09T22:01:00Z,61483,Tenmaku no Jaadugar,True,AIR,8.45,36349,,787,399,32690,115,492,17712,9087,8625,0,0,0
+6,2026-08-09T22:01:00Z,61686,"Heroine? Seijo? Iie, All Works Maid desu (Hokori)!",True,AIR,7.13,18331,,1086,56,11067,73,313,10057,4582,5475,0,0,0
+6,2026-08-09T22:01:00Z,61814,Oni no Hanayome,True,AIR,7.01,16627,,998,95,12404,92,301,11056,4156,6900,0,0,0
+6,2026-08-09T22:01:00Z,61897,"Katainaka no Ossan, Kensei ni Naru II",True,AIR,7.23,30277,,507,103,36197,61,165,12144,7569,4575,0,0,0
+6,2026-08-09T22:01:00Z,62051,Grow Up Show: Himawari no Circus-dan,True,AIR,7.22,6808,,635,13,5556,64,218,6502,1702,4800,0,0,0
+6,2026-08-09T22:01:00Z,62076,Super no Ura de Yani Suu Futari,False,AIR,8.36,118224,,1197,1412,80377,96,484,36756,29556,7200,0,0,0
+6,2026-08-09T22:01:00Z,62078,Ryoumin 0-nin Start no Henkyou Ryoushu-sama,True,AIR,6.93,24709,,1289,44,12876,71,295,11502,6177,5325,0,0,0
+6,2026-08-09T22:01:00Z,62080,Mujikaku Seijo wa Kyou mo Muishiki ni Chikara wo Tare Nagasu,True,AIR,6.55,15942,,1059,38,9615,53,208,7960,3985,3975,0,0,0
+6,2026-08-09T22:01:00Z,62102,Ibitte Konai Gibo to Gishi,True,AIR,6.82,7821,,929,25,7169,37,135,4730,1955,2775,0,0,0
+6,2026-08-09T22:01:00Z,62289,Buchigire Reijou wa Houfuku wo Chikaimashita. Madousho no Chikara de Sokoku wo Tatakitsubushimasu,True,AIR,6.97,17731,,899,37,11573,92,285,11332,4432,6900,0,0,0
+6,2026-08-09T22:01:00Z,62322,Lv999 no Murabito,True,AIR,6.24,27346,,2449,96,15297,45,230,10211,6836,3375,0,0,0
+6,2026-08-09T22:01:00Z,62430,BanG Dream! Yume∞Mita,True,AIR,7.57,5218,,311,51,4203,68,215,6404,1304,5100,0,0,0
+6,2026-08-09T22:01:00Z,62435,Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha,True,AIR,5.79,18265,,1999,26,11279,57,196,8841,4566,4275,0,0,0
+6,2026-08-09T22:01:00Z,62476,Tefuda ga Oome no Victoria,True,AIR,7.34,12049,,567,27,8656,102,227,10662,3012,7650,0,0,0
+6,2026-08-09T22:01:00Z,62513,Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou,True,AIR,7.72,37995,,371,165,38350,107,281,17523,9498,8025,0,0,0
+6,2026-08-09T22:01:00Z,62535,Hanaori-san wa Tensei shitemo Kenka ga Shitai,True,AIR,7.03,15909,,1203,48,13703,61,193,8552,3977,4575,0,0,0
+6,2026-08-09T22:01:00Z,62542,Grand Blue Season 3,False,AIR,8.39,41721,,349,294,52582,71,255,15755,10430,5325,0,0,0
+6,2026-08-09T22:01:00Z,62617,Koko wa Ore ni Makasete Saki ni Ike to Itte kara 10-nen ga Tattara Densetsu ni Natteita.,True,AIR,6.55,27355,,1756,64,15296,55,190,10963,6838,4125,0,0,0
+6,2026-08-09T22:01:00Z,62683,Let's Go Kaiki-gumi,True,AIR,6.31,3849,,916,18,3929,46,145,4412,962,3450,0,0,0
+6,2026-08-09T22:01:00Z,62811,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season,True,AIR,8.14,36187,,650,279,32623,171,498,21871,9046,12825,0,0,0
+6,2026-08-09T22:01:00Z,62856,Nijusseiki Denki Mokuroku: Eureka Evrika,True,AIR,7.68,34274,,1272,296,40167,171,416,21393,8568,12825,0,0,0
+6,2026-08-09T22:01:00Z,62876,"Saijo no Osewa: Takane no Hanadarake na Meimonkou de, Gakuin Ichi no Ojousama (Seikatsu Nouryoku Kaimu) wo Kagenagara Osewa suru Koto ni Narimashita",True,AIR,7.24,28418,,1098,110,19777,110,353,15354,7104,8250,0,0,0
+6,2026-08-09T22:01:00Z,62883,Bungou Stray Dogs Wan! 2,True,AIR,7.28,4155,,177,38,6672,8,33,1638,1038,600,0,0,0
+6,2026-08-09T22:01:00Z,62936,"Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",True,AIR,8.00,35113,,884,243,27446,153,478,20253,8778,11475,0,0,0
+6,2026-08-09T22:01:00Z,63061,Uchi no Otouto-domo ga Sumimasen,True,AIR,7.04,8092,,790,23,6255,45,167,5398,2023,3375,0,0,0
+6,2026-08-09T22:01:00Z,63082,Reiwa no Dara-san,True,AIR,6.81,10388,,1059,40,8303,79,295,8522,2597,5925,0,0,0
+6,2026-08-09T22:01:00Z,63100,Tetsunabe no Jan!,True,AIR,7.23,8320,,608,14,5474,57,169,6355,2080,4275,0,0,0
+6,2026-08-09T22:01:00Z,63150,Otome Kaijuu Caraméliser,True,AIR,7.60,31252,,1262,135,20933,139,483,18238,7813,10425,0,0,0
+6,2026-08-09T22:01:00Z,63316,Dogulwang,True,AIR,6.74,22528,,1374,118,15891,48,173,9232,5632,3600,0,0,0
+6,2026-08-09T22:01:00Z,63324,Iwamoto-senpai no Suisen,True,AIR,5.79,3850,,1287,17,5126,20,89,2462,962,1500,0,0,0
+6,2026-08-09T22:01:00Z,63347,World Is Dancing,True,AIR,7.41,13004,,1097,72,18119,64,293,8051,3251,4800,0,0,0
+6,2026-08-09T22:01:00Z,63403,Yani Neko,True,AIR,7.05,63600,,4068,455,40104,231,921,33225,15900,17325,0,0,0
+6,2026-08-09T22:01:00Z,63468,Ushiro no Shoumen Kamui-san,True,AIR,6.21,6868,,592,50,7118,53,164,5692,1717,3975,0,0,0
+6,2026-08-09T22:01:00Z,63489,Sora wa Akai Kawa no Hotori,True,AIR,5.98,6813,,1500,30,8649,75,251,7328,1703,5625,0,0,0
+6,2026-08-09T22:01:00Z,63508,"Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku",True,AIR,6.52,33672,,1466,104,16727,84,387,14718,8418,6300,0,0,0
+6,2026-08-09T22:01:00Z,63514,Perfect Addiction,True,AIR,6.11,1965,,247,26,4781,6,29,941,491,450,0,0,0
+6,2026-08-09T22:01:00Z,63537,"""Kimi wo Aisuru Ki wa Nai"" to Itta Jiki Koushaku-sama ga Nazeka Dekiai shitekimasu",True,AIR,6.77,10379,,685,32,7636,35,121,5219,2594,2625,0,0,0
+6,2026-08-09T22:01:00Z,63752,Suterare Seijo no Isekai Gohan Tabi: Kakure Skill de Camping Car wo Shoukan shimashita,True,AIR,6.53,9256,,837,23,7279,27,92,4339,2314,2025,0,0,0
+6,2026-08-09T22:01:00Z,63780,Hanazakari no Kimitachi e 2nd Season,True,AIR,7.34,7537,,248,36,5553,28,109,3984,1884,2100,0,0,0
+6,2026-08-09T22:01:00Z,63802,Mebius Dust,True,AIR,5.40,2151,,944,4,3084,24,78,2337,537,1800,0,0,0
+6,2026-08-09T22:01:00Z,63817,Hell Mode: Yarikomizuki no Gamer wa Hai Settei no Isekai de Musou suru 2nd Season,True,AIR,7.26,24124,,380,96,19740,53,157,10006,6031,3975,0,0,0
+6,2026-08-09T22:01:00Z,63832,Seihantai na Kimi to Boku 2nd Season,True,AIR,8.43,54357,,349,251,39314,211,554,29414,13589,15825,0,0,0
+6,2026-08-09T22:01:00Z,63878,Migawari Reijou wo Sukutta no wa Reikoku Mujihi na Koori no Ouji no Ai deshita,True,AIR,5.65,1665,,422,16,4684,8,23,1016,416,600,0,0,0
+7,2026-08-16T22:01:00Z,46488,Tai-Ari deshita. Ojousama wa Kakutou Game nante Shinai,True,AIR,7.51,19286,,1011,120,24065,36,325,36068,9643,0,26425,0,0
+7,2026-08-16T22:01:00Z,49233,Youjo Senki II,False,AIR,8.31,58394,,633,3751,194422,124,577,69622,29197,0,40425,0,0
+7,2026-08-16T22:01:00Z,54000,Otome Game Sekai wa Mob ni Kibishii Sekai desu 2,False,AIR,6.71,32291,,1222,548,67372,69,334,28570,16145,0,12425,0,0
+7,2026-08-16T22:01:00Z,56613,Azur Lane: Bisoku Zenshin! Ni!!,True,AIR,6.80,2748,,165,19,4885,7,67,15374,1374,0,14000,0,0
+7,2026-08-16T22:01:00Z,56735,"Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken",True,AIR,6.99,27240,,1592,136,24366,44,305,30945,13620,0,17325,0,0
+7,2026-08-16T22:01:00Z,56736,Saikyou Degarashi Ouji no Anyaku Teii Arasoi,True,AIR,6.32,16891,,1531,54,12255,14,145,14045,8445,0,5600,0,0
+7,2026-08-16T22:01:00Z,58878,Sayonara Lara,True,AIR,7.92,22362,,831,143,22672,71,455,44781,11181,0,33600,0,0
+7,2026-08-16T22:01:00Z,58929,Koukaku Kidoutai (TV),True,AIR,7.94,39746,,1204,288,43394,85,702,53823,19873,0,33950,0,0
+7,2026-08-16T22:01:00Z,59193,Mushoku Tensei III: Isekai Ittara Honki Dasu,False,AIR,8.62,145089,,1108,3203,152423,147,1331,118394,72544,0,45850,0,0
+7,2026-08-16T22:01:00Z,59741,Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru,True,AIR,6.80,42999,,2266,221,31212,90,728,35499,21499,0,14000,0,0
+7,2026-08-16T22:01:00Z,60059,Nige Jouzu no Wakagimi 2nd Season,True,AIR,7.61,17114,,374,63,30786,19,129,36732,8557,0,28175,0,0
+7,2026-08-16T22:01:00Z,60522,"Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu II",True,AIR,6.64,36272,,2127,222,46044,35,260,29336,18136,0,11200,0,0
+7,2026-08-16T22:01:00Z,60552,Kabushikigaisha Magi-Lumière 2nd Season,True,AIR,7.14,4874,,226,11,6689,15,128,22387,2437,0,19950,0,0
+7,2026-08-16T22:01:00Z,60636,Bleach: Sennen Kessen-hen - Kashin-tan,False,AIR,9.04,52560,,210,1184,86613,175,475,79480,26280,0,53200,0,0
+7,2026-08-16T22:01:00Z,60637,Mahou Shoujo Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance,True,AIR,7.07,5389,,523,37,8590,20,155,21419,2694,0,18725,0,0
+7,2026-08-16T22:01:00Z,61048,Neko to Ryuu,True,AIR,7.73,20708,,970,90,14609,23,359,40629,10354,0,30275,0,0
+7,2026-08-16T22:01:00Z,61126,Kimi ga Shinu made Koi wo Shitai,True,AIR,7.72,29390,,1358,459,49178,42,357,44795,14695,0,30100,0,0
+7,2026-08-16T22:01:00Z,61169,Black Torch,True,AIR,7.04,44941,,2944,221,37058,35,386,40670,22470,0,18200,0,0
+7,2026-08-16T22:01:00Z,61240,Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den,True,AIR,8.10,32742,,506,243,26942,76,391,53121,16371,0,36750,0,0
+7,2026-08-16T22:01:00Z,61280,Kore Kaite Shine,True,AIR,7.67,9503,,578,37,6300,19,299,33976,4751,0,29225,0,0
+7,2026-08-16T22:01:00Z,61483,Tenmaku no Jaadugar,True,AIR,8.45,38047,,869,443,34033,48,540,61898,19023,0,42875,0,0
+7,2026-08-16T22:01:00Z,61686,"Heroine? Seijo? Iie, All Works Maid desu (Hokori)!",True,AIR,7.12,18907,,1168,61,11299,33,346,29053,9453,0,19600,0,0
+7,2026-08-16T22:01:00Z,61814,Oni no Hanayome,True,AIR,6.94,17567,,1142,101,12946,39,340,25233,8783,0,16450,0,0
+7,2026-08-16T22:01:00Z,61897,"Katainaka no Ossan, Kensei ni Naru II",True,AIR,7.21,31607,,618,110,36105,37,202,36978,15803,0,21175,0,0
+7,2026-08-16T22:01:00Z,62051,Grow Up Show: Himawari no Circus-dan,True,AIR,7.22,7039,,675,14,5750,15,233,24869,3519,0,21350,0,0
+7,2026-08-16T22:01:00Z,62076,Super no Ura de Yani Suu Futari,False,AIR,8.35,122899,,1325,1479,81583,52,536,102574,61449,0,41125,0,0
+7,2026-08-16T22:01:00Z,62078,Ryoumin 0-nin Start no Henkyou Ryoushu-sama,True,AIR,6.90,25599,,1462,46,13076,41,336,28549,12799,0,15750,0,0
+7,2026-08-16T22:01:00Z,62080,Mujikaku Seijo wa Kyou mo Muishiki ni Chikara wo Tare Nagasu,True,AIR,6.52,16455,,1185,42,9793,20,228,17327,8227,0,9100,0,0
+7,2026-08-16T22:01:00Z,62102,Ibitte Konai Gibo to Gishi,True,AIR,6.82,8083,,1012,27,7278,20,155,18391,4041,0,14350,0,0
+7,2026-08-16T22:01:00Z,62289,Buchigire Reijou wa Houfuku wo Chikaimashita. Madousho no Chikara de Sokoku wo Tatakitsubushimasu,True,AIR,6.93,18561,,1047,41,11815,43,328,25555,9280,0,16275,0,0
+7,2026-08-16T22:01:00Z,62322,Lv999 no Murabito,True,AIR,6.18,28046,,2807,98,15497,29,259,17173,14023,0,3150,0,0
+7,2026-08-16T22:01:00Z,62430,BanG Dream! Yume∞Mita,True,AIR,7.55,5407,,331,53,4279,41,256,29828,2703,0,27125,0,0
+7,2026-08-16T22:01:00Z,62435,Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha,True,AIR,5.74,18960,,2263,27,11528,22,218,4930,9480,0,-4550,0,0
+7,2026-08-16T22:01:00Z,62476,Tefuda ga Oome no Victoria,True,AIR,7.33,12606,,643,28,8904,43,270,29578,6303,0,23275,0,0
+7,2026-08-16T22:01:00Z,62513,Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou,True,AIR,7.72,39787,,438,179,38295,48,329,49993,19893,0,30100,0,0
+7,2026-08-16T22:01:00Z,62535,Hanaori-san wa Tensei shitemo Kenka ga Shitai,True,AIR,7.02,16774,,1372,54,14124,26,219,26237,8387,0,17850,0,0
+7,2026-08-16T22:01:00Z,62542,Grand Blue Season 3,False,AIR,8.40,43625,,393,308,52607,44,299,63812,21812,0,42000,0,0
+7,2026-08-16T22:01:00Z,62617,Koko wa Ore ni Makasete Saki ni Ike to Itte kara 10-nen ga Tattara Densetsu ni Natteita.,True,AIR,6.48,28400,,2066,64,15500,19,209,22600,14200,0,8400,0,0
+7,2026-08-16T22:01:00Z,62683,Let's Go Kaiki-gumi,True,AIR,6.34,3986,,952,18,4043,21,166,7943,1993,0,5950,0,0
+7,2026-08-16T22:01:00Z,62811,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season,True,AIR,8.12,37590,,737,285,32589,73,571,55895,18795,0,37100,0,0
+7,2026-08-16T22:01:00Z,62856,Nijusseiki Denki Mokuroku: Eureka Evrika,True,AIR,7.66,35788,,1517,322,41130,102,518,46944,17894,0,29050,0,0
+7,2026-08-16T22:01:00Z,62876,"Saijo no Osewa: Takane no Hanadarake na Meimonkou de, Gakuin Ichi no Ojousama (Seikatsu Nouryoku Kaimu) wo Kagenagara Osewa suru Koto ni Narimashita",True,AIR,7.21,29609,,1285,119,20270,46,399,35979,14804,0,21175,0,0
+7,2026-08-16T22:01:00Z,62883,Bungou Stray Dogs Wan! 2,True,AIR,7.30,4297,,187,39,6676,4,37,24898,2148,0,22750,0,0
+7,2026-08-16T22:01:00Z,62936,"Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",True,AIR,8.06,37443,,993,289,29036,136,614,54771,18721,0,36050,0,0
+7,2026-08-16T22:01:00Z,63061,Uchi no Otouto-domo ga Sumimasen,True,AIR,7.04,8438,,858,24,6410,17,184,22419,4219,0,18200,0,0
+7,2026-08-16T22:01:00Z,63082,Reiwa no Dara-san,True,AIR,6.85,10808,,1116,44,8632,26,321,20279,5404,0,14875,0,0
+7,2026-08-16T22:01:00Z,63100,Tetsunabe no Jan!,True,AIR,7.25,8680,,655,15,5671,21,190,26215,4340,0,21875,0,0
+7,2026-08-16T22:01:00Z,63150,Otome Kaijuu Caraméliser,True,AIR,7.57,32328,,1496,147,21579,43,526,43639,16164,0,27475,0,0
+7,2026-08-16T22:01:00Z,63316,Dogulwang,True,AIR,6.70,23827,,1611,120,16077,28,201,24163,11913,0,12250,0,0
+7,2026-08-16T22:01:00Z,63324,Iwamoto-senpai no Suisen,True,AIR,5.75,3883,,1371,18,5164,4,93,-2434,1941,0,-4375,0,0
+7,2026-08-16T22:01:00Z,63347,World Is Dancing,True,AIR,7.37,13168,,1216,74,18442,28,321,30559,6584,0,23975,0,0
+7,2026-08-16T22:01:00Z,63403,Yani Neko,True,AIR,7.06,66996,,4546,501,41501,100,1021,52048,33498,0,18550,0,0
+7,2026-08-16T22:01:00Z,63468,Ushiro no Shoumen Kamui-san,True,AIR,6.21,7215,,653,50,7435,21,185,7282,3607,0,3675,0,0
+7,2026-08-16T22:01:00Z,63489,Sora wa Akai Kawa no Hotori,True,AIR,5.92,6920,,1676,29,8731,30,281,2060,3460,0,-1400,0,0
+7,2026-08-16T22:01:00Z,63508,"Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku",True,AIR,6.45,35075,,1729,108,17193,61,448,25412,17537,0,7875,0,0
+7,2026-08-16T22:01:00Z,63514,Perfect Addiction,True,AIR,6.05,2077,,276,26,4862,2,31,1913,1038,0,875,0,0
+7,2026-08-16T22:01:00Z,63537,"""Kimi wo Aisuru Ki wa Nai"" to Itta Jiki Koushaku-sama ga Nazeka Dekiai shitekimasu",True,AIR,6.77,10836,,746,40,7759,18,139,18893,5418,0,13475,0,0
+7,2026-08-16T22:01:00Z,63752,Suterare Seijo no Isekai Gohan Tabi: Kakure Skill de Camping Car wo Shoukan shimashita,True,AIR,6.50,9522,,964,23,7468,10,102,13511,4761,0,8750,0,0
+7,2026-08-16T22:01:00Z,63780,Hanazakari no Kimitachi e 2nd Season,True,AIR,7.35,7851,,264,36,5600,9,118,27550,3925,0,23625,0,0
+7,2026-08-16T22:01:00Z,63802,Mebius Dust,True,AIR,5.35,2169,,1014,4,3104,10,88,-10291,1084,0,-11375,0,0
+7,2026-08-16T22:01:00Z,63817,Hell Mode: Yarikomizuki no Gamer wa Hai Settei no Isekai de Musou suru 2nd Season,True,AIR,7.25,25501,,424,97,19788,22,179,34625,12750,0,21875,0,0
+7,2026-08-16T22:01:00Z,63832,Seihantai na Kimi to Boku 2nd Season,True,AIR,8.45,57436,,387,291,39695,118,672,71593,28718,0,42875,0,0
+7,2026-08-16T22:01:00Z,63878,Migawari Reijou wo Sukutta no wa Reikoku Mujihi na Koori no Ouji no Ai deshita,True,AIR,5.65,1731,,443,16,4737,3,26,-5260,865,0,-6125,0,0
+8,2026-08-23T22:01:00Z,46488,Tai-Ari deshita. Ojousama wa Kakutou Game nante Shinai,True,AIR,7.50,19812,,1124,129,24348,78,367,6307,4953,5850,0,-4496,0
+8,2026-08-23T22:01:00Z,49233,Youjo Senki II,False,AIR,8.31,60829,,723,3780,194048,197,650,27090,15207,14775,0,-2892,0
+8,2026-08-23T22:01:00Z,54000,Otome Game Sekai wa Mob ni Kibishii Sekai desu 2,False,AIR,6.72,34004,,1331,563,67162,118,383,12027,8501,8850,0,-5324,0
+8,2026-08-23T22:01:00Z,56613,Azur Lane: Bisoku Zenshin! Ni!!,True,AIR,6.80,2812,,174,22,4894,17,77,1282,703,1275,0,-696,0
+8,2026-08-23T22:01:00Z,56735,"Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken",True,AIR,6.96,28196,,1799,143,24885,86,347,6303,7049,6450,0,-7196,0
+8,2026-08-23T22:01:00Z,56736,Saikyou Degarashi Ouji no Anyaku Teii Arasoi,True,AIR,6.32,17565,,1631,56,12445,39,170,792,4391,2925,0,-6524,0
+8,2026-08-23T22:01:00Z,58878,Sayonara Lara,True,AIR,7.92,23413,,911,165,23340,141,525,12784,5853,10575,0,-3644,0
+8,2026-08-23T22:01:00Z,58929,Koukaku Kidoutai (TV),True,AIR,7.95,40807,,1351,303,44061,170,787,17547,10201,12750,0,-5404,0
+8,2026-08-23T22:01:00Z,59193,Mushoku Tensei III: Isekai Ittara Honki Dasu,False,AIR,8.59,151302,,1272,3293,151238,304,1488,55537,37825,22800,0,-5088,0
+8,2026-08-23T22:01:00Z,59741,Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru,True,AIR,6.78,44960,,2491,231,31600,166,804,13726,11240,12450,0,-9964,0
+8,2026-08-23T22:01:00Z,60059,Nige Jouzu no Wakagimi 2nd Season,True,AIR,7.59,17961,,449,65,30593,37,147,5469,4490,2775,0,-1796,0
+8,2026-08-23T22:01:00Z,60522,"Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu II",True,AIR,6.61,37446,,2369,232,45962,63,288,4610,9361,4725,0,-9476,0
+8,2026-08-23T22:01:00Z,60552,Kabushikigaisha Magi-Lumière 2nd Season,True,AIR,7.11,4961,,239,12,6713,29,142,2459,1240,2175,0,-956,0
+8,2026-08-23T22:01:00Z,60636,Bleach: Sennen Kessen-hen - Kashin-tan,False,AIR,9.11,61214,,263,1656,84430,724,1024,68551,15303,54300,0,-1052,0
+8,2026-08-23T22:01:00Z,60637,Mahou Shoujo Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance,True,AIR,7.04,5505,,551,37,8685,29,164,1347,1376,2175,0,-2204,0
+8,2026-08-23T22:01:00Z,61048,Neko to Ryuu,True,AIR,7.73,21333,,1054,94,14910,46,382,4567,5333,3450,0,-4216,0
+8,2026-08-23T22:01:00Z,61126,Kimi ga Shinu made Koi wo Shitai,True,AIR,7.73,30718,,1534,490,50225,157,472,13318,7679,11775,0,-6136,0
+8,2026-08-23T22:01:00Z,61169,Black Torch,True,AIR,7.01,46477,,3356,237,37668,82,433,4345,11619,6150,0,-13424,0
+8,2026-08-23T22:01:00Z,61240,Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den,True,AIR,8.15,35995,,564,284,27976,150,465,17992,8998,11250,0,-2256,0
+8,2026-08-23T22:01:00Z,61280,Kore Kaite Shine,True,AIR,7.68,9718,,625,37,6554,31,311,2254,2429,2325,0,-2500,0
+8,2026-08-23T22:01:00Z,61483,Tenmaku no Jaadugar,True,AIR,8.45,39450,,951,469,35135,105,597,13933,9862,7875,0,-3804,0
+8,2026-08-23T22:01:00Z,61686,"Heroine? Seijo? Iie, All Works Maid desu (Hokori)!",True,AIR,7.12,19439,,1245,62,11479,58,371,4229,4859,4350,0,-4980,0
+8,2026-08-23T22:01:00Z,61814,Oni no Hanayome,True,AIR,6.90,18345,,1277,102,13292,84,385,5778,4586,6300,0,-5108,0
+8,2026-08-23T22:01:00Z,61897,"Katainaka no Ossan, Kensei ni Naru II",True,AIR,7.20,32869,,701,114,36026,71,236,10738,8217,5325,0,-2804,0
+8,2026-08-23T22:01:00Z,62051,Grow Up Show: Himawari no Circus-dan,True,AIR,7.22,7217,,708,18,5947,46,264,2422,1804,3450,0,-2832,0
+8,2026-08-23T22:01:00Z,62076,Super no Ura de Yani Suu Futari,False,AIR,8.34,127815,,1459,1545,82745,141,625,36692,31953,10575,0,-5836,0
+8,2026-08-23T22:01:00Z,62078,Ryoumin 0-nin Start no Henkyou Ryoushu-sama,True,AIR,6.87,26456,,1597,46,13325,68,363,5326,6614,5100,0,-6388,0
+8,2026-08-23T22:01:00Z,62080,Mujikaku Seijo wa Kyou mo Muishiki ni Chikara wo Tare Nagasu,True,AIR,6.49,16912,,1311,42,9944,37,245,1759,4228,2775,0,-5244,0
+8,2026-08-23T22:01:00Z,62102,Ibitte Konai Gibo to Gishi,True,AIR,6.83,8338,,1084,28,7374,40,175,748,2084,3000,0,-4336,0
+8,2026-08-23T22:01:00Z,62289,Buchigire Reijou wa Houfuku wo Chikaimashita. Madousho no Chikara de Sokoku wo Tatakitsubushimasu,True,AIR,6.89,19429,,1214,46,12089,142,427,10651,4857,10650,0,-4856,0
+8,2026-08-23T22:01:00Z,62322,Lv999 no Murabito,True,AIR,6.14,28796,,3080,102,15648,54,284,-1071,7199,4050,0,-12320,0
+8,2026-08-23T22:01:00Z,62430,BanG Dream! Yume∞Mita,True,AIR,7.54,5545,,347,59,4365,69,284,5173,1386,5175,0,-1388,0
+8,2026-08-23T22:01:00Z,62435,Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha,True,AIR,5.71,19609,,2501,30,11854,43,239,-1877,4902,3225,0,-10004,0
+8,2026-08-23T22:01:00Z,62476,Tefuda ga Oome no Victoria,True,AIR,7.35,13106,,698,29,9178,76,303,6184,3276,5700,0,-2792,0
+8,2026-08-23T22:01:00Z,62513,Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou,True,AIR,7.71,41385,,500,188,38194,95,376,15471,10346,7125,0,-2000,0
+8,2026-08-23T22:01:00Z,62535,Hanaori-san wa Tensei shitemo Kenka ga Shitai,True,AIR,7.04,17522,,1508,59,14503,50,243,2098,4380,3750,0,-6032,0
+8,2026-08-23T22:01:00Z,62542,Grand Blue Season 3,False,AIR,8.40,45397,,434,321,52588,92,347,16513,11349,6900,0,-1736,0
+8,2026-08-23T22:01:00Z,62617,Koko wa Ore ni Makasete Saki ni Ike to Itte kara 10-nen ga Tattara Densetsu ni Natteita.,True,AIR,6.43,29218,,2363,67,15753,41,231,927,7304,3075,0,-9452,0
+8,2026-08-23T22:01:00Z,62683,Let's Go Kaiki-gumi,True,AIR,6.35,4079,,998,19,4138,37,182,-198,1019,2775,0,-3992,0
+8,2026-08-23T22:01:00Z,62811,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season,True,AIR,8.11,38963,,821,299,32589,162,660,18606,9740,12150,0,-3284,0
+8,2026-08-23T22:01:00Z,62856,Nijusseiki Denki Mokuroku: Eureka Evrika,True,AIR,7.64,36944,,1707,339,41792,156,572,14108,9236,11700,0,-6828,0
+8,2026-08-23T22:01:00Z,62876,"Saijo no Osewa: Takane no Hanadarake na Meimonkou de, Gakuin Ichi no Ojousama (Seikatsu Nouryoku Kaimu) wo Kagenagara Osewa suru Koto ni Narimashita",True,AIR,7.20,30660,,1451,125,20662,108,461,9961,7665,8100,0,-5804,0
+8,2026-08-23T22:01:00Z,62883,Bungou Stray Dogs Wan! 2,True,AIR,7.32,4447,,200,42,6677,11,44,1136,1111,825,0,-800,0
+8,2026-08-23T22:01:00Z,62936,"Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",True,AIR,8.06,39599,,1154,321,30557,319,797,29208,9899,23925,0,-4616,0
+8,2026-08-23T22:01:00Z,63061,Uchi no Otouto-domo ga Sumimasen,True,AIR,7.04,8700,,928,24,6540,37,204,1238,2175,2775,0,-3712,0
+8,2026-08-23T22:01:00Z,63082,Reiwa no Dara-san,True,AIR,6.90,11154,,1171,46,8897,55,350,2229,2788,4125,0,-4684,0
+8,2026-08-23T22:01:00Z,63100,Tetsunabe no Jan!,True,AIR,7.26,8971,,700,18,5840,49,218,3117,2242,3675,0,-2800,0
+8,2026-08-23T22:01:00Z,63150,Otome Kaijuu Caraméliser,True,AIR,7.54,33299,,1688,153,22169,91,574,8397,8324,6825,0,-6752,0
+8,2026-08-23T22:01:00Z,63316,Dogulwang,True,AIR,6.67,25000,,1829,128,16254,52,225,2834,6250,3900,0,-7316,0
+8,2026-08-23T22:01:00Z,63324,Iwamoto-senpai no Suisen,True,AIR,5.72,3893,,1450,18,5232,10,99,-4077,973,750,0,-5800,0
+8,2026-08-23T22:01:00Z,63347,World Is Dancing,True,AIR,7.36,13279,,1324,76,18700,53,346,1998,3319,3975,0,-5296,0
+8,2026-08-23T22:01:00Z,63403,Yani Neko,True,AIR,7.07,70247,,5024,540,42550,201,1122,12540,17561,15075,0,-20096,0
+8,2026-08-23T22:01:00Z,63468,Ushiro no Shoumen Kamui-san,True,AIR,6.21,7480,,701,56,7732,43,207,2291,1870,3225,0,-2804,0
+8,2026-08-23T22:01:00Z,63489,Sora wa Akai Kawa no Hotori,True,AIR,5.87,7016,,1808,29,8789,53,304,-1503,1754,3975,0,-7232,0
+8,2026-08-23T22:01:00Z,63508,"Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku",True,AIR,6.33,36278,,2081,116,17562,126,513,10195,9069,9450,0,-8324,0
+8,2026-08-23T22:01:00Z,63514,Perfect Addiction,True,AIR,6.09,2181,,290,27,4959,5,34,-240,545,375,0,-1160,0
+8,2026-08-23T22:01:00Z,63537,"""Kimi wo Aisuru Ki wa Nai"" to Itta Jiki Koushaku-sama ga Nazeka Dekiai shitekimasu",True,AIR,6.78,11239,,809,40,7869,31,152,1898,2809,2325,0,-3236,0
+8,2026-08-23T22:01:00Z,63752,Suterare Seijo no Isekai Gohan Tabi: Kakure Skill de Camping Car wo Shoukan shimashita,True,AIR,6.48,9943,,1054,23,7649,22,114,-81,2485,1650,0,-4216,0
+8,2026-08-23T22:01:00Z,63780,Hanazakari no Kimitachi e 2nd Season,True,AIR,7.35,8174,,285,38,5667,17,126,2178,2043,1275,0,-1140,0
+8,2026-08-23T22:01:00Z,63802,Mebius Dust,True,AIR,5.33,2181,,1062,4,3117,23,101,-1978,545,1725,0,-4248,0
+8,2026-08-23T22:01:00Z,63817,Hell Mode: Yarikomizuki no Gamer wa Hai Settei no Isekai de Musou suru 2nd Season,True,AIR,7.25,26755,,475,103,19847,51,208,8613,6688,3825,0,-1900,0
+8,2026-08-23T22:01:00Z,63832,Seihantai na Kimi to Boku 2nd Season,True,AIR,8.46,60314,,429,330,40064,210,764,29112,15078,15750,0,-1716,0
+8,2026-08-23T22:01:00Z,63878,Migawari Reijou wo Sukutta no wa Reikoku Mujihi na Koori no Ouji no Ai deshita,True,AIR,5.61,1777,,469,16,4797,6,29,-982,444,450,0,-1876,0
+9,2026-08-30T22:00:00Z,46488,Tai-Ari deshita. Ojousama wa Kakutou Game nante Shinai,True,AIR,7.50,20304,,1214,134,24628,47,414,12162,10152,0,0,0,2010
+9,2026-08-30T22:00:00Z,49233,Youjo Senki II,False,AIR,8.29,63079,,823,3809,193781,60,710,88674,31539,0,0,0,57135
+9,2026-08-30T22:00:00Z,54000,Otome Game Sekai wa Mob ni Kibishii Sekai desu 2,False,AIR,6.74,35511,,1455,569,67039,42,425,26290,17755,0,0,0,8535
+9,2026-08-30T22:00:00Z,56613,Azur Lane: Bisoku Zenshin! Ni!!,True,AIR,6.78,2874,,184,22,4920,8,85,1767,1437,0,0,0,330
+9,2026-08-30T22:00:00Z,56735,"Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken",True,AIR,6.94,29113,,1988,152,25474,55,402,16836,14556,0,0,0,2280
+9,2026-08-30T22:00:00Z,56736,Saikyou Degarashi Ouji no Anyaku Teii Arasoi,True,AIR,6.31,18246,,1730,59,12717,17,187,10008,9123,0,0,0,885
+9,2026-08-30T22:00:00Z,58878,Sayonara Lara,True,AIR,7.93,24363,,997,179,24036,57,582,14866,12181,0,0,0,2685
+9,2026-08-30T22:00:00Z,58929,Koukaku Kidoutai (TV),True,AIR,7.94,41862,,1484,328,44777,69,856,25851,20931,0,0,0,4920
+9,2026-08-30T22:00:00Z,59193,Mushoku Tensei III: Isekai Ittara Honki Dasu,False,AIR,8.55,157466,,1445,3415,150141,170,1658,129958,78733,0,0,0,51225
+9,2026-08-30T22:00:00Z,59741,Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru,True,AIR,6.73,46697,,2762,241,32000,116,920,26963,23348,0,0,0,3615
+9,2026-08-30T22:00:00Z,60059,Nige Jouzu no Wakagimi 2nd Season,True,AIR,7.58,18692,,521,68,30552,15,162,10366,9346,0,0,0,1020
+9,2026-08-30T22:00:00Z,60522,"Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu II",True,AIR,6.57,38392,,2627,239,45972,31,319,22781,19196,0,0,0,3585
+9,2026-08-30T22:00:00Z,60552,Kabushikigaisha Magi-Lumière 2nd Season,True,AIR,7.12,5055,,258,12,6748,2,144,2707,2527,0,0,0,180
+9,2026-08-30T22:00:00Z,60636,Bleach: Sennen Kessen-hen - Kashin-tan,False,AIR,9.08,71039,,361,2066,82500,354,1378,66509,35519,0,0,0,30990
+9,2026-08-30T22:00:00Z,60637,Mahou Shoujo Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance,True,AIR,7.04,5640,,576,36,8837,17,181,3360,2820,0,0,0,540
+9,2026-08-30T22:00:00Z,61048,Neko to Ryuu,True,AIR,7.71,21990,,1147,98,15299,30,412,12465,10995,0,0,0,1470
+9,2026-08-30T22:00:00Z,61126,Kimi ga Shinu made Koi wo Shitai,True,AIR,7.75,31693,,1687,512,50820,92,564,23526,15846,0,0,0,7680
+9,2026-08-30T22:00:00Z,61169,Black Torch,True,AIR,6.97,47664,,3787,247,38229,38,471,27537,23832,0,0,0,3705
+9,2026-08-30T22:00:00Z,61240,Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den,True,AIR,8.18,38951,,615,322,28912,67,532,24305,19475,0,0,0,4830
+9,2026-08-30T22:00:00Z,61280,Kore Kaite Shine,True,AIR,7.68,9922,,667,42,6809,35,346,5591,4961,0,0,0,630
+9,2026-08-30T22:00:00Z,61483,Tenmaku no Jaadugar,True,AIR,8.44,40703,,1031,497,36080,64,661,27806,20351,0,0,0,7455
+9,2026-08-30T22:00:00Z,61686,"Heroine? Seijo? Iie, All Works Maid desu (Hokori)!",True,AIR,7.12,19908,,1325,65,11750,30,401,10929,9954,0,0,0,975
+9,2026-08-30T22:00:00Z,61814,Oni no Hanayome,True,AIR,6.86,19137,,1390,106,13618,46,431,11158,9568,0,0,0,1590
+9,2026-08-30T22:00:00Z,61897,"Katainaka no Ossan, Kensei ni Naru II",True,AIR,7.19,34045,,788,119,36055,51,287,18807,17022,0,0,0,1785
+9,2026-08-30T22:00:00Z,62051,Grow Up Show: Himawari no Circus-dan,True,AIR,7.22,7393,,751,22,6125,33,297,4026,3696,0,0,0,330
+9,2026-08-30T22:00:00Z,62076,Super no Ura de Yani Suu Futari,False,AIR,8.33,132325,,1595,1635,84052,86,711,90687,66162,0,0,0,24525
+9,2026-08-30T22:00:00Z,62078,Ryoumin 0-nin Start no Henkyou Ryoushu-sama,True,AIR,6.85,27278,,1742,50,13644,38,401,14389,13639,0,0,0,750
+9,2026-08-30T22:00:00Z,62080,Mujikaku Seijo wa Kyou mo Muishiki ni Chikara wo Tare Nagasu,True,AIR,6.45,17410,,1417,45,10130,27,272,9380,8705,0,0,0,675
+9,2026-08-30T22:00:00Z,62102,Ibitte Konai Gibo to Gishi,True,AIR,6.82,8537,,1152,30,7483,15,190,4718,4268,0,0,0,450
+9,2026-08-30T22:00:00Z,62289,Buchigire Reijou wa Houfuku wo Chikaimashita. Madousho no Chikara de Sokoku wo Tatakitsubushimasu,True,AIR,6.82,20745,,1415,60,12850,173,600,11272,10372,0,0,0,900
+9,2026-08-30T22:00:00Z,62322,Lv999 no Murabito,True,AIR,6.12,29486,,3373,103,15842,18,302,16288,14743,0,0,0,1545
+9,2026-08-30T22:00:00Z,62430,BanG Dream! Yume∞Mita,True,AIR,7.52,5695,,368,61,4423,22,306,3762,2847,0,0,0,915
+9,2026-08-30T22:00:00Z,62435,Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha,True,AIR,5.67,20136,,2730,32,12054,23,262,10548,10068,0,0,0,480
+9,2026-08-30T22:00:00Z,62476,Tefuda ga Oome no Victoria,True,AIR,7.37,13554,,749,33,9439,39,342,7272,6777,0,0,0,495
+9,2026-08-30T22:00:00Z,62513,Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou,True,AIR,7.71,43021,,555,192,38118,67,443,24390,21510,0,0,0,2880
+9,2026-08-30T22:00:00Z,62535,Hanaori-san wa Tensei shitemo Kenka ga Shitai,True,AIR,7.06,18237,,1620,62,14870,35,278,10048,9118,0,0,0,930
+9,2026-08-30T22:00:00Z,62542,Grand Blue Season 3,False,AIR,8.41,47108,,466,331,52709,59,406,28519,23554,0,0,0,4965
+9,2026-08-30T22:00:00Z,62617,Koko wa Ore ni Makasete Saki ni Ike to Itte kara 10-nen ga Tattara Densetsu ni Natteita.,True,AIR,6.39,29973,,2649,69,16047,17,248,16021,14986,0,0,0,1035
+9,2026-08-30T22:00:00Z,62683,Let's Go Kaiki-gumi,True,AIR,6.36,4177,,1043,19,4232,17,199,2373,2088,0,0,0,285
+9,2026-08-30T22:00:00Z,62811,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season,True,AIR,8.09,40143,,917,319,32605,80,740,24856,20071,0,0,0,4785
+9,2026-08-30T22:00:00Z,62856,Nijusseiki Denki Mokuroku: Eureka Evrika,True,AIR,7.64,38010,,1870,351,42543,56,628,24270,19005,0,0,0,5265
+9,2026-08-30T22:00:00Z,62876,"Saijo no Osewa: Takane no Hanadarake na Meimonkou de, Gakuin Ichi no Ojousama (Seikatsu Nouryoku Kaimu) wo Kagenagara Osewa suru Koto ni Narimashita",True,AIR,7.19,31701,,1611,129,21182,58,519,17785,15850,0,0,0,1935
+9,2026-08-30T22:00:00Z,62883,Bungou Stray Dogs Wan! 2,True,AIR,7.34,4565,,211,42,6701,5,49,2912,2282,0,0,0,630
+9,2026-08-30T22:00:00Z,62936,"Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",True,AIR,8.03,41320,,1330,342,31767,160,957,25790,20660,0,0,0,5130
+9,2026-08-30T22:00:00Z,63061,Uchi no Otouto-domo ga Sumimasen,True,AIR,7.03,8941,,988,28,6689,17,221,4890,4470,0,0,0,420
+9,2026-08-30T22:00:00Z,63082,Reiwa no Dara-san,True,AIR,6.92,11602,,1228,48,9440,32,382,6521,5801,0,0,0,720
+9,2026-08-30T22:00:00Z,63100,Tetsunabe no Jan!,True,AIR,7.28,9315,,735,19,6019,25,243,4942,4657,0,0,0,285
+9,2026-08-30T22:00:00Z,63150,Otome Kaijuu Caraméliser,True,AIR,7.52,34098,,1884,154,22753,69,643,19359,17049,0,0,0,2310
+9,2026-08-30T22:00:00Z,63316,Dogulwang,True,AIR,6.66,26020,,2034,133,16516,19,244,15005,13010,0,0,0,1995
+9,2026-08-30T22:00:00Z,63324,Iwamoto-senpai no Suisen,True,AIR,5.70,3917,,1510,20,5316,7,106,2258,1958,0,0,0,300
+9,2026-08-30T22:00:00Z,63347,World Is Dancing,True,AIR,7.33,13428,,1435,75,18955,28,374,7839,6714,0,0,0,1125
+9,2026-08-30T22:00:00Z,63403,Yani Neko,True,AIR,7.07,72852,,5458,573,43531,15,1137,45021,36426,0,0,0,8595
+9,2026-08-30T22:00:00Z,63468,Ushiro no Shoumen Kamui-san,True,AIR,6.21,7857,,745,58,8090,25,232,4798,3928,0,0,0,870
+9,2026-08-30T22:00:00Z,63489,Sora wa Akai Kawa no Hotori,True,AIR,5.83,7067,,1935,30,8885,13,317,3983,3533,0,0,0,450
+9,2026-08-30T22:00:00Z,63508,"Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku",True,AIR,6.27,37530,,2343,121,17998,52,565,20580,18765,0,0,0,1815
+9,2026-08-30T22:00:00Z,63514,Perfect Addiction,True,AIR,6.08,2257,,311,27,5042,2,36,1533,1128,0,0,0,405
+9,2026-08-30T22:00:00Z,63537,"""Kimi wo Aisuru Ki wa Nai"" to Itta Jiki Koushaku-sama ga Nazeka Dekiai shitekimasu",True,AIR,6.77,11587,,869,44,8033,13,165,6453,5793,0,0,0,660
+9,2026-08-30T22:00:00Z,63752,Suterare Seijo no Isekai Gohan Tabi: Kakure Skill de Camping Car wo Shoukan shimashita,True,AIR,6.47,10243,,1150,24,7796,7,121,5481,5121,0,0,0,360
+9,2026-08-30T22:00:00Z,63780,Hanazakari no Kimitachi e 2nd Season,True,AIR,7.35,8478,,303,40,5698,11,137,4839,4239,0,0,0,600
+9,2026-08-30T22:00:00Z,63802,Mebius Dust,True,AIR,5.29,2213,,1103,4,3142,10,111,1166,1106,0,0,0,60
+9,2026-08-30T22:00:00Z,63817,Hell Mode: Yarikomizuki no Gamer wa Hai Settei no Isekai de Musou suru 2nd Season,True,AIR,7.23,27889,,535,105,19961,23,231,15519,13944,0,0,0,1575
+9,2026-08-30T22:00:00Z,63832,Seihantai na Kimi to Boku 2nd Season,True,AIR,8.47,63113,,462,388,40427,106,870,37376,31556,0,0,0,5820
+9,2026-08-30T22:00:00Z,63878,Migawari Reijou wo Sukutta no wa Reikoku Mujihi na Koori no Ouji no Ai deshita,True,AIR,5.65,1841,,485,16,4856,5,34,1160,920,0,0,0,240
+10,2026-09-06T22:01:00Z,46488,Tai-Ari deshita. Ojousama wa Kakutou Game nante Shinai,True,AIR,7.50,20730,,1286,136,24941,97,464,38707,5182,7275,26250,0,0
+10,2026-09-06T22:01:00Z,49233,Youjo Senki II,False,AIR,8.27,65058,,909,3828,193663,116,766,64689,16264,8700,39725,0,0
+10,2026-09-06T22:01:00Z,54000,Otome Game Sekai wa Mob ni Kibishii Sekai desu 2,False,AIR,6.74,36977,,1572,576,66926,77,460,27969,9244,5775,12950,0,0
+10,2026-09-06T22:01:00Z,56613,Azur Lane: Bisoku Zenshin! Ni!!,True,AIR,6.78,2921,,188,22,4940,16,93,15580,730,1200,13650,0,0
+10,2026-09-06T22:01:00Z,56735,"Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken",True,AIR,6.90,30001,,2160,165,26004,92,439,30150,7500,6900,15750,0,0
+10,2026-09-06T22:01:00Z,56736,Saikyou Degarashi Ouji no Anyaku Teii Arasoi,True,AIR,6.31,18899,,1830,59,12892,30,200,12399,4724,2250,5425,0,0
+10,2026-09-06T22:01:00Z,58878,Sayonara Lara,True,AIR,7.95,25330,,1072,200,24881,141,666,51032,6332,10575,34125,0,0
+10,2026-09-06T22:01:00Z,58929,Koukaku Kidoutai (TV),True,AIR,7.93,42767,,1606,345,45411,136,923,54666,10691,10200,33775,0,0
+10,2026-09-06T22:01:00Z,59193,Mushoku Tensei III: Isekai Ittara Honki Dasu,False,AIR,8.54,163516,,1567,3505,149205,407,1895,115854,40879,30525,44450,0,0
+10,2026-09-06T22:01:00Z,59741,Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru,True,AIR,6.74,48444,,2946,258,32417,197,1001,39836,12111,14775,12950,0,0
+10,2026-09-06T22:01:00Z,60059,Nige Jouzu no Wakagimi 2nd Season,True,AIR,7.57,19367,,578,72,30520,46,193,35766,4841,3450,27475,0,0
+10,2026-09-06T22:01:00Z,60522,"Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu II",True,AIR,6.53,39305,,2884,248,46007,57,345,23376,9826,4275,9275,0,0
+10,2026-09-06T22:01:00Z,60552,Kabushikigaisha Magi-Lumière 2nd Season,True,AIR,7.12,5116,,274,13,6795,16,158,22079,1279,1200,19600,0,0
+10,2026-09-06T22:01:00Z,60636,Bleach: Sennen Kessen-hen - Kashin-tan,False,AIR,9.07,76899,,396,2179,81408,521,1545,112024,19224,39075,53725,0,0
+10,2026-09-06T22:01:00Z,60637,Mahou Shoujo Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance,True,AIR,7.03,5782,,600,37,9031,38,202,22320,1445,2850,18025,0,0
+10,2026-09-06T22:01:00Z,61048,Neko to Ryuu,True,AIR,7.73,22741,,1235,109,15714,86,468,42410,5685,6450,30275,0,0
+10,2026-09-06T22:01:00Z,61126,Kimi ga Shinu made Koi wo Shitai,True,AIR,7.75,32501,,1835,524,51370,143,615,49475,8125,10725,30625,0,0
+10,2026-09-06T22:01:00Z,61169,Black Torch,True,AIR,6.95,48840,,4179,253,38935,74,507,34385,12210,5550,16625,0,0
+10,2026-09-06T22:01:00Z,61240,Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den,True,AIR,8.20,41767,,660,355,29920,111,576,57266,10441,8325,38500,0,0
+10,2026-09-06T22:01:00Z,61280,Kore Kaite Shine,True,AIR,7.68,10150,,695,46,7062,63,374,36662,2537,4725,29400,0,0
+10,2026-09-06T22:01:00Z,61483,Tenmaku no Jaadugar,True,AIR,8.43,41791,,1109,518,37012,126,723,62422,10447,9450,42525,0,0
+10,2026-09-06T22:01:00Z,61686,"Heroine? Seijo? Iie, All Works Maid desu (Hokori)!",True,AIR,7.10,20427,,1403,68,11982,61,432,28931,5106,4575,19250,0,0
+10,2026-09-06T22:01:00Z,61814,Oni no Hanayome,True,AIR,6.86,19955,,1489,116,13947,102,487,27688,4988,7650,15050,0,0
+10,2026-09-06T22:01:00Z,61897,"Katainaka no Ossan, Kensei ni Naru II",True,AIR,7.18,35208,,868,120,35998,83,319,35677,8802,6225,20650,0,0
+10,2026-09-06T22:01:00Z,62051,Grow Up Show: Himawari no Circus-dan,True,AIR,7.22,7500,,787,23,6266,53,317,27200,1875,3975,21350,0,0
+10,2026-09-06T22:01:00Z,62076,Super no Ura de Yani Suu Futari,False,AIR,8.33,136885,,1716,1712,85283,177,802,88271,34221,13275,40775,0,0
+10,2026-09-06T22:01:00Z,62078,Ryoumin 0-nin Start no Henkyou Ryoushu-sama,True,AIR,6.78,28102,,1951,54,13862,106,469,28625,7025,7950,13650,0,0
+10,2026-09-06T22:01:00Z,62080,Mujikaku Seijo wa Kyou mo Muishiki ni Chikara wo Tare Nagasu,True,AIR,6.42,17903,,1521,44,10292,52,297,15725,4475,3900,7350,0,0
+10,2026-09-06T22:01:00Z,62102,Ibitte Konai Gibo to Gishi,True,AIR,6.81,8744,,1219,31,7615,30,205,18611,2186,2250,14175,0,0
+10,2026-09-06T22:01:00Z,62289,Buchigire Reijou wa Houfuku wo Chikaimashita. Madousho no Chikara de Sokoku wo Tatakitsubushimasu,True,AIR,6.78,21941,,1567,65,13247,231,658,36460,5485,17325,13650,0,0
+10,2026-09-06T22:01:00Z,62322,Lv999 no Murabito,True,AIR,6.08,30290,,3627,104,16013,46,330,12422,7572,3450,1400,0,0
+10,2026-09-06T22:01:00Z,62430,BanG Dream! Yume∞Mita,True,AIR,7.48,5850,,383,62,4468,50,334,31112,1462,3750,25900,0,0
+10,2026-09-06T22:01:00Z,62435,Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha,True,AIR,5.64,20701,,2936,34,12265,35,274,1500,5175,2625,-6300,0,0
+10,2026-09-06T22:01:00Z,62476,Tefuda ga Oome no Victoria,True,FIN,7.44,15576,,797,45,9718,114,417,37644,3894,8550,25200,0,0
+10,2026-09-06T22:01:00Z,62513,Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou,True,AIR,7.71,44504,,611,198,38140,131,507,50876,11126,9825,29925,0,0
+10,2026-09-06T22:01:00Z,62535,Hanaori-san wa Tensei shitemo Kenka ga Shitai,True,AIR,7.08,18916,,1738,66,15262,66,309,28579,4729,4950,18900,0,0
+10,2026-09-06T22:01:00Z,62542,Grand Blue Season 3,False,AIR,8.41,48671,,506,339,52827,127,474,63867,12167,9525,42175,0,0
+10,2026-09-06T22:01:00Z,62617,Koko wa Ore ni Makasete Saki ni Ike to Itte kara 10-nen ga Tattara Densetsu ni Natteita.,True,AIR,6.34,30733,,2934,71,16267,42,273,16783,7683,3150,5950,0,0
+10,2026-09-06T22:01:00Z,62683,Let's Go Kaiki-gumi,True,AIR,6.36,4289,,1068,19,4350,38,220,10222,1072,2850,6300,0,0
+10,2026-09-06T22:01:00Z,62811,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season,True,AIR,8.08,41301,,983,334,32635,151,811,58050,10325,11325,36400,0,0
+10,2026-09-06T22:01:00Z,62856,Nijusseiki Denki Mokuroku: Eureka Evrika,True,AIR,7.63,39226,,2052,371,43669,114,686,46881,9806,8550,28525,0,0
+10,2026-09-06T22:01:00Z,62876,"Saijo no Osewa: Takane no Hanadarake na Meimonkou de, Gakuin Ichi no Ojousama (Seikatsu Nouryoku Kaimu) wo Kagenagara Osewa suru Koto ni Narimashita",True,AIR,7.17,32642,,1771,134,21592,96,557,35835,8160,7200,20475,0,0
+10,2026-09-06T22:01:00Z,62883,Bungou Stray Dogs Wan! 2,True,AIR,7.37,4660,,219,44,6714,9,53,25815,1165,675,23975,0,0
+10,2026-09-06T22:01:00Z,62936,"Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",True,AIR,8.02,42828,,1508,378,32955,263,1060,65782,10707,19725,35350,0,0
+10,2026-09-06T22:01:00Z,63061,Uchi no Otouto-domo ga Sumimasen,True,AIR,7.04,9196,,1038,29,6816,35,239,23124,2299,2625,18200,0,0
+10,2026-09-06T22:01:00Z,63082,Reiwa no Dara-san,True,AIR,6.95,12028,,1273,53,9958,58,408,23982,3007,4350,16625,0,0
+10,2026-09-06T22:01:00Z,63100,Tetsunabe no Jan!,True,AIR,7.29,9644,,765,22,6195,67,285,30011,2411,5025,22575,0,0
+10,2026-09-06T22:01:00Z,63150,Otome Kaijuu Caraméliser,True,AIR,7.50,35033,,2058,160,23399,143,717,45733,8758,10725,26250,0,0
+10,2026-09-06T22:01:00Z,63316,Dogulwang,True,AIR,6.65,27004,,2212,133,16748,34,259,20676,6751,2550,11375,0,0
+10,2026-09-06T22:01:00Z,63324,Iwamoto-senpai no Suisen,True,AIR,5.68,3947,,1563,21,5384,16,115,-3414,986,1200,-5600,0,0
+10,2026-09-06T22:01:00Z,63347,World Is Dancing,True,AIR,7.31,13581,,1535,80,19210,63,409,31045,3395,4725,22925,0,0
+10,2026-09-06T22:01:00Z,63403,Yani Neko,True,AIR,7.08,75306,,5874,628,44574,110,1232,45976,18826,8250,18900,0,0
+10,2026-09-06T22:01:00Z,63468,Ushiro no Shoumen Kamui-san,True,AIR,6.20,8192,,782,61,8404,42,249,8698,2048,3150,3500,0,0
+10,2026-09-06T22:01:00Z,63489,Sora wa Akai Kawa no Hotori,True,AIR,5.82,7113,,2053,31,9003,38,342,1478,1778,2850,-3150,0,0
+10,2026-09-06T22:01:00Z,63508,"Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku",True,AIR,6.23,38821,,2573,126,18381,96,609,20930,9705,7200,4025,0,0
+10,2026-09-06T22:01:00Z,63514,Perfect Addiction,True,AIR,5.98,2338,,326,29,5137,6,40,684,584,450,-350,0,0
+10,2026-09-06T22:01:00Z,63537,"""Kimi wo Aisuru Ki wa Nai"" to Itta Jiki Koushaku-sama ga Nazeka Dekiai shitekimasu",True,AIR,6.76,11989,,917,42,8204,29,181,18472,2997,2175,13300,0,0
+10,2026-09-06T22:01:00Z,63752,Suterare Seijo no Isekai Gohan Tabi: Kakure Skill de Camping Car wo Shoukan shimashita,True,AIR,6.45,10553,,1223,24,7969,20,134,12013,2638,1500,7875,0,0
+10,2026-09-06T22:01:00Z,63780,Hanazakari no Kimitachi e 2nd Season,True,AIR,7.35,8742,,319,42,5750,19,145,27235,2185,1425,23625,0,0
+10,2026-09-06T22:01:00Z,63802,Mebius Dust,True,AIR,5.28,2239,,1122,5,3190,22,123,-10391,559,1650,-12600,0,0
+10,2026-09-06T22:01:00Z,63817,Hell Mode: Yarikomizuki no Gamer wa Hai Settei no Isekai de Musou suru 2nd Season,True,AIR,7.22,28997,,591,107,20035,56,264,32799,7249,4200,21350,0,0
+10,2026-09-06T22:01:00Z,63832,Seihantai na Kimi to Boku 2nd Season,True,AIR,8.49,65946,,513,441,40809,218,982,76411,16486,16350,43575,0,0
+10,2026-09-06T22:01:00Z,63878,Migawari Reijou wo Sukutta no wa Reikoku Mujihi na Koori no Ouji no Ai deshita,True,AIR,5.62,1882,,505,17,4901,8,37,-5580,470,600,-6650,0,0
+11,2026-09-13T22:01:00Z,46488,Tai-Ari deshita. Ojousama wa Kakutou Game nante Shinai,True,AIR,7.50,21270,,1373,138,25291,52,516,5143,10635,0,0,-5492,0
+11,2026-09-13T22:01:00Z,49233,Youjo Senki II,False,AIR,8.25,67292,,999,3849,193269,64,830,29650,33646,0,0,-3996,0
+11,2026-09-13T22:01:00Z,54000,Otome Game Sekai wa Mob ni Kibishii Sekai desu 2,False,AIR,6.74,38520,,1704,586,66696,41,501,12444,19260,0,0,-6816,0
+11,2026-09-13T22:01:00Z,56613,Azur Lane: Bisoku Zenshin! Ni!!,True,AIR,6.77,2986,,193,23,4985,8,101,721,1493,0,0,-772,0
+11,2026-09-13T22:01:00Z,56735,"Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken",True,AIR,6.88,30792,,2344,172,26429,32,471,6020,15396,0,0,-9376,0
+11,2026-09-13T22:01:00Z,56736,Saikyou Degarashi Ouji no Anyaku Teii Arasoi,True,AIR,6.30,19607,,1949,60,13045,11,211,2007,9803,0,0,-7796,0
+11,2026-09-13T22:01:00Z,58878,Sayonara Lara,True,AIR,7.97,26354,,1151,231,25648,91,757,8573,13177,0,0,-4604,0
+11,2026-09-13T22:01:00Z,58929,Koukaku Kidoutai (TV),True,FIN,7.87,45704,,1758,392,45619,132,1055,15820,22852,0,0,-7032,0
+11,2026-09-13T22:01:00Z,59193,Mushoku Tensei III: Isekai Ittara Honki Dasu,False,AIR,8.55,169860,,1668,3630,148040,279,2174,78258,84930,0,0,-6672,0
+11,2026-09-13T22:01:00Z,59741,Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru,True,AIR,6.76,50408,,3161,283,32767,78,1079,12560,25204,0,0,-12644,0
+11,2026-09-13T22:01:00Z,60059,Nige Jouzu no Wakagimi 2nd Season,True,AIR,7.57,20018,,636,73,30502,14,207,7465,10009,0,0,-2544,0
+11,2026-09-13T22:01:00Z,60522,"Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu II",True,AIR,6.50,40313,,3159,253,45936,28,373,7520,20156,0,0,-12636,0
+11,2026-09-13T22:01:00Z,60552,Kabushikigaisha Magi-Lumière 2nd Season,True,AIR,7.09,5189,,292,13,6869,13,171,1426,2594,0,0,-1168,0
+11,2026-09-13T22:01:00Z,60636,Bleach: Sennen Kessen-hen - Kashin-tan,False,AIR,9.04,81520,,433,2254,80613,192,1737,39028,40760,0,0,-1732,0
+11,2026-09-13T22:01:00Z,60637,Mahou Shoujo Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance,True,AIR,7.04,5951,,639,37,9166,21,223,419,2975,0,0,-2556,0
+11,2026-09-13T22:01:00Z,61048,Neko to Ryuu,True,FIN,7.83,25075,,1335,133,15876,54,522,7197,12537,0,0,-5340,0
+11,2026-09-13T22:01:00Z,61126,Kimi ga Shinu made Koi wo Shitai,True,AIR,7.73,33252,,1983,537,51791,50,665,8694,16626,0,0,-7932,0
+11,2026-09-13T22:01:00Z,61169,Black Torch,True,AIR,6.91,50220,,4573,259,39557,44,551,6818,25110,0,0,-18292,0
+11,2026-09-13T22:01:00Z,61240,Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den,True,AIR,8.21,44764,,722,384,30815,62,638,19494,22382,0,0,-2888,0
+11,2026-09-13T22:01:00Z,61280,Kore Kaite Shine,True,AIR,7.70,10374,,729,53,7235,40,414,2271,5187,0,0,-2916,0
+11,2026-09-13T22:01:00Z,61483,Tenmaku no Jaadugar,True,FIN,8.47,44209,,1216,585,37776,93,816,17240,22104,0,0,-4864,0
+11,2026-09-13T22:01:00Z,61686,"Heroine? Seijo? Iie, All Works Maid desu (Hokori)!",True,FIN,7.04,23748,,1483,74,11788,66,498,5942,11874,0,0,-5932,0
+11,2026-09-13T22:01:00Z,61814,Oni no Hanayome,True,AIR,6.86,20884,,1591,124,14295,77,564,4078,10442,0,0,-6364,0
+11,2026-09-13T22:01:00Z,61897,"Katainaka no Ossan, Kensei ni Naru II",True,AIR,7.17,36482,,963,126,35917,33,352,14389,18241,0,0,-3852,0
+11,2026-09-13T22:01:00Z,62051,Grow Up Show: Himawari no Circus-dan,True,AIR,7.20,7621,,832,25,6421,29,346,482,3810,0,0,-3328,0
+11,2026-09-13T22:01:00Z,62076,Super no Ura de Yani Suu Futari,False,AIR,8.32,141280,,1903,1781,86377,99,901,63028,70640,0,0,-7612,0
+11,2026-09-13T22:01:00Z,62078,Ryoumin 0-nin Start no Henkyou Ryoushu-sama,True,AIR,6.76,29075,,2137,56,14046,26,495,5989,14537,0,0,-8548,0
+11,2026-09-13T22:01:00Z,62080,Mujikaku Seijo wa Kyou mo Muishiki ni Chikara wo Tare Nagasu,True,AIR,6.38,18540,,1627,48,10454,24,321,2762,9270,0,0,-6508,0
+11,2026-09-13T22:01:00Z,62102,Ibitte Konai Gibo to Gishi,True,AIR,6.82,8952,,1290,32,7731,13,218,-684,4476,0,0,-5160,0
+11,2026-09-13T22:01:00Z,62289,Buchigire Reijou wa Houfuku wo Chikaimashita. Madousho no Chikara de Sokoku wo Tatakitsubushimasu,True,AIR,6.75,22966,,1711,69,13481,39,697,4639,11483,0,0,-6844,0
+11,2026-09-13T22:01:00Z,62322,Lv999 no Murabito,True,FIN,6.13,35178,,3996,119,15575,84,414,1605,17589,0,0,-15984,0
+11,2026-09-13T22:01:00Z,62430,BanG Dream! Yume∞Mita,True,FIN,7.49,6414,,401,68,4475,37,371,1603,3207,0,0,-1604,0
+11,2026-09-13T22:01:00Z,62435,Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha,True,AIR,5.60,21285,,3190,36,12402,21,295,-2118,10642,0,0,-12760,0
+11,2026-09-13T22:01:00Z,62476,Tefuda ga Oome no Victoria,True,FIN,7.45,16691,,845,49,9839,7,424,4965,8345,0,0,-3380,0
+11,2026-09-13T22:01:00Z,62513,Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou,True,AIR,7.72,46102,,678,205,38113,57,564,20339,23051,0,0,-2712,0
+11,2026-09-13T22:01:00Z,62535,Hanaori-san wa Tensei shitemo Kenka ga Shitai,True,AIR,7.09,19601,,1859,74,15606,37,346,2364,9800,0,0,-7436,0
+11,2026-09-13T22:01:00Z,62542,Grand Blue Season 3,False,AIR,8.41,50199,,545,352,52977,49,523,22919,25099,0,0,-2180,0
+11,2026-09-13T22:01:00Z,62617,Koko wa Ore ni Makasete Saki ni Ike to Itte kara 10-nen ga Tattara Densetsu ni Natteita.,True,AIR,6.29,31573,,3285,74,16444,20,293,2646,15786,0,0,-13140,0
+11,2026-09-13T22:01:00Z,62683,Let's Go Kaiki-gumi,True,AIR,6.38,4369,,1117,19,4441,19,239,-2284,2184,0,0,-4468,0
+11,2026-09-13T22:01:00Z,62811,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season,True,AIR,8.08,42401,,1064,343,32684,69,880,16944,21200,0,0,-4256,0
+11,2026-09-13T22:01:00Z,62856,Nijusseiki Denki Mokuroku: Eureka Evrika,True,AIR,7.62,40483,,2217,394,44656,42,728,11373,20241,0,0,-8868,0
+11,2026-09-13T22:01:00Z,62876,"Saijo no Osewa: Takane no Hanadarake na Meimonkou de, Gakuin Ichi no Ojousama (Seikatsu Nouryoku Kaimu) wo Kagenagara Osewa suru Koto ni Narimashita",True,AIR,7.14,33509,,1951,138,21976,36,593,8950,16754,0,0,-7804,0
+11,2026-09-13T22:01:00Z,62883,Bungou Stray Dogs Wan! 2,True,AIR,7.37,4774,,228,46,6742,5,58,1475,2387,0,0,-912,0
+11,2026-09-13T22:01:00Z,62936,"Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",True,AIR,8.00,44168,,1670,389,33946,73,1133,15404,22084,0,0,-6680,0
+11,2026-09-13T22:01:00Z,63061,Uchi no Otouto-domo ga Sumimasen,True,AIR,7.03,9455,,1104,29,7002,13,252,311,4727,0,0,-4416,0
+11,2026-09-13T22:01:00Z,63082,Reiwa no Dara-san,True,AIR,6.96,12460,,1350,58,10315,19,427,830,6230,0,0,-5400,0
+11,2026-09-13T22:01:00Z,63100,Tetsunabe no Jan!,True,AIR,7.31,9967,,807,23,6324,32,317,1755,4983,0,0,-3228,0
+11,2026-09-13T22:01:00Z,63150,Otome Kaijuu Caraméliser,True,AIR,7.48,36016,,2256,166,23925,62,779,8984,18008,0,0,-9024,0
+11,2026-09-13T22:01:00Z,63316,Dogulwang,True,AIR,6.64,28167,,2429,139,16975,21,280,4367,14083,0,0,-9716,0
+11,2026-09-13T22:01:00Z,63324,Iwamoto-senpai no Suisen,True,AIR,5.67,3965,,1629,21,5461,5,120,-4534,1982,0,0,-6516,0
+11,2026-09-13T22:01:00Z,63347,World Is Dancing,True,AIR,7.29,13652,,1635,81,19453,29,438,286,6826,0,0,-6540,0
+11,2026-09-13T22:01:00Z,63403,Yani Neko,True,AIR,7.08,77534,,6364,661,45544,89,1321,13311,38767,0,0,-25456,0
+11,2026-09-13T22:01:00Z,63468,Ushiro no Shoumen Kamui-san,True,AIR,6.19,8442,,833,60,8594,16,265,889,4221,0,0,-3332,0
+11,2026-09-13T22:01:00Z,63489,Sora wa Akai Kawa no Hotori,True,AIR,5.76,7177,,2201,32,9077,19,361,-5216,3588,0,0,-8804,0
+11,2026-09-13T22:01:00Z,63508,"Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku",True,FIN,6.19,45736,,2837,135,17982,82,691,11520,22868,0,0,-11348,0
+11,2026-09-13T22:01:00Z,63514,Perfect Addiction,True,AIR,5.96,2428,,345,31,5201,6,46,-166,1214,0,0,-1380,0
+11,2026-09-13T22:01:00Z,63537,"""Kimi wo Aisuru Ki wa Nai"" to Itta Jiki Koushaku-sama ga Nazeka Dekiai shitekimasu",True,AIR,6.76,12380,,975,42,8351,10,191,2290,6190,0,0,-3900,0
+11,2026-09-13T22:01:00Z,63752,Suterare Seijo no Isekai Gohan Tabi: Kakure Skill de Camping Car wo Shoukan shimashita,True,AIR,6.42,10853,,1318,26,8142,12,146,154,5426,0,0,-5272,0
+11,2026-09-13T22:01:00Z,63780,Hanazakari no Kimitachi e 2nd Season,True,AIR,7.34,9105,,331,45,5794,14,159,3228,4552,0,0,-1324,0
+11,2026-09-13T22:01:00Z,63802,Mebius Dust,True,AIR,5.25,2267,,1162,5,3216,15,138,-3515,1133,0,0,-4648,0
+11,2026-09-13T22:01:00Z,63817,Hell Mode: Yarikomizuki no Gamer wa Hai Settei no Isekai de Musou suru 2nd Season,True,AIR,7.22,30247,,650,112,20029,21,285,12523,15123,0,0,-2600,0
+11,2026-09-13T22:01:00Z,63832,Seihantai na Kimi to Boku 2nd Season,True,AIR,8.49,68700,,564,491,41153,102,1084,32094,34350,0,0,-2256,0
+11,2026-09-13T22:01:00Z,63878,Migawari Reijou wo Sukutta no wa Reikoku Mujihi na Koori no Ouji no Ai deshita,True,AIR,5.56,1915,,530,17,4974,4,41,-1163,957,0,0,-2120,0
+12,2026-09-20T22:01:00Z,46488,Tai-Ari deshita. Ojousama wa Kakutou Game nante Shinai,True,AIR,7.51,21775,,1460,148,25649,88,552,14263,5443,6600,0,0,2220
+12,2026-09-20T22:01:00Z,49233,Youjo Senki II,False,AIR,8.23,69522,,1097,3873,192826,147,913,86500,17380,11025,0,0,58095
+12,2026-09-20T22:01:00Z,54000,Otome Game Sekai wa Mob ni Kibishii Sekai desu 2,False,AIR,6.74,40132,,1858,597,66385,78,538,24838,10033,5850,0,0,8955
+12,2026-09-20T22:01:00Z,56613,Azur Lane: Bisoku Zenshin! Ni!!,True,FIN,6.69,3158,,204,24,4994,19,112,2574,789,1425,0,0,360
+12,2026-09-20T22:01:00Z,56735,"Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken",True,AIR,6.84,31716,,2547,177,26739,72,511,15984,7929,5400,0,0,2655
+12,2026-09-20T22:01:00Z,56736,Saikyou Degarashi Ouji no Anyaku Teii Arasoi,True,AIR,6.32,20456,,2068,62,13204,26,226,7994,5114,1950,0,0,930
+12,2026-09-20T22:01:00Z,58878,Sayonara Lara,True,FIN,7.96,27932,,1233,291,26450,257,923,30623,6983,19275,0,0,4365
+12,2026-09-20T22:01:00Z,58929,Koukaku Kidoutai (TV),True,FIN,7.86,47329,,1914,403,45780,160,1083,29877,11832,12000,0,0,6045
+12,2026-09-20T22:01:00Z,59193,Mushoku Tensei III: Isekai Ittara Honki Dasu,False,AIR,8.61,176657,,1793,3824,146529,805,2700,161899,44164,60375,0,0,57360
+12,2026-09-20T22:01:00Z,59741,Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru,True,AIR,6.80,53438,,3390,306,33073,144,1145,28749,13359,10800,0,0,4590
+12,2026-09-20T22:01:00Z,60059,Nige Jouzu no Wakagimi 2nd Season,True,AIR,7.57,20768,,697,73,30449,36,229,8987,5192,2700,0,0,1095
+12,2026-09-20T22:01:00Z,60522,"Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu II",True,AIR,6.46,41303,,3482,255,45841,63,408,18875,10325,4725,0,0,3825
+12,2026-09-20T22:01:00Z,60552,Kabushikigaisha Magi-Lumière 2nd Season,True,AIR,7.09,5303,,305,14,6897,30,188,3785,1325,2250,0,0,210
+12,2026-09-20T22:01:00Z,60636,Bleach: Sennen Kessen-hen - Kashin-tan,False,AIR,9.06,85100,,466,2316,80049,230,1775,73265,21275,17250,0,0,34740
+12,2026-09-20T22:01:00Z,60637,Mahou Shoujo Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance,True,FIN,6.86,6470,,679,41,9265,52,254,6132,1617,3900,0,0,615
+12,2026-09-20T22:01:00Z,61048,Neko to Ryuu,True,FIN,7.84,27379,,1437,149,15940,66,534,14029,6844,4950,0,0,2235
+12,2026-09-20T22:01:00Z,61126,Kimi ga Shinu made Koi wo Shitai,True,AIR,7.72,33901,,2154,555,52162,104,719,24600,8475,7800,0,0,8325
+12,2026-09-20T22:01:00Z,61169,Black Torch,True,FIN,6.75,54172,,5081,276,39772,106,613,25633,13543,7950,0,0,4140
+12,2026-09-20T22:01:00Z,61240,Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den,True,FIN,8.28,49471,,777,459,31502,152,728,30652,12367,11400,0,0,6885
+12,2026-09-20T22:01:00Z,61280,Kore Kaite Shine,True,AIR,7.70,10576,,785,62,7502,73,447,9049,2644,5475,0,0,930
+12,2026-09-20T22:01:00Z,61483,Tenmaku no Jaadugar,True,FIN,8.43,46977,,1302,648,38677,117,840,30239,11744,8775,0,0,9720
+12,2026-09-20T22:01:00Z,61686,"Heroine? Seijo? Iie, All Works Maid desu (Hokori)!",True,FIN,7.02,25501,,1591,78,11694,73,505,13020,6375,5475,0,0,1170
+12,2026-09-20T22:01:00Z,61814,Oni no Hanayome,True,FIN,6.85,23631,,1713,137,14417,149,636,19137,5907,11175,0,0,2055
+12,2026-09-20T22:01:00Z,61897,"Katainaka no Ossan, Kensei ni Naru II",True,AIR,7.16,37913,,1063,125,35806,67,386,16378,9478,5025,0,0,1875
+12,2026-09-20T22:01:00Z,62051,Grow Up Show: Himawari no Circus-dan,True,AIR,7.18,7772,,880,28,6551,59,376,6788,1943,4425,0,0,420
+12,2026-09-20T22:01:00Z,62076,Super no Ura de Yani Suu Futari,False,AIR,8.31,145427,,2057,1846,87157,185,987,77921,36356,13875,0,0,27690
+12,2026-09-20T22:01:00Z,62078,Ryoumin 0-nin Start no Henkyou Ryoushu-sama,True,FIN,6.85,34630,,2322,64,13734,83,552,15842,8657,6225,0,0,960
+12,2026-09-20T22:01:00Z,62080,Mujikaku Seijo wa Kyou mo Muishiki ni Chikara wo Tare Nagasu,True,FIN,6.30,22248,,1797,49,10250,74,371,11847,5562,5550,0,0,735
+12,2026-09-20T22:01:00Z,62102,Ibitte Konai Gibo to Gishi,True,AIR,6.82,9135,,1372,33,7882,29,234,4953,2283,2175,0,0,495
+12,2026-09-20T22:01:00Z,62289,Buchigire Reijou wa Houfuku wo Chikaimashita. Madousho no Chikara de Sokoku wo Tatakitsubushimasu,True,AIR,6.73,23984,,1855,73,13681,77,735,12866,5996,5775,0,0,1095
+12,2026-09-20T22:01:00Z,62322,Lv999 no Murabito,True,FIN,6.13,37811,,4402,119,15287,93,423,18212,9452,6975,0,0,1785
+12,2026-09-20T22:01:00Z,62430,BanG Dream! Yume∞Mita,True,FIN,7.45,6698,,422,72,4518,42,376,5904,1674,3150,0,0,1080
+12,2026-09-20T22:01:00Z,62435,Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha,True,FIN,5.70,23095,,3474,36,12411,49,323,9988,5773,3675,0,0,540
+12,2026-09-20T22:01:00Z,62476,Tefuda ga Oome no Victoria,True,FIN,7.45,17741,,900,54,10004,9,426,5920,4435,675,0,0,810
+12,2026-09-20T22:01:00Z,62513,Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou,True,AIR,7.72,47789,,738,217,38092,121,628,24277,11947,9075,0,0,3255
+12,2026-09-20T22:01:00Z,62535,Hanaori-san wa Tensei shitemo Kenka ga Shitai,True,AIR,7.10,20320,,1997,76,15893,74,383,11770,5080,5550,0,0,1140
+12,2026-09-20T22:01:00Z,62542,Grand Blue Season 3,False,AIR,8.41,51861,,580,367,52981,123,597,27695,12965,9225,0,0,5505
+12,2026-09-20T22:01:00Z,62617,Koko wa Ore ni Makasete Saki ni Ike to Itte kara 10-nen ga Tattara Densetsu ni Natteita.,True,FIN,6.21,36272,,3690,77,15964,56,329,14423,9068,4200,0,0,1155
+12,2026-09-20T22:01:00Z,62683,Let's Go Kaiki-gumi,True,AIR,6.40,4438,,1159,20,4545,35,255,4034,1109,2625,0,0,300
+12,2026-09-20T22:01:00Z,62811,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season,True,FIN,8.12,44779,,1163,367,32393,163,974,28924,11194,12225,0,0,5505
+12,2026-09-20T22:01:00Z,62856,Nijusseiki Denki Mokuroku: Eureka Evrika,True,AIR,7.61,41631,,2433,408,45461,107,793,24552,10407,8025,0,0,6120
+12,2026-09-20T22:01:00Z,62876,"Saijo no Osewa: Takane no Hanadarake na Meimonkou de, Gakuin Ichi no Ojousama (Seikatsu Nouryoku Kaimu) wo Kagenagara Osewa suru Koto ni Narimashita",True,FIN,7.00,36743,,2154,142,21977,104,661,19115,9185,7800,0,0,2130
+12,2026-09-20T22:01:00Z,62883,Bungou Stray Dogs Wan! 2,True,FIN,7.24,5038,,242,47,6724,17,70,3239,1259,1275,0,0,705
+12,2026-09-20T22:01:00Z,62936,"Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",True,AIR,8.03,45665,,1867,431,34860,172,1232,30781,11416,12900,0,0,6465
+12,2026-09-20T22:01:00Z,63061,Uchi no Otouto-domo ga Sumimasen,True,AIR,7.06,9819,,1189,31,7252,23,262,4644,2454,1725,0,0,465
+12,2026-09-20T22:01:00Z,63082,Reiwa no Dara-san,True,AIR,7.00,12993,,1430,63,10754,53,461,8168,3248,3975,0,0,945
+12,2026-09-20T22:01:00Z,63100,Tetsunabe no Jan!,True,FIN,7.61,10901,,843,30,6532,70,355,8425,2725,5250,0,0,450
+12,2026-09-20T22:01:00Z,63150,Otome Kaijuu Caraméliser,True,FIN,7.52,39848,,2474,212,24096,187,904,27167,9962,14025,0,0,3180
+12,2026-09-20T22:01:00Z,63316,Dogulwang,True,AIR,6.61,29581,,2635,144,17244,42,301,12705,7395,3150,0,0,2160
+12,2026-09-20T22:01:00Z,63324,Iwamoto-senpai no Suisen,True,FIN,5.91,4117,,1719,23,5535,23,138,3099,1029,1725,0,0,345
+12,2026-09-20T22:01:00Z,63347,World Is Dancing,True,AIR,7.28,13762,,1732,85,19706,52,461,8615,3440,3900,0,0,1275
+12,2026-09-20T22:01:00Z,63403,Yani Neko,True,AIR,7.09,79656,,6817,706,46267,190,1422,44754,19914,14250,0,0,10590
+12,2026-09-20T22:01:00Z,63468,Ushiro no Shoumen Kamui-san,True,FIN,6.30,9070,,879,59,8784,56,305,7352,2267,4200,0,0,885
+12,2026-09-20T22:01:00Z,63489,Sora wa Akai Kawa no Hotori,True,AIR,5.73,7226,,2350,33,9153,44,386,5601,1806,3300,0,0,495
+12,2026-09-20T22:01:00Z,63508,"Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku",True,FIN,6.20,50265,,3120,140,17555,100,709,22166,12566,7500,0,0,2100
+12,2026-09-20T22:01:00Z,63514,Perfect Addiction,True,AIR,5.95,2499,,362,33,5303,9,49,1794,624,675,0,0,495
+12,2026-09-20T22:01:00Z,63537,"""Kimi wo Aisuru Ki wa Nai"" to Itta Jiki Koushaku-sama ga Nazeka Dekiai shitekimasu",True,FIN,6.81,13950,,1065,45,8420,40,221,7162,3487,3000,0,0,675
+12,2026-09-20T22:01:00Z,63752,Suterare Seijo no Isekai Gohan Tabi: Kakure Skill de Camping Car wo Shoukan shimashita,True,AIR,6.42,11259,,1432,28,8305,22,156,4884,2814,1650,0,0,420
+12,2026-09-20T22:01:00Z,63780,Hanazakari no Kimitachi e 2nd Season,True,FIN,7.27,9891,,366,52,5705,60,205,7752,2472,4500,0,0,780
+12,2026-09-20T22:01:00Z,63802,Mebius Dust,True,AIR,5.23,2287,,1206,5,3240,23,146,2371,571,1725,0,0,75
+12,2026-09-20T22:01:00Z,63817,Hell Mode: Yarikomizuki no Gamer wa Hai Settei no Isekai de Musou suru 2nd Season,True,AIR,7.20,31950,,718,117,19893,48,312,13342,7987,3600,0,0,1755
+12,2026-09-20T22:01:00Z,63832,Seihantai na Kimi to Boku 2nd Season,True,AIR,8.50,71498,,594,547,41413,150,1132,37329,17874,11250,0,0,8205
+12,2026-09-20T22:01:00Z,63878,Migawari Reijou wo Sukutta no wa Reikoku Mujihi na Koori no Ouji no Ai deshita,True,AIR,5.56,1952,,548,17,5057,12,49,1643,488,900,0,0,255
+13,2026-09-27T22:01:00Z,46488,Tai-Ari deshita. Ojousama wa Kakutou Game nante Shinai,True,FIN,7.51,24364,,1603,162,25710,64,616,66668,12182,9600,52850,-12824,4860
+13,2026-09-27T22:01:00Z,49233,Youjo Senki II,False,FIN,8.14,78602,,1258,3916,189412,134,1047,241717,39301,20100,74900,-10064,117480
+13,2026-09-27T22:01:00Z,54000,Otome Game Sekai wa Mob ni Kibishii Sekai desu 2,False,FIN,6.88,48490,,2094,618,63967,75,613,68083,24245,11250,30800,-16752,18540
+13,2026-09-27T22:01:00Z,56613,Azur Lane: Bisoku Zenshin! Ni!!,True,FIN,6.74,3493,,220,25,4952,8,120,27836,1746,1200,25900,-1760,750
+13,2026-09-27T22:01:00Z,56735,"Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken",True,FIN,6.64,36652,,2883,180,26525,81,592,35212,18326,12150,22400,-23064,5400
+13,2026-09-27T22:01:00Z,56736,Saikyou Degarashi Ouji no Anyaku Teii Arasoi,True,FIN,6.58,25890,,2284,61,12793,34,260,21903,12945,5100,20300,-18272,1830
+13,2026-09-27T22:01:00Z,58878,Sayonara Lara,True,FIN,7.70,30530,,1418,323,26789,87,1010,86161,15265,13050,59500,-11344,9690
+13,2026-09-27T22:01:00Z,58929,Koukaku Kidoutai (TV),True,FIN,7.85,48579,,2099,412,46041,7,1090,85657,24289,1050,64750,-16792,12360
+13,2026-09-27T22:01:00Z,59193,Mushoku Tensei III: Isekai Ittara Honki Dasu,False,FIN,8.72,192657,,1920,4242,142233,547,3247,385478,96328,82050,95200,-15360,127260
+13,2026-09-27T22:01:00Z,59741,Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru,True,AIR,6.82,56375,,3727,321,33308,46,1191,43601,28187,6900,28700,-29816,9630
+13,2026-09-27T22:01:00Z,60059,Nige Jouzu no Wakagimi 2nd Season,True,AIR,7.57,21696,,777,75,30311,26,255,65732,10848,3900,54950,-6216,2250
+13,2026-09-27T22:01:00Z,60522,"Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu II",True,FIN,6.49,47957,,4027,261,43779,67,475,26792,23978,10050,17150,-32216,7830
+13,2026-09-27T22:01:00Z,60552,Kabushikigaisha Magi-Lumière 2nd Season,True,FIN,7.05,5733,,321,14,6896,25,213,41218,2866,3750,36750,-2568,420
+13,2026-09-27T22:01:00Z,60636,Bleach: Sennen Kessen-hen - Kashin-tan,False,AIR,9.04,88782,,515,2389,79385,15,1790,220591,44391,2250,106400,-4120,71670
+13,2026-09-27T22:01:00Z,60637,Mahou Shoujo Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance,True,FIN,6.81,6881,,724,45,9321,5,259,28098,3440,750,28350,-5792,1350
+13,2026-09-27T22:01:00Z,61048,Neko to Ryuu,True,FIN,7.84,28829,,1571,165,16173,5,539,71946,14414,750,64400,-12568,4950
+13,2026-09-27T22:01:00Z,61126,Kimi ga Shinu made Koi wo Shitai,True,AIR,7.67,35038,,2366,567,52382,40,759,80051,17519,6000,58450,-18928,17010
+13,2026-09-27T22:01:00Z,61169,Black Torch,True,FIN,6.69,58264,,5777,289,39361,18,631,18436,29132,2700,24150,-46216,8670
+13,2026-09-27T22:01:00Z,61240,Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den,True,FIN,8.24,58502,,871,531,31535,45,773,123363,29251,6750,78400,-6968,15930
+13,2026-09-27T22:01:00Z,61280,Kore Kaite Shine,True,FIN,8.00,11655,,846,100,7873,66,513,81959,5827,9900,70000,-6768,3000
+13,2026-09-27T22:01:00Z,61483,Tenmaku no Jaadugar,True,FIN,8.40,49138,,1426,667,39465,5,845,117921,24569,750,84000,-11408,20010
+13,2026-09-27T22:01:00Z,61686,"Heroine? Seijo? Iie, All Works Maid desu (Hokori)!",True,FIN,7.00,26823,,1733,82,11720,1,506,37157,13411,150,35000,-13864,2460
+13,2026-09-27T22:01:00Z,61814,Oni no Hanayome,True,FIN,6.83,26179,,1857,142,14356,13,649,33493,13089,1950,29050,-14856,4260
+13,2026-09-27T22:01:00Z,61897,"Katainaka no Ossan, Kensei ni Naru II",True,FIN,7.22,45472,,1218,137,33887,50,436,67302,22736,7500,42700,-9744,4110
+13,2026-09-27T22:01:00Z,62051,Grow Up Show: Himawari no Circus-dan,True,FIN,7.38,8482,,929,31,6661,47,423,53089,4241,7050,48300,-7432,930
+13,2026-09-27T22:01:00Z,62076,Super no Ura de Yani Suu Futari,False,FIN,8.27,157267,,2267,2042,86573,151,1138,223857,78633,22650,79450,-18136,61260
+13,2026-09-27T22:01:00Z,62078,Ryoumin 0-nin Start no Henkyou Ryoushu-sama,True,FIN,6.84,38281,,2568,72,13469,7,559,31206,19140,1050,29400,-20544,2160
+13,2026-09-27T22:01:00Z,62080,Mujikaku Seijo wa Kyou mo Muishiki ni Chikara wo Tare Nagasu,True,FIN,6.29,23683,,1962,49,10202,5,376,8515,11841,750,10150,-15696,1470
+13,2026-09-27T22:01:00Z,62102,Ibitte Konai Gibo to Gishi,True,FIN,7.15,9934,,1493,38,7978,25,259,38163,4967,3750,40250,-11944,1140
+13,2026-09-27T22:01:00Z,62289,Buchigire Reijou wa Houfuku wo Chikaimashita. Madousho no Chikara de Sokoku wo Tatakitsubushimasu,True,FIN,6.87,30308,,2068,80,13276,94,829,45560,15154,14100,30450,-16544,2400
+13,2026-09-27T22:01:00Z,62322,Lv999 no Murabito,True,FIN,6.12,39640,,4915,122,15110,3,426,-11190,19820,450,4200,-39320,3660
+13,2026-09-27T22:01:00Z,62430,BanG Dream! Yume∞Mita,True,FIN,7.45,6984,,440,76,4552,5,381,53752,3492,750,50750,-3520,2280
+13,2026-09-27T22:01:00Z,62435,Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha,True,FIN,5.75,26629,,3920,39,11970,27,350,-21576,13314,4050,-8750,-31360,1170
+13,2026-09-27T22:01:00Z,62476,Tefuda ga Oome no Victoria,True,FIN,7.45,18772,,970,59,10181,0,426,54146,9386,0,50750,-7760,1770
+13,2026-09-27T22:01:00Z,62513,Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou,True,AIR,7.74,50473,,835,233,37695,64,692,96046,25236,9600,60900,-6680,6990
+13,2026-09-27T22:01:00Z,62535,Hanaori-san wa Tensei shitemo Kenka ga Shitai,True,FIN,7.40,23070,,2223,94,16152,53,436,53521,11535,7950,49000,-17784,2820
+13,2026-09-27T22:01:00Z,62542,Grand Blue Season 3,False,FIN,8.33,59751,,636,405,50930,112,709,135287,29875,16800,81550,-5088,12150
+13,2026-09-27T22:01:00Z,62617,Koko wa Ore ni Makasete Saki ni Ike to Itte kara 10-nen ga Tattara Densetsu ni Natteita.,True,FIN,6.18,39657,,4176,79,15540,5,334,-4160,19828,750,6300,-33408,2370
+13,2026-09-27T22:01:00Z,62683,Let's Go Kaiki-gumi,True,FIN,6.90,4773,,1210,23,4603,28,283,29096,2386,4200,31500,-9680,690
+13,2026-09-27T22:01:00Z,62811,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 3rd Season,True,FIN,8.09,49497,,1297,395,31493,53,1027,107322,24748,7950,73150,-10376,11850
+13,2026-09-27T22:01:00Z,62856,Nijusseiki Denki Mokuroku: Eureka Evrika,True,FIN,7.54,43724,,2751,431,46040,88,881,79884,21862,13200,53900,-22008,12930
+13,2026-09-27T22:01:00Z,62876,"Saijo no Osewa: Takane no Hanadarake na Meimonkou de, Gakuin Ichi no Ojousama (Seikatsu Nouryoku Kaimu) wo Kagenagara Osewa suru Koto ni Narimashita",True,FIN,6.91,40339,,2469,151,21671,21,682,39947,20169,3150,31850,-19752,4530
+13,2026-09-27T22:01:00Z,62883,Bungou Stray Dogs Wan! 2,True,FIN,7.23,5246,,250,47,6715,0,70,45083,2623,0,43050,-2000,1410
+13,2026-09-27T22:01:00Z,62936,"Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",True,FIN,8.41,56670,,2040,1063,36876,247,1479,165305,28335,37050,84350,-16320,31890
+13,2026-09-27T22:01:00Z,63061,Uchi no Otouto-domo ga Sumimasen,True,AIR,7.06,10160,,1291,34,7409,2,264,33172,5080,300,37100,-10328,1020
+13,2026-09-27T22:01:00Z,63082,Reiwa no Dara-san,True,FIN,7.55,15202,,1523,87,11148,55,516,60527,7601,8250,54250,-12184,2610
+13,2026-09-27T22:01:00Z,63100,Tetsunabe no Jan!,True,FIN,7.63,12334,,912,35,6745,14,369,59071,6167,2100,57050,-7296,1050
+13,2026-09-27T22:01:00Z,63150,Otome Kaijuu Caraméliser,True,FIN,7.50,42190,,2799,232,24258,17,921,60713,21095,2550,52500,-22392,6960
+13,2026-09-27T22:01:00Z,63316,Dogulwang,True,FIN,6.74,31906,,2929,153,17216,20,321,26011,15953,3000,25900,-23432,4590
+13,2026-09-27T22:01:00Z,63324,Iwamoto-senpai no Suisen,True,FIN,5.88,4226,,1813,23,5581,1,139,-15751,2113,150,-4200,-14504,690
+13,2026-09-27T22:01:00Z,63347,World Is Dancing,True,FIN,7.27,14506,,1882,98,19912,63,524,49037,7253,9450,44450,-15056,2940
+13,2026-09-27T22:01:00Z,63403,Yani Neko,True,FIN,7.51,86287,,7433,825,46474,141,1563,82429,43143,21150,52850,-59464,24750
+13,2026-09-27T22:01:00Z,63468,Ushiro no Shoumen Kamui-san,True,FIN,6.29,9563,,944,62,8911,9,314,10589,4781,1350,10150,-7552,1860
+13,2026-09-27T22:01:00Z,63489,Sora wa Akai Kawa no Hotori,True,AIR,5.69,7300,,2559,36,9214,21,407,-23442,3650,3150,-10850,-20472,1080
+13,2026-09-27T22:01:00Z,63508,"Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku",True,FIN,6.18,53541,,3488,151,17309,6,715,10596,26770,900,6300,-27904,4530
+13,2026-09-27T22:01:00Z,63514,Perfect Addiction,True,FIN,6.29,2725,,385,34,5330,6,55,10352,1362,900,10150,-3080,1020
+13,2026-09-27T22:01:00Z,63537,"""Kimi wo Aisuru Ki wa Nai"" to Itta Jiki Koushaku-sama ga Nazeka Dekiai shitekimasu",True,FIN,6.81,15555,,1162,52,8323,4,225,28991,7777,600,28350,-9296,1560
+13,2026-09-27T22:01:00Z,63752,Suterare Seijo no Isekai Gohan Tabi: Kakure Skill de Camping Car wo Shoukan shimashita,True,FIN,6.42,13276,,1593,30,8144,21,177,12644,6638,3150,14700,-12744,900
+13,2026-09-27T22:01:00Z,63780,Hanazakari no Kimitachi e 2nd Season,True,FIN,7.25,10411,,390,54,5696,3,208,47905,5205,450,43750,-3120,1620
+13,2026-09-27T22:01:00Z,63802,Mebius Dust,True,FIN,5.30,2513,,1282,5,3248,23,169,-29900,1256,3450,-24500,-10256,150
+13,2026-09-27T22:01:00Z,63817,Hell Mode: Yarikomizuki no Gamer wa Hai Settei no Isekai de Musou suru 2nd Season,True,FIN,7.19,37985,,828,127,18694,35,347,63078,18992,5250,41650,-6624,3810
+13,2026-09-27T22:01:00Z,63832,Seihantai na Kimi to Boku 2nd Season,True,AIR,8.50,74436,,646,587,41557,89,1221,150510,37218,13350,87500,-5168,17610
+13,2026-09-27T22:01:00Z,63878,Migawari Reijou wo Sukutta no wa Reikoku Mujihi na Koori no Ouji no Ai deshita,True,FIN,5.93,2197,,592,20,5018,9,58,-4138,1098,1350,-2450,-4736,600

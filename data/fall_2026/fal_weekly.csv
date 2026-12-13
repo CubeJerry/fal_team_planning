@@ -1,0 +1,781 @@
+fal_week,timestamp_utc,mal_id,title,fal_eligible,status,score,watching,completed,dropped,favorites,plan_to_watch,discussion,all_discussion,pts_total,pts_watching,pts_discussion,pts_score,pts_dropped,pts_favorites
+-1,2026-09-20T22:00:00Z,52480,"Tantei wa Mou, Shindeiru. Season 2",True,NYA,,0,,0,390,56605,,,,,,,,
+-1,2026-09-20T22:00:00Z,53913,Tensei shitara Ken deshita II,True,NYA,,0,,0,492,93530,2,2,,,,,,
+-1,2026-09-20T22:00:00Z,54344,Mahou Shoujo Ikusei Keikaku: Restart,True,NYA,,0,,0,18,10424,,,,,,,,
+-1,2026-09-20T22:00:00Z,56733,Magical★Explorer,True,NYA,,0,,0,29,10678,,,,,,,,
+-1,2026-09-20T22:00:00Z,57612,Kikansha no Mahou wa Tokubetsu desu 2nd Season,True,PRE,,443,,30,121,44473,,,,,,,,
+-1,2026-09-20T22:00:00Z,58518,Sasaki to Pii-chan Season 2,True,NYA,,0,,0,35,23788,,,,,,,,
+-1,2026-09-20T22:00:00Z,59088,Tokyo Revengers: Santen Sensou-hen,True,NYA,,0,,0,238,60131,,,,,,,,
+-1,2026-09-20T22:00:00Z,59204,Magic Knight Rayearth (2026),True,NYA,,0,,0,35,12959,,,,,,,,
+-1,2026-09-20T22:00:00Z,59415,Dark Machine: The Animation,True,NYA,,0,,0,2,2218,,,,,,,,
+-1,2026-09-20T22:00:00Z,59787,Romelia Senki,True,NYA,,0,,0,8,7463,,,,,,,,
+-1,2026-09-20T22:00:00Z,60601,"Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",True,NYA,,0,,0,78,38901,,,,,,,,
+-1,2026-09-20T22:00:00Z,60948,"Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",True,NYA,,0,,0,29,11725,,,,,,,,
+-1,2026-09-20T22:00:00Z,61014,Toaru Anbu no Item,True,NYA,,0,,0,23,11532,,,,,,,,
+-1,2026-09-20T22:00:00Z,61140,Gensou Suikoden,True,NYA,,0,,0,20,5109,,,,,,,,
+-1,2026-09-20T22:00:00Z,61153,"Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",True,NYA,,0,,0,19,14474,,,,,,,,
+-1,2026-09-20T22:00:00Z,61323,Ao no Hako Season 2,True,NYA,,0,,0,289,72249,,,,,,,,
+-1,2026-09-20T22:00:00Z,61578,Seitokai ni mo Ana wa Aru!,True,NYA,,0,,0,34,20503,,,,,,,,
+-1,2026-09-20T22:00:00Z,61603,Ao Ashi Season 2,True,NYA,,0,,0,122,32644,,,,,,,,
+-1,2026-09-20T22:00:00Z,61967,Black Clover 2nd Season,False,blck,,1165,,43,771,107022,,,,,,,,
+-1,2026-09-20T22:00:00Z,61987,Kusuriya no Hitorigoto 3rd Season,False,blck,,0,,0,695,146231,,,,,,,,
+-1,2026-09-20T22:00:00Z,61999,Shuiro no Kamen,True,NYA,,0,,0,30,9689,1,1,,,,,,
+-1,2026-09-20T22:00:00Z,62484,Chitose-kun wa Ramune Bin no Naka Part 2,True,NYA,,0,,0,53,20378,,,,,,,,
+-1,2026-09-20T22:00:00Z,62524,#Zombie Sagashitemasu,True,NYA,,0,,0,4,7116,,,,,,,,
+-1,2026-09-20T22:00:00Z,62534,Shin Tennis no Oujisama: U-17 World Cup - Kesshou Member Ketteisen,True,NYA,,0,,0,4,2231,,,,,,,,
+-1,2026-09-20T22:00:00Z,62590,Hotel Inhumans 2nd Season,True,NYA,,0,,0,2,5138,,,,,,,,
+-1,2026-09-20T22:00:00Z,62615,Tetsuryou! Meet with Tetsudou Musume,True,NYA,,0,,0,10,3821,,,,,,,,
+-1,2026-09-20T22:00:00Z,62696,Choujun! Choujou-senpai,True,NYA,,0,,0,4,3994,,,,,,,,
+-1,2026-09-20T22:00:00Z,62753,"Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",True,NYA,,0,,0,17,9565,,,,,,,,
+-1,2026-09-20T22:00:00Z,62907,Ojisan wa Kawaii Mono ga Osuki.,True,NYA,,0,,0,3,4274,,,,,,,,
+-1,2026-09-20T22:00:00Z,62922,"Kashita Maryoku wa ""Revo Barai"" de Kyousei Choushuu",True,NYA,,0,,0,15,6602,,,,,,,,
+-1,2026-09-20T22:00:00Z,63053,Kyoufu Collector,True,NYA,,0,,0,10,2513,,,,,,,,
+-1,2026-09-20T22:00:00Z,63098,Psyren,True,NYA,,0,,0,200,14167,2,2,,,,,,
+-1,2026-09-20T22:00:00Z,63140,Yasei no Last Boss ga Arawareta! 2nd Season,True,NYA,,0,,0,37,16995,,,,,,,,
+-1,2026-09-20T22:00:00Z,63157,Keroro Gunsou☆,True,NYA,,0,,0,9,2620,,,,,,,,
+-1,2026-09-20T22:00:00Z,63181,Tougen Anki: Nikko Kegon no Taki-hen,True,NYA,,0,,0,48,21170,,,,,,,,
+-1,2026-09-20T22:00:00Z,63292,Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku,True,NYA,,0,,0,8,7116,,,,,,,,
+-1,2026-09-20T22:00:00Z,63293,Hotaru no Yomeiri,True,NYA,,0,,0,104,32311,,,,,,,,
+-1,2026-09-20T22:00:00Z,63337,FX Senshi Kurumi-chan,True,NYA,,0,,0,30,8376,,,,,,,,
+-1,2026-09-20T22:00:00Z,63367,Dragon Ball Super: Beerus,True,NYA,,0,,0,76,27105,,,,,,,,
+-1,2026-09-20T22:00:00Z,63381,"Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu",True,PRE,,406,,18,9,2042,6,6,,,,,,
+-1,2026-09-20T22:00:00Z,63382,Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku,True,NYA,,0,,0,36,12944,,,,,,,,
+-1,2026-09-20T22:00:00Z,63409,"Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",True,NYA,,0,,0,32,17942,,,,,,,,
+-1,2026-09-20T22:00:00Z,63431,"Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni ""Kyouka Point"" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",True,NYA,,0,,0,13,8191,,,,,,,,
+-1,2026-09-20T22:00:00Z,63509,Dark Summoner to Dekiteiru,True,NYA,,0,,0,8,5177,,,,,,,,
+-1,2026-09-20T22:00:00Z,63667,Mahou no Shimai Lulutto Lilly Part 2,True,NYA,,0,,0,4,1510,,,,,,,,
+-1,2026-09-20T22:00:00Z,63712,Tensei Goblin dakedo Shitsumon Aru?,True,NYA,,0,,0,6,5015,,,,,,,,
+-1,2026-09-20T22:00:00Z,63751,Tank Chair,True,NYA,,0,,0,7,6362,,,,,,,,
+-1,2026-09-20T22:00:00Z,63753,Kanata kara,True,NYA,,0,,0,6,4864,,,,,,,,
+-1,2026-09-20T22:00:00Z,63754,Shiotaiou no Satou-san ga Ore ni dake Amai,True,NYA,,0,,0,53,11249,,,,,,,,
+-1,2026-09-20T22:00:00Z,63764,Vertex Force,True,NYA,,0,,0,7,3643,,,,,,,,
+-1,2026-09-20T22:00:00Z,63801,Ranma ½ (2024) 3rd Season,True,NYA,,0,,0,26,24820,,,,,,,,
+-1,2026-09-20T22:00:00Z,64084,"Sekai Saikyou no Majo, Hajimemashita",True,NYA,,0,,0,19,6942,,,,,,,,
+-1,2026-09-20T22:00:00Z,64180,Kizu darake Seijo yori Houfuku wo Komete Season 2,True,NYA,,0,,0,7,3965,,,,,,,,
+-1,2026-09-20T22:00:00Z,64254,Hyouken no Majutsushi ga Sekai wo Suberu II,True,NYA,,0,,0,44,19277,,,,,,,,
+-1,2026-09-20T22:00:00Z,64326,Marronnier Oukoku no Shichinin no Kishi,True,NYA,,0,,0,2,3847,,,,,,,,
+-1,2026-09-20T22:00:00Z,64340,Tempal: Item no Chikara,True,PRE,,288,,15,39,11237,9,9,,,,,,
+-1,2026-09-20T22:00:00Z,64503,Yozakura-san Chi no Daisakusen 2nd Season Part 2,True,NYA,,0,,0,17,13624,,,,,,,,
+-1,2026-09-20T22:00:00Z,64505,Diamond no Ace: Act II Second Season Part 2,True,NYA,,0,,0,9,6465,,,,,,,,
+-1,2026-09-20T22:00:00Z,64534,Koori no Jouheki 2nd Season,True,NYA,,0,,0,86,36387,,,,,,,,
+-1,2026-09-20T22:00:00Z,64718,Ghost Meets Gal!,True,AIR,,454,,40,2,1325,9,9,,,,,,
+0,2026-09-27T22:01:00Z,52480,"Tantei wa Mou, Shindeiru. Season 2",True,NYA,,0,,0,398,58415,,,,,,,,
+0,2026-09-27T22:01:00Z,53913,Tensei shitara Ken deshita II,True,PRE,,760,,48,502,95900,2,2,,,,,,
+0,2026-09-27T22:01:00Z,54344,Mahou Shoujo Ikusei Keikaku: Restart,True,NYA,,0,,0,18,11045,,,,,,,,
+0,2026-09-27T22:01:00Z,56733,Magical★Explorer,True,NYA,,0,,0,35,12774,2,2,,,,,,
+0,2026-09-27T22:01:00Z,57612,Kikansha no Mahou wa Tokubetsu desu 2nd Season,True,PRE,,683,,37,126,46086,,,,,,,,
+0,2026-09-27T22:01:00Z,58518,Sasaki to Pii-chan Season 2,True,NYA,,0,,0,36,25024,,,,,,,,
+0,2026-09-27T22:01:00Z,59088,Tokyo Revengers: Santen Sensou-hen,True,NYA,,0,,0,250,63002,,,,,,,,
+0,2026-09-27T22:01:00Z,59204,Magic Knight Rayearth (2026),True,NYA,,0,,0,40,14044,,,,,,,,
+0,2026-09-27T22:01:00Z,59415,Dark Machine: The Animation,True,NYA,,0,,0,4,2712,,,,,,,,
+0,2026-09-27T22:01:00Z,59787,Romelia Senki,True,NYA,,0,,0,11,9061,,,,,,,,
+0,2026-09-27T22:01:00Z,60601,"Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",True,PRE,,2093,,20,82,40340,11,11,,,,,,
+0,2026-09-27T22:01:00Z,60948,"Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",True,PRE,,348,,21,30,13572,,,,,,,,
+0,2026-09-27T22:01:00Z,61014,Toaru Anbu no Item,True,NYA,,0,,0,24,13448,,,,,,,,
+0,2026-09-27T22:01:00Z,61140,Gensou Suikoden,True,NYA,,0,,0,20,6211,,,,,,,,
+0,2026-09-27T22:01:00Z,61153,"Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",True,NYA,,0,,0,19,16072,,,,,,,,
+0,2026-09-27T22:01:00Z,61323,Ao no Hako Season 2,True,NYA,,0,,0,312,76416,,,,,,,,
+0,2026-09-27T22:01:00Z,61578,Seitokai ni mo Ana wa Aru!,True,NYA,,0,,0,40,25146,,,,,,,,
+0,2026-09-27T22:01:00Z,61603,Ao Ashi Season 2,True,NYA,,0,,0,130,34729,,,,,,,,
+0,2026-09-27T22:01:00Z,61967,Black Clover 2nd Season,False,blck,,2027,,63,813,112693,,,,,,,,
+0,2026-09-27T22:01:00Z,61987,Kusuriya no Hitorigoto 3rd Season,False,blck,,0,,0,778,155496,,,,,,,,
+0,2026-09-27T22:01:00Z,61999,Shuiro no Kamen,True,NYA,,0,,0,32,11454,1,1,,,,,,
+0,2026-09-27T22:01:00Z,62484,Chitose-kun wa Ramune Bin no Naka Part 2,True,NYA,,0,,0,58,22267,,,,,,,,
+0,2026-09-27T22:01:00Z,62524,#Zombie Sagashitemasu,True,NYA,,0,,0,4,8627,,,,,,,,
+0,2026-09-27T22:01:00Z,62534,Shin Tennis no Oujisama: U-17 World Cup - Kesshou Member Ketteisen,True,NYA,,0,,0,4,2369,,,,,,,,
+0,2026-09-27T22:01:00Z,62590,Hotel Inhumans 2nd Season,True,NYA,,0,,0,3,5484,,,,,,,,
+0,2026-09-27T22:01:00Z,62615,Tetsuryou! Meet with Tetsudou Musume,True,NYA,,0,,0,11,4555,,,,,,,,
+0,2026-09-27T22:01:00Z,62696,Choujun! Choujou-senpai,True,NYA,,0,,0,4,4643,,,,,,,,
+0,2026-09-27T22:01:00Z,62753,"Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",True,NYA,,0,,0,20,11225,,,,,,,,
+0,2026-09-27T22:01:00Z,62907,Ojisan wa Kawaii Mono ga Osuki.,True,NYA,,0,,0,4,5153,,,,,,,,
+0,2026-09-27T22:01:00Z,62922,"Kashita Maryoku wa ""Revo Barai"" de Kyousei Choushuu",True,NYA,,0,,0,15,8169,,,,,,,,
+0,2026-09-27T22:01:00Z,63053,Kyoufu Collector,True,NYA,,0,,0,10,3022,,,,,,,,
+0,2026-09-27T22:01:00Z,63098,Psyren,True,NYA,,0,,0,205,16367,2,2,,,,,,
+0,2026-09-27T22:01:00Z,63140,Yasei no Last Boss ga Arawareta! 2nd Season,True,AIR,7.61,7187,,36,49,16949,51,51,,,,,,
+0,2026-09-27T22:01:00Z,63157,Keroro Gunsou☆,True,NYA,,0,,0,10,2937,,,,,,,,
+0,2026-09-27T22:01:00Z,63181,Tougen Anki: Nikko Kegon no Taki-hen,True,NYA,,0,,0,53,23122,,,,,,,,
+0,2026-09-27T22:01:00Z,63292,Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku,True,NYA,,0,,0,9,8916,,,,,,,,
+0,2026-09-27T22:01:00Z,63293,Hotaru no Yomeiri,True,PRE,,625,,30,125,36822,,,,,,,,
+0,2026-09-27T22:01:00Z,63337,FX Senshi Kurumi-chan,True,NYA,,0,,0,31,9721,1,1,,,,,,
+0,2026-09-27T22:01:00Z,63367,Dragon Ball Super: Beerus,True,NYA,,0,,0,84,29408,,,,,,,,
+0,2026-09-27T22:01:00Z,63381,"Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu",True,PRE,,493,,20,9,2389,6,6,,,,,,
+0,2026-09-27T22:01:00Z,63382,Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku,True,NYA,,0,,0,43,15104,,,,,,,,
+0,2026-09-27T22:01:00Z,63409,"Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",True,NYA,,0,,0,41,22100,,,,,,,,
+0,2026-09-27T22:01:00Z,63431,"Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni ""Kyouka Point"" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",True,NYA,,0,,0,13,10200,,,,,,,,
+0,2026-09-27T22:01:00Z,63509,Dark Summoner to Dekiteiru,True,NYA,,0,,0,8,6037,,,,,,,,
+0,2026-09-27T22:01:00Z,63667,Mahou no Shimai Lulutto Lilly Part 2,True,NYA,,0,,0,4,1607,,,,,,,,
+0,2026-09-27T22:01:00Z,63712,Tensei Goblin dakedo Shitsumon Aru?,True,NYA,,0,,0,8,6567,,,,,,,,
+0,2026-09-27T22:01:00Z,63751,Tank Chair,True,NYA,,0,,0,8,7224,,,,,,,,
+0,2026-09-27T22:01:00Z,63753,Kanata kara,True,NYA,,0,,0,6,5561,,,,,,,,
+0,2026-09-27T22:01:00Z,63754,Shiotaiou no Satou-san ga Ore ni dake Amai,True,NYA,,0,,0,59,13940,,,,,,,,
+0,2026-09-27T22:01:00Z,63764,Vertex Force,True,NYA,,0,,0,7,4077,,,,,,,,
+0,2026-09-27T22:01:00Z,63801,Ranma ½ (2024) 3rd Season,True,NYA,,0,,0,30,26912,,,,,,,,
+0,2026-09-27T22:01:00Z,64084,"Sekai Saikyou no Majo, Hajimemashita",True,NYA,,0,,0,20,8291,,,,,,,,
+0,2026-09-27T22:01:00Z,64180,Kizu darake Seijo yori Houfuku wo Komete Season 2,True,NYA,,0,,0,7,4371,,,,,,,,
+0,2026-09-27T22:01:00Z,64254,Hyouken no Majutsushi ga Sekai wo Suberu II,True,NYA,,0,,0,46,21280,,,,,,,,
+0,2026-09-27T22:01:00Z,64326,Marronnier Oukoku no Shichinin no Kishi,True,NYA,,0,,0,4,4813,,,,,,,,
+0,2026-09-27T22:01:00Z,64340,Tempal: Item no Chikara,True,AIR,7.22,4133,,62,47,12363,37,37,,,,,,
+0,2026-09-27T22:01:00Z,64503,Yozakura-san Chi no Daisakusen 2nd Season Part 2,True,NYA,,0,,0,19,14950,,,,,,,,
+0,2026-09-27T22:01:00Z,64505,Diamond no Ace: Act II Second Season Part 2,True,NYA,,0,,0,10,6986,,,,,,,,
+0,2026-09-27T22:01:00Z,64534,Koori no Jouheki 2nd Season,True,NYA,,0,,0,102,40680,,,,,,,,
+0,2026-09-27T22:01:00Z,64718,Ghost Meets Gal!,True,AIR,6.17,674,,70,3,1645,13,13,,,,,,
+1,2026-10-04T22:00:00Z,52480,"Tantei wa Mou, Shindeiru. Season 2",True,NYA,,0,,0,409,60495,,,0,0,0,0,0,0
+1,2026-10-04T22:00:00Z,53913,Tensei shitara Ken deshita II,True,AIR,7.53,17007,,196,524,87163,68,68,8503,8503,0,0,0,0
+1,2026-10-04T22:00:00Z,54344,Mahou Shoujo Ikusei Keikaku: Restart,True,NYA,,0,,0,22,11686,,,0,0,0,0,0,0
+1,2026-10-04T22:00:00Z,56733,Magical★Explorer,True,AIR,6.90,6406,,180,41,12498,80,80,3203,3203,0,0,0,0
+1,2026-10-04T22:00:00Z,57612,Kikansha no Mahou wa Tokubetsu desu 2nd Season,True,PRE,,1221,,50,138,47574,,,0,0,0,0,0,0
+1,2026-10-04T22:00:00Z,58518,Sasaki to Pii-chan Season 2,True,NYA,,0,,0,42,26319,,,0,0,0,0,0,0
+1,2026-10-04T22:00:00Z,59088,Tokyo Revengers: Santen Sensou-hen,True,AIR,7.75,13795,,106,275,57023,49,49,6897,6897,0,0,0,0
+1,2026-10-04T22:00:00Z,59204,Magic Knight Rayearth (2026),True,PRE,,454,,17,41,15094,,,0,0,0,0,0,0
+1,2026-10-04T22:00:00Z,59415,Dark Machine: The Animation,True,NYA,,0,,0,4,3167,,,0,0,0,0,0,0
+1,2026-10-04T22:00:00Z,59787,Romelia Senki,True,AIR,7.20,6865,,86,17,8704,57,57,3432,3432,0,0,0,0
+1,2026-10-04T22:00:00Z,60601,"Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",True,AIR,7.42,13127,,121,88,35665,37,37,6563,6563,0,0,0,0
+1,2026-10-04T22:00:00Z,60948,"Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",True,AIR,6.85,4370,,99,36,13643,37,37,2185,2185,0,0,0,0
+1,2026-10-04T22:00:00Z,61014,Toaru Anbu no Item,True,NYA,,0,,0,30,15744,,,0,0,0,0,0,0
+1,2026-10-04T22:00:00Z,61140,Gensou Suikoden,True,AIR,6.57,1963,,131,25,6360,32,32,981,981,0,0,0,0
+1,2026-10-04T22:00:00Z,61153,"Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",True,AIR,6.86,6581,,191,27,14786,62,62,3290,3290,0,0,0,0
+1,2026-10-04T22:00:00Z,61323,Ao no Hako Season 2,True,AIR,8.18,10489,,59,351,73420,62,62,5244,5244,0,0,0,0
+1,2026-10-04T22:00:00Z,61578,Seitokai ni mo Ana wa Aru!,True,AIR,7.67,10015,,152,69,26504,98,98,5007,5007,0,0,0,0
+1,2026-10-04T22:00:00Z,61603,Ao Ashi Season 2,True,AIR,7.96,5133,,39,138,33620,26,26,2566,2566,0,0,0,0
+1,2026-10-04T22:00:00Z,61967,Black Clover 2nd Season,False,blck,8.84,30790,,139,1015,101087,120,120,15395,15395,0,0,0,0
+1,2026-10-04T22:00:00Z,61987,Kusuriya no Hitorigoto 3rd Season,False,blck,8.65,41985,,60,894,136301,123,123,20992,20992,0,0,0,0
+1,2026-10-04T22:00:00Z,61999,Shuiro no Kamen,True,PRE,,494,,22,36,13253,1,1,0,0,0,0,0,0
+1,2026-10-04T22:00:00Z,62484,Chitose-kun wa Ramune Bin no Naka Part 2,True,NYA,,0,,0,63,24030,,,0,0,0,0,0,0
+1,2026-10-04T22:00:00Z,62524,#Zombie Sagashitemasu,True,AIR,6.57,4575,,245,5,7984,51,51,2287,2287,0,0,0,0
+1,2026-10-04T22:00:00Z,62534,Shin Tennis no Oujisama: U-17 World Cup - Kesshou Member Ketteisen,True,AIR,6.60,682,,53,4,2061,7,7,341,341,0,0,0,0
+1,2026-10-04T22:00:00Z,62590,Hotel Inhumans 2nd Season,True,AIR,6.65,723,,24,3,5327,4,4,361,361,0,0,0,0
+1,2026-10-04T22:00:00Z,62615,Tetsuryou! Meet with Tetsudou Musume,True,NYA,,0,,0,12,5301,,,0,0,0,0,0,0
+1,2026-10-04T22:00:00Z,62696,Choujun! Choujou-senpai,True,NYA,,0,,0,5,5395,,,0,0,0,0,0,0
+1,2026-10-04T22:00:00Z,62753,"Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",True,AIR,6.70,2280,,55,27,11659,20,20,1140,1140,0,0,0,0
+1,2026-10-04T22:00:00Z,62907,Ojisan wa Kawaii Mono ga Osuki.,True,AIR,6.43,1238,,80,4,5389,16,16,619,619,0,0,0,0
+1,2026-10-04T22:00:00Z,62922,"Kashita Maryoku wa ""Revo Barai"" de Kyousei Choushuu",True,AIR,6.31,6085,,130,18,8260,47,47,3042,3042,0,0,0,0
+1,2026-10-04T22:00:00Z,63053,Kyoufu Collector,True,NYA,,0,,0,12,3527,,,0,0,0,0,0,0
+1,2026-10-04T22:00:00Z,63098,Psyren,True,PRE,,646,,18,232,18414,2,2,0,0,0,0,0,0
+1,2026-10-04T22:00:00Z,63140,Yasei no Last Boss ga Arawareta! 2nd Season,True,AIR,7.56,15061,,125,53,16129,82,82,7530,7530,0,0,0,0
+1,2026-10-04T22:00:00Z,63157,Keroro Gunsou☆,True,AIR,6.37,1027,,131,14,2731,18,18,513,513,0,0,0,0
+1,2026-10-04T22:00:00Z,63181,Tougen Anki: Nikko Kegon no Taki-hen,True,AIR,7.23,6938,,100,62,20577,20,20,3469,3469,0,0,0,0
+1,2026-10-04T22:00:00Z,63292,Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku,True,NYA,,0,,0,13,10775,,,0,0,0,0,0,0
+1,2026-10-04T22:00:00Z,63293,Hotaru no Yomeiri,True,PRE,,1392,,43,153,41141,,,0,0,0,0,0,0
+1,2026-10-04T22:00:00Z,63337,FX Senshi Kurumi-chan,True,AIR,7.30,9706,,232,47,9611,109,109,4853,4853,0,0,0,0
+1,2026-10-04T22:00:00Z,63367,Dragon Ball Super: Beerus,True,NYA,,0,,0,97,32254,,,0,0,0,0,0,0
+1,2026-10-04T22:00:00Z,63381,"Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu",True,AIR,5.95,933,,44,10,2578,12,12,466,466,0,0,0,0
+1,2026-10-04T22:00:00Z,63382,Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku,True,NYA,,0,,0,45,17254,,,0,0,0,0,0,0
+1,2026-10-04T22:00:00Z,63409,"Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",True,NYA,,0,,0,48,26202,,,0,0,0,0,0,0
+1,2026-10-04T22:00:00Z,63431,"Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni ""Kyouka Point"" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",True,NYA,,0,,0,16,12226,,,0,0,0,0,0,0
+1,2026-10-04T22:00:00Z,63509,Dark Summoner to Dekiteiru,True,AIR,6.75,1412,,33,8,6535,27,27,706,706,0,0,0,0
+1,2026-10-04T22:00:00Z,63667,Mahou no Shimai Lulutto Lilly Part 2,True,AIR,,103,,16,4,1634,1,1,51,51,0,0,0,0
+1,2026-10-04T22:00:00Z,63712,Tensei Goblin dakedo Shitsumon Aru?,True,NYA,,0,,0,9,8170,,,0,0,0,0,0,0
+1,2026-10-04T22:00:00Z,63751,Tank Chair,True,AIR,6.54,1226,,80,8,7437,23,23,613,613,0,0,0,0
+1,2026-10-04T22:00:00Z,63753,Kanata kara,True,AIR,6.40,833,,36,7,5808,20,20,416,416,0,0,0,0
+1,2026-10-04T22:00:00Z,63754,Shiotaiou no Satou-san ga Ore ni dake Amai,True,NYA,,0,,0,65,16751,,,0,0,0,0,0,0
+1,2026-10-04T22:00:00Z,63764,Vertex Force,True,AIR,5.95,1830,,195,10,3735,38,38,915,915,0,0,0,0
+1,2026-10-04T22:00:00Z,63801,Ranma ½ (2024) 3rd Season,True,AIR,7.83,7877,,44,37,23587,39,39,3938,3938,0,0,0,0
+1,2026-10-04T22:00:00Z,64084,"Sekai Saikyou no Majo, Hajimemashita",True,NYA,,0,,0,24,9632,,,0,0,0,0,0,0
+1,2026-10-04T22:00:00Z,64180,Kizu darake Seijo yori Houfuku wo Komete Season 2,True,AIR,6.45,1009,,59,10,4090,7,7,504,504,0,0,0,0
+1,2026-10-04T22:00:00Z,64254,Hyouken no Majutsushi ga Sekai wo Suberu II,True,NYA,,0,,0,52,23301,,,0,0,0,0,0,0
+1,2026-10-04T22:00:00Z,64326,Marronnier Oukoku no Shichinin no Kishi,True,AIR,6.26,2231,,179,5,4649,35,35,1115,1115,0,0,0,0
+1,2026-10-04T22:00:00Z,64340,Tempal: Item no Chikara,True,AIR,7.36,17930,,248,66,12171,140,140,8965,8965,0,0,0,0
+1,2026-10-04T22:00:00Z,64503,Yozakura-san Chi no Daisakusen 2nd Season Part 2,True,NYA,,0,,0,24,16228,,,0,0,0,0,0,0
+1,2026-10-04T22:00:00Z,64505,Diamond no Ace: Act II Second Season Part 2,True,NYA,,0,,0,10,7560,,,0,0,0,0,0,0
+1,2026-10-04T22:00:00Z,64534,Koori no Jouheki 2nd Season,True,AIR,8.41,20479,,71,141,31438,98,98,10239,10239,0,0,0,0
+1,2026-10-04T22:00:00Z,64718,Ghost Meets Gal!,True,AIR,6.05,958,,116,3,1842,14,14,479,479,0,0,0,0
+2,2026-10-11T22:00:00Z,52480,"Tantei wa Mou, Shindeiru. Season 2",True,AIR,7.14,7348,,206,420,56085,0,35,1837,1837,0,0,0,0
+2,2026-10-11T22:00:00Z,53913,Tensei shitara Ken deshita II,True,AIR,7.56,23842,,319,532,84526,0,128,5960,5960,0,0,0,0
+2,2026-10-11T22:00:00Z,54344,Mahou Shoujo Ikusei Keikaku: Restart,True,AIR,6.51,2720,,169,30,10270,0,35,680,680,0,0,0,0
+2,2026-10-11T22:00:00Z,56733,Magical★Explorer,True,AIR,6.89,12928,,426,55,12396,0,150,3232,3232,0,0,0,0
+2,2026-10-11T22:00:00Z,57612,Kikansha no Mahou wa Tokubetsu desu 2nd Season,True,AIR,7.14,11951,,196,146,42040,0,46,2987,2987,0,0,0,0
+2,2026-10-11T22:00:00Z,58518,Sasaki to Pii-chan Season 2,True,AIR,7.26,7647,,121,47,22423,0,59,1911,1911,0,0,0,0
+2,2026-10-11T22:00:00Z,59088,Tokyo Revengers: Santen Sensou-hen,True,AIR,7.78,22242,,208,288,53668,0,87,5560,5560,0,0,0,0
+2,2026-10-11T22:00:00Z,59204,Magic Knight Rayearth (2026),True,AIR,7.29,6472,,215,54,12492,0,99,1618,1618,0,0,0,0
+2,2026-10-11T22:00:00Z,59415,Dark Machine: The Animation,True,NYA,,0,,0,4,3446,,,0,0,0,0,0,0
+2,2026-10-11T22:00:00Z,59787,Romelia Senki,True,AIR,7.26,13544,,198,25,9420,0,112,3386,3386,0,0,0,0
+2,2026-10-11T22:00:00Z,60601,"Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",True,AIR,7.42,18200,,211,92,33826,0,67,4550,4550,0,0,0,0
+2,2026-10-11T22:00:00Z,60948,"Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",True,AIR,6.89,13577,,384,42,12380,0,102,3394,3394,0,0,0,0
+2,2026-10-11T22:00:00Z,61014,Toaru Anbu no Item,True,AIR,7.46,7446,,154,35,14078,0,62,1861,1861,0,0,0,0
+2,2026-10-11T22:00:00Z,61140,Gensou Suikoden,True,AIR,6.79,3611,,291,31,6181,0,42,902,902,0,0,0,0
+2,2026-10-11T22:00:00Z,61153,"Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",True,AIR,6.96,11907,,406,27,14063,0,111,2976,2976,0,0,0,0
+2,2026-10-11T22:00:00Z,61323,Ao no Hako Season 2,True,AIR,8.17,29970,,209,381,63112,0,168,7492,7492,0,0,0,0
+2,2026-10-11T22:00:00Z,61578,Seitokai ni mo Ana wa Aru!,True,AIR,7.63,26450,,553,117,26894,0,211,6612,6612,0,0,0,0
+2,2026-10-11T22:00:00Z,61603,Ao Ashi Season 2,True,AIR,8.15,15322,,109,152,28659,0,72,3830,3830,0,0,0,0
+2,2026-10-11T22:00:00Z,61967,Black Clover 2nd Season,False,blck,8.81,53591,,216,1147,92955,0,230,13397,13397,0,0,0,0
+2,2026-10-11T22:00:00Z,61987,Kusuriya no Hitorigoto 3rd Season,False,blck,8.66,68121,,104,985,126015,0,248,17030,17030,0,0,0,0
+2,2026-10-11T22:00:00Z,61999,Shuiro no Kamen,True,AIR,7.02,5521,,152,39,12420,0,33,1380,1380,0,0,0,0
+2,2026-10-11T22:00:00Z,62484,Chitose-kun wa Ramune Bin no Naka Part 2,True,NYA,,0,,0,64,25629,,,0,0,0,0,0,0
+2,2026-10-11T22:00:00Z,62524,#Zombie Sagashitemasu,True,AIR,6.65,7757,,582,7,7478,0,102,1939,1939,0,0,0,0
+2,2026-10-11T22:00:00Z,62534,Shin Tennis no Oujisama: U-17 World Cup - Kesshou Member Ketteisen,True,AIR,6.63,943,,92,4,2016,0,9,235,235,0,0,0,0
+2,2026-10-11T22:00:00Z,62590,Hotel Inhumans 2nd Season,True,AIR,6.95,2392,,88,3,4492,0,19,598,598,0,0,0,0
+2,2026-10-11T22:00:00Z,62615,Tetsuryou! Meet with Tetsudou Musume,True,AIR,6.65,2489,,218,12,4304,0,31,622,622,0,0,0,0
+2,2026-10-11T22:00:00Z,62696,Choujun! Choujou-senpai,True,AIR,6.81,4480,,257,8,4308,0,41,1120,1120,0,0,0,0
+2,2026-10-11T22:00:00Z,62753,"Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",True,AIR,7.05,9164,,243,35,10189,0,49,2291,2291,0,0,0,0
+2,2026-10-11T22:00:00Z,62907,Ojisan wa Kawaii Mono ga Osuki.,True,AIR,6.58,4127,,355,5,4595,0,48,1031,1031,0,0,0,0
+2,2026-10-11T22:00:00Z,62922,"Kashita Maryoku wa ""Revo Barai"" de Kyousei Choushuu",True,AIR,6.27,13065,,350,25,8689,0,121,3266,3266,0,0,0,0
+2,2026-10-11T22:00:00Z,63053,Kyoufu Collector,True,AIR,5.95,1700,,191,17,3460,0,30,425,425,0,0,0,0
+2,2026-10-11T22:00:00Z,63098,Psyren,True,AIR,7.10,11942,,309,290,14780,0,79,2985,2985,0,0,0,0
+2,2026-10-11T22:00:00Z,63140,Yasei no Last Boss ga Arawareta! 2nd Season,True,AIR,7.55,19082,,188,54,16104,0,128,4770,4770,0,0,0,0
+2,2026-10-11T22:00:00Z,63157,Keroro Gunsou☆,True,AIR,6.45,1629,,251,17,2551,0,43,407,407,0,0,0,0
+2,2026-10-11T22:00:00Z,63181,Tougen Anki: Nikko Kegon no Taki-hen,True,AIR,7.30,10791,,182,69,19710,0,50,2697,2697,0,0,0,0
+2,2026-10-11T22:00:00Z,63292,Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku,True,AIR,6.37,2486,,49,18,11224,0,25,621,621,0,0,0,0
+2,2026-10-11T22:00:00Z,63293,Hotaru no Yomeiri,True,AIR,7.93,18739,,185,213,38385,0,95,4684,4684,0,0,0,0
+2,2026-10-11T22:00:00Z,63337,FX Senshi Kurumi-chan,True,AIR,7.21,14369,,573,57,10407,0,208,3592,3592,0,0,0,0
+2,2026-10-11T22:00:00Z,63367,Dragon Ball Super: Beerus,True,AIR,8.28,4911,,33,142,31181,0,42,1227,1227,0,0,0,0
+2,2026-10-11T22:00:00Z,63381,"Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu",True,AIR,5.57,2231,,149,11,2404,0,18,557,557,0,0,0,0
+2,2026-10-11T22:00:00Z,63382,Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku,True,AIR,7.57,13518,,150,69,15255,0,79,3379,3379,0,0,0,0
+2,2026-10-11T22:00:00Z,63409,"Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",True,AIR,7.35,17181,,255,71,21258,0,79,4295,4295,0,0,0,0
+2,2026-10-11T22:00:00Z,63431,"Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni ""Kyouka Point"" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",True,AIR,7.50,19317,,174,39,12322,0,124,4829,4829,0,0,0,0
+2,2026-10-11T22:00:00Z,63509,Dark Summoner to Dekiteiru,True,AIR,6.95,7685,,204,22,6368,0,84,1921,1921,0,0,0,0
+2,2026-10-11T22:00:00Z,63667,Mahou no Shimai Lulutto Lilly Part 2,True,AIR,6.58,581,,64,4,1390,0,6,145,145,0,0,0,0
+2,2026-10-11T22:00:00Z,63712,Tensei Goblin dakedo Shitsumon Aru?,True,AIR,6.85,11814,,326,17,7332,0,107,2953,2953,0,0,0,0
+2,2026-10-11T22:00:00Z,63751,Tank Chair,True,AIR,6.40,4705,,454,9,6543,0,67,1176,1176,0,0,0,0
+2,2026-10-11T22:00:00Z,63753,Kanata kara,True,AIR,6.45,3688,,304,11,4918,0,59,922,922,0,0,0,0
+2,2026-10-11T22:00:00Z,63754,Shiotaiou no Satou-san ga Ore ni dake Amai,True,AIR,6.93,11361,,385,80,13231,0,75,2840,2840,0,0,0,0
+2,2026-10-11T22:00:00Z,63764,Vertex Force,True,AIR,5.94,2811,,461,14,3526,0,64,702,702,0,0,0,0
+2,2026-10-11T22:00:00Z,63801,Ranma ½ (2024) 3rd Season,True,AIR,7.88,15422,,103,45,20124,0,106,3855,3855,0,0,0,0
+2,2026-10-11T22:00:00Z,64084,"Sekai Saikyou no Majo, Hajimemashita",True,AIR,6.81,8446,,255,27,7935,0,62,2111,2111,0,0,0,0
+2,2026-10-11T22:00:00Z,64180,Kizu darake Seijo yori Houfuku wo Komete Season 2,True,AIR,6.55,1367,,106,12,4096,0,13,341,341,0,0,0,0
+2,2026-10-11T22:00:00Z,64254,Hyouken no Majutsushi ga Sekai wo Suberu II,True,AIR,6.74,8113,,168,61,19804,0,36,2028,2028,0,0,0,0
+2,2026-10-11T22:00:00Z,64326,Marronnier Oukoku no Shichinin no Kishi,True,AIR,6.36,3744,,408,6,4480,0,61,936,936,0,0,0,0
+2,2026-10-11T22:00:00Z,64340,Tempal: Item no Chikara,True,AIR,7.44,26923,,395,83,13523,0,217,6730,6730,0,0,0,0
+2,2026-10-11T22:00:00Z,64503,Yozakura-san Chi no Daisakusen 2nd Season Part 2,True,AIR,7.31,2051,,28,25,15635,0,13,512,512,0,0,0,0
+2,2026-10-11T22:00:00Z,64505,Diamond no Ace: Act II Second Season Part 2,True,AIR,7.31,1067,,31,13,7230,0,6,266,266,0,0,0,0
+2,2026-10-11T22:00:00Z,64534,Koori no Jouheki 2nd Season,True,AIR,8.37,30421,,145,171,29181,0,283,7605,7605,0,0,0,0
+2,2026-10-11T22:00:00Z,64718,Ghost Meets Gal!,True,AIR,6.08,1175,,167,3,1979,0,15,293,293,0,0,0,0
+3,2026-10-18T22:01:00Z,52480,"Tantei wa Mou, Shindeiru. Season 2",True,AIR,7.11,9330,,366,427,55360,18,53,24090,4665,0,19425,0,0
+3,2026-10-18T22:01:00Z,53913,Tensei shitara Ken deshita II,True,AIR,7.56,27403,,438,542,83696,67,195,41001,13701,0,27300,0,0
+3,2026-10-18T22:01:00Z,54344,Mahou Shoujo Ikusei Keikaku: Restart,True,AIR,6.68,3250,,241,34,10157,30,65,13525,1625,0,11900,0,0
+3,2026-10-18T22:01:00Z,56733,Magical★Explorer,True,AIR,6.90,15668,,632,60,12748,42,192,23584,7834,0,15750,0,0
+3,2026-10-18T22:01:00Z,57612,Kikansha no Mahou wa Tokubetsu desu 2nd Season,True,AIR,7.12,15549,,321,147,40995,24,70,27374,7774,0,19600,0,0
+3,2026-10-18T22:01:00Z,58518,Sasaki to Pii-chan Season 2,True,AIR,7.24,9917,,190,51,21640,42,101,26658,4958,0,21700,0,0
+3,2026-10-18T22:01:00Z,59088,Tokyo Revengers: Santen Sensou-hen,True,AIR,7.79,26092,,284,299,52836,42,129,44371,13046,0,31325,0,0
+3,2026-10-18T22:01:00Z,59204,Magic Knight Rayearth (2026),True,AIR,7.33,8242,,334,56,12120,47,146,27396,4121,0,23275,0,0
+3,2026-10-18T22:01:00Z,59415,Dark Machine: The Animation,True,AIR,5.96,1549,,242,5,2990,18,18,74,774,0,-700,0,0
+3,2026-10-18T22:01:00Z,59787,Romelia Senki,True,AIR,7.29,16542,,309,30,10128,67,179,30846,8271,0,22575,0,0
+3,2026-10-18T22:01:00Z,60601,"Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",True,AIR,7.42,21158,,268,97,33389,21,88,35429,10579,0,24850,0,0
+3,2026-10-18T22:01:00Z,60948,"Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",True,AIR,6.88,16888,,587,44,12811,74,176,23844,8444,0,15400,0,0
+3,2026-10-18T22:01:00Z,61014,Toaru Anbu no Item,True,AIR,7.45,10841,,278,41,14382,52,114,30795,5420,0,25375,0,0
+3,2026-10-18T22:01:00Z,61140,Gensou Suikoden,True,AIR,6.72,4162,,428,33,6304,31,73,14681,2081,0,12600,0,0
+3,2026-10-18T22:01:00Z,61153,"Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",True,AIR,6.99,14137,,541,29,14154,36,147,24393,7068,0,17325,0,0
+3,2026-10-18T22:01:00Z,61323,Ao no Hako Season 2,True,AIR,8.17,35836,,282,395,61503,78,246,55893,17918,0,37975,0,0
+3,2026-10-18T22:01:00Z,61578,Seitokai ni mo Ana wa Aru!,True,AIR,7.62,33437,,850,150,28978,96,307,45068,16718,0,28350,0,0
+3,2026-10-18T22:01:00Z,61603,Ao Ashi Season 2,True,AIR,8.19,18705,,131,161,27834,32,104,47677,9352,0,38325,0,0
+3,2026-10-18T22:01:00Z,61967,Black Clover 2nd Season,False,blck,8.81,63971,,296,1227,90907,113,343,81160,31985,0,49175,0,0
+3,2026-10-18T22:01:00Z,61987,Kusuriya no Hitorigoto 3rd Season,False,blck,8.66,81642,,137,1064,122746,105,353,87371,40821,0,46550,0,0
+3,2026-10-18T22:01:00Z,61999,Shuiro no Kamen,True,AIR,7.11,9608,,329,49,12394,29,62,24229,4804,0,19425,0,0
+3,2026-10-18T22:01:00Z,62484,Chitose-kun wa Ramune Bin no Naka Part 2,True,AIR,7.62,7541,,103,75,21013,40,40,32120,3770,0,28350,0,0
+3,2026-10-18T22:01:00Z,62524,#Zombie Sagashitemasu,True,AIR,6.68,8777,,791,12,7624,52,154,16288,4388,0,11900,0,0
+3,2026-10-18T22:01:00Z,62534,Shin Tennis no Oujisama: U-17 World Cup - Kesshou Member Ketteisen,True,AIR,6.66,1062,,108,4,2017,3,12,12081,531,0,11550,0,0
+3,2026-10-18T22:01:00Z,62590,Hotel Inhumans 2nd Season,True,AIR,6.90,2731,,116,3,4441,14,33,17115,1365,0,15750,0,0
+3,2026-10-18T22:01:00Z,62615,Tetsuryou! Meet with Tetsudou Musume,True,AIR,6.61,3101,,384,14,4185,23,54,12225,1550,0,10675,0,0
+3,2026-10-18T22:01:00Z,62696,Choujun! Choujou-senpai,True,AIR,6.81,5379,,441,7,4319,27,68,16864,2689,0,14175,0,0
+3,2026-10-18T22:01:00Z,62753,"Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",True,AIR,7.02,11187,,380,35,10329,34,83,23443,5593,0,17850,0,0
+3,2026-10-18T22:01:00Z,62907,Ojisan wa Kawaii Mono ga Osuki.,True,AIR,6.59,4811,,512,8,4570,21,69,12730,2405,0,10325,0,0
+3,2026-10-18T22:01:00Z,62922,"Kashita Maryoku wa ""Revo Barai"" de Kyousei Choushuu",True,AIR,6.25,16113,,557,31,9246,50,171,12431,8056,0,4375,0,0
+3,2026-10-18T22:01:00Z,63053,Kyoufu Collector,True,AIR,5.83,2649,,457,18,3342,30,60,-1651,1324,0,-2975,0,0
+3,2026-10-18T22:01:00Z,63098,Psyren,True,AIR,7.07,14490,,607,132,14787,60,139,25970,7245,0,18725,0,0
+3,2026-10-18T22:01:00Z,63140,Yasei no Last Boss ga Arawareta! 2nd Season,True,AIR,7.54,21297,,233,57,16294,34,162,37598,10648,0,26950,0,0
+3,2026-10-18T22:01:00Z,63157,Keroro Gunsou☆,True,AIR,6.42,1798,,307,19,2531,12,55,8249,899,0,7350,0,0
+3,2026-10-18T22:01:00Z,63181,Tougen Anki: Nikko Kegon no Taki-hen,True,AIR,7.33,12472,,222,73,19717,12,62,29511,6236,0,23275,0,0
+3,2026-10-18T22:01:00Z,63292,Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku,True,AIR,6.65,9981,,219,29,10106,42,67,16365,4990,0,11375,0,0
+3,2026-10-18T22:01:00Z,63293,Hotaru no Yomeiri,True,AIR,7.87,31834,,463,283,39686,85,180,48642,15917,0,32725,0,0
+3,2026-10-18T22:01:00Z,63337,FX Senshi Kurumi-chan,True,AIR,7.13,16281,,934,60,10960,88,296,27915,8140,0,19775,0,0
+3,2026-10-18T22:01:00Z,63367,Dragon Ball Super: Beerus,True,AIR,8.32,19995,,162,214,25150,90,132,50597,9997,0,40600,0,0
+3,2026-10-18T22:01:00Z,63381,"Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu",True,AIR,5.74,2588,,197,11,2447,14,32,-3256,1294,0,-4550,0,0
+3,2026-10-18T22:01:00Z,63382,Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku,True,AIR,7.56,18375,,333,84,16241,90,169,36487,9187,0,27300,0,0
+3,2026-10-18T22:01:00Z,63409,"Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",True,AIR,7.42,22925,,433,76,22270,81,160,36312,11462,0,24850,0,0
+3,2026-10-18T22:01:00Z,63431,"Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni ""Kyouka Point"" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",True,AIR,7.50,28209,,367,62,13941,95,219,40354,14104,0,26250,0,0
+3,2026-10-18T22:01:00Z,63509,Dark Summoner to Dekiteiru,True,AIR,6.92,9499,,307,26,6803,40,124,20849,4749,0,16100,0,0
+3,2026-10-18T22:01:00Z,63667,Mahou no Shimai Lulutto Lilly Part 2,True,AIR,6.64,752,,75,4,1331,4,10,11576,376,0,11200,0,0
+3,2026-10-18T22:01:00Z,63712,Tensei Goblin dakedo Shitsumon Aru?,True,AIR,6.78,15011,,559,21,7746,48,155,21155,7505,0,13650,0,0
+3,2026-10-18T22:01:00Z,63751,Tank Chair,True,AIR,6.43,5439,,635,11,6626,27,94,10244,2719,0,7525,0,0
+3,2026-10-18T22:01:00Z,63753,Kanata kara,True,AIR,6.46,4316,,441,12,4954,17,76,10208,2158,0,8050,0,0
+3,2026-10-18T22:01:00Z,63754,Shiotaiou no Satou-san ga Ore ni dake Amai,True,AIR,6.89,14193,,704,89,13419,57,132,22671,7096,0,15575,0,0
+3,2026-10-18T22:01:00Z,63764,Vertex Force,True,AIR,5.80,2955,,662,14,3494,26,90,-2023,1477,0,-3500,0,0
+3,2026-10-18T22:01:00Z,63801,Ranma ½ (2024) 3rd Season,True,AIR,7.93,18249,,138,47,19421,40,146,42899,9124,0,33775,0,0
+3,2026-10-18T22:01:00Z,64084,"Sekai Saikyou no Majo, Hajimemashita",True,AIR,6.96,12005,,378,35,8406,68,130,22802,6002,0,16800,0,0
+3,2026-10-18T22:01:00Z,64180,Kizu darake Seijo yori Houfuku wo Komete Season 2,True,AIR,6.55,1583,,128,12,4174,1,14,10416,791,0,9625,0,0
+3,2026-10-18T22:01:00Z,64254,Hyouken no Majutsushi ga Sekai wo Suberu II,True,AIR,6.62,11029,,344,64,18986,29,65,16364,5514,0,10850,0,0
+3,2026-10-18T22:01:00Z,64326,Marronnier Oukoku no Shichinin no Kishi,True,AIR,6.35,4176,,573,7,4562,20,81,8213,2088,0,6125,0,0
+3,2026-10-18T22:01:00Z,64340,Tempal: Item no Chikara,True,AIR,7.46,32684,,547,103,14841,69,286,41892,16342,0,25550,0,0
+3,2026-10-18T22:01:00Z,64503,Yozakura-san Chi no Daisakusen 2nd Season Part 2,True,AIR,7.49,5529,,80,26,13717,24,37,28839,2764,0,26075,0,0
+3,2026-10-18T22:01:00Z,64505,Diamond no Ace: Act II Second Season Part 2,True,AIR,7.73,3105,,72,14,6160,8,14,31827,1552,0,30275,0,0
+3,2026-10-18T22:01:00Z,64534,Koori no Jouheki 2nd Season,True,AIR,8.34,35527,,192,199,28757,95,378,58713,17763,0,40950,0,0
+3,2026-10-18T22:01:00Z,64718,Ghost Meets Gal!,True,AIR,6.03,1283,,184,4,2075,3,18,1166,641,0,525,0,0
+4,2026-10-25T22:00:00Z,52480,"Tantei wa Mou, Shindeiru. Season 2",True,AIR,7.04,10289,,522,433,55151,39,74,3409,2572,2925,0,-2088,0
+4,2026-10-25T22:00:00Z,53913,Tensei shitara Ken deshita II,True,AIR,7.52,29814,,565,548,83145,111,239,13518,7453,8325,0,-2260,0
+4,2026-10-25T22:00:00Z,54344,Mahou Shoujo Ikusei Keikaku: Restart,True,AIR,6.68,3528,,302,35,10144,49,84,3349,882,3675,0,-1208,0
+4,2026-10-25T22:00:00Z,56733,Magical★Explorer,True,AIR,6.90,17350,,741,62,13209,80,230,7373,4337,6000,0,-2964,0
+4,2026-10-25T22:00:00Z,57612,Kikansha no Mahou wa Tokubetsu desu 2nd Season,True,AIR,7.07,17507,,434,149,40591,48,94,6240,4376,3600,0,-1736,0
+4,2026-10-25T22:00:00Z,58518,Sasaki to Pii-chan Season 2,True,AIR,7.23,11217,,258,53,21282,69,128,6947,2804,5175,0,-1032,0
+4,2026-10-25T22:00:00Z,59088,Tokyo Revengers: Santen Sensou-hen,True,AIR,7.79,28584,,354,312,52536,92,179,12630,7146,6900,0,-1416,0
+4,2026-10-25T22:00:00Z,59204,Magic Knight Rayearth (2026),True,AIR,7.25,9077,,445,56,12002,89,188,7164,2269,6675,0,-1780,0
+4,2026-10-25T22:00:00Z,59415,Dark Machine: The Animation,True,AIR,5.74,1766,,401,5,2922,33,33,1312,441,2475,0,-1604,0
+4,2026-10-25T22:00:00Z,59787,Romelia Senki,True,AIR,7.27,18263,,424,34,10661,116,228,11569,4565,8700,0,-1696,0
+4,2026-10-25T22:00:00Z,60601,"Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",True,AIR,7.41,22999,,319,101,33214,48,115,8073,5749,3600,0,-1276,0
+4,2026-10-25T22:00:00Z,60948,"Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",True,AIR,6.86,19120,,772,50,13393,128,230,11292,4780,9600,0,-3088,0
+4,2026-10-25T22:00:00Z,61014,Toaru Anbu no Item,True,AIR,7.44,12342,,374,45,14969,80,142,7589,3085,6000,0,-1496,0
+4,2026-10-25T22:00:00Z,61140,Gensou Suikoden,True,AIR,6.61,4365,,580,34,6392,49,91,2446,1091,3675,0,-2320,0
+4,2026-10-25T22:00:00Z,61153,"Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",True,AIR,7.03,15551,,620,33,14301,74,185,6957,3887,5550,0,-2480,0
+4,2026-10-25T22:00:00Z,61323,Ao no Hako Season 2,True,AIR,8.15,39336,,349,419,60919,142,310,19088,9834,10650,0,-1396,0
+4,2026-10-25T22:00:00Z,61578,Seitokai ni mo Ana wa Aru!,True,AIR,7.62,37751,,1111,171,30790,189,400,19168,9437,14175,0,-4444,0
+4,2026-10-25T22:00:00Z,61603,Ao Ashi Season 2,True,AIR,8.21,20992,,153,171,27427,59,131,9061,5248,4425,0,-612,0
+4,2026-10-25T22:00:00Z,61967,Black Clover 2nd Season,False,blck,8.81,71358,,369,1302,89964,225,455,33238,17839,16875,0,-1476,0
+4,2026-10-25T22:00:00Z,61987,Kusuriya no Hitorigoto 3rd Season,False,blck,8.65,91090,,167,1128,121043,194,442,36654,22772,14550,0,-668,0
+4,2026-10-25T22:00:00Z,61999,Shuiro no Kamen,True,AIR,7.03,11161,,524,55,12663,62,95,5344,2790,4650,0,-2096,0
+4,2026-10-25T22:00:00Z,62484,Chitose-kun wa Ramune Bin no Naka Part 2,True,AIR,7.63,9500,,145,73,20263,80,80,7795,2375,6000,0,-580,0
+4,2026-10-25T22:00:00Z,62524,#Zombie Sagashitemasu,True,AIR,6.66,9269,,952,15,7809,78,180,4359,2317,5850,0,-3808,0
+4,2026-10-25T22:00:00Z,62534,Shin Tennis no Oujisama: U-17 World Cup - Kesshou Member Ketteisen,True,AIR,6.66,1136,,115,4,2016,6,15,274,284,450,0,-460,0
+4,2026-10-25T22:00:00Z,62590,Hotel Inhumans 2nd Season,True,AIR,6.90,2920,,145,3,4408,24,43,1950,730,1800,0,-580,0
+4,2026-10-25T22:00:00Z,62615,Tetsuryou! Meet with Tetsudou Musume,True,AIR,6.57,3313,,472,14,4254,44,75,2240,828,3300,0,-1888,0
+4,2026-10-25T22:00:00Z,62696,Choujun! Choujou-senpai,True,AIR,6.77,5728,,607,8,4409,49,90,2679,1432,3675,0,-2428,0
+4,2026-10-25T22:00:00Z,62753,"Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",True,AIR,6.92,12216,,547,36,10471,68,117,5966,3054,5100,0,-2188,0
+4,2026-10-25T22:00:00Z,62907,Ojisan wa Kawaii Mono ga Osuki.,True,AIR,6.56,5182,,609,9,4592,34,82,1409,1295,2550,0,-2436,0
+4,2026-10-25T22:00:00Z,62922,"Kashita Maryoku wa ""Revo Barai"" de Kyousei Choushuu",True,AIR,6.25,18134,,693,33,9610,91,212,8586,4533,6825,0,-2772,0
+4,2026-10-25T22:00:00Z,63053,Kyoufu Collector,True,AIR,5.75,2974,,612,18,3409,47,77,1820,743,3525,0,-2448,0
+4,2026-10-25T22:00:00Z,63098,Psyren,True,AIR,7.01,16008,,866,150,14863,116,195,9238,4002,8700,0,-3464,0
+4,2026-10-25T22:00:00Z,63140,Yasei no Last Boss ga Arawareta! 2nd Season,True,AIR,7.52,22743,,289,64,16423,73,201,10004,5685,5475,0,-1156,0
+4,2026-10-25T22:00:00Z,63157,Keroro Gunsou☆,True,AIR,6.45,1878,,352,20,2533,24,67,861,469,1800,0,-1408,0
+4,2026-10-25T22:00:00Z,63181,Tougen Anki: Nikko Kegon no Taki-hen,True,AIR,7.32,13773,,258,76,19672,36,86,5111,3443,2700,0,-1032,0
+4,2026-10-25T22:00:00Z,63292,Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku,True,AIR,6.66,12746,,304,31,10292,79,104,7895,3186,5925,0,-1216,0
+4,2026-10-25T22:00:00Z,63293,Hotaru no Yomeiri,True,AIR,7.78,38138,,782,331,40764,174,269,19456,9534,13050,0,-3128,0
+4,2026-10-25T22:00:00Z,63337,FX Senshi Kurumi-chan,True,AIR,7.09,17293,,1215,62,11418,157,365,11238,4323,11775,0,-4860,0
+4,2026-10-25T22:00:00Z,63367,Dragon Ball Super: Beerus,True,AIR,8.32,24875,,217,243,24124,165,207,17725,6218,12375,0,-868,0
+4,2026-10-25T22:00:00Z,63381,"Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu",True,AIR,5.72,2738,,230,11,2517,22,40,1414,684,1650,0,-920,0
+4,2026-10-25T22:00:00Z,63382,Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku,True,AIR,7.56,21043,,508,96,17026,163,242,15453,5260,12225,0,-2032,0
+4,2026-10-25T22:00:00Z,63409,"Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",True,AIR,7.46,25942,,574,86,22925,141,220,14764,6485,10575,0,-2296,0
+4,2026-10-25T22:00:00Z,63431,"Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni ""Kyouka Point"" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",True,AIR,7.41,32379,,623,69,14773,176,300,18802,8094,13200,0,-2492,0
+4,2026-10-25T22:00:00Z,63509,Dark Summoner to Dekiteiru,True,AIR,6.87,10545,,402,28,7165,81,165,7103,2636,6075,0,-1608,0
+4,2026-10-25T22:00:00Z,63667,Mahou no Shimai Lulutto Lilly Part 2,True,AIR,6.66,831,,86,5,1317,11,17,688,207,825,0,-344,0
+4,2026-10-25T22:00:00Z,63712,Tensei Goblin dakedo Shitsumon Aru?,True,AIR,6.73,16817,,727,22,8178,82,189,7446,4204,6150,0,-2908,0
+4,2026-10-25T22:00:00Z,63751,Tank Chair,True,AIR,6.39,5834,,802,15,6751,52,119,2150,1458,3900,0,-3208,0
+4,2026-10-25T22:00:00Z,63753,Kanata kara,True,AIR,6.45,4625,,539,12,4981,41,100,2075,1156,3075,0,-2156,0
+4,2026-10-25T22:00:00Z,63754,Shiotaiou no Satou-san ga Ore ni dake Amai,True,AIR,6.87,15641,,942,101,13843,112,187,8542,3910,8400,0,-3768,0
+4,2026-10-25T22:00:00Z,63764,Vertex Force,True,AIR,5.76,2997,,787,14,3482,43,107,826,749,3225,0,-3148,0
+4,2026-10-25T22:00:00Z,63801,Ranma ½ (2024) 3rd Season,True,AIR,7.91,19858,,172,50,19199,85,191,10651,4964,6375,0,-688,0
+4,2026-10-25T22:00:00Z,64084,"Sekai Saikyou no Majo, Hajimemashita",True,AIR,6.98,14165,,487,41,8627,107,169,9618,3541,8025,0,-1948,0
+4,2026-10-25T22:00:00Z,64180,Kizu darake Seijo yori Houfuku wo Komete Season 2,True,AIR,6.60,1715,,143,15,4215,4,17,156,428,300,0,-572,0
+4,2026-10-25T22:00:00Z,64254,Hyouken no Majutsushi ga Sekai wo Suberu II,True,AIR,6.56,12705,,493,64,18671,49,85,4879,3176,3675,0,-1972,0
+4,2026-10-25T22:00:00Z,64326,Marronnier Oukoku no Shichinin no Kishi,True,AIR,6.35,4449,,667,7,4661,43,104,1669,1112,3225,0,-2668,0
+4,2026-10-25T22:00:00Z,64340,Tempal: Item no Chikara,True,AIR,7.47,37462,,676,119,16265,140,357,17161,9365,10500,0,-2704,0
+4,2026-10-25T22:00:00Z,64503,Yozakura-san Chi no Daisakusen 2nd Season Part 2,True,AIR,7.47,6407,,113,27,13510,38,51,3999,1601,2850,0,-452,0
+4,2026-10-25T22:00:00Z,64505,Diamond no Ace: Act II Second Season Part 2,True,AIR,7.89,3775,,85,14,5947,14,20,1653,943,1050,0,-340,0
+4,2026-10-25T22:00:00Z,64534,Koori no Jouheki 2nd Season,True,AIR,8.35,39111,,238,222,28683,196,479,23525,9777,14700,0,-952,0
+4,2026-10-25T22:00:00Z,64718,Ghost Meets Gal!,True,AIR,6.03,1341,,201,5,2162,5,20,-94,335,375,0,-804,0
+5,2026-10-26T12:39:00Z,52480,"Tantei wa Mou, Shindeiru. Season 2",True,AIR,7.03,10344,,530,433,55146,0,74,11667,5172,0,0,0,6495
+5,2026-10-26T12:39:00Z,53913,Tensei shitara Ken deshita II,True,AIR,7.52,29960,,573,548,83136,1,240,23200,14980,0,0,0,8220
+5,2026-10-26T12:39:00Z,54344,Mahou Shoujo Ikusei Keikaku: Restart,True,AIR,6.68,3540,,302,35,10140,0,84,2295,1770,0,0,0,525
+5,2026-10-26T12:39:00Z,56733,Magical★Explorer,True,AIR,6.90,17479,,750,62,13260,1,231,9669,8739,0,0,0,930
+5,2026-10-26T12:39:00Z,57612,Kikansha no Mahou wa Tokubetsu desu 2nd Season,True,AIR,7.08,17622,,441,151,40571,1,95,11076,8811,0,0,0,2265
+5,2026-10-26T12:39:00Z,58518,Sasaki to Pii-chan Season 2,True,AIR,7.22,11299,,265,53,21261,1,129,6444,5649,0,0,0,795
+5,2026-10-26T12:39:00Z,59088,Tokyo Revengers: Santen Sensou-hen,True,AIR,7.79,28731,,359,314,52542,1,180,19075,14365,0,0,0,4710
+5,2026-10-26T12:39:00Z,59204,Magic Knight Rayearth (2026),True,AIR,7.24,9112,,452,56,12006,2,190,5396,4556,0,0,0,840
+5,2026-10-26T12:39:00Z,59415,Dark Machine: The Animation,True,AIR,5.73,1776,,406,5,2916,2,35,963,888,0,0,0,75
+5,2026-10-26T12:39:00Z,59787,Romelia Senki,True,AIR,7.27,18371,,439,34,10699,6,234,9695,9185,0,0,0,510
+5,2026-10-26T12:39:00Z,60601,"Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",True,AIR,7.41,23163,,328,101,33212,3,118,13096,11581,0,0,0,1515
+5,2026-10-26T12:39:00Z,60948,"Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",True,AIR,6.86,19359,,795,51,13462,17,247,10444,9679,0,0,0,765
+5,2026-10-26T12:39:00Z,61014,Toaru Anbu no Item,True,AIR,7.44,12439,,379,45,15035,1,143,6894,6219,0,0,0,675
+5,2026-10-26T12:39:00Z,61140,Gensou Suikoden,True,AIR,6.61,4380,,586,33,6394,0,91,2685,2190,0,0,0,495
+5,2026-10-26T12:39:00Z,61153,"Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",True,AIR,7.03,15661,,629,33,14323,7,192,8325,7830,0,0,0,495
+5,2026-10-26T12:39:00Z,61323,Ao no Hako Season 2,True,AIR,8.15,39625,,356,422,60924,9,319,26142,19812,0,0,0,6330
+5,2026-10-26T12:39:00Z,61578,Seitokai ni mo Ana wa Aru!,True,AIR,7.62,38126,,1128,175,30992,3,403,21688,19063,0,0,0,2625
+5,2026-10-26T12:39:00Z,61603,Ao Ashi Season 2,True,AIR,8.21,21195,,156,176,27400,6,137,13237,10597,0,0,0,2640
+5,2026-10-26T12:39:00Z,61967,Black Clover 2nd Season,False,AIR,8.81,71889,,373,1305,89918,9,464,55519,35944,0,0,0,19575
+5,2026-10-26T12:39:00Z,61987,Kusuriya no Hitorigoto 3rd Season,False,AIR,8.65,91794,,168,1137,120932,11,453,62952,45897,0,0,0,17055
+5,2026-10-26T12:39:00Z,61999,Shuiro no Kamen,True,AIR,7.02,11239,,538,55,12671,2,97,6444,5619,0,0,0,825
+5,2026-10-26T12:39:00Z,62484,Chitose-kun wa Ramune Bin no Naka Part 2,True,AIR,7.63,9604,,147,73,20251,1,81,5897,4802,0,0,0,1095
+5,2026-10-26T12:39:00Z,62524,#Zombie Sagashitemasu,True,AIR,6.66,9308,,965,15,7826,1,181,4879,4654,0,0,0,225
+5,2026-10-26T12:39:00Z,62534,Shin Tennis no Oujisama: U-17 World Cup - Kesshou Member Ketteisen,True,AIR,6.66,1135,,115,4,2016,0,15,627,567,0,0,0,60
+5,2026-10-26T12:39:00Z,62590,Hotel Inhumans 2nd Season,True,AIR,6.89,2930,,149,3,4407,1,44,1510,1465,0,0,0,45
+5,2026-10-26T12:39:00Z,62615,Tetsuryou! Meet with Tetsudou Musume,True,AIR,6.56,3328,,473,14,4251,0,75,1874,1664,0,0,0,210
+5,2026-10-26T12:39:00Z,62696,Choujun! Choujou-senpai,True,AIR,6.77,5746,,618,8,4409,0,90,2993,2873,0,0,0,120
+5,2026-10-26T12:39:00Z,62753,"Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",True,AIR,6.92,12303,,562,36,10484,3,120,6691,6151,0,0,0,540
+5,2026-10-26T12:39:00Z,62907,Ojisan wa Kawaii Mono ga Osuki.,True,AIR,6.56,5222,,620,9,4601,3,85,2746,2611,0,0,0,135
+5,2026-10-26T12:39:00Z,62922,"Kashita Maryoku wa ""Revo Barai"" de Kyousei Choushuu",True,AIR,6.25,18326,,699,34,9662,0,212,9673,9163,0,0,0,510
+5,2026-10-26T12:39:00Z,63053,Kyoufu Collector,True,AIR,5.74,2997,,621,18,3412,1,78,1768,1498,0,0,0,270
+5,2026-10-26T12:39:00Z,63098,Psyren,True,AIR,7.00,16070,,878,153,14870,4,199,10330,8035,0,0,0,2295
+5,2026-10-26T12:39:00Z,63140,Yasei no Last Boss ga Arawareta! 2nd Season,True,AIR,7.52,22850,,290,64,16443,1,202,12385,11425,0,0,0,960
+5,2026-10-26T12:39:00Z,63157,Keroro Gunsou☆,True,AIR,6.45,1886,,357,20,2536,0,67,1243,943,0,0,0,300
+5,2026-10-26T12:39:00Z,63181,Tougen Anki: Nikko Kegon no Taki-hen,True,AIR,7.32,13880,,265,76,19664,0,86,8080,6940,0,0,0,1140
+5,2026-10-26T12:39:00Z,63292,Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku,True,AIR,6.66,13188,,333,31,10291,14,118,7059,6594,0,0,0,465
+5,2026-10-26T12:39:00Z,63293,Hotaru no Yomeiri,True,AIR,7.77,38597,,804,338,40881,3,272,24368,19298,0,0,0,5070
+5,2026-10-26T12:39:00Z,63337,FX Senshi Kurumi-chan,True,AIR,7.09,17373,,1233,62,11454,2,367,9616,8686,0,0,0,930
+5,2026-10-26T12:39:00Z,63367,Dragon Ball Super: Beerus,True,AIR,8.31,25291,,224,247,24072,28,235,16350,12645,0,0,0,3705
+5,2026-10-26T12:39:00Z,63381,"Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu",True,AIR,5.72,2749,,232,11,2516,0,40,1539,1374,0,0,0,165
+5,2026-10-26T12:39:00Z,63382,Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku,True,AIR,7.56,21199,,516,96,17078,1,243,12039,10599,0,0,0,1440
+5,2026-10-26T12:39:00Z,63409,"Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",True,AIR,7.46,26124,,582,86,22997,1,221,14352,13062,0,0,0,1290
+5,2026-10-26T12:39:00Z,63431,"Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni ""Kyouka Point"" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",True,AIR,7.41,32623,,643,69,14845,1,301,17346,16311,0,0,0,1035
+5,2026-10-26T12:39:00Z,63509,Dark Summoner to Dekiteiru,True,AIR,6.86,10715,,416,27,7247,8,173,5762,5357,0,0,0,405
+5,2026-10-26T12:39:00Z,63667,Mahou no Shimai Lulutto Lilly Part 2,True,AIR,6.67,839,,86,5,1313,0,17,494,419,0,0,0,75
+5,2026-10-26T12:39:00Z,63712,Tensei Goblin dakedo Shitsumon Aru?,True,AIR,6.73,16919,,740,22,8193,3,192,8789,8459,0,0,0,330
+5,2026-10-26T12:39:00Z,63751,Tank Chair,True,AIR,6.38,5847,,830,15,6770,6,125,3148,2923,0,0,0,225
+5,2026-10-26T12:39:00Z,63753,Kanata kara,True,AIR,6.45,4631,,548,12,4993,3,103,2495,2315,0,0,0,180
+5,2026-10-26T12:39:00Z,63754,Shiotaiou no Satou-san ga Ore ni dake Amai,True,AIR,6.87,15741,,955,101,13854,0,187,9385,7870,0,0,0,1515
+5,2026-10-26T12:39:00Z,63764,Vertex Force,True,AIR,5.76,3003,,794,14,3482,0,107,1711,1501,0,0,0,210
+5,2026-10-26T12:39:00Z,63801,Ranma ½ (2024) 3rd Season,True,AIR,7.91,19981,,173,50,19188,6,197,10740,9990,0,0,0,750
+5,2026-10-26T12:39:00Z,64084,"Sekai Saikyou no Majo, Hajimemashita",True,AIR,6.98,14266,,499,41,8656,3,172,7748,7133,0,0,0,615
+5,2026-10-26T12:39:00Z,64180,Kizu darake Seijo yori Houfuku wo Komete Season 2,True,AIR,6.60,1724,,143,15,4221,0,17,1087,862,0,0,0,225
+5,2026-10-26T12:39:00Z,64254,Hyouken no Majutsushi ga Sekai wo Suberu II,True,AIR,6.56,12798,,503,64,18656,1,86,7359,6399,0,0,0,960
+5,2026-10-26T12:39:00Z,64326,Marronnier Oukoku no Shichinin no Kishi,True,AIR,6.35,4461,,674,7,4666,1,105,2335,2230,0,0,0,105
+5,2026-10-26T12:39:00Z,64340,Tempal: Item no Chikara,True,AIR,7.48,37995,,695,124,16453,21,378,20857,18997,0,0,0,1860
+5,2026-10-26T12:39:00Z,64503,Yozakura-san Chi no Daisakusen 2nd Season Part 2,True,AIR,7.45,6457,,115,27,13513,3,54,3633,3228,0,0,0,405
+5,2026-10-26T12:39:00Z,64505,Diamond no Ace: Act II Second Season Part 2,True,AIR,7.87,3818,,88,14,5937,1,21,2119,1909,0,0,0,210
+5,2026-10-26T12:39:00Z,64534,Koori no Jouheki 2nd Season,True,AIR,8.35,39352,,240,222,28678,3,482,23006,19676,0,0,0,3330
+5,2026-10-26T12:39:00Z,64718,Ghost Meets Gal!,True,AIR,6.01,1344,,201,5,2171,0,20,747,672,0,0,0,75
+6,2026-11-08T22:01:00Z,52480,"Tantei wa Mou, Shindeiru. Season 2",True,AIR,6.94,11328,,764,440,55157,41,115,5907,2832,3075,0,0,0
+6,2026-11-08T22:01:00Z,53913,Tensei shitara Ken deshita II,True,AIR,7.51,33031,,791,565,82690,120,359,17257,8257,9000,0,0,0
+6,2026-11-08T22:01:00Z,54344,Mahou Shoujo Ikusei Keikaku: Restart,True,AIR,6.62,3844,,384,37,10175,55,139,5086,961,4125,0,0,0
+6,2026-11-08T22:01:00Z,56733,Magical★Explorer,True,AIR,6.86,19667,,965,67,13992,86,316,11366,4916,6450,0,0,0
+6,2026-11-08T22:01:00Z,57612,Kikansha no Mahou wa Tokubetsu desu 2nd Season,True,AIR,7.03,19992,,634,156,40354,36,130,7698,4998,2700,0,0,0
+6,2026-11-08T22:01:00Z,58518,Sasaki to Pii-chan Season 2,True,AIR,7.22,12789,,359,54,21126,80,208,9197,3197,6000,0,0,0
+6,2026-11-08T22:01:00Z,59088,Tokyo Revengers: Santen Sensou-hen,True,AIR,7.81,32083,,480,337,52373,76,255,13720,8020,5700,0,0,0
+6,2026-11-08T22:01:00Z,59204,Magic Knight Rayearth (2026),True,AIR,7.22,9862,,590,59,12079,85,273,8840,2465,6375,0,0,0
+6,2026-11-08T22:01:00Z,59415,Dark Machine: The Animation,True,AIR,5.63,1897,,609,4,2938,24,57,2274,474,1800,0,0,0
+6,2026-11-08T22:01:00Z,59787,Romelia Senki,True,AIR,7.28,20720,,666,42,11555,111,339,13505,5180,8325,0,0,0
+6,2026-11-08T22:01:00Z,60601,"Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",True,AIR,7.38,25634,,464,109,33064,44,159,9708,6408,3300,0,0,0
+6,2026-11-08T22:01:00Z,60948,"Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",True,AIR,6.84,22177,,1061,58,14292,92,322,12444,5544,6900,0,0,0
+6,2026-11-08T22:01:00Z,61014,Toaru Anbu no Item,True,AIR,7.42,14097,,552,49,16203,60,202,8024,3524,4500,0,0,0
+6,2026-11-08T22:01:00Z,61140,Gensou Suikoden,True,AIR,6.44,4501,,815,35,6521,35,126,3750,1125,2625,0,0,0
+6,2026-11-08T22:01:00Z,61153,"Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",True,AIR,7.06,17568,,779,36,14662,69,254,9567,4392,5175,0,0,0
+6,2026-11-08T22:01:00Z,61323,Ao no Hako Season 2,True,AIR,8.15,43598,,460,453,60717,64,374,15699,10899,4800,0,0,0
+6,2026-11-08T22:01:00Z,61578,Seitokai ni mo Ana wa Aru!,True,AIR,7.68,43979,,1469,246,33833,226,626,27944,10994,16950,0,0,0
+6,2026-11-08T22:01:00Z,61603,Ao Ashi Season 2,True,AIR,8.25,24201,,202,199,27098,74,205,11600,6050,5550,0,0,0
+6,2026-11-08T22:01:00Z,61967,Black Clover 2nd Season,False,blck,8.89,83537,,493,1535,88813,384,839,49684,20884,28800,0,0,0
+6,2026-11-08T22:01:00Z,61987,Kusuriya no Hitorigoto 3rd Season,False,blck,8.61,104058,,243,1233,119712,161,603,38089,26014,12075,0,0,0
+6,2026-11-08T22:01:00Z,61999,Shuiro no Kamen,True,AIR,6.93,12911,,857,63,13208,69,164,8402,3227,5175,0,0,0
+6,2026-11-08T22:01:00Z,62484,Chitose-kun wa Ramune Bin no Naka Part 2,True,AIR,7.62,11315,,241,84,20023,86,166,9278,2828,6450,0,0,0
+6,2026-11-08T22:01:00Z,62524,#Zombie Sagashitemasu,True,AIR,6.63,9886,,1158,15,8192,49,229,6146,2471,3675,0,0,0
+6,2026-11-08T22:01:00Z,62534,Shin Tennis no Oujisama: U-17 World Cup - Kesshou Member Ketteisen,True,AIR,6.65,1230,,129,4,2028,4,19,607,307,300,0,0,0
+6,2026-11-08T22:01:00Z,62590,Hotel Inhumans 2nd Season,True,AIR,6.86,3112,,185,3,4434,23,66,2503,778,1725,0,0,0
+6,2026-11-08T22:01:00Z,62615,Tetsuryou! Meet with Tetsudou Musume,True,AIR,6.54,3539,,578,14,4380,29,104,3059,884,2175,0,0,0
+6,2026-11-08T22:01:00Z,62696,Choujun! Choujou-senpai,True,AIR,6.74,6135,,805,9,4580,44,134,4833,1533,3300,0,0,0
+6,2026-11-08T22:01:00Z,62753,"Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",True,AIR,6.86,13606,,756,40,10759,68,185,8501,3401,5100,0,0,0
+6,2026-11-08T22:01:00Z,62907,Ojisan wa Kawaii Mono ga Osuki.,True,AIR,6.54,6051,,761,11,4988,37,119,4287,1512,2775,0,0,0
+6,2026-11-08T22:01:00Z,62922,"Kashita Maryoku wa ""Revo Barai"" de Kyousei Choushuu",True,AIR,6.27,20935,,868,40,10312,76,288,10933,5233,5700,0,0,0
+6,2026-11-08T22:01:00Z,63053,Kyoufu Collector,True,AIR,5.61,3239,,835,19,3538,33,110,3284,809,2475,0,0,0
+6,2026-11-08T22:01:00Z,63098,Psyren,True,AIR,6.91,17406,,1285,174,15164,63,258,9076,4351,4725,0,0,0
+6,2026-11-08T22:01:00Z,63140,Yasei no Last Boss ga Arawareta! 2nd Season,True,AIR,7.49,24715,,390,65,16810,69,270,11353,6178,5175,0,0,0
+6,2026-11-08T22:01:00Z,63157,Keroro Gunsou☆,True,AIR,6.41,1949,,409,22,2557,14,81,1537,487,1050,0,0,0
+6,2026-11-08T22:01:00Z,63181,Tougen Anki: Nikko Kegon no Taki-hen,True,AIR,7.30,15513,,331,82,19930,42,128,7028,3878,3150,0,0,0
+6,2026-11-08T22:01:00Z,63292,Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku,True,AIR,6.59,16466,,550,41,10854,74,178,9666,4116,5550,0,0,0
+6,2026-11-08T22:01:00Z,63293,Hotaru no Yomeiri,True,AIR,7.75,46526,,1361,398,43091,163,432,23856,11631,12225,0,0,0
+6,2026-11-08T22:01:00Z,63337,FX Senshi Kurumi-chan,True,AIR,7.01,18400,,1674,74,12062,128,493,14200,4600,9600,0,0,0
+6,2026-11-08T22:01:00Z,63367,Dragon Ball Super: Beerus,True,AIR,8.23,29211,,368,273,23561,126,333,16752,7302,9450,0,0,0
+6,2026-11-08T22:01:00Z,63381,"Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu",True,AIR,5.67,2958,,278,12,2614,14,54,1789,739,1050,0,0,0
+6,2026-11-08T22:01:00Z,63382,Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku,True,AIR,7.45,23873,,915,107,18109,116,358,14668,5968,8700,0,0,0
+6,2026-11-08T22:01:00Z,63409,"Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",True,AIR,7.52,30444,,793,116,24806,149,369,18786,7611,11175,0,0,0
+6,2026-11-08T22:01:00Z,63431,"Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni ""Kyouka Point"" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",True,AIR,7.36,38289,,1040,87,16483,163,463,21797,9572,12225,0,0,0
+6,2026-11-08T22:01:00Z,63509,Dark Summoner to Dekiteiru,True,AIR,6.88,12147,,540,33,7880,73,238,8511,3036,5475,0,0,0
+6,2026-11-08T22:01:00Z,63667,Mahou no Shimai Lulutto Lilly Part 2,True,AIR,6.71,944,,100,7,1306,8,25,836,236,600,0,0,0
+6,2026-11-08T22:01:00Z,63712,Tensei Goblin dakedo Shitsumon Aru?,True,AIR,6.60,19254,,1106,27,8876,72,261,10213,4813,5400,0,0,0
+6,2026-11-08T22:01:00Z,63751,Tank Chair,True,AIR,6.27,6145,,1066,19,6940,33,152,4011,1536,2475,0,0,0
+6,2026-11-08T22:01:00Z,63753,Kanata kara,True,AIR,6.41,4899,,698,17,5082,33,133,3699,1224,2475,0,0,0
+6,2026-11-08T22:01:00Z,63754,Shiotaiou no Satou-san ga Ore ni dake Amai,True,AIR,6.73,17296,,1412,112,14662,118,305,13174,4324,8850,0,0,0
+6,2026-11-08T22:01:00Z,63764,Vertex Force,True,AIR,5.68,3059,,957,15,3505,42,149,3914,764,3150,0,0,0
+6,2026-11-08T22:01:00Z,63801,Ranma ½ (2024) 3rd Season,True,AIR,7.89,21864,,232,62,19060,94,285,12516,5466,7050,0,0,0
+6,2026-11-08T22:01:00Z,64084,"Sekai Saikyou no Majo, Hajimemashita",True,AIR,7.03,17371,,660,52,9586,91,260,11167,4342,6825,0,0,0
+6,2026-11-08T22:01:00Z,64180,Kizu darake Seijo yori Houfuku wo Komete Season 2,True,AIR,6.59,1854,,167,16,4378,10,27,1213,463,750,0,0,0
+6,2026-11-08T22:01:00Z,64254,Hyouken no Majutsushi ga Sekai wo Suberu II,True,AIR,6.47,14619,,775,63,18614,36,121,6354,3654,2700,0,0,0
+6,2026-11-08T22:01:00Z,64326,Marronnier Oukoku no Shichinin no Kishi,True,AIR,6.39,4715,,814,10,4894,25,129,3053,1178,1875,0,0,0
+6,2026-11-08T22:01:00Z,64340,Tempal: Item no Chikara,True,AIR,7.51,46091,,915,165,18696,132,489,21422,11522,9900,0,0,0
+6,2026-11-08T22:01:00Z,64503,Yozakura-san Chi no Daisakusen 2nd Season Part 2,True,AIR,7.44,7228,,153,27,13643,33,84,4282,1807,2475,0,0,0
+6,2026-11-08T22:01:00Z,64505,Diamond no Ace: Act II Second Season Part 2,True,AIR,7.87,4514,,112,16,5877,20,40,2628,1128,1500,0,0,0
+6,2026-11-08T22:01:00Z,64534,Koori no Jouheki 2nd Season,True,AIR,8.33,44156,,302,270,28960,178,657,24389,11039,13350,0,0,0
+6,2026-11-08T22:01:00Z,64718,Ghost Meets Gal!,True,AIR,5.95,1412,,229,6,2284,2,22,503,353,150,0,0,0
+7,2026-11-15T22:01:00Z,52480,"Tantei wa Mou, Shindeiru. Season 2",True,AIR,6.91,11600,,867,443,55204,18,133,21725,5800,0,15925,0,0
+7,2026-11-15T22:01:00Z,53913,Tensei shitara Ken deshita II,True,AIR,7.51,34316,,903,572,82645,45,404,43583,17158,0,26425,0,0
+7,2026-11-15T22:01:00Z,54344,Mahou Shoujo Ikusei Keikaku: Restart,True,AIR,6.60,3975,,407,40,10218,21,160,12487,1987,0,10500,0,0
+7,2026-11-15T22:01:00Z,56733,Magical★Explorer,True,AIR,6.85,20635,,1079,70,14310,30,346,25192,10317,0,14875,0,0
+7,2026-11-15T22:01:00Z,57612,Kikansha no Mahou wa Tokubetsu desu 2nd Season,True,AIR,6.99,20972,,738,159,40292,26,156,27811,10486,0,17325,0,0
+7,2026-11-15T22:01:00Z,58518,Sasaki to Pii-chan Season 2,True,AIR,7.21,13306,,391,56,21116,35,243,27828,6653,0,21175,0,0
+7,2026-11-15T22:01:00Z,59088,Tokyo Revengers: Santen Sensou-hen,True,AIR,7.83,33580,,525,348,52381,47,302,48815,16790,0,32025,0,0
+7,2026-11-15T22:01:00Z,59204,Magic Knight Rayearth (2026),True,AIR,7.20,10059,,676,63,12158,37,310,26029,5029,0,21000,0,0
+7,2026-11-15T22:01:00Z,59415,Dark Machine: The Animation,True,AIR,5.57,1968,,660,5,2960,12,69,-6541,984,0,-7525,0,0
+7,2026-11-15T22:01:00Z,59787,Romelia Senki,True,AIR,7.30,21808,,777,44,12031,49,388,33654,10904,0,22750,0,0
+7,2026-11-15T22:01:00Z,60601,"Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",True,AIR,7.37,26686,,510,113,33041,27,186,37318,13343,0,23975,0,0
+7,2026-11-15T22:01:00Z,60948,"Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",True,AIR,6.83,23441,,1187,62,14849,37,359,26245,11720,0,14525,0,0
+7,2026-11-15T22:01:00Z,61014,Toaru Anbu no Item,True,AIR,7.40,14711,,633,51,16810,33,235,31855,7355,0,24500,0,0
+7,2026-11-15T22:01:00Z,61140,Gensou Suikoden,True,AIR,6.40,4563,,914,35,6603,9,135,9281,2281,0,7000,0,0
+7,2026-11-15T22:01:00Z,61153,"Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",True,AIR,7.06,18392,,867,38,14773,29,283,27746,9196,0,18550,0,0
+7,2026-11-15T22:01:00Z,61323,Ao no Hako Season 2,True,AIR,8.15,45438,,530,475,60828,67,441,60344,22719,0,37625,0,0
+7,2026-11-15T22:01:00Z,61578,Seitokai ni mo Ana wa Aru!,True,AIR,7.74,47528,,1621,308,36012,98,724,54214,23764,0,30450,0,0
+7,2026-11-15T22:01:00Z,61603,Ao Ashi Season 2,True,AIR,8.27,25431,,222,208,27036,27,232,52440,12715,0,39725,0,0
+7,2026-11-15T22:01:00Z,61967,Black Clover 2nd Season,False,blck,8.89,88186,,547,1602,88617,91,930,94668,44093,0,50575,0,0
+7,2026-11-15T22:01:00Z,61987,Kusuriya no Hitorigoto 3rd Season,False,blck,8.60,109379,,279,1282,119525,101,704,100189,54689,0,45500,0,0
+7,2026-11-15T22:01:00Z,61999,Shuiro no Kamen,True,AIR,6.89,13428,,1013,66,13511,27,191,22289,6714,0,15575,0,0
+7,2026-11-15T22:01:00Z,62484,Chitose-kun wa Ramune Bin no Naka Part 2,True,AIR,7.61,12007,,275,86,20043,36,202,34178,6003,0,28175,0,0
+7,2026-11-15T22:01:00Z,62524,#Zombie Sagashitemasu,True,AIR,6.61,10137,,1243,16,8470,26,255,15743,5068,0,10675,0,0
+7,2026-11-15T22:01:00Z,62534,Shin Tennis no Oujisama: U-17 World Cup - Kesshou Member Ketteisen,True,AIR,6.63,1260,,132,4,2045,3,22,11655,630,0,11025,0,0
+7,2026-11-15T22:01:00Z,62590,Hotel Inhumans 2nd Season,True,AIR,6.87,3190,,198,4,4457,13,79,16820,1595,0,15225,0,0
+7,2026-11-15T22:01:00Z,62615,Tetsuryou! Meet with Tetsudou Musume,True,AIR,6.52,3595,,622,15,4451,16,120,10897,1797,0,9100,0,0
+7,2026-11-15T22:01:00Z,62696,Choujun! Choujou-senpai,True,AIR,6.73,6277,,886,10,4696,18,152,15913,3138,0,12775,0,0
+7,2026-11-15T22:01:00Z,62753,"Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",True,AIR,6.84,14265,,846,44,10900,43,228,21832,7132,0,14700,0,0
+7,2026-11-15T22:01:00Z,62907,Ojisan wa Kawaii Mono ga Osuki.,True,AIR,6.55,6357,,833,14,5197,15,134,12803,3178,0,9625,0,0
+7,2026-11-15T22:01:00Z,62922,"Kashita Maryoku wa ""Revo Barai"" de Kyousei Choushuu",True,AIR,6.26,22149,,971,42,10597,38,326,15624,11074,0,4550,0,0
+7,2026-11-15T22:01:00Z,63053,Kyoufu Collector,True,AIR,5.58,3305,,912,19,3599,19,129,-5698,1652,0,-7350,0,0
+7,2026-11-15T22:01:00Z,63098,Psyren,True,AIR,6.85,17897,,1524,179,15374,40,298,23823,8948,0,14875,0,0
+7,2026-11-15T22:01:00Z,63140,Yasei no Last Boss ga Arawareta! 2nd Season,True,AIR,7.50,25552,,434,69,17026,40,310,39026,12776,0,26250,0,0
+7,2026-11-15T22:01:00Z,63157,Keroro Gunsou☆,True,AIR,6.51,1983,,433,22,2569,17,98,9916,991,0,8925,0,0
+7,2026-11-15T22:01:00Z,63181,Tougen Anki: Nikko Kegon no Taki-hen,True,AIR,7.28,16234,,350,87,20096,25,153,30517,8117,0,22400,0,0
+7,2026-11-15T22:01:00Z,63292,Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku,True,AIR,6.55,17882,,697,42,11211,30,208,18566,8941,0,9625,0,0
+7,2026-11-15T22:01:00Z,63293,Hotaru no Yomeiri,True,AIR,7.74,49850,,1572,436,44165,72,504,55375,24925,0,30450,0,0
+7,2026-11-15T22:01:00Z,63337,FX Senshi Kurumi-chan,True,AIR,6.98,18885,,1888,74,12509,65,558,26592,9442,0,17150,0,0
+7,2026-11-15T22:01:00Z,63367,Dragon Ball Super: Beerus,True,AIR,8.17,30774,,440,279,23363,58,391,53362,15387,0,37975,0,0
+7,2026-11-15T22:01:00Z,63381,"Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu",True,AIR,5.66,3055,,298,13,2657,7,61,-4423,1527,0,-5950,0,0
+7,2026-11-15T22:01:00Z,63382,Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku,True,AIR,7.41,24920,,1125,115,18718,58,416,37135,12460,0,24675,0,0
+7,2026-11-15T22:01:00Z,63409,"Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",True,AIR,7.60,32913,,887,140,26093,95,464,44456,16456,0,28000,0,0
+7,2026-11-15T22:01:00Z,63431,"Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni ""Kyouka Point"" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",True,AIR,7.38,42518,,1332,123,18746,116,579,45409,21259,0,24150,0,0
+7,2026-11-15T22:01:00Z,63509,Dark Summoner to Dekiteiru,True,AIR,6.86,12755,,593,35,8145,26,264,21427,6377,0,15050,0,0
+7,2026-11-15T22:01:00Z,63667,Mahou no Shimai Lulutto Lilly Part 2,True,AIR,6.74,970,,105,7,1323,9,34,13435,485,0,12950,0,0
+7,2026-11-15T22:01:00Z,63712,Tensei Goblin dakedo Shitsumon Aru?,True,AIR,6.59,19937,,1201,28,9074,2,263,20293,9968,0,10325,0,0
+7,2026-11-15T22:01:00Z,63751,Tank Chair,True,AIR,6.24,6268,,1169,20,7046,16,168,7334,3134,0,4200,0,0
+7,2026-11-15T22:01:00Z,63753,Kanata kara,True,AIR,6.41,4989,,769,18,5135,10,143,9669,2494,0,7175,0,0
+7,2026-11-15T22:01:00Z,63754,Shiotaiou no Satou-san ga Ore ni dake Amai,True,AIR,6.67,17882,,1640,114,15010,30,335,20666,8941,0,11725,0,0
+7,2026-11-15T22:01:00Z,63764,Vertex Force,True,AIR,5.64,3079,,1008,15,3541,11,160,-4761,1539,0,-6300,0,0
+7,2026-11-15T22:01:00Z,63801,Ranma ½ (2024) 3rd Season,True,AIR,7.89,22679,,275,65,19020,50,335,44414,11339,0,33075,0,0
+7,2026-11-15T22:01:00Z,64084,"Sekai Saikyou no Majo, Hajimemashita",True,AIR,7.05,18679,,739,56,10023,52,312,27714,9339,0,18375,0,0
+7,2026-11-15T22:01:00Z,64180,Kizu darake Seijo yori Houfuku wo Komete Season 2,True,AIR,6.60,1911,,174,16,4457,2,29,11455,955,0,10500,0,0
+7,2026-11-15T22:01:00Z,64254,Hyouken no Majutsushi ga Sekai wo Suberu II,True,AIR,6.42,15323,,876,63,18686,15,136,15011,7661,0,7350,0,0
+7,2026-11-15T22:01:00Z,64326,Marronnier Oukoku no Shichinin no Kishi,True,AIR,6.42,4825,,884,11,4991,14,143,9762,2412,0,7350,0,0
+7,2026-11-15T22:01:00Z,64340,Tempal: Item no Chikara,True,AIR,7.52,49727,,1053,182,19776,47,536,51463,24863,0,26600,0,0
+7,2026-11-15T22:01:00Z,64503,Yozakura-san Chi no Daisakusen 2nd Season Part 2,True,AIR,7.44,7545,,162,27,13733,19,103,28972,3772,0,25200,0,0
+7,2026-11-15T22:01:00Z,64505,Diamond no Ace: Act II Second Season Part 2,True,AIR,7.90,4778,,120,17,5886,7,47,35639,2389,0,33250,0,0
+7,2026-11-15T22:01:00Z,64534,Koori no Jouheki 2nd Season,True,AIR,8.33,46310,,329,300,29212,84,741,63930,23155,0,40775,0,0
+7,2026-11-15T22:01:00Z,64718,Ghost Meets Gal!,True,AIR,5.94,1429,,236,6,2343,0,22,-336,714,0,-1050,0,0
+8,2026-11-22T22:01:00Z,52480,"Tantei wa Mou, Shindeiru. Season 2",True,AIR,6.86,11798,,960,446,55323,37,152,1884,2949,2775,0,-3840,0
+8,2026-11-22T22:01:00Z,53913,Tensei shitara Ken deshita II,True,AIR,7.51,35486,,993,581,82559,92,451,11799,8871,6900,0,-3972,0
+8,2026-11-22T22:01:00Z,54344,Mahou Shoujo Ikusei Keikaku: Restart,True,AIR,6.59,4087,,439,40,10271,46,185,2715,1021,3450,0,-1756,0
+8,2026-11-22T22:01:00Z,56733,Magical★Explorer,True,AIR,6.84,21411,,1177,74,14598,58,374,4994,5352,4350,0,-4708,0
+8,2026-11-22T22:01:00Z,57612,Kikansha no Mahou wa Tokubetsu desu 2nd Season,True,AIR,6.97,21772,,828,163,40306,44,174,5431,5443,3300,0,-3312,0
+8,2026-11-22T22:01:00Z,58518,Sasaki to Pii-chan Season 2,True,AIR,7.20,13780,,421,56,21103,78,286,7611,3445,5850,0,-1684,0
+8,2026-11-22T22:01:00Z,59088,Tokyo Revengers: Santen Sensou-hen,True,AIR,7.82,34831,,578,360,52366,90,345,13145,8707,6750,0,-2312,0
+8,2026-11-22T22:01:00Z,59204,Magic Knight Rayearth (2026),True,AIR,7.17,10231,,749,66,12232,76,349,5261,2557,5700,0,-2996,0
+8,2026-11-22T22:01:00Z,59415,Dark Machine: The Animation,True,AIR,5.55,2017,,705,4,2982,19,76,-891,504,1425,0,-2820,0
+8,2026-11-22T22:01:00Z,59787,Romelia Senki,True,AIR,7.31,22784,,863,48,12411,89,428,8919,5696,6675,0,-3452,0
+8,2026-11-22T22:01:00Z,60601,"Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",True,AIR,7.36,27601,,558,115,33085,49,208,8343,6900,3675,0,-2232,0
+8,2026-11-22T22:01:00Z,60948,"Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",True,AIR,6.82,24481,,1276,65,15197,77,399,6791,6120,5775,0,-5104,0
+8,2026-11-22T22:01:00Z,61014,Toaru Anbu no Item,True,AIR,7.39,15201,,692,57,17310,63,265,5757,3800,4725,0,-2768,0
+8,2026-11-22T22:01:00Z,61140,Gensou Suikoden,True,AIR,6.38,4620,,992,37,6668,19,145,-1388,1155,1425,0,-3968,0
+8,2026-11-22T22:01:00Z,61153,"Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",True,AIR,7.05,19054,,945,41,14872,54,308,5033,4763,4050,0,-3780,0
+8,2026-11-22T22:01:00Z,61323,Ao no Hako Season 2,True,AIR,8.16,46961,,609,493,60884,134,508,19354,11740,10050,0,-2436,0
+8,2026-11-22T22:01:00Z,61578,Seitokai ni mo Ana wa Aru!,True,AIR,7.78,50296,,1774,351,37384,182,808,19128,12574,13650,0,-7096,0
+8,2026-11-22T22:01:00Z,61603,Ao Ashi Season 2,True,AIR,8.29,26533,,240,216,26970,54,259,9723,6633,4050,0,-960,0
+8,2026-11-22T22:01:00Z,61967,Black Clover 2nd Season,False,blck,8.89,92026,,593,1693,88494,184,1023,34434,23006,13800,0,-2372,0
+8,2026-11-22T22:01:00Z,61987,Kusuriya no Hitorigoto 3rd Season,False,blck,8.60,114032,,324,1336,119249,166,769,39662,28508,12450,0,-1296,0
+8,2026-11-22T22:01:00Z,61999,Shuiro no Kamen,True,AIR,6.87,13879,,1141,69,13715,48,212,2505,3469,3600,0,-4564,0
+8,2026-11-22T22:01:00Z,62484,Chitose-kun wa Ramune Bin no Naka Part 2,True,AIR,7.60,12480,,318,85,20116,64,230,6648,3120,4800,0,-1272,0
+8,2026-11-22T22:01:00Z,62524,#Zombie Sagashitemasu,True,AIR,6.59,10381,,1338,20,8872,46,275,693,2595,3450,0,-5352,0
+8,2026-11-22T22:01:00Z,62534,Shin Tennis no Oujisama: U-17 World Cup - Kesshou Member Ketteisen,True,AIR,6.61,1298,,140,4,2052,5,24,139,324,375,0,-560,0
+8,2026-11-22T22:01:00Z,62590,Hotel Inhumans 2nd Season,True,AIR,6.84,3231,,226,4,4478,27,93,1928,807,2025,0,-904,0
+8,2026-11-22T22:01:00Z,62615,Tetsuryou! Meet with Tetsudou Musume,True,AIR,6.51,3654,,655,15,4527,34,138,843,913,2550,0,-2620,0
+8,2026-11-22T22:01:00Z,62696,Choujun! Choujou-senpai,True,AIR,6.72,6371,,950,10,4766,44,178,1092,1592,3300,0,-3800,0
+8,2026-11-22T22:01:00Z,62753,"Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",True,AIR,6.83,14922,,917,46,11096,78,263,5912,3730,5850,0,-3668,0
+8,2026-11-22T22:01:00Z,62907,Ojisan wa Kawaii Mono ga Osuki.,True,AIR,6.56,6618,,880,15,5375,31,150,459,1654,2325,0,-3520,0
+8,2026-11-22T22:01:00Z,62922,"Kashita Maryoku wa ""Revo Barai"" de Kyousei Choushuu",True,AIR,6.25,23300,,1067,44,10971,103,391,9282,5825,7725,0,-4268,0
+8,2026-11-22T22:01:00Z,63053,Kyoufu Collector,True,AIR,5.57,3346,,980,19,3694,30,140,-834,836,2250,0,-3920,0
+8,2026-11-22T22:01:00Z,63098,Psyren,True,AIR,6.80,18163,,1776,194,15527,81,339,3511,4540,6075,0,-7104,0
+8,2026-11-22T22:01:00Z,63140,Yasei no Last Boss ga Arawareta! 2nd Season,True,AIR,7.49,26280,,495,75,17157,85,355,10965,6570,6375,0,-1980,0
+8,2026-11-22T22:01:00Z,63157,Keroro Gunsou☆,True,AIR,6.51,2000,,454,22,2587,25,106,559,500,1875,0,-1816,0
+8,2026-11-22T22:01:00Z,63181,Tougen Anki: Nikko Kegon no Taki-hen,True,AIR,7.28,16874,,377,91,20257,42,170,5860,4218,3150,0,-1508,0
+8,2026-11-22T22:01:00Z,63292,Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku,True,AIR,6.53,19083,,782,46,11551,61,239,6217,4770,4575,0,-3128,0
+8,2026-11-22T22:01:00Z,63293,Hotaru no Yomeiri,True,AIR,7.74,52775,,1834,486,45210,139,571,16282,13193,10425,0,-7336,0
+8,2026-11-22T22:01:00Z,63337,FX Senshi Kurumi-chan,True,AIR,6.98,19199,,2091,78,12807,130,623,6185,4799,9750,0,-8364,0
+8,2026-11-22T22:01:00Z,63367,Dragon Ball Super: Beerus,True,AIR,8.13,32035,,520,292,23191,106,439,13878,8008,7950,0,-2080,0
+8,2026-11-22T22:01:00Z,63381,"Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu",True,AIR,5.66,3123,,317,13,2712,13,67,487,780,975,0,-1268,0
+8,2026-11-22T22:01:00Z,63382,Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku,True,AIR,7.39,26131,,1269,124,19279,123,481,10681,6532,9225,0,-5076,0
+8,2026-11-22T22:01:00Z,63409,"Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",True,AIR,7.65,34836,,955,164,26879,166,535,17339,8709,12450,0,-3820,0
+8,2026-11-22T22:01:00Z,63431,"Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni ""Kyouka Point"" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",True,AIR,7.39,46254,,1570,151,20022,195,658,19908,11563,14625,0,-6280,0
+8,2026-11-22T22:01:00Z,63509,Dark Summoner to Dekiteiru,True,AIR,6.86,13279,,650,36,8407,50,288,4469,3319,3750,0,-2600,0
+8,2026-11-22T22:01:00Z,63667,Mahou no Shimai Lulutto Lilly Part 2,True,AIR,6.75,1000,,110,7,1328,12,37,710,250,900,0,-440,0
+8,2026-11-22T22:01:00Z,63712,Tensei Goblin dakedo Shitsumon Aru?,True,AIR,6.58,20724,,1320,32,9341,31,292,2226,5181,2325,0,-5280,0
+8,2026-11-22T22:01:00Z,63751,Tank Chair,True,AIR,6.24,6378,,1248,21,7121,34,186,-848,1594,2550,0,-4992,0
+8,2026-11-22T22:01:00Z,63753,Kanata kara,True,AIR,6.41,5046,,833,18,5181,22,155,-421,1261,1650,0,-3332,0
+8,2026-11-22T22:01:00Z,63754,Shiotaiou no Satou-san ga Ore ni dake Amai,True,AIR,6.61,18268,,1877,113,15284,69,374,2234,4567,5175,0,-7508,0
+8,2026-11-22T22:01:00Z,63764,Vertex Force,True,AIR,5.63,3095,,1056,15,3599,27,176,-1426,773,2025,0,-4224,0
+8,2026-11-22T22:01:00Z,63801,Ranma ½ (2024) 3rd Season,True,AIR,7.88,23344,,298,67,19029,94,379,11694,5836,7050,0,-1192,0
+8,2026-11-22T22:01:00Z,64084,"Sekai Saikyou no Majo, Hajimemashita",True,AIR,7.06,19762,,825,64,10373,103,363,9365,4940,7725,0,-3300,0
+8,2026-11-22T22:01:00Z,64180,Kizu darake Seijo yori Houfuku wo Komete Season 2,True,AIR,6.63,1949,,183,16,4513,7,34,280,487,525,0,-732,0
+8,2026-11-22T22:01:00Z,64254,Hyouken no Majutsushi ga Sekai wo Suberu II,True,AIR,6.39,15842,,1002,66,18755,33,154,2427,3960,2475,0,-4008,0
+8,2026-11-22T22:01:00Z,64326,Marronnier Oukoku no Shichinin no Kishi,True,AIR,6.45,4902,,920,10,5080,30,159,-205,1225,2250,0,-3680,0
+8,2026-11-22T22:01:00Z,64340,Tempal: Item no Chikara,True,AIR,7.57,53555,,1166,214,20990,135,624,18849,13388,10125,0,-4664,0
+8,2026-11-22T22:01:00Z,64503,Yozakura-san Chi no Daisakusen 2nd Season Part 2,True,AIR,7.46,7780,,180,28,13831,46,130,4675,1945,3450,0,-720,0
+8,2026-11-22T22:01:00Z,64505,Diamond no Ace: Act II Second Season Part 2,True,AIR,7.92,5001,,128,17,5884,15,55,1863,1250,1125,0,-512,0
+8,2026-11-22T22:01:00Z,64534,Koori no Jouheki 2nd Season,True,AIR,8.34,48318,,354,315,29395,183,840,24388,12079,13725,0,-1416,0
+8,2026-11-22T22:01:00Z,64718,Ghost Meets Gal!,True,AIR,5.96,1434,,249,6,2390,0,22,-638,358,0,0,-996,0
+9,2026-11-29T22:01:00Z,52480,"Tantei wa Mou, Shindeiru. Season 2",True,AIR,6.85,12069,,1030,446,55399,14,166,12724,6034,0,0,0,6690
+9,2026-11-29T22:01:00Z,53913,Tensei shitara Ken deshita II,True,AIR,7.50,36552,,1069,586,82573,45,496,27066,18276,0,0,0,8790
+9,2026-11-29T22:01:00Z,54344,Mahou Shoujo Ikusei Keikaku: Restart,True,AIR,6.60,4185,,460,44,10336,12,197,2752,2092,0,0,0,660
+9,2026-11-29T22:01:00Z,56733,Magical★Explorer,True,AIR,6.84,22180,,1264,76,14889,31,405,12230,11090,0,0,0,1140
+9,2026-11-29T22:01:00Z,57612,Kikansha no Mahou wa Tokubetsu desu 2nd Season,True,AIR,6.96,22541,,905,167,40310,21,195,13775,11270,0,0,0,2505
+9,2026-11-29T22:01:00Z,58518,Sasaki to Pii-chan Season 2,True,AIR,7.18,14158,,465,58,21105,33,319,7949,7079,0,0,0,870
+9,2026-11-29T22:01:00Z,59088,Tokyo Revengers: Santen Sensou-hen,True,AIR,7.82,35948,,637,366,52415,52,397,23464,17974,0,0,0,5490
+9,2026-11-29T22:01:00Z,59204,Magic Knight Rayearth (2026),True,AIR,7.16,10403,,808,67,12317,56,405,6206,5201,0,0,0,1005
+9,2026-11-29T22:01:00Z,59415,Dark Machine: The Animation,True,AIR,5.50,2070,,744,5,3011,12,88,1110,1035,0,0,0,75
+9,2026-11-29T22:01:00Z,59787,Romelia Senki,True,AIR,7.37,23817,,961,55,12993,84,512,12733,11908,0,0,0,825
+9,2026-11-29T22:01:00Z,60601,"Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",True,AIR,7.35,28538,,619,116,33084,18,226,16009,14269,0,0,0,1740
+9,2026-11-29T22:01:00Z,60948,"Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",True,AIR,6.81,25440,,1396,68,15496,32,431,13740,12720,0,0,0,1020
+9,2026-11-29T22:01:00Z,61014,Toaru Anbu no Item,True,AIR,7.38,15687,,738,61,17841,19,284,8758,7843,0,0,0,915
+9,2026-11-29T22:01:00Z,61140,Gensou Suikoden,True,AIR,6.35,4665,,1046,37,6744,11,156,2887,2332,0,0,0,555
+9,2026-11-29T22:01:00Z,61153,"Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",True,AIR,7.04,19654,,1021,45,14990,42,350,10502,9827,0,0,0,675
+9,2026-11-29T22:01:00Z,61323,Ao no Hako Season 2,True,AIR,8.19,48536,,672,531,60954,109,617,32233,24268,0,0,0,7965
+9,2026-11-29T22:01:00Z,61578,Seitokai ni mo Ana wa Aru!,True,AIR,7.80,52635,,1883,388,38724,40,848,32137,26317,0,0,0,5820
+9,2026-11-29T22:01:00Z,61603,Ao Ashi Season 2,True,AIR,8.31,27476,,252,229,27000,35,294,17173,13738,0,0,0,3435
+9,2026-11-29T22:01:00Z,61967,Black Clover 2nd Season,False,blck,8.89,95629,,636,1760,88506,77,1100,74214,47814,0,0,0,26400
+9,2026-11-29T22:01:00Z,61987,Kusuriya no Hitorigoto 3rd Season,False,blck,8.59,118596,,366,1390,119178,96,865,80148,59298,0,0,0,20850
+9,2026-11-29T22:01:00Z,61999,Shuiro no Kamen,True,AIR,6.86,14286,,1274,75,13933,23,235,8268,7143,0,0,0,1125
+9,2026-11-29T22:01:00Z,62484,Chitose-kun wa Ramune Bin no Naka Part 2,True,AIR,7.59,12869,,352,87,20173,30,260,7739,6434,0,0,0,1305
+9,2026-11-29T22:01:00Z,62524,#Zombie Sagashitemasu,True,AIR,6.59,10604,,1407,21,9147,18,293,5617,5302,0,0,0,315
+9,2026-11-29T22:01:00Z,62534,Shin Tennis no Oujisama: U-17 World Cup - Kesshou Member Ketteisen,True,AIR,6.62,1322,,143,4,2057,2,26,721,661,0,0,0,60
+9,2026-11-29T22:01:00Z,62590,Hotel Inhumans 2nd Season,True,AIR,6.84,3285,,240,6,4509,9,102,1732,1642,0,0,0,90
+9,2026-11-29T22:01:00Z,62615,Tetsuryou! Meet with Tetsudou Musume,True,AIR,6.50,3698,,689,15,4581,17,155,2074,1849,0,0,0,225
+9,2026-11-29T22:01:00Z,62696,Choujun! Choujou-senpai,True,AIR,6.72,6484,,1000,10,4824,20,198,3392,3242,0,0,0,150
+9,2026-11-29T22:01:00Z,62753,"Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",True,AIR,6.82,15504,,1006,49,11245,27,290,8487,7752,0,0,0,735
+9,2026-11-29T22:01:00Z,62907,Ojisan wa Kawaii Mono ga Osuki.,True,AIR,6.57,6844,,938,17,5492,11,161,3677,3422,0,0,0,255
+9,2026-11-29T22:01:00Z,62922,"Kashita Maryoku wa ""Revo Barai"" de Kyousei Choushuu",True,AIR,6.24,24425,,1175,46,11307,43,434,12902,12212,0,0,0,690
+9,2026-11-29T22:01:00Z,63053,Kyoufu Collector,True,AIR,5.53,3408,,1024,19,3774,20,160,1989,1704,0,0,0,285
+9,2026-11-29T22:01:00Z,63098,Psyren,True,AIR,6.77,18455,,1925,194,15608,4,343,12137,9227,0,0,0,2910
+9,2026-11-29T22:01:00Z,63140,Yasei no Last Boss ga Arawareta! 2nd Season,True,AIR,7.50,27001,,529,78,17330,28,383,14670,13500,0,0,0,1170
+9,2026-11-29T22:01:00Z,63157,Keroro Gunsou☆,True,AIR,6.51,2016,,472,22,2613,9,115,1338,1008,0,0,0,330
+9,2026-11-29T22:01:00Z,63181,Tougen Anki: Nikko Kegon no Taki-hen,True,AIR,7.27,17415,,411,93,20441,18,188,10102,8707,0,0,0,1395
+9,2026-11-29T22:01:00Z,63292,Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku,True,AIR,6.50,20198,,890,50,11782,31,270,10849,10099,0,0,0,750
+9,2026-11-29T22:01:00Z,63293,Hotaru no Yomeiri,True,AIR,7.75,55718,,2021,529,46309,71,642,35794,27859,0,0,0,7935
+9,2026-11-29T22:01:00Z,63337,FX Senshi Kurumi-chan,True,AIR,6.97,19466,,2255,80,13096,82,705,10933,9733,0,0,0,1200
+9,2026-11-29T22:01:00Z,63367,Dragon Ball Super: Beerus,True,AIR,8.11,32974,,597,299,23115,41,480,20972,16487,0,0,0,4485
+9,2026-11-29T22:01:00Z,63381,"Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu",True,AIR,5.68,3220,,329,13,2734,8,75,1805,1610,0,0,0,195
+9,2026-11-29T22:01:00Z,63382,Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku,True,AIR,7.38,27256,,1411,133,20002,42,523,15623,13628,0,0,0,1995
+9,2026-11-29T22:01:00Z,63409,"Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",True,AIR,7.71,36758,,1032,205,27732,84,619,21454,18379,0,0,0,3075
+9,2026-11-29T22:01:00Z,63431,"Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni ""Kyouka Point"" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",True,AIR,7.37,49157,,1858,160,20998,63,721,26978,24578,0,0,0,2400
+9,2026-11-29T22:01:00Z,63509,Dark Summoner to Dekiteiru,True,AIR,6.85,13849,,696,38,8803,26,314,7494,6924,0,0,0,570
+9,2026-11-29T22:01:00Z,63667,Mahou no Shimai Lulutto Lilly Part 2,True,AIR,6.78,1030,,112,8,1333,3,40,635,515,0,0,0,120
+9,2026-11-29T22:01:00Z,63712,Tensei Goblin dakedo Shitsumon Aru?,True,AIR,6.55,21429,,1451,35,9558,31,323,11239,10714,0,0,0,525
+9,2026-11-29T22:01:00Z,63751,Tank Chair,True,AIR,6.24,6503,,1324,21,7252,16,202,3566,3251,0,0,0,315
+9,2026-11-29T22:01:00Z,63753,Kanata kara,True,AIR,6.42,5138,,884,18,5220,13,168,2839,2569,0,0,0,270
+9,2026-11-29T22:01:00Z,63754,Shiotaiou no Satou-san ga Ore ni dake Amai,True,AIR,6.55,18606,,2105,115,15555,35,409,11028,9303,0,0,0,1725
+9,2026-11-29T22:01:00Z,63764,Vertex Force,True,AIR,5.62,3136,,1094,15,3650,15,191,1793,1568,0,0,0,225
+9,2026-11-29T22:01:00Z,63801,Ranma ½ (2024) 3rd Season,True,AIR,7.88,23935,,334,71,19077,53,432,13032,11967,0,0,0,1065
+9,2026-11-29T22:01:00Z,64084,"Sekai Saikyou no Majo, Hajimemashita",True,AIR,7.07,20768,,920,64,10714,41,404,11344,10384,0,0,0,960
+9,2026-11-29T22:01:00Z,64180,Kizu darake Seijo yori Houfuku wo Komete Season 2,True,AIR,6.66,1997,,193,16,4561,5,39,1238,998,0,0,0,240
+9,2026-11-29T22:01:00Z,64254,Hyouken no Majutsushi ga Sekai wo Suberu II,True,AIR,6.38,16348,,1100,70,18811,13,167,9224,8174,0,0,0,1050
+9,2026-11-29T22:01:00Z,64326,Marronnier Oukoku no Shichinin no Kishi,True,AIR,6.48,5000,,966,11,5198,10,169,2665,2500,0,0,0,165
+9,2026-11-29T22:01:00Z,64340,Tempal: Item no Chikara,True,AIR,7.66,59556,,1256,269,23504,102,726,33813,29778,0,0,0,4035
+9,2026-11-29T22:01:00Z,64503,Yozakura-san Chi no Daisakusen 2nd Season Part 2,True,AIR,7.48,8027,,198,28,13923,14,144,4433,4013,0,0,0,420
+9,2026-11-29T22:01:00Z,64505,Diamond no Ace: Act II Second Season Part 2,True,AIR,7.95,5208,,134,20,5892,6,61,2904,2604,0,0,0,300
+9,2026-11-29T22:01:00Z,64534,Koori no Jouheki 2nd Season,True,AIR,8.37,50371,,384,337,29622,71,911,30240,25185,0,0,0,5055
+9,2026-11-29T22:01:00Z,64718,Ghost Meets Gal!,True,AIR,5.95,1462,,258,7,2446,1,23,836,731,0,0,0,105
+10,2026-12-06T22:01:00Z,52480,"Tantei wa Mou, Shindeiru. Season 2",True,AIR,6.82,12309,,1088,451,55522,41,193,20502,3077,3075,14350,0,0
+10,2026-12-06T22:01:00Z,53913,Tensei shitara Ken deshita II,True,AIR,7.48,37615,,1159,592,82559,94,545,42353,9403,7050,25900,0,0
+10,2026-12-06T22:01:00Z,54344,Mahou Shoujo Ikusei Keikaku: Restart,True,AIR,6.61,4274,,483,46,10400,34,219,14293,1068,2550,10675,0,0
+10,2026-12-06T22:01:00Z,56733,Magical★Explorer,True,AIR,6.82,23079,,1359,81,15321,57,431,24394,5769,4275,14350,0,0
+10,2026-12-06T22:01:00Z,57612,Kikansha no Mahou wa Tokubetsu desu 2nd Season,True,AIR,6.94,23343,,997,169,40286,31,205,24610,5835,2325,16450,0,0
+10,2026-12-06T22:01:00Z,58518,Sasaki to Pii-chan Season 2,True,AIR,7.16,14560,,493,60,21117,52,338,27840,3640,3900,20300,0,0
+10,2026-12-06T22:01:00Z,59088,Tokyo Revengers: Santen Sensou-hen,True,AIR,7.82,37028,,687,375,52498,126,471,50557,9257,9450,31850,0,0
+10,2026-12-06T22:01:00Z,59204,Magic Knight Rayearth (2026),True,AIR,7.14,10592,,872,70,12561,104,453,30398,2648,7800,19950,0,0
+10,2026-12-06T22:01:00Z,59415,Dark Machine: The Animation,True,AIR,5.47,2109,,781,4,3032,20,96,-7248,527,1500,-9275,0,0
+10,2026-12-06T22:01:00Z,59787,Romelia Senki,True,AIR,7.41,25268,,1049,66,14403,158,586,42842,6317,11850,24675,0,0
+10,2026-12-06T22:01:00Z,60601,"Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",True,AIR,7.34,29465,,659,118,33077,39,247,33741,7366,2925,23450,0,0
+10,2026-12-06T22:01:00Z,60948,"Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",True,AIR,6.79,26519,,1518,75,16005,71,470,25779,6629,5325,13825,0,0
+10,2026-12-06T22:01:00Z,61014,Toaru Anbu no Item,True,AIR,7.37,16138,,796,72,18450,56,321,32209,4034,4200,23975,0,0
+10,2026-12-06T22:01:00Z,61140,Gensou Suikoden,True,AIR,6.31,4703,,1120,39,6819,21,166,8175,1175,1575,5425,0,0
+10,2026-12-06T22:01:00Z,61153,"Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",True,AIR,7.03,20280,,1087,48,15174,82,390,29245,5070,6150,18025,0,0
+10,2026-12-06T22:01:00Z,61323,Ao no Hako Season 2,True,AIR,8.26,50548,,728,585,61033,233,741,69662,12637,17475,39550,0,0
+10,2026-12-06T22:01:00Z,61578,Seitokai ni mo Ana wa Aru!,True,AIR,7.82,55324,,2009,417,41006,107,915,53706,13831,8025,31850,0,0
+10,2026-12-06T22:01:00Z,61603,Ao Ashi Season 2,True,AIR,8.32,28447,,273,237,27064,63,322,52436,7111,4725,40600,0,0
+10,2026-12-06T22:01:00Z,61967,Black Clover 2nd Season,False,blck,8.89,99119,,719,1848,88674,155,1178,86979,24779,11625,50575,0,0
+10,2026-12-06T22:01:00Z,61987,Kusuriya no Hitorigoto 3rd Season,False,blck,8.59,123198,,410,1455,119141,183,952,89849,30799,13725,45325,0,0
+10,2026-12-06T22:01:00Z,61999,Shuiro no Kamen,True,AIR,6.84,14675,,1412,75,14196,37,249,21143,3668,2775,14700,0,0
+10,2026-12-06T22:01:00Z,62484,Chitose-kun wa Ramune Bin no Naka Part 2,True,AIR,7.57,13316,,380,90,20229,67,297,35829,3329,5025,27475,0,0
+10,2026-12-06T22:01:00Z,62524,#Zombie Sagashitemasu,True,AIR,6.60,10817,,1481,24,9455,38,313,16054,2704,2850,10500,0,0
+10,2026-12-06T22:01:00Z,62534,Shin Tennis no Oujisama: U-17 World Cup - Kesshou Member Ketteisen,True,AIR,6.62,1354,,145,4,2072,3,27,11413,338,225,10850,0,0
+10,2026-12-06T22:01:00Z,62590,Hotel Inhumans 2nd Season,True,AIR,6.83,3346,,261,6,4540,20,113,16861,836,1500,14525,0,0
+10,2026-12-06T22:01:00Z,62615,Tetsuryou! Meet with Tetsudou Musume,True,AIR,6.50,3749,,713,14,4654,29,167,11862,937,2175,8750,0,0
+10,2026-12-06T22:01:00Z,62696,Choujun! Choujou-senpai,True,AIR,6.71,6589,,1058,13,4909,35,213,16697,1647,2625,12425,0,0
+10,2026-12-06T22:01:00Z,62753,"Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",True,AIR,6.80,16030,,1084,49,11421,50,313,21757,4007,3750,14000,0,0
+10,2026-12-06T22:01:00Z,62907,Ojisan wa Kawaii Mono ga Osuki.,True,AIR,6.59,7047,,999,17,5610,26,176,14036,1761,1950,10325,0,0
+10,2026-12-06T22:01:00Z,62922,"Kashita Maryoku wa ""Revo Barai"" de Kyousei Choushuu",True,AIR,6.22,25439,,1282,48,11713,79,470,16134,6359,5925,3850,0,0
+10,2026-12-06T22:01:00Z,63053,Kyoufu Collector,True,AIR,5.52,3465,,1066,20,3859,33,173,-5059,866,2475,-8400,0,0
+10,2026-12-06T22:01:00Z,63098,Psyren,True,AIR,6.74,18677,,2089,202,15772,6,345,18069,4669,450,12950,0,0
+10,2026-12-06T22:01:00Z,63140,Yasei no Last Boss ga Arawareta! 2nd Season,True,AIR,7.53,27834,,575,86,17493,101,456,41308,6958,7575,26775,0,0
+10,2026-12-06T22:01:00Z,63157,Keroro Gunsou☆,True,AIR,6.54,2045,,489,23,2616,13,119,10936,511,975,9450,0,0
+10,2026-12-06T22:01:00Z,63181,Tougen Anki: Nikko Kegon no Taki-hen,True,AIR,7.26,18008,,442,94,20637,37,207,29327,4502,2775,22050,0,0
+10,2026-12-06T22:01:00Z,63292,Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku,True,AIR,6.51,21476,,970,54,12250,68,307,19394,5369,5100,8925,0,0
+10,2026-12-06T22:01:00Z,63293,Hotaru no Yomeiri,True,AIR,7.73,58865,,2284,573,47909,146,717,55941,14716,10950,30275,0,0
+10,2026-12-06T22:01:00Z,63337,FX Senshi Kurumi-chan,True,AIR,6.96,19903,,2427,83,13655,161,784,33850,4975,12075,16800,0,0
+10,2026-12-06T22:01:00Z,63367,Dragon Ball Super: Beerus,True,AIR,8.10,33869,,674,302,23076,108,547,53317,8467,8100,36750,0,0
+10,2026-12-06T22:01:00Z,63381,"Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu",True,AIR,5.67,3271,,346,15,2760,12,79,-4058,817,900,-5775,0,0
+10,2026-12-06T22:01:00Z,63382,Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku,True,AIR,7.36,28507,,1560,139,20898,91,572,37751,7126,6825,23800,0,0
+10,2026-12-06T22:01:00Z,63409,"Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",True,AIR,7.73,38621,,1112,227,28869,140,675,50430,9655,10500,30275,0,0
+10,2026-12-06T22:01:00Z,63431,"Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni ""Kyouka Point"" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",True,AIR,7.35,51766,,2157,175,22115,145,803,47441,12941,10875,23625,0,0
+10,2026-12-06T22:01:00Z,63509,Dark Summoner to Dekiteiru,True,AIR,6.85,14401,,754,42,9107,76,364,24175,3600,5700,14875,0,0
+10,2026-12-06T22:01:00Z,63667,Mahou no Shimai Lulutto Lilly Part 2,True,AIR,6.77,1036,,113,8,1350,8,45,14334,259,600,13475,0,0
+10,2026-12-06T22:01:00Z,63712,Tensei Goblin dakedo Shitsumon Aru?,True,AIR,6.52,22125,,1570,35,9841,54,346,18681,5531,4050,9100,0,0
+10,2026-12-06T22:01:00Z,63751,Tank Chair,True,AIR,6.26,6651,,1394,23,7409,26,212,8162,1662,1950,4550,0,0
+10,2026-12-06T22:01:00Z,63753,Kanata kara,True,AIR,6.44,5223,,930,19,5276,27,182,11030,1305,2025,7700,0,0
+10,2026-12-06T22:01:00Z,63754,Shiotaiou no Satou-san ga Ore ni dake Amai,True,AIR,6.51,18955,,2304,126,15819,63,437,18388,4738,4725,8925,0,0
+10,2026-12-06T22:01:00Z,63764,Vertex Force,True,AIR,5.59,3165,,1137,15,3724,22,198,-4734,791,1650,-7175,0,0
+10,2026-12-06T22:01:00Z,63801,Ranma ½ (2024) 3rd Season,True,AIR,7.87,24533,,369,73,19104,93,472,45833,6133,6975,32725,0,0
+10,2026-12-06T22:01:00Z,64084,"Sekai Saikyou no Majo, Hajimemashita",True,AIR,7.07,21674,,1006,70,11099,70,433,29393,5418,5250,18725,0,0
+10,2026-12-06T22:01:00Z,64180,Kizu darake Seijo yori Houfuku wo Komete Season 2,True,AIR,6.68,2061,,200,16,4610,7,41,12940,515,525,11900,0,0
+10,2026-12-06T22:01:00Z,64254,Hyouken no Majutsushi ga Sekai wo Suberu II,True,AIR,6.36,16850,,1204,72,18888,25,179,12387,4212,1875,6300,0,0
+10,2026-12-06T22:01:00Z,64326,Marronnier Oukoku no Shichinin no Kishi,True,AIR,6.51,5088,,1020,12,5299,30,189,12447,1272,2250,8925,0,0
+10,2026-12-06T22:01:00Z,64340,Tempal: Item no Chikara,True,AIR,7.71,65689,,1376,297,25465,166,790,58797,16422,12450,29925,0,0
+10,2026-12-06T22:01:00Z,64503,Yozakura-san Chi no Daisakusen 2nd Season Part 2,True,AIR,7.47,8266,,212,29,14043,31,161,30116,2066,2325,25725,0,0
+10,2026-12-06T22:01:00Z,64505,Diamond no Ace: Act II Second Season Part 2,True,AIR,7.97,5442,,140,20,5894,11,66,36660,1360,825,34475,0,0
+10,2026-12-06T22:01:00Z,64534,Koori no Jouheki 2nd Season,True,AIR,8.42,52687,,413,389,29798,210,1050,71271,13171,15750,42350,0,0
+10,2026-12-06T22:01:00Z,64718,Ghost Meets Gal!,True,AIR,5.95,1492,,261,7,2488,2,24,-352,373,150,-875,0,0
+11,2026-12-06T22:56:00Z,52480,"Tantei wa Mou, Shindeiru. Season 2",True,AIR,6.82,12311,,1090,451,55523,0,193,1638,6254,0,0,-4616,0
+11,2026-12-06T22:56:00Z,53913,Tensei shitara Ken deshita II,True,AIR,7.48,37622,,1159,592,82564,0,545,14308,19304,0,0,-4996,0
+11,2026-12-06T22:56:00Z,54344,Mahou Shoujo Ikusei Keikaku: Restart,True,AIR,6.61,4276,,483,46,10400,0,219,170,2178,0,0,-2008,0
+11,2026-12-06T22:56:00Z,56733,Magical★Explorer,True,AIR,6.82,23087,,1360,82,15326,0,431,6204,11976,0,0,-5772,0
+11,2026-12-06T22:56:00Z,57612,Kikansha no Mahou wa Tokubetsu desu 2nd Season,True,AIR,6.94,23355,,998,169,40283,0,205,7855,12087,0,0,-4232,0
+11,2026-12-06T22:56:00Z,58518,Sasaki to Pii-chan Season 2,True,AIR,7.16,14565,,495,60,21117,0,338,5327,7459,0,0,-2132,0
+11,2026-12-06T22:56:00Z,59088,Tokyo Revengers: Santen Sensou-hen,True,AIR,7.82,37028,,687,375,52498,1,472,16158,19082,0,0,-2924,0
+11,2026-12-06T22:56:00Z,59204,Magic Knight Rayearth (2026),True,AIR,7.14,10594,,872,70,12563,0,453,1713,5381,0,0,-3668,0
+11,2026-12-06T22:56:00Z,59415,Dark Machine: The Animation,True,AIR,5.47,2110,,781,4,3032,0,96,-2138,1078,0,0,-3216,0
+11,2026-12-06T22:56:00Z,59787,Romelia Senki,True,AIR,7.41,25291,,1052,66,14413,0,586,8645,13169,0,0,-4524,0
+11,2026-12-06T22:56:00Z,60601,"Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",True,AIR,7.34,29476,,660,118,33076,0,247,12336,15244,0,0,-2908,0
+11,2026-12-06T22:56:00Z,60948,"Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",True,AIR,6.79,26533,,1518,75,16007,0,470,7312,13704,0,0,-6392,0
+11,2026-12-06T22:56:00Z,61014,Toaru Anbu no Item,True,AIR,7.37,16141,,797,72,18454,0,321,4929,8249,0,0,-3320,0
+11,2026-12-06T22:56:00Z,61140,Gensou Suikoden,True,AIR,6.31,4703,,1121,39,6822,0,166,-2356,2372,0,0,-4728,0
+11,2026-12-06T22:56:00Z,61153,"Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",True,AIR,7.03,20282,,1089,48,15176,0,390,5762,10474,0,0,-4712,0
+11,2026-12-06T22:56:00Z,61323,Ao no Hako Season 2,True,AIR,8.26,50564,,729,585,61034,1,742,23017,26105,0,0,-3088,0
+11,2026-12-06T22:56:00Z,61578,Seitokai ni mo Ana wa Aru!,True,AIR,7.82,55347,,2008,418,41025,2,917,20221,28829,0,0,-8608,0
+11,2026-12-06T22:56:00Z,61603,Ao Ashi Season 2,True,AIR,8.32,28452,,273,237,27065,0,322,13506,14646,0,0,-1140,0
+11,2026-12-06T22:56:00Z,61967,Black Clover 2nd Season,False,blck,8.89,99149,,720,1848,88678,0,1178,46694,49574,0,0,-2880,0
+11,2026-12-06T22:56:00Z,61987,Kusuriya no Hitorigoto 3rd Season,False,blck,8.59,123238,,411,1455,119150,1,953,59975,61619,0,0,-1644,0
+11,2026-12-06T22:56:00Z,61999,Shuiro no Kamen,True,AIR,6.84,14680,,1414,75,14201,1,250,1370,7510,0,0,-6140,0
+11,2026-12-06T22:56:00Z,62484,Chitose-kun wa Ramune Bin no Naka Part 2,True,AIR,7.57,13324,,380,90,20227,0,297,5181,6873,0,0,-1692,0
+11,2026-12-06T22:56:00Z,62524,#Zombie Sagashitemasu,True,AIR,6.60,10818,,1482,24,9458,0,313,-690,5498,0,0,-6188,0
+11,2026-12-06T22:56:00Z,62534,Shin Tennis no Oujisama: U-17 World Cup - Kesshou Member Ketteisen,True,AIR,6.62,1355,,145,4,2072,0,27,97,693,0,0,-596,0
+11,2026-12-06T22:56:00Z,62590,Hotel Inhumans 2nd Season,True,AIR,6.83,3347,,261,6,4539,1,114,606,1702,0,0,-1096,0
+11,2026-12-06T22:56:00Z,62615,Tetsuryou! Meet with Tetsudou Musume,True,AIR,6.49,3749,,713,14,4653,0,167,-1048,1904,0,0,-2952,0
+11,2026-12-06T22:56:00Z,62696,Choujun! Choujou-senpai,True,AIR,6.71,6589,,1058,13,4909,0,213,-1083,3341,0,0,-4424,0
+11,2026-12-06T22:56:00Z,62753,"Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",True,AIR,6.80,16033,,1085,49,11422,0,313,3586,8246,0,0,-4660,0
+11,2026-12-06T22:56:00Z,62907,Ojisan wa Kawaii Mono ga Osuki.,True,AIR,6.59,7048,,1001,17,5611,0,176,-580,3604,0,0,-4184,0
+11,2026-12-06T22:56:00Z,62922,"Kashita Maryoku wa ""Revo Barai"" de Kyousei Choushuu",True,AIR,6.22,25450,,1282,49,11717,0,470,7656,13180,0,0,-5524,0
+11,2026-12-06T22:56:00Z,63053,Kyoufu Collector,True,AIR,5.52,3465,,1068,20,3858,0,173,-2688,1764,0,0,-4452,0
+11,2026-12-06T22:56:00Z,63098,Psyren,True,AIR,6.74,18676,,2090,202,15773,0,345,304,9476,0,0,-9172,0
+11,2026-12-06T22:56:00Z,63140,Yasei no Last Boss ga Arawareta! 2nd Season,True,AIR,7.53,27845,,575,86,17495,1,457,12752,15228,0,0,-2476,0
+11,2026-12-06T22:56:00Z,63157,Keroro Gunsou☆,True,AIR,6.54,2045,,489,23,2616,0,119,-957,1027,0,0,-1984,0
+11,2026-12-06T22:56:00Z,63181,Tougen Anki: Nikko Kegon no Taki-hen,True,AIR,7.26,18011,,443,94,20639,0,207,7366,9310,0,0,-1944,0
+11,2026-12-06T22:56:00Z,63292,Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku,True,AIR,6.51,21485,,972,54,12255,1,308,7145,11301,0,0,-4156,0
+11,2026-12-06T22:56:00Z,63293,Hotaru no Yomeiri,True,AIR,7.73,58890,,2285,574,47920,0,717,21000,30968,0,0,-9968,0
+11,2026-12-06T22:56:00Z,63337,FX Senshi Kurumi-chan,True,AIR,6.96,19902,,2431,83,13653,1,785,-223,10105,0,0,-10328,0
+11,2026-12-06T22:56:00Z,63367,Dragon Ball Super: Beerus,True,AIR,8.10,33884,,677,302,23072,2,549,14403,17327,0,0,-2924,0
+11,2026-12-06T22:56:00Z,63381,"Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu",True,AIR,5.66,3260,,347,15,2760,0,79,315,1775,0,0,-1460,0
+11,2026-12-06T22:56:00Z,63382,Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku,True,AIR,7.36,28515,,1562,139,20899,0,572,7922,14698,0,0,-6776,0
+11,2026-12-06T22:56:00Z,63409,"Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",True,AIR,7.73,38636,,1113,227,28873,1,676,15408,20188,0,0,-4780,0
+11,2026-12-06T22:56:00Z,63431,"Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni ""Kyouka Point"" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",True,AIR,7.35,51780,,2158,175,22122,0,803,17089,26953,0,0,-9864,0
+11,2026-12-06T22:56:00Z,63509,Dark Summoner to Dekiteiru,True,AIR,6.85,14404,,758,42,9110,1,365,4274,7482,0,0,-3208,0
+11,2026-12-06T22:56:00Z,63667,Mahou no Shimai Lulutto Lilly Part 2,True,AIR,6.77,1037,,113,8,1350,0,45,61,525,0,0,-464,0
+11,2026-12-06T22:56:00Z,63712,Tensei Goblin dakedo Shitsumon Aru?,True,AIR,6.52,22128,,1574,35,9845,0,346,4710,11426,0,0,-6716,0
+11,2026-12-06T22:56:00Z,63751,Tank Chair,True,AIR,6.26,6653,,1395,23,7408,0,212,-2437,3375,0,0,-5812,0
+11,2026-12-06T22:56:00Z,63753,Kanata kara,True,AIR,6.44,5223,,930,19,5276,0,182,-1214,2658,0,0,-3872,0
+11,2026-12-06T22:56:00Z,63754,Shiotaiou no Satou-san ga Ore ni dake Amai,True,AIR,6.51,18961,,2304,126,15819,0,437,-239,9673,0,0,-9912,0
+11,2026-12-06T22:56:00Z,63764,Vertex Force,True,AIR,5.59,3165,,1138,15,3725,0,198,-3041,1603,0,0,-4644,0
+11,2026-12-06T22:56:00Z,63801,Ranma ½ (2024) 3rd Season,True,AIR,7.87,24537,,370,73,19106,0,472,10949,12533,0,0,-1584,0
+11,2026-12-06T22:56:00Z,64084,"Sekai Saikyou no Majo, Hajimemashita",True,AIR,7.07,21680,,1006,70,11102,0,433,6967,11291,0,0,-4324,0
+11,2026-12-06T22:56:00Z,64180,Kizu darake Seijo yori Houfuku wo Komete Season 2,True,AIR,6.68,2062,,200,16,4609,0,41,221,1065,0,0,-844,0
+11,2026-12-06T22:56:00Z,64254,Hyouken no Majutsushi ga Sekai wo Suberu II,True,AIR,6.35,16850,,1205,72,18887,0,179,3404,8664,0,0,-5260,0
+11,2026-12-06T22:56:00Z,64326,Marronnier Oukoku no Shichinin no Kishi,True,AIR,6.51,5088,,1022,12,5297,1,190,-1674,2586,0,0,-4260,0
+11,2026-12-06T22:56:00Z,64340,Tempal: Item no Chikara,True,AIR,7.71,65738,,1379,297,25479,0,790,29707,35655,0,0,-5948,0
+11,2026-12-06T22:56:00Z,64503,Yozakura-san Chi no Daisakusen 2nd Season Part 2,True,AIR,7.47,8272,,212,29,14041,0,161,3336,4244,0,0,-908,0
+11,2026-12-06T22:56:00Z,64505,Diamond no Ace: Act II Second Season Part 2,True,AIR,7.97,5444,,140,20,5892,0,66,2211,2799,0,0,-588,0
+11,2026-12-06T22:56:00Z,64534,Koori no Jouheki 2nd Season,True,AIR,8.42,52687,,413,389,29798,0,1050,25669,27485,0,0,-1816,0
+11,2026-12-06T22:56:00Z,64718,Ghost Meets Gal!,True,AIR,5.95,1492,,261,7,2489,0,24,-307,761,0,0,-1068,0

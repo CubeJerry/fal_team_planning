@@ -1,0 +1,991 @@
+fal_week,timestamp_utc,mal_id,title,fal_eligible,status,score,watching,completed,dropped,favorites,plan_to_watch,discussion,all_discussion,pts_total,pts_watching,pts_discussion,pts_score,pts_dropped,pts_favorites
+-4,2024-03-03T23:01:00Z,39894,Hibike! Euphonium 3,True,NYA,,0,,0,128,33576,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,48418,"Maou Gakuin no Futekigousha II: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou Part 2",True,NYA,,0,,0,916,94432,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,49458,Kono Subarashii Sekai ni Shukufuku wo! 3,False,NYA,,0,,0,3052,240635,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,50713,Mahouka Koukou no Rettousei 3rd Season,True,NYA,,0,,0,147,44362,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,50869,Kami wa Game ni Ueteiru.,True,NYA,,0,,0,53,18213,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,51122,Ookami to Koushinryou: Merchant Meets the Wise Wolf,True,NYA,,0,,0,232,43365,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,51461,Tonari no Youkai-san,True,NYA,,0,,0,9,3310,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,51859,Touken Ranbu Kai: Kyoden Moyuru Honnouji,False,NYA,,0,,0,10,3974,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,52196,Date A Live V,True,NYA,,0,,0,634,58426,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,52405,Highspeed Etoile,True,NYA,,0,,0,39,7164,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,52588,Kaijuu 8-gou,True,NYA,,0,,0,526,78608,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,53356,Shuumatsu Train Doko e Iku?,True,NYA,,0,,0,3,4651,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,53407,Bartender: Kami no Glass,True,NYA,,0,,0,59,19841,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,53410,Yuru Camp△ Season 3,True,NYA,,0,,0,194,40459,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,53434,"Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?",True,NYA,,0,,0,74,16728,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,53516,"Tensei shitara Dainana Ouji Datta node, Kimama ni Majutsu wo Kiwamemasu",True,NYA,,0,,0,201,22081,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,53580,Tensei shitara Slime Datta Ken 3rd Season,False,NYA,,0,,0,2087,167712,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,53770,Sentai Daishikkaku,True,NYA,,0,,0,215,30045,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,53835,Unnamed Memory,True,NYA,,0,,0,103,23624,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,53865,Yozakura-san Chi no Daisakusen,True,NYA,,0,,0,96,21031,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,53912,Seiyuu Radio no Uraomote,True,NYA,,0,,0,33,10735,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,54199,Kaii to Otome to Kamikakushi,True,NYA,,0,,0,27,11185,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,54233,Sasayaku You ni Koi wo Utau,True,NYA,,0,,0,315,31073,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,54309,Blue Archive the Animation,True,NYA,,0,,0,192,12672,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,54758,The iDOLM@STER Shiny Colors,False,NYA,,0,,0,34,4779,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,54789,Boku no Hero Academia 7th Season,False,NYA,,0,,0,712,141678,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,54839,Yoru no Kurage wa Oyogenai,True,NYA,,0,,0,22,11697,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,54859,Rinkai!,False,NYA,,0,,0,13,3831,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,54900,Wind Breaker,True,NYA,,0,,0,114,22387,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,55102,Girls Band Cry,True,NYA,,0,,0,34,7163,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,55194,Ooi! Tonbo,False,NYA,,0,,0,7,1982,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,55265,"Tensei Kizoku, Kantei Skill de Nariagaru",True,NYA,,0,,0,42,14709,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,55597,Hananoi-kun to Koi no Yamai,True,NYA,,0,,0,135,25634,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,55701,Kimetsu no Yaiba: Hashira Geiko-hen,False,PRE,,1985,,34,1391,183726,32,32,,,,,,
+-4,2024-03-03T23:01:00Z,55717,Dekisokonai to Yobareta Motoeiyuu wa Jikka kara Tsuihou sareta node Sukikatte ni Ikiru Koto ni Shita,False,NYA,,0,,0,28,8652,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,55855,Kuroshitsuji: Kishuku Gakkou-hen,True,NYA,,0,,0,201,30062,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,55877,Henjin no Salad Bowl,True,NYA,,0,,0,5,5348,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,55888,Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2,False,NYA,,0,,0,691,140687,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,55911,The Fable,False,NYA,,0,,0,36,11154,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,56165,Boukyaku Battery (TV),False,NYA,,0,,0,15,4547,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,56230,Jiisan Baasan Wakagaeru,True,NYA,,0,,0,62,15618,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,56690,Re:Monster,True,NYA,,0,,0,42,9085,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,56738,Shinigami Bocchan to Kuro Maid 3rd Season,True,NYA,,0,,0,31,17489,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,56768,"Tadaima, Okaeri",True,NYA,,0,,0,36,6784,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,56838,"One Room, Hiatari Futsuu, Tenshi-tsuki.",True,NYA,,0,,0,57,10842,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,56923,Lv2 kara Cheat datta Motoyuusha Kouho no Mattari Isekai Life,True,NYA,,0,,0,101,16232,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,56980,Karasu wa Aruji wo Erabanai,True,NYA,,0,,0,10,4245,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,57031,Vampire Dormitory,True,NYA,,0,,0,57,10514,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,57100,The New Gate,False,NYA,,0,,0,25,6921,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,57391,Astro Note,True,NYA,,0,,0,14,5575,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,57614,Shadowverse Flame: Arc-hen,False,NYA,,0,,0,2,701,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,57623,Nijiyon Animation 2,False,NYA,,0,,0,4,2595,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,57798,Shinkalion: Change the World,False,NYA,,0,,0,3,623,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,57946,Himitsu no AiPri,False,NYA,,0,,0,3,787,0,0,,,,,,
+-4,2024-03-03T23:01:00Z,58080,Kenka Dokugaku,True,NYA,,0,,0,25,3673,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,39894,Hibike! Euphonium 3,True,NYA,,0,,0,131,34140,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,48418,"Maou Gakuin no Futekigousha II: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou Part 2",True,NYA,,0,,0,922,95836,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,49458,Kono Subarashii Sekai ni Shukufuku wo! 3,False,NYA,,0,,0,3091,243327,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,50713,Mahouka Koukou no Rettousei 3rd Season,True,NYA,,0,,0,150,45716,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,50869,Kami wa Game ni Ueteiru.,True,NYA,,0,,0,57,19534,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,51122,Ookami to Koushinryou: Merchant Meets the Wise Wolf,True,NYA,,0,,0,240,45396,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,51461,Tonari no Youkai-san,True,NYA,,0,,0,9,3620,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,51859,Touken Ranbu Kai: Kyoden Moyuru Honnouji,False,NYA,,0,,0,11,4315,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,52196,Date A Live V,True,NYA,,0,,0,647,59444,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,52405,Highspeed Etoile,True,NYA,,0,,0,42,7477,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,52588,Kaijuu 8-gou,True,NYA,,0,,0,538,81336,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,53356,Shuumatsu Train Doko e Iku?,True,NYA,,0,,0,6,5480,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,53407,Bartender: Kami no Glass,True,NYA,,0,,0,66,21152,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,53410,Yuru Camp△ Season 3,True,NYA,,0,,0,199,41137,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,53434,"Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?",True,NYA,,0,,0,82,17954,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,53516,"Tensei shitara Dainana Ouji Datta node, Kimama ni Majutsu wo Kiwamemasu",True,NYA,,0,,0,211,23067,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,53580,Tensei shitara Slime Datta Ken 3rd Season,False,NYA,,0,,0,2120,170103,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,53770,Sentai Daishikkaku,True,NYA,,0,,0,223,31227,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,53835,Unnamed Memory,True,NYA,,0,,0,105,24860,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,53865,Yozakura-san Chi no Daisakusen,True,NYA,,0,,0,98,22274,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,53912,Seiyuu Radio no Uraomote,True,NYA,,0,,0,36,11768,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,54199,Kaii to Otome to Kamikakushi,True,NYA,,0,,0,28,12656,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,54233,Sasayaku You ni Koi wo Utau,True,NYA,,0,,0,324,32363,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,54309,Blue Archive the Animation,True,NYA,,0,,0,200,13477,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,54758,The iDOLM@STER Shiny Colors,False,NYA,,0,,0,41,4968,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,54789,Boku no Hero Academia 7th Season,False,NYA,,0,,0,746,144152,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,54839,Yoru no Kurage wa Oyogenai,True,NYA,,0,,0,27,12708,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,54859,Rinkai!,False,NYA,,0,,0,16,3998,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,54900,Wind Breaker,True,NYA,,0,,0,129,24930,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,55102,Girls Band Cry,True,NYA,,0,,0,33,7669,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,55194,Ooi! Tonbo,False,NYA,,0,,0,7,2165,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,55265,"Tensei Kizoku, Kantei Skill de Nariagaru",True,NYA,,0,,0,47,15685,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,55597,Hananoi-kun to Koi no Yamai,True,NYA,,0,,0,142,27345,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,55701,Kimetsu no Yaiba: Hashira Geiko-hen,False,PRE,,2464,,49,1441,187845,32,32,,,,,,
+-3,2024-03-10T23:00:00Z,55717,Dekisokonai to Yobareta Motoeiyuu wa Jikka kara Tsuihou sareta node Sukikatte ni Ikiru Koto ni Shita,False,NYA,,0,,0,34,9724,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,55855,Kuroshitsuji: Kishuku Gakkou-hen,True,NYA,,0,,0,203,31019,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,55877,Henjin no Salad Bowl,True,NYA,,0,,0,7,6055,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,55888,Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2,False,NYA,,0,,0,724,144127,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,55911,The Fable,False,NYA,,0,,0,43,12009,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,56165,Boukyaku Battery (TV),False,NYA,,0,,0,16,4990,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,56230,Jiisan Baasan Wakagaeru,True,NYA,,0,,0,79,17854,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,56690,Re:Monster,True,NYA,,0,,0,47,10208,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,56738,Shinigami Bocchan to Kuro Maid 3rd Season,True,NYA,,0,,0,33,18130,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,56768,"Tadaima, Okaeri",True,NYA,,0,,0,39,7381,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,56838,"One Room, Hiatari Futsuu, Tenshi-tsuki.",True,NYA,,0,,0,60,11384,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,56923,Lv2 kara Cheat datta Motoyuusha Kouho no Mattari Isekai Life,True,NYA,,0,,0,111,17560,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,56980,Karasu wa Aruji wo Erabanai,True,NYA,,0,,0,10,4780,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,57031,Vampire Dormitory,True,NYA,,0,,0,59,11283,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,57100,The New Gate,False,NYA,,0,,0,31,8516,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,57391,Astro Note,True,NYA,,0,,0,16,6256,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,57614,Shadowverse Flame: Arc-hen,False,NYA,,0,,0,3,735,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,57623,Nijiyon Animation 2,False,NYA,,0,,0,4,2671,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,57798,Shinkalion: Change the World,False,NYA,,0,,0,4,745,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,57946,Himitsu no AiPri,False,NYA,,0,,0,3,825,0,0,,,,,,
+-3,2024-03-10T23:00:00Z,58080,Kenka Dokugaku,True,NYA,,0,,0,31,4435,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,39894,Hibike! Euphonium 3,True,NYA,,0,,0,137,35000,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,48418,"Maou Gakuin no Futekigousha II: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou Part 2",True,NYA,,0,,0,932,97674,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,49458,Kono Subarashii Sekai ni Shukufuku wo! 3,False,NYA,,0,,0,3145,246714,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,50713,Mahouka Koukou no Rettousei 3rd Season,True,NYA,,0,,0,158,47500,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,50869,Kami wa Game ni Ueteiru.,True,NYA,,0,,0,61,20906,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,51122,Ookami to Koushinryou: Merchant Meets the Wise Wolf,True,NYA,,0,,0,255,48606,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,51461,Tonari no Youkai-san,True,NYA,,0,,0,10,3994,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,51859,Touken Ranbu Kai: Kyoden Moyuru Honnouji,False,NYA,,0,,0,13,4733,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,52196,Date A Live V,True,NYA,,0,,0,662,60557,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,52405,Highspeed Etoile,True,NYA,,0,,0,44,7827,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,52588,Kaijuu 8-gou,True,NYA,,0,,0,553,84909,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,53356,Shuumatsu Train Doko e Iku?,True,NYA,,0,,0,8,6363,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,53407,Bartender: Kami no Glass,True,NYA,,0,,0,75,22946,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,53410,Yuru Camp△ Season 3,True,NYA,,0,,0,207,42220,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,53434,"Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?",True,NYA,,0,,0,88,19697,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,53516,"Tensei shitara Dainana Ouji Datta node, Kimama ni Majutsu wo Kiwamemasu",True,NYA,,0,,0,218,24332,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,53580,Tensei shitara Slime Datta Ken 3rd Season,False,NYA,,0,,0,2182,173291,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,53770,Sentai Daishikkaku,True,NYA,,0,,0,228,32687,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,53835,Unnamed Memory,True,NYA,,0,,0,109,26507,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,53865,Yozakura-san Chi no Daisakusen,True,NYA,,0,,0,104,23838,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,53912,Seiyuu Radio no Uraomote,True,NYA,,0,,0,39,12868,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,54199,Kaii to Otome to Kamikakushi,True,NYA,,0,,0,34,14056,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,54233,Sasayaku You ni Koi wo Utau,True,NYA,,0,,0,335,33964,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,54309,Blue Archive the Animation,True,NYA,,0,,0,216,14782,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,54758,The iDOLM@STER Shiny Colors,False,NYA,,0,,0,42,5123,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,54789,Boku no Hero Academia 7th Season,False,NYA,,0,,0,778,147160,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,54839,Yoru no Kurage wa Oyogenai,True,NYA,,0,,0,30,13805,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,54859,Rinkai!,False,NYA,,0,,0,16,4179,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,54900,Wind Breaker,True,NYA,,0,,0,140,27139,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,55102,Girls Band Cry,True,NYA,,0,,0,34,8385,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,55194,Ooi! Tonbo,False,NYA,,0,,0,8,2378,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,55265,"Tensei Kizoku, Kantei Skill de Nariagaru",True,NYA,,0,,0,48,16846,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,55597,Hananoi-kun to Koi no Yamai,True,NYA,,0,,0,149,29462,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,55701,Kimetsu no Yaiba: Hashira Geiko-hen,False,PRE,,2858,,56,1503,193071,36,36,,,,,,
+-2,2024-03-17T23:00:00Z,55717,Dekisokonai to Yobareta Motoeiyuu wa Jikka kara Tsuihou sareta node Sukikatte ni Ikiru Koto ni Shita,False,NYA,,0,,0,38,11223,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,55855,Kuroshitsuji: Kishuku Gakkou-hen,True,NYA,,0,,0,209,32280,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,55877,Henjin no Salad Bowl,True,NYA,,0,,0,7,6666,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,55888,Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2,False,NYA,,0,,0,769,148612,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,55911,The Fable,False,NYA,,0,,0,47,13018,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,56165,Boukyaku Battery (TV),False,NYA,,0,,0,16,5442,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,56230,Jiisan Baasan Wakagaeru,True,NYA,,0,,0,95,20499,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,56690,Re:Monster,True,NYA,,0,,0,51,11665,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,56738,Shinigami Bocchan to Kuro Maid 3rd Season,True,NYA,,0,,0,35,18855,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,56768,"Tadaima, Okaeri",True,NYA,,0,,0,48,8162,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,56838,"One Room, Hiatari Futsuu, Tenshi-tsuki.",True,NYA,,0,,0,63,12236,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,56923,Lv2 kara Cheat datta Motoyuusha Kouho no Mattari Isekai Life,True,NYA,,0,,0,116,19119,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,56980,Karasu wa Aruji wo Erabanai,True,NYA,,0,,0,13,5332,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,57031,Vampire Dormitory,True,NYA,,0,,0,63,12046,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,57100,The New Gate,False,NYA,,0,,0,41,10445,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,57391,Astro Note,True,NYA,,0,,0,16,7109,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,57614,Shadowverse Flame: Arc-hen,False,NYA,,0,,0,3,769,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,57623,Nijiyon Animation 2,False,NYA,,0,,0,4,2751,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,57798,Shinkalion: Change the World,False,NYA,,0,,0,5,895,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,57946,Himitsu no AiPri,False,NYA,,0,,0,3,895,0,0,,,,,,
+-2,2024-03-17T23:00:00Z,58080,Kenka Dokugaku,True,NYA,,0,,0,39,5666,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,39894,Hibike! Euphonium 3,True,NYA,,0,,0,144,37113,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,48418,"Maou Gakuin no Futekigousha II: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou Part 2",True,NYA,,0,,0,949,103194,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,49458,Kono Subarashii Sekai ni Shukufuku wo! 3,False,NYA,,0,,0,3229,256889,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,50713,Mahouka Koukou no Rettousei 3rd Season,True,NYA,,0,,0,178,52914,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,50869,Kami wa Game ni Ueteiru.,True,NYA,,0,,0,71,23985,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,51122,Ookami to Koushinryou: Merchant Meets the Wise Wolf,True,NYA,,0,,0,276,58134,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,51461,Tonari no Youkai-san,True,NYA,,0,,0,12,4929,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,51859,Touken Ranbu Kai: Kyoden Moyuru Honnouji,False,NYA,,0,,0,15,5688,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,52196,Date A Live V,True,NYA,,0,,0,688,64111,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,52405,Highspeed Etoile,True,NYA,,0,,0,45,8586,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,52588,Kaijuu 8-gou,True,NYA,,0,,0,572,94749,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,53356,Shuumatsu Train Doko e Iku?,True,NYA,,0,,0,11,8324,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,53407,Bartender: Kami no Glass,True,NYA,,0,,0,85,26879,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,53410,Yuru Camp△ Season 3,True,NYA,,0,,0,215,45072,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,53434,"Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?",True,NYA,,0,,0,107,24091,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,53516,"Tensei shitara Dainana Ouji Datta node, Kimama ni Majutsu wo Kiwamemasu",True,NYA,,0,,0,235,27866,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,53580,Tensei shitara Slime Datta Ken 3rd Season,False,NYA,,0,,0,2281,182193,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,53770,Sentai Daishikkaku,True,NYA,,0,,0,244,37196,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,53835,Unnamed Memory,True,NYA,,0,,0,117,30960,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,53865,Yozakura-san Chi no Daisakusen,True,NYA,,0,,0,114,27827,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,53912,Seiyuu Radio no Uraomote,True,NYA,,0,,0,44,15269,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,54199,Kaii to Otome to Kamikakushi,True,NYA,,0,,0,44,17415,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,54233,Sasayaku You ni Koi wo Utau,True,NYA,,0,,0,352,38544,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,54309,Blue Archive the Animation,True,NYA,,0,,0,254,17684,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,54758,The iDOLM@STER Shiny Colors,False,NYA,,0,,0,42,5373,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,54789,Boku no Hero Academia 7th Season,False,NYA,,0,,0,827,154890,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,54839,Yoru no Kurage wa Oyogenai,True,NYA,,0,,0,31,16219,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,54859,Rinkai!,False,NYA,,0,,0,18,4611,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,54900,Wind Breaker,True,NYA,,0,,0,161,32900,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,55102,Girls Band Cry,True,NYA,,0,,0,36,9953,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,55194,Ooi! Tonbo,False,NYA,,0,,0,9,2896,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,55265,"Tensei Kizoku, Kantei Skill de Nariagaru",True,NYA,,0,,0,56,19722,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,55597,Hananoi-kun to Koi no Yamai,True,NYA,,0,,0,166,34588,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,55701,Kimetsu no Yaiba: Hashira Geiko-hen,False,PRE,,4206,,76,1621,206105,36,36,,,,,,
+-1,2024-03-24T23:01:00Z,55717,Dekisokonai to Yobareta Motoeiyuu wa Jikka kara Tsuihou sareta node Sukikatte ni Ikiru Koto ni Shita,False,NYA,,0,,0,51,14853,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,55855,Kuroshitsuji: Kishuku Gakkou-hen,True,NYA,,0,,0,224,35547,1,1,,,,,,
+-1,2024-03-24T23:01:00Z,55877,Henjin no Salad Bowl,True,NYA,,0,,0,9,8229,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,55888,Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2,False,NYA,,0,,0,850,161260,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,55911,The Fable,False,NYA,,0,,0,56,15467,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,56165,Boukyaku Battery (TV),False,NYA,,0,,0,17,6458,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,56230,Jiisan Baasan Wakagaeru,True,NYA,,0,,0,117,26549,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,56690,Re:Monster,True,NYA,,0,,0,58,15146,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,56738,Shinigami Bocchan to Kuro Maid 3rd Season,True,NYA,,0,,0,40,20868,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,56768,"Tadaima, Okaeri",True,NYA,,0,,0,57,9930,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,56838,"One Room, Hiatari Futsuu, Tenshi-tsuki.",True,NYA,,0,,0,76,14060,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,56923,Lv2 kara Cheat datta Motoyuusha Kouho no Mattari Isekai Life,True,NYA,,0,,0,125,23241,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,56980,Karasu wa Aruji wo Erabanai,True,NYA,,0,,0,15,6749,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,57031,Vampire Dormitory,True,NYA,,0,,0,69,13480,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,57100,The New Gate,False,NYA,,0,,0,49,14647,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,57391,Astro Note,True,NYA,,0,,0,18,8736,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,57614,Shadowverse Flame: Arc-hen,False,NYA,,0,,0,3,875,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,57623,Nijiyon Animation 2,False,NYA,,0,,0,4,2950,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,57798,Shinkalion: Change the World,False,NYA,,0,,0,7,1293,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,57946,Himitsu no AiPri,False,NYA,,0,,0,3,989,0,0,,,,,,
+-1,2024-03-24T23:01:00Z,58080,Kenka Dokugaku,True,NYA,,0,,0,47,8341,0,0,,,,,,
+0,2024-03-31T22:00:00Z,39894,Hibike! Euphonium 3,True,NYA,,0,,0,147,39255,0,0,,,,,,
+0,2024-03-31T22:00:00Z,48418,"Maou Gakuin no Futekigousha II: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou Part 2",True,NYA,,0,,0,973,109061,0,0,,,,,,
+0,2024-03-31T22:00:00Z,49458,Kono Subarashii Sekai ni Shukufuku wo! 3,False,PRE,,1495,,7,3352,269185,41,41,,,,,,
+0,2024-03-31T22:00:00Z,50713,Mahouka Koukou no Rettousei 3rd Season,True,NYA,,0,,0,208,59330,1,1,,,,,,
+0,2024-03-31T22:00:00Z,50869,Kami wa Game ni Ueteiru.,True,NYA,,0,,0,93,29198,17,17,,,,,,
+0,2024-03-31T22:00:00Z,51122,Ookami to Koushinryou: Merchant Meets the Wise Wolf,True,NYA,,0,,0,311,67778,0,0,,,,,,
+0,2024-03-31T22:00:00Z,51461,Tonari no Youkai-san,True,NYA,,0,,0,13,5995,0,0,,,,,,
+0,2024-03-31T22:00:00Z,51859,Touken Ranbu Kai: Kyoden Moyuru Honnouji,False,NYA,,0,,0,19,6590,0,0,,,,,,
+0,2024-03-31T22:00:00Z,52196,Date A Live V,True,NYA,,0,,0,718,67840,0,0,,,,,,
+0,2024-03-31T22:00:00Z,52405,Highspeed Etoile,True,NYA,,0,,0,52,9363,0,0,,,,,,
+0,2024-03-31T22:00:00Z,52588,Kaijuu 8-gou,True,NYA,,0,,0,608,106173,0,0,,,,,,
+0,2024-03-31T22:00:00Z,53356,Shuumatsu Train Doko e Iku?,True,NYA,,0,,0,14,10751,0,0,,,,,,
+0,2024-03-31T22:00:00Z,53407,Bartender: Kami no Glass,True,NYA,,0,,0,96,30398,0,0,,,,,,
+0,2024-03-31T22:00:00Z,53410,Yuru Camp△ Season 3,True,NYA,,0,,0,240,47877,0,0,,,,,,
+0,2024-03-31T22:00:00Z,53434,"Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?",True,NYA,,0,,0,126,29071,0,0,,,,,,
+0,2024-03-31T22:00:00Z,53516,"Tensei shitara Dainana Ouji Datta node, Kimama ni Majutsu wo Kiwamemasu",True,NYA,,0,,0,248,31665,0,0,,,,,,
+0,2024-03-31T22:00:00Z,53580,Tensei shitara Slime Datta Ken 3rd Season,False,NYA,,0,,0,2398,192921,0,0,,,,,,
+0,2024-03-31T22:00:00Z,53770,Sentai Daishikkaku,True,NYA,,0,,0,262,41616,0,0,,,,,,
+0,2024-03-31T22:00:00Z,53835,Unnamed Memory,True,NYA,,0,,0,126,35649,0,0,,,,,,
+0,2024-03-31T22:00:00Z,53865,Yozakura-san Chi no Daisakusen,True,NYA,,0,,0,126,32067,0,0,,,,,,
+0,2024-03-31T22:00:00Z,53912,Seiyuu Radio no Uraomote,True,NYA,,0,,0,59,18100,0,0,,,,,,
+0,2024-03-31T22:00:00Z,54199,Kaii to Otome to Kamikakushi,True,NYA,,0,,0,54,20918,0,0,,,,,,
+0,2024-03-31T22:00:00Z,54233,Sasayaku You ni Koi wo Utau,True,NYA,,0,,0,386,43015,0,0,,,,,,
+0,2024-03-31T22:00:00Z,54309,Blue Archive the Animation,True,NYA,,0,,0,295,20963,0,0,,,,,,
+0,2024-03-31T22:00:00Z,54758,The iDOLM@STER Shiny Colors,False,NYA,,0,,0,42,5652,0,0,,,,,,
+0,2024-03-31T22:00:00Z,54789,Boku no Hero Academia 7th Season,False,NYA,,0,,0,891,163349,0,0,,,,,,
+0,2024-03-31T22:00:00Z,54839,Yoru no Kurage wa Oyogenai,True,NYA,,0,,0,38,18823,0,0,,,,,,
+0,2024-03-31T22:00:00Z,54859,Rinkai!,False,NYA,,0,,0,20,5063,0,0,,,,,,
+0,2024-03-31T22:00:00Z,54900,Wind Breaker,True,NYA,,0,,0,184,38933,0,0,,,,,,
+0,2024-03-31T22:00:00Z,55102,Girls Band Cry,True,NYA,,0,,0,43,11777,0,0,,,,,,
+0,2024-03-31T22:00:00Z,55194,Ooi! Tonbo,False,NYA,,0,,0,9,3527,0,0,,,,,,
+0,2024-03-31T22:00:00Z,55265,"Tensei Kizoku, Kantei Skill de Nariagaru",True,NYA,,0,,0,66,22944,0,0,,,,,,
+0,2024-03-31T22:00:00Z,55597,Hananoi-kun to Koi no Yamai,True,NYA,,0,,0,186,39739,0,0,,,,,,
+0,2024-03-31T22:00:00Z,55701,Kimetsu no Yaiba: Hashira Geiko-hen,False,PRE,,6191,,89,1772,219240,36,36,,,,,,
+0,2024-03-31T22:00:00Z,55717,Dekisokonai to Yobareta Motoeiyuu wa Jikka kara Tsuihou sareta node Sukikatte ni Ikiru Koto ni Shita,False,NYA,,0,,0,57,19733,16,16,,,,,,
+0,2024-03-31T22:00:00Z,55855,Kuroshitsuji: Kishuku Gakkou-hen,True,NYA,,0,,0,247,38604,5,5,,,,,,
+0,2024-03-31T22:00:00Z,55877,Henjin no Salad Bowl,True,NYA,,0,,0,8,9993,0,0,,,,,,
+0,2024-03-31T22:00:00Z,55888,Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2,False,PRE,,1250,,18,926,173726,0,0,,,,,,
+0,2024-03-31T22:00:00Z,55911,The Fable,False,NYA,,0,,0,67,18029,0,0,,,,,,
+0,2024-03-31T22:00:00Z,56165,Boukyaku Battery (TV),False,NYA,,0,,0,20,7498,0,0,,,,,,
+0,2024-03-31T22:00:00Z,56230,Jiisan Baasan Wakagaeru,True,NYA,,0,,0,140,33467,0,0,,,,,,
+0,2024-03-31T22:00:00Z,56690,Re:Monster,True,NYA,,0,,0,67,19171,0,0,,,,,,
+0,2024-03-31T22:00:00Z,56738,Shinigami Bocchan to Kuro Maid 3rd Season,True,NYA,,0,,0,46,22917,0,0,,,,,,
+0,2024-03-31T22:00:00Z,56768,"Tadaima, Okaeri",True,NYA,,0,,0,70,11787,0,0,,,,,,
+0,2024-03-31T22:00:00Z,56838,"One Room, Hiatari Futsuu, Tenshi-tsuki.",True,AIR,7.05,5871,,171,105,13716,47,47,,,,,,
+0,2024-03-31T22:00:00Z,56923,Lv2 kara Cheat datta Motoyuusha Kouho no Mattari Isekai Life,True,NYA,,0,,0,140,27587,0,0,,,,,,
+0,2024-03-31T22:00:00Z,56980,Karasu wa Aruji wo Erabanai,True,NYA,,0,,0,15,8108,0,0,,,,,,
+0,2024-03-31T22:00:00Z,57031,Vampire Dormitory,True,NYA,,0,,0,76,15018,0,0,,,,,,
+0,2024-03-31T22:00:00Z,57100,The New Gate,False,NYA,,0,,0,60,19249,0,0,,,,,,
+0,2024-03-31T22:00:00Z,57391,Astro Note,True,NYA,,0,,0,18,10491,4,4,,,,,,
+0,2024-03-31T22:00:00Z,57614,Shadowverse Flame: Arc-hen,False,NYA,,0,,0,6,967,0,0,,,,,,
+0,2024-03-31T22:00:00Z,57623,Nijiyon Animation 2,False,NYA,,0,,0,4,3142,0,0,,,,,,
+0,2024-03-31T22:00:00Z,57798,Shinkalion: Change the World,False,NYA,,0,,0,8,1725,1,1,,,,,,
+0,2024-03-31T22:00:00Z,57946,Himitsu no AiPri,False,NYA,,0,,0,3,1108,0,0,,,,,,
+0,2024-03-31T22:00:00Z,58080,Kenka Dokugaku,True,NYA,,0,,0,55,11145,0,0,,,,,,
+1,2024-04-07T22:01:00Z,39894,Hibike! Euphonium 3,True,AIR,8.41,5829,,51,167,37511,95,95,2914,2914,0,0,0,0
+1,2024-04-07T22:01:00Z,48418,"Maou Gakuin no Futekigousha II: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou Part 2",True,NYA,,0,,0,1033,115115,0,0,0,0,0,0,0,0
+1,2024-04-07T22:01:00Z,49458,Kono Subarashii Sekai ni Shukufuku wo! 3,False,PRE,,17138,,88,3477,268818,95,95,0,0,0,0,0,0
+1,2024-04-07T22:01:00Z,50713,Mahouka Koukou no Rettousei 3rd Season,True,AIR,7.75,19013,,142,258,53535,58,58,9506,9506,0,0,0,0
+1,2024-04-07T22:01:00Z,50869,Kami wa Game ni Ueteiru.,True,AIR,6.36,17928,,917,120,24151,68,68,8964,8964,0,0,0,0
+1,2024-04-07T22:01:00Z,51122,Ookami to Koushinryou: Merchant Meets the Wise Wolf,True,AIR,8.26,46099,,206,475,56992,263,263,23049,23049,0,0,0,0
+1,2024-04-07T22:01:00Z,51461,Tonari no Youkai-san,True,AIR,6.98,3005,,132,22,6003,33,33,1502,1502,0,0,0,0
+1,2024-04-07T22:01:00Z,51859,Touken Ranbu Kai: Kyoden Moyuru Honnouji,False,AIR,5.89,1206,,237,27,6437,13,13,603,603,0,0,0,0
+1,2024-04-07T22:01:00Z,52196,Date A Live V,True,PRE,,804,,24,744,70951,0,0,0,0,0,0,0,0
+1,2024-04-07T22:01:00Z,52405,Highspeed Etoile,True,AIR,5.27,2539,,547,61,8405,45,45,1269,1269,0,0,0,0
+1,2024-04-07T22:01:00Z,52588,Kaijuu 8-gou,True,NYA,,0,,0,653,119006,0,0,0,0,0,0,0,0
+1,2024-04-07T22:01:00Z,53356,Shuumatsu Train Doko e Iku?,True,AIR,7.21,13594,,347,37,9155,159,159,6797,6797,0,0,0,0
+1,2024-04-07T22:01:00Z,53407,Bartender: Kami no Glass,True,AIR,7.58,20756,,220,129,27130,104,104,10378,10378,0,0,0,0
+1,2024-04-07T22:01:00Z,53410,Yuru Camp△ Season 3,True,AIR,8.50,15065,,81,278,40364,102,102,7532,7532,0,0,0,0
+1,2024-04-07T22:01:00Z,53434,"Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?",True,AIR,7.50,24519,,344,172,26079,131,131,12259,12259,0,0,0,0
+1,2024-04-07T22:01:00Z,53516,"Tensei shitara Dainana Ouji Datta node, Kimama ni Majutsu wo Kiwamemasu",True,AIR,6.84,26485,,738,288,26008,124,124,13242,13242,0,0,0,0
+1,2024-04-07T22:01:00Z,53580,Tensei shitara Slime Datta Ken 3rd Season,False,AIR,8.45,49225,,89,2616,168928,122,122,24612,24612,0,0,0,0
+1,2024-04-07T22:01:00Z,53770,Sentai Daishikkaku,True,AIR,7.35,7837,,100,280,41519,50,50,3918,3918,0,0,0,0
+1,2024-04-07T22:01:00Z,53835,Unnamed Memory,True,PRE,,5830,,74,155,40124,46,46,0,0,0,0,0,0
+1,2024-04-07T22:01:00Z,53865,Yozakura-san Chi no Daisakusen,True,AIR,7.37,6849,,104,151,32230,50,50,3424,3424,0,0,0,0
+1,2024-04-07T22:01:00Z,53912,Seiyuu Radio no Uraomote,True,NYA,,0,,0,62,20683,0,0,0,0,0,0,0,0
+1,2024-04-07T22:01:00Z,54199,Kaii to Otome to Kamikakushi,True,PRE,,1011,,20,61,24295,6,6,0,0,0,0,0,0
+1,2024-04-07T22:01:00Z,54233,Sasayaku You ni Koi wo Utau,True,NYA,,0,,0,418,47004,0,0,0,0,0,0,0,0
+1,2024-04-07T22:01:00Z,54309,Blue Archive the Animation,True,AIR,8.31,3817,,72,437,22133,88,88,1908,1908,0,0,0,0
+1,2024-04-07T22:01:00Z,54758,The iDOLM@STER Shiny Colors,False,AIR,,593,,58,43,5565,4,4,296,296,0,0,0,0
+1,2024-04-07T22:01:00Z,54789,Boku no Hero Academia 7th Season,False,PRE,,986,,11,956,173960,22,22,0,0,0,0,0,0
+1,2024-04-07T22:01:00Z,54839,Yoru no Kurage wa Oyogenai,True,AIR,7.99,12003,,134,70,18312,110,110,6001,6001,0,0,0,0
+1,2024-04-07T22:01:00Z,54859,Rinkai!,False,NYA,,0,,0,21,5470,0,0,0,0,0,0,0,0
+1,2024-04-07T22:01:00Z,54900,Wind Breaker,True,AIR,7.95,36453,,242,307,37679,151,151,18226,18226,0,0,0,0
+1,2024-04-07T22:01:00Z,55102,Girls Band Cry,True,AIR,7.56,5347,,140,63,11919,80,80,2673,2673,0,0,0,0
+1,2024-04-07T22:01:00Z,55194,Ooi! Tonbo,False,AIR,6.53,1767,,111,13,3282,26,26,883,883,0,0,0,0
+1,2024-04-07T22:01:00Z,55265,"Tensei Kizoku, Kantei Skill de Nariagaru",True,AIR,7.09,9439,,125,88,25935,41,41,4719,4719,0,0,0,0
+1,2024-04-07T22:01:00Z,55597,Hananoi-kun to Koi no Yamai,True,AIR,7.27,20384,,469,240,34305,103,103,10192,10192,0,0,0,0
+1,2024-04-07T22:01:00Z,55701,Kimetsu no Yaiba: Hashira Geiko-hen,False,PRE,,10271,,119,1933,231307,38,38,0,0,0,0,0,0
+1,2024-04-07T22:01:00Z,55717,Dekisokonai to Yobareta Motoeiyuu wa Jikka kara Tsuihou sareta node Sukikatte ni Ikiru Koto ni Shita,False,AIR,5.45,15664,,2043,79,15932,118,118,7832,7832,0,0,0,0
+1,2024-04-07T22:01:00Z,55855,Kuroshitsuji: Kishuku Gakkou-hen,True,PRE,,879,,36,271,41340,5,5,0,0,0,0,0,0
+1,2024-04-07T22:01:00Z,55877,Henjin no Salad Bowl,True,AIR,7.13,10133,,215,21,8696,66,66,5066,5066,0,0,0,0
+1,2024-04-07T22:01:00Z,55888,Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2,False,AIR,8.47,27682,,90,1048,167926,77,77,13841,13841,0,0,0,0
+1,2024-04-07T22:01:00Z,55911,The Fable,False,AIR,6.78,5937,,180,80,17167,58,58,2968,2968,0,0,0,0
+1,2024-04-07T22:01:00Z,56165,Boukyaku Battery (TV),False,NYA,,0,,0,24,8760,0,0,0,0,0,0,0,0
+1,2024-04-07T22:01:00Z,56230,Jiisan Baasan Wakagaeru,True,AIR,7.16,6540,,220,173,37366,45,45,3270,3270,0,0,0,0
+1,2024-04-07T22:01:00Z,56690,Re:Monster,True,AIR,7.27,26197,,388,116,16410,95,95,13098,13098,0,0,0,0
+1,2024-04-07T22:01:00Z,56738,Shinigami Bocchan to Kuro Maid 3rd Season,True,AIR,7.44,3435,,37,57,22688,13,13,1717,1717,0,0,0,0
+1,2024-04-07T22:01:00Z,56768,"Tadaima, Okaeri",True,NYA,,0,,0,78,13600,0,0,0,0,0,0,0,0
+1,2024-04-07T22:01:00Z,56838,"One Room, Hiatari Futsuu, Tenshi-tsuki.",True,AIR,7.09,15102,,606,142,13760,122,122,7551,7551,0,0,0,0
+1,2024-04-07T22:01:00Z,56923,Lv2 kara Cheat datta Motoyuusha Kouho no Mattari Isekai Life,True,PRE,,7412,,108,174,31565,47,47,0,0,0,0,0,0
+1,2024-04-07T22:01:00Z,56980,Karasu wa Aruji wo Erabanai,True,AIR,,991,,28,21,8830,12,12,495,495,0,0,0,0
+1,2024-04-07T22:01:00Z,57031,Vampire Dormitory,True,AIR,6.27,2501,,139,94,14919,20,20,1250,1250,0,0,0,0
+1,2024-04-07T22:01:00Z,57100,The New Gate,False,NYA,,0,,0,78,23998,0,0,0,0,0,0,0,0
+1,2024-04-07T22:01:00Z,57391,Astro Note,True,AIR,6.61,5621,,343,23,9414,61,61,2810,2810,0,0,0,0
+1,2024-04-07T22:01:00Z,57614,Shadowverse Flame: Arc-hen,False,NYA,,0,,0,6,1061,0,0,0,0,0,0,0,0
+1,2024-04-07T22:01:00Z,57623,Nijiyon Animation 2,False,AIR,6.85,1596,,53,5,2312,9,9,798,798,0,0,0,0
+1,2024-04-07T22:01:00Z,57798,Shinkalion: Change the World,False,AIR,,132,,9,14,2110,4,4,66,66,0,0,0,0
+1,2024-04-07T22:01:00Z,57946,Himitsu no AiPri,False,AIR,,98,,18,6,1144,9,9,49,49,0,0,0,0
+1,2024-04-07T22:01:00Z,58080,Kenka Dokugaku,True,NYA,,0,,0,76,13919,0,0,0,0,0,0,0,0
+2,2024-04-14T22:01:00Z,39894,Hibike! Euphonium 3,True,AIR,8.57,12947,,108,193,34554,143,143,13961,3236,10725,0,0,0
+2,2024-04-14T22:01:00Z,48418,"Maou Gakuin no Futekigousha II: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou Part 2",True,AIR,7.59,14333,,198,1082,107806,45,45,6958,3583,3375,0,0,0
+2,2024-04-14T22:01:00Z,49458,Kono Subarashii Sekai ni Shukufuku wo! 3,False,AIR,8.55,70250,,240,3615,235328,235,235,35187,17562,17625,0,0,0
+2,2024-04-14T22:01:00Z,50713,Mahouka Koukou no Rettousei 3rd Season,True,AIR,7.67,28467,,336,282,51310,123,123,16341,7116,9225,0,0,0
+2,2024-04-14T22:01:00Z,50869,Kami wa Game ni Ueteiru.,True,AIR,6.22,22974,,2024,129,23488,125,125,15118,5743,9375,0,0,0
+2,2024-04-14T22:01:00Z,51122,Ookami to Koushinryou: Merchant Meets the Wise Wolf,True,AIR,8.24,61188,,477,555,57520,388,388,44397,15297,29100,0,0,0
+2,2024-04-14T22:01:00Z,51461,Tonari no Youkai-san,True,AIR,7.05,5707,,328,27,5823,65,65,6301,1426,4875,0,0,0
+2,2024-04-14T22:01:00Z,51859,Touken Ranbu Kai: Kyoden Moyuru Honnouji,False,AIR,5.76,1558,,382,29,6452,18,18,1739,389,1350,0,0,0
+2,2024-04-14T22:01:00Z,52196,Date A Live V,True,AIR,8.10,17022,,171,799,61051,57,57,8530,4255,4275,0,0,0
+2,2024-04-14T22:01:00Z,52405,Highspeed Etoile,True,AIR,5.03,3386,,1038,65,8036,79,79,6771,846,5925,0,0,0
+2,2024-04-14T22:01:00Z,52588,Kaijuu 8-gou,True,AIR,8.21,40223,,83,749,105898,190,190,24305,10055,14250,0,0,0
+2,2024-04-14T22:01:00Z,53356,Shuumatsu Train Doko e Iku?,True,AIR,7.33,18176,,627,53,10037,267,267,24569,4544,20025,0,0,0
+2,2024-04-14T22:01:00Z,53407,Bartender: Kami no Glass,True,AIR,7.63,29949,,499,159,27436,174,174,20537,7487,13050,0,0,0
+2,2024-04-14T22:01:00Z,53410,Yuru Camp△ Season 3,True,AIR,8.46,21074,,164,303,38645,178,178,18618,5268,13350,0,0,0
+2,2024-04-14T22:01:00Z,53434,"Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?",True,AIR,7.57,36852,,605,207,26957,207,207,24738,9213,15525,0,0,0
+2,2024-04-14T22:01:00Z,53516,"Tensei shitara Dainana Ouji Datta node, Kimama ni Majutsu wo Kiwamemasu",True,AIR,6.87,36153,,1289,314,25927,202,202,24188,9038,15150,0,0,0
+2,2024-04-14T22:01:00Z,53580,Tensei shitara Slime Datta Ken 3rd Season,False,AIR,8.41,81968,,217,2734,152741,216,216,36692,20492,16200,0,0,0
+2,2024-04-14T22:01:00Z,53770,Sentai Daishikkaku,True,AIR,7.47,24461,,347,324,37738,137,137,16390,6115,10275,0,0,0
+2,2024-04-14T22:01:00Z,53835,Unnamed Memory,True,AIR,7.42,25317,,326,183,34582,105,105,14204,6329,7875,0,0,0
+2,2024-04-14T22:01:00Z,53865,Yozakura-san Chi no Daisakusen,True,AIR,7.39,20902,,532,188,28760,112,112,13625,5225,8400,0,0,0
+2,2024-04-14T22:01:00Z,53912,Seiyuu Radio no Uraomote,True,AIR,7.08,11026,,359,83,16515,73,73,8231,2756,5475,0,0,0
+2,2024-04-14T22:01:00Z,54199,Kaii to Otome to Kamikakushi,True,AIR,7.19,15982,,321,92,21372,105,105,11870,3995,7875,0,0,0
+2,2024-04-14T22:01:00Z,54233,Sasayaku You ni Koi wo Utau,True,AIR,7.91,11522,,191,474,42135,80,80,8880,2880,6000,0,0,0
+2,2024-04-14T22:01:00Z,54309,Blue Archive the Animation,True,AIR,7.89,17303,,654,710,18641,202,202,19475,4325,15150,0,0,0
+2,2024-04-14T22:01:00Z,54758,The iDOLM@STER Shiny Colors,False,AIR,6.52,1596,,155,47,5095,27,27,2424,399,2025,0,0,0
+2,2024-04-14T22:01:00Z,54789,Boku no Hero Academia 7th Season,False,NYA,,0,,0,1009,182155,22,22,0,0,0,0,0,0
+2,2024-04-14T22:01:00Z,54839,Yoru no Kurage wa Oyogenai,True,AIR,8.05,23638,,344,113,18902,208,208,21509,5909,15600,0,0,0
+2,2024-04-14T22:01:00Z,54859,Rinkai!,False,AIR,5.63,1480,,335,22,4512,32,32,2770,370,2400,0,0,0
+2,2024-04-14T22:01:00Z,54900,Wind Breaker,True,AIR,7.95,61247,,592,423,40231,265,265,35186,15311,19875,0,0,0
+2,2024-04-14T22:01:00Z,55102,Girls Band Cry,True,AIR,7.73,10129,,346,100,12434,145,145,13407,2532,10875,0,0,0
+2,2024-04-14T22:01:00Z,55194,Ooi! Tonbo,False,AIR,6.62,2887,,275,16,3040,50,50,4471,721,3750,0,0,0
+2,2024-04-14T22:01:00Z,55265,"Tensei Kizoku, Kantei Skill de Nariagaru",True,AIR,7.18,24200,,384,101,21936,81,81,12125,6050,6075,0,0,0
+2,2024-04-14T22:01:00Z,55597,Hananoi-kun to Koi no Yamai,True,AIR,7.17,29298,,1125,258,33267,200,200,22324,7324,15000,0,0,0
+2,2024-04-14T22:01:00Z,55701,Kimetsu no Yaiba: Hashira Geiko-hen,False,PRE,,12984,,152,2027,239210,40,40,0,0,0,0,0,0
+2,2024-04-14T22:01:00Z,55717,Dekisokonai to Yobareta Motoeiyuu wa Jikka kara Tsuihou sareta node Sukikatte ni Ikiru Koto ni Shita,False,AIR,5.27,19621,,3334,89,15860,153,153,16380,4905,11475,0,0,0
+2,2024-04-14T22:01:00Z,55855,Kuroshitsuji: Kishuku Gakkou-hen,True,AIR,8.02,7781,,125,324,38456,41,41,5020,1945,3075,0,0,0
+2,2024-04-14T22:01:00Z,55877,Henjin no Salad Bowl,True,AIR,7.19,14885,,427,30,9508,128,128,13321,3721,9600,0,0,0
+2,2024-04-14T22:01:00Z,55888,Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2,False,AIR,8.38,90196,,244,1171,135104,233,233,40024,22549,17475,0,0,0
+2,2024-04-14T22:01:00Z,55911,The Fable,False,AIR,6.88,11469,,499,90,15420,105,105,10742,2867,7875,0,0,0
+2,2024-04-14T22:01:00Z,56165,Boukyaku Battery (TV),False,AIR,6.82,6003,,284,29,7080,52,52,5400,1500,3900,0,0,0
+2,2024-04-14T22:01:00Z,56230,Jiisan Baasan Wakagaeru,True,AIR,7.19,28643,,1349,203,32875,151,151,18485,7160,11325,0,0,0
+2,2024-04-14T22:01:00Z,56690,Re:Monster,True,AIR,7.40,37528,,706,149,17286,173,173,22357,9382,12975,0,0,0
+2,2024-04-14T22:01:00Z,56738,Shinigami Bocchan to Kuro Maid 3rd Season,True,AIR,7.67,10052,,111,60,19509,30,30,4763,2513,2250,0,0,0
+2,2024-04-14T22:01:00Z,56768,"Tadaima, Okaeri",True,AIR,7.17,7619,,469,115,10722,50,50,5654,1904,3750,0,0,0
+2,2024-04-14T22:01:00Z,56838,"One Room, Hiatari Futsuu, Tenshi-tsuki.",True,AIR,7.10,19047,,943,164,14250,164,164,17061,4761,12300,0,0,0
+2,2024-04-14T22:01:00Z,56923,Lv2 kara Cheat datta Motoyuusha Kouho no Mattari Isekai Life,True,AIR,7.08,27148,,393,203,25059,89,89,13462,6787,6675,0,0,0
+2,2024-04-14T22:01:00Z,56980,Karasu wa Aruji wo Erabanai,True,AIR,6.91,3482,,189,22,8301,44,44,4170,870,3300,0,0,0
+2,2024-04-14T22:01:00Z,57031,Vampire Dormitory,True,AIR,6.35,8179,,614,111,13068,60,60,6544,2044,4500,0,0,0
+2,2024-04-14T22:01:00Z,57100,The New Gate,False,AIR,6.64,10822,,337,104,22499,66,66,7655,2705,4950,0,0,0
+2,2024-04-14T22:01:00Z,57391,Astro Note,True,AIR,6.54,8389,,694,25,8705,95,95,9222,2097,7125,0,0,0
+2,2024-04-14T22:01:00Z,57614,Shadowverse Flame: Arc-hen,False,AIR,,251,,40,8,958,0,0,62,62,0,0,0,0
+2,2024-04-14T22:01:00Z,57623,Nijiyon Animation 2,False,AIR,6.85,2117,,90,5,2078,16,16,1729,529,1200,0,0,0
+2,2024-04-14T22:01:00Z,57798,Shinkalion: Change the World,False,AIR,6.13,895,,158,16,2066,14,14,1273,223,1050,0,0,0
+2,2024-04-14T22:01:00Z,57946,Himitsu no AiPri,False,AIR,6.33,506,,87,7,979,19,19,1551,126,1425,0,0,0
+2,2024-04-14T22:01:00Z,58080,Kenka Dokugaku,True,AIR,6.87,10748,,396,97,11665,63,63,7412,2687,4725,0,0,0
+3,2024-04-21T22:01:00Z,39894,Hibike! Euphonium 3,True,AIR,8.62,15283,,149,214,34416,48,191,53491,7641,0,45850,0,0
+3,2024-04-21T22:01:00Z,48418,"Maou Gakuin no Futekigousha II: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou Part 2",True,AIR,7.49,22057,,419,1101,104494,35,80,37103,11028,0,26075,0,0
+3,2024-04-21T22:01:00Z,49458,Kono Subarashii Sekai ni Shukufuku wo! 3,False,AIR,8.55,90925,,376,3705,225661,85,320,90087,45462,0,44625,0,0
+3,2024-04-21T22:01:00Z,50713,Mahouka Koukou no Rettousei 3rd Season,True,AIR,7.61,32437,,509,301,51220,59,182,44393,16218,0,28175,0,0
+3,2024-04-21T22:01:00Z,50869,Kami wa Game ni Ueteiru.,True,AIR,6.11,24978,,2899,139,23598,27,152,14414,12489,0,1925,0,0
+3,2024-04-21T22:01:00Z,51122,Ookami to Koushinryou: Merchant Meets the Wise Wolf,True,AIR,8.23,69174,,779,611,58975,106,494,73612,34587,0,39025,0,0
+3,2024-04-21T22:01:00Z,51461,Tonari no Youkai-san,True,AIR,7.03,6591,,512,32,6185,27,92,21320,3295,0,18025,0,0
+3,2024-04-21T22:01:00Z,51859,Touken Ranbu Kai: Kyoden Moyuru Honnouji,False,AIR,5.78,1941,,516,31,6506,8,26,-2880,970,0,-3850,0,0
+3,2024-04-21T22:01:00Z,52196,Date A Live V,True,AIR,8.10,21759,,255,827,59633,38,95,47629,10879,0,36750,0,0
+3,2024-04-21T22:01:00Z,52405,Highspeed Etoile,True,AIR,4.90,3547,,1330,66,7957,21,100,-17477,1773,0,-19250,0,0
+3,2024-04-21T22:01:00Z,52588,Kaijuu 8-gou,True,AIR,8.26,82687,,261,932,95389,229,419,80893,41343,0,39550,0,0
+3,2024-04-21T22:01:00Z,53356,Shuumatsu Train Doko e Iku?,True,AIR,7.37,20866,,829,66,11471,101,368,34408,10433,0,23975,0,0
+3,2024-04-21T22:01:00Z,53407,Bartender: Kami no Glass,True,AIR,7.60,34071,,817,183,28355,73,247,45035,17035,0,28000,0,0
+3,2024-04-21T22:01:00Z,53410,Yuru Camp△ Season 3,True,AIR,8.44,23703,,220,324,38397,70,248,54551,11851,0,42700,0,0
+3,2024-04-21T22:01:00Z,53434,"Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?",True,AIR,7.59,43996,,831,237,28004,70,277,49823,21998,0,27825,0,0
+3,2024-04-21T22:01:00Z,53516,"Tensei shitara Dainana Ouji Datta node, Kimama ni Majutsu wo Kiwamemasu",True,AIR,6.89,42371,,1727,335,26241,70,272,36760,21185,0,15575,0,0
+3,2024-04-21T22:01:00Z,53580,Tensei shitara Slime Datta Ken 3rd Season,False,AIR,8.35,97416,,366,2823,146967,93,309,89833,48708,0,41125,0,0
+3,2024-04-21T22:01:00Z,53770,Sentai Daishikkaku,True,AIR,7.54,32000,,543,353,38726,90,227,42950,16000,0,26950,0,0
+3,2024-04-21T22:01:00Z,53835,Unnamed Memory,True,AIR,7.39,32514,,710,205,34449,63,168,40582,16257,0,24325,0,0
+3,2024-04-21T22:01:00Z,53865,Yozakura-san Chi no Daisakusen,True,AIR,7.34,24996,,947,211,28972,49,161,35948,12498,0,23450,0,0
+3,2024-04-21T22:01:00Z,53912,Seiyuu Radio no Uraomote,True,AIR,7.10,13925,,604,95,16165,36,109,26212,6962,0,19250,0,0
+3,2024-04-21T22:01:00Z,54199,Kaii to Otome to Kamikakushi,True,AIR,7.10,20962,,819,119,22184,57,162,29731,10481,0,19250,0,0
+3,2024-04-21T22:01:00Z,54233,Sasayaku You ni Koi wo Utau,True,AIR,7.88,20536,,476,541,38960,73,153,43168,10268,0,32900,0,0
+3,2024-04-21T22:01:00Z,54309,Blue Archive the Animation,True,AIR,7.73,19949,,1100,757,18671,52,254,40249,9974,0,30275,0,0
+3,2024-04-21T22:01:00Z,54758,The iDOLM@STER Shiny Colors,False,AIR,6.45,2027,,228,49,4924,9,36,8888,1013,0,7875,0,0
+3,2024-04-21T22:01:00Z,54789,Boku no Hero Academia 7th Season,False,NYA,,0,,0,1059,187116,0,22,0,0,0,0,0,0
+3,2024-04-21T22:01:00Z,54839,Yoru no Kurage wa Oyogenai,True,AIR,8.08,28668,,531,151,20781,85,293,50734,14334,0,36400,0,0
+3,2024-04-21T22:01:00Z,54859,Rinkai!,False,AIR,5.75,1689,,450,24,4413,12,44,-3531,844,0,-4375,0,0
+3,2024-04-21T22:01:00Z,54900,Wind Breaker,True,AIR,7.92,75828,,1057,525,43003,94,359,71514,37914,0,33600,0,0
+3,2024-04-21T22:01:00Z,55102,Girls Band Cry,True,AIR,7.75,12295,,499,117,13177,59,204,36772,6147,0,30625,0,0
+3,2024-04-21T22:01:00Z,55194,Ooi! Tonbo,False,AIR,6.63,3223,,408,18,3036,15,65,12636,1611,0,11025,0,0
+3,2024-04-21T22:01:00Z,55265,"Tensei Kizoku, Kantei Skill de Nariagaru",True,AIR,7.10,30019,,697,111,21308,46,127,34259,15009,0,19250,0,0
+3,2024-04-21T22:01:00Z,55597,Hananoi-kun to Koi no Yamai,True,AIR,7.10,32980,,1833,285,33444,74,274,35740,16490,0,19250,0,0
+3,2024-04-21T22:01:00Z,55701,Kimetsu no Yaiba: Hashira Geiko-hen,False,PRE,,14373,,179,2125,244683,1,41,0,0,0,0,0,0
+3,2024-04-21T22:01:00Z,55717,Dekisokonai to Yobareta Motoeiyuu wa Jikka kara Tsuihou sareta node Sukikatte ni Ikiru Koto ni Shita,False,AIR,5.12,21114,,4410,97,16040,28,181,-4843,10557,0,-15400,0,0
+3,2024-04-21T22:01:00Z,55855,Kuroshitsuji: Kishuku Gakkou-hen,True,AIR,8.06,14029,,230,354,36455,35,76,43064,7014,0,36050,0,0
+3,2024-04-21T22:01:00Z,55877,Henjin no Salad Bowl,True,AIR,7.20,17117,,685,39,10338,73,201,29558,8558,0,21000,0,0
+3,2024-04-21T22:01:00Z,55888,Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2,False,AIR,8.36,111818,,391,1276,127845,152,385,97209,55909,0,41300,0,0
+3,2024-04-21T22:01:00Z,55911,The Fable,False,AIR,6.92,13360,,789,97,15332,45,150,22780,6680,0,16100,0,0
+3,2024-04-21T22:01:00Z,56165,Boukyaku Battery (TV),False,AIR,6.82,7718,,491,34,7242,30,82,18209,3859,0,14350,0,0
+3,2024-04-21T22:01:00Z,56230,Jiisan Baasan Wakagaeru,True,AIR,7.13,34057,,2149,229,33592,46,197,36803,17028,0,19775,0,0
+3,2024-04-21T22:01:00Z,56690,Re:Monster,True,AIR,7.19,43661,,1490,169,18073,126,299,42655,21830,0,20825,0,0
+3,2024-04-21T22:01:00Z,56738,Shinigami Bocchan to Kuro Maid 3rd Season,True,AIR,7.67,11600,,152,66,19388,14,44,35025,5800,0,29225,0,0
+3,2024-04-21T22:01:00Z,56768,"Tadaima, Okaeri",True,AIR,7.30,9632,,645,139,10671,33,83,27566,4816,0,22750,0,0
+3,2024-04-21T22:01:00Z,56838,"One Room, Hiatari Futsuu, Tenshi-tsuki.",True,AIR,7.10,21168,,1161,176,14964,36,200,29834,10584,0,19250,0,0
+3,2024-04-21T22:01:00Z,56923,Lv2 kara Cheat datta Motoyuusha Kouho no Mattari Isekai Life,True,AIR,7.07,36318,,795,241,25516,70,159,36884,18159,0,18725,0,0
+3,2024-04-21T22:01:00Z,56980,Karasu wa Aruji wo Erabanai,True,AIR,7.05,5956,,351,28,8397,36,80,21353,2978,0,18375,0,0
+3,2024-04-21T22:01:00Z,57031,Vampire Dormitory,True,AIR,6.27,9675,,970,123,13001,23,83,9562,4837,0,4725,0,0
+3,2024-04-21T22:01:00Z,57100,The New Gate,False,AIR,6.70,19706,,706,126,21046,37,103,22103,9853,0,12250,0,0
+3,2024-04-21T22:01:00Z,57391,Astro Note,True,AIR,6.50,9395,,1043,26,8998,35,130,13447,4697,0,8750,0,0
+3,2024-04-21T22:01:00Z,57614,Shadowverse Flame: Arc-hen,False,AIR,,371,,70,8,919,0,0,-104815,185,0,-105000,0,0
+3,2024-04-21T22:01:00Z,57623,Nijiyon Animation 2,False,AIR,6.84,2326,,108,6,2023,12,28,15863,1163,0,14700,0,0
+3,2024-04-21T22:01:00Z,57798,Shinkalion: Change the World,False,AIR,6.03,1030,,222,18,2146,0,14,1040,515,0,525,0,0
+3,2024-04-21T22:01:00Z,57946,Himitsu no AiPri,False,AIR,6.29,610,,125,7,977,5,24,5380,305,0,5075,0,0
+3,2024-04-21T22:01:00Z,58080,Kenka Dokugaku,True,AIR,6.91,14774,,682,107,11636,34,97,23312,7387,0,15925,0,0
+4,2024-04-28T22:00:00Z,39894,Hibike! Euphonium 3,True,AIR,8.64,16784,,175,236,34519,104,247,11296,4196,7800,0,-700,0
+4,2024-04-28T22:00:00Z,48418,"Maou Gakuin no Futekigousha II: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou Part 2",True,AIR,7.45,25563,,647,1146,103488,83,128,10027,6390,6225,0,-2588,0
+4,2024-04-28T22:00:00Z,49458,Kono Subarashii Sekai ni Shukufuku wo! 3,False,AIR,8.53,104088,,533,3804,220472,199,434,38815,26022,14925,0,-2132,0
+4,2024-04-28T22:00:00Z,50713,Mahouka Koukou no Rettousei 3rd Season,True,AIR,7.59,35023,,642,322,51352,111,234,14512,8755,8325,0,-2568,0
+4,2024-04-28T22:00:00Z,50869,Kami wa Game ni Ueteiru.,True,AIR,6.06,25972,,3500,145,23739,55,180,-3382,6493,4125,0,-14000,0
+4,2024-04-28T22:00:00Z,51122,Ookami to Koushinryou: Merchant Meets the Wise Wolf,True,AIR,8.22,73581,,1066,653,60288,184,572,27931,18395,13800,0,-4264,0
+4,2024-04-28T22:00:00Z,51461,Tonari no Youkai-san,True,AIR,7.05,6956,,634,34,6348,51,116,3028,1739,3825,0,-2536,0
+4,2024-04-28T22:00:00Z,51859,Touken Ranbu Kai: Kyoden Moyuru Honnouji,False,AIR,5.79,2104,,582,33,6579,12,30,-902,526,900,0,-2328,0
+4,2024-04-28T22:00:00Z,52196,Date A Live V,True,AIR,8.05,24405,,356,870,59216,97,154,11952,6101,7275,0,-1424,0
+4,2024-04-28T22:00:00Z,52405,Highspeed Etoile,True,AIR,4.85,3608,,1487,67,7989,35,114,-2421,902,2625,0,-5948,0
+4,2024-04-28T22:00:00Z,52588,Kaijuu 8-gou,True,AIR,8.24,104134,,459,1081,93710,426,616,56147,26033,31950,0,-1836,0
+4,2024-04-28T22:00:00Z,53356,Shuumatsu Train Doko e Iku?,True,AIR,7.43,22551,,995,76,12515,193,460,16132,5637,14475,0,-3980,0
+4,2024-04-28T22:00:00Z,53407,Bartender: Kami no Glass,True,AIR,7.56,36436,,1166,197,29180,121,295,13520,9109,9075,0,-4664,0
+4,2024-04-28T22:00:00Z,53410,Yuru Camp△ Season 3,True,AIR,8.44,25299,,285,341,38343,131,309,15009,6324,9825,0,-1140,0
+4,2024-04-28T22:00:00Z,53434,"Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?",True,AIR,7.60,48493,,1008,267,28861,137,344,18366,12123,10275,0,-4032,0
+4,2024-04-28T22:00:00Z,53516,"Tensei shitara Dainana Ouji Datta node, Kimama ni Majutsu wo Kiwamemasu",True,AIR,6.93,46776,,2052,367,26928,141,343,14061,11694,10575,0,-8208,0
+4,2024-04-28T22:00:00Z,53580,Tensei shitara Slime Datta Ken 3rd Season,False,AIR,8.27,107301,,549,2899,143826,204,420,39929,26825,15300,0,-2196,0
+4,2024-04-28T22:00:00Z,53770,Sentai Daishikkaku,True,AIR,7.62,36894,,714,378,39826,203,340,21592,9223,15225,0,-2856,0
+4,2024-04-28T22:00:00Z,53835,Unnamed Memory,True,AIR,7.31,35755,,1192,224,35060,122,227,13320,8938,9150,0,-4768,0
+4,2024-04-28T22:00:00Z,53865,Yozakura-san Chi no Daisakusen,True,AIR,7.31,26999,,1298,218,29415,104,216,9357,6749,7800,0,-5192,0
+4,2024-04-28T22:00:00Z,53912,Seiyuu Radio no Uraomote,True,AIR,7.11,15325,,805,101,16340,88,161,7211,3831,6600,0,-3220,0
+4,2024-04-28T22:00:00Z,54199,Kaii to Otome to Kamikakushi,True,AIR,7.06,23364,,1293,134,23442,108,213,8769,5841,8100,0,-5172,0
+4,2024-04-28T22:00:00Z,54233,Sasayaku You ni Koi wo Utau,True,AIR,7.81,23835,,725,587,38624,137,217,13333,5958,10275,0,-2900,0
+4,2024-04-28T22:00:00Z,54309,Blue Archive the Animation,True,AIR,7.64,21006,,1442,785,18913,98,300,6833,5251,7350,0,-5768,0
+4,2024-04-28T22:00:00Z,54758,The iDOLM@STER Shiny Colors,False,AIR,6.59,2158,,272,49,4887,17,44,726,539,1275,0,-1088,0
+4,2024-04-28T22:00:00Z,54789,Boku no Hero Academia 7th Season,False,NYA,,0,,0,1104,190644,0,22,0,0,0,0,0,0
+4,2024-04-28T22:00:00Z,54839,Yoru no Kurage wa Oyogenai,True,AIR,8.12,31472,,715,196,22143,157,365,16783,7868,11775,0,-2860,0
+4,2024-04-28T22:00:00Z,54859,Rinkai!,False,AIR,5.86,1773,,553,26,4382,22,54,-119,443,1650,0,-2212,0
+4,2024-04-28T22:00:00Z,54900,Wind Breaker,True,AIR,7.90,85632,,1465,601,45104,180,445,29048,21408,13500,0,-5860,0
+4,2024-04-28T22:00:00Z,55102,Girls Band Cry,True,AIR,7.83,13862,,617,139,14262,100,245,8497,3465,7500,0,-2468,0
+4,2024-04-28T22:00:00Z,55194,Ooi! Tonbo,False,AIR,6.68,3425,,485,19,3071,30,80,1166,856,2250,0,-1940,0
+4,2024-04-28T22:00:00Z,55265,"Tensei Kizoku, Kantei Skill de Nariagaru",True,AIR,7.09,33967,,912,117,21397,91,172,11668,8491,6825,0,-3648,0
+4,2024-04-28T22:00:00Z,55597,Hananoi-kun to Koi no Yamai,True,AIR,7.01,34885,,2578,298,33756,142,342,9059,8721,10650,0,-10312,0
+4,2024-04-28T22:00:00Z,55701,Kimetsu no Yaiba: Hashira Geiko-hen,False,PRE,,15276,,192,2207,249019,1,41,0,0,0,0,0,0
+4,2024-04-28T22:00:00Z,55717,Dekisokonai to Yobareta Motoeiyuu wa Jikka kara Tsuihou sareta node Sukikatte ni Ikiru Koto ni Shita,False,AIR,5.07,22140,,5042,102,16228,51,204,-10808,5535,3825,0,-20168,0
+4,2024-04-28T22:00:00Z,55855,Kuroshitsuji: Kishuku Gakkou-hen,True,AIR,8.11,16672,,285,374,36263,64,105,7828,4168,4800,0,-1140,0
+4,2024-04-28T22:00:00Z,55877,Henjin no Salad Bowl,True,AIR,7.21,18315,,875,43,10726,111,239,9403,4578,8325,0,-3500,0
+4,2024-04-28T22:00:00Z,55888,Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2,False,AIR,8.35,125971,,517,1375,123734,302,535,52074,31492,22650,0,-2068,0
+4,2024-04-28T22:00:00Z,55911,The Fable,False,AIR,6.98,14409,,979,103,15445,82,187,5836,3602,6150,0,-3916,0
+4,2024-04-28T22:00:00Z,56165,Boukyaku Battery (TV),False,AIR,6.91,8854,,676,46,7706,67,119,4534,2213,5025,0,-2704,0
+4,2024-04-28T22:00:00Z,56230,Jiisan Baasan Wakagaeru,True,AIR,7.09,36890,,2849,258,34653,90,241,4576,9222,6750,0,-11396,0
+4,2024-04-28T22:00:00Z,56690,Re:Monster,True,AIR,7.09,47580,,1990,180,18584,178,351,17285,11895,13350,0,-7960,0
+4,2024-04-28T22:00:00Z,56738,Shinigami Bocchan to Kuro Maid 3rd Season,True,AIR,7.65,12716,,199,70,19301,29,59,4558,3179,2175,0,-796,0
+4,2024-04-28T22:00:00Z,56768,"Tadaima, Okaeri",True,AIR,7.31,10659,,786,150,10834,58,108,3870,2664,4350,0,-3144,0
+4,2024-04-28T22:00:00Z,56838,"One Room, Hiatari Futsuu, Tenshi-tsuki.",True,AIR,7.11,22405,,1346,188,15503,70,234,5467,5601,5250,0,-5384,0
+4,2024-04-28T22:00:00Z,56923,Lv2 kara Cheat datta Motoyuusha Kouho no Mattari Isekai Life,True,AIR,7.04,42838,,1195,266,26341,130,219,15679,10709,9750,0,-4780,0
+4,2024-04-28T22:00:00Z,56980,Karasu wa Aruji wo Erabanai,True,AIR,7.23,7034,,444,35,8555,56,100,4182,1758,4200,0,-1776,0
+4,2024-04-28T22:00:00Z,57031,Vampire Dormitory,True,AIR,6.20,10717,,1260,135,13064,44,104,939,2679,3300,0,-5040,0
+4,2024-04-28T22:00:00Z,57100,The New Gate,False,AIR,6.70,23772,,975,146,21003,63,129,6768,5943,4725,0,-3900,0
+4,2024-04-28T22:00:00Z,57391,Astro Note,True,AIR,6.48,9786,,1275,31,9127,64,159,2146,2446,4800,0,-5100,0
+4,2024-04-28T22:00:00Z,57614,Shadowverse Flame: Arc-hen,False,AIR,,422,,79,8,926,0,0,-211,105,0,0,-316,0
+4,2024-04-28T22:00:00Z,57623,Nijiyon Animation 2,False,AIR,7.09,2452,,115,6,2003,20,36,1653,613,1500,0,-460,0
+4,2024-04-28T22:00:00Z,57798,Shinkalion: Change the World,False,AIR,5.95,1071,,283,18,2237,0,14,-865,267,0,0,-1132,0
+4,2024-04-28T22:00:00Z,57946,Himitsu no AiPri,False,AIR,6.23,731,,138,9,976,7,26,155,182,525,0,-552,0
+4,2024-04-28T22:00:00Z,58080,Kenka Dokugaku,True,AIR,6.85,16935,,999,115,11938,64,127,5037,4233,4800,0,-3996,0
+5,2024-05-05T22:01:00Z,39894,Hibike! Euphonium 3,True,AIR,8.67,17908,,196,256,34809,71,318,12794,8954,0,0,0,3840
+5,2024-05-05T22:01:00Z,48418,"Maou Gakuin no Futekigousha II: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou Part 2",True,AIR,7.27,27727,,889,658,102716,34,162,23733,13863,0,0,0,9870
+5,2024-05-05T22:01:00Z,49458,Kono Subarashii Sekai ni Shukufuku wo! 3,False,AIR,8.52,114087,,698,3899,217351,121,555,115528,57043,0,0,0,58485
+5,2024-05-05T22:01:00Z,50713,Mahouka Koukou no Rettousei 3rd Season,True,AIR,7.57,37017,,742,337,51653,35,269,23563,18508,0,0,0,5055
+5,2024-05-05T22:01:00Z,50869,Kami wa Game ni Ueteiru.,True,AIR,6.02,26734,,4039,157,23953,20,200,15722,13367,0,0,0,2355
+5,2024-05-05T22:01:00Z,51122,Ookami to Koushinryou: Merchant Meets the Wise Wolf,True,AIR,8.21,77574,,1381,704,62586,82,654,49347,38787,0,0,0,10560
+5,2024-05-05T22:01:00Z,51461,Tonari no Youkai-san,True,AIR,7.04,7243,,751,34,6493,26,142,4131,3621,0,0,0,510
+5,2024-05-05T22:01:00Z,51859,Touken Ranbu Kai: Kyoden Moyuru Honnouji,False,AIR,5.83,2208,,622,33,6645,2,32,1599,1104,0,0,0,495
+5,2024-05-05T22:01:00Z,52196,Date A Live V,True,AIR,8.07,26287,,431,911,59047,55,209,26808,13143,0,0,0,13665
+5,2024-05-05T22:01:00Z,52405,Highspeed Etoile,True,AIR,4.83,3704,,1603,69,8013,18,132,2887,1852,0,0,0,1035
+5,2024-05-05T22:01:00Z,52588,Kaijuu 8-gou,True,AIR,8.25,121121,,676,1239,94184,184,800,79145,60560,0,0,0,18585
+5,2024-05-05T22:01:00Z,53356,Shuumatsu Train Doko e Iku?,True,AIR,7.48,24219,,1124,98,14038,79,539,13579,12109,0,0,0,1470
+5,2024-05-05T22:01:00Z,53407,Bartender: Kami no Glass,True,AIR,7.52,38347,,1518,211,30515,49,344,22338,19173,0,0,0,3165
+5,2024-05-05T22:01:00Z,53410,Yuru Camp△ Season 3,True,AIR,8.45,26501,,334,373,38517,53,362,18845,13250,0,0,0,5595
+5,2024-05-05T22:01:00Z,53434,"Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?",True,AIR,7.57,52321,,1205,306,30078,49,393,30750,26160,0,0,0,4590
+5,2024-05-05T22:01:00Z,53516,"Tensei shitara Dainana Ouji Datta node, Kimama ni Majutsu wo Kiwamemasu",True,AIR,6.94,51105,,2337,406,27870,49,392,31642,25552,0,0,0,6090
+5,2024-05-05T22:01:00Z,53580,Tensei shitara Slime Datta Ken 3rd Season,False,AIR,8.23,115213,,677,2975,141816,116,536,102231,57606,0,0,0,44625
+5,2024-05-05T22:01:00Z,53770,Sentai Daishikkaku,True,AIR,7.64,41733,,900,415,42040,47,387,27091,20866,0,0,0,6225
+5,2024-05-05T22:01:00Z,53835,Unnamed Memory,True,AIR,7.23,38408,,1760,249,36141,44,271,22939,19204,0,0,0,3735
+5,2024-05-05T22:01:00Z,53865,Yozakura-san Chi no Daisakusen,True,AIR,7.29,29216,,1641,231,30521,43,259,18073,14608,0,0,0,3465
+5,2024-05-05T22:01:00Z,53912,Seiyuu Radio no Uraomote,True,AIR,7.17,16638,,937,114,17046,55,216,10029,8319,0,0,0,1710
+5,2024-05-05T22:01:00Z,54199,Kaii to Otome to Kamikakushi,True,AIR,7.03,25376,,1687,153,24708,41,254,14983,12688,0,0,0,2295
+5,2024-05-05T22:01:00Z,54233,Sasayaku You ni Koi wo Utau,True,AIR,7.74,25655,,1031,616,38746,72,289,22067,12827,0,0,0,9240
+5,2024-05-05T22:01:00Z,54309,Blue Archive the Animation,True,AIR,7.58,21780,,1703,817,19450,39,339,23145,10890,0,0,0,12255
+5,2024-05-05T22:01:00Z,54758,The iDOLM@STER Shiny Colors,False,AIR,6.52,2282,,303,49,4901,6,50,1876,1141,0,0,0,735
+5,2024-05-05T22:01:00Z,54789,Boku no Hero Academia 7th Season,False,AIR,8.09,27833,,65,1193,173086,83,105,31811,13916,0,0,0,17895
+5,2024-05-05T22:01:00Z,54839,Yoru no Kurage wa Oyogenai,True,AIR,8.17,35044,,913,267,25802,115,480,21527,17522,0,0,0,4005
+5,2024-05-05T22:01:00Z,54859,Rinkai!,False,AIR,5.89,1873,,634,26,4480,10,64,1326,936,0,0,0,390
+5,2024-05-05T22:01:00Z,54900,Wind Breaker,True,AIR,7.90,94869,,1879,711,48095,102,547,58099,47434,0,0,0,10665
+5,2024-05-05T22:01:00Z,55102,Girls Band Cry,True,AIR,7.93,15431,,709,185,15737,48,293,10490,7715,0,0,0,2775
+5,2024-05-05T22:01:00Z,55194,Ooi! Tonbo,False,AIR,6.74,3583,,546,19,3121,10,90,2076,1791,0,0,0,285
+5,2024-05-05T22:01:00Z,55265,"Tensei Kizoku, Kantei Skill de Nariagaru",True,AIR,7.10,37370,,1123,128,21988,33,205,20605,18685,0,0,0,1920
+5,2024-05-05T22:01:00Z,55597,Hananoi-kun to Koi no Yamai,True,AIR,6.93,36212,,3286,313,34278,63,405,22801,18106,0,0,0,4695
+5,2024-05-05T22:01:00Z,55701,Kimetsu no Yaiba: Hashira Geiko-hen,False,PRE,,16289,,202,2296,253010,0,41,0,0,0,0,0,0
+5,2024-05-05T22:01:00Z,55717,Dekisokonai to Yobareta Motoeiyuu wa Jikka kara Tsuihou sareta node Sukikatte ni Ikiru Koto ni Shita,False,AIR,5.01,23026,,5677,116,16414,21,225,13253,11513,0,0,0,1740
+5,2024-05-05T22:01:00Z,55855,Kuroshitsuji: Kishuku Gakkou-hen,True,AIR,8.12,18784,,337,397,36363,19,124,15347,9392,0,0,0,5955
+5,2024-05-05T22:01:00Z,55877,Henjin no Salad Bowl,True,AIR,7.19,19662,,1097,47,11706,43,282,10536,9831,0,0,0,705
+5,2024-05-05T22:01:00Z,55888,Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2,False,AIR,8.34,136943,,661,1473,121288,160,695,90566,68471,0,0,0,22095
+5,2024-05-05T22:01:00Z,55911,The Fable,False,AIR,7.01,15330,,1176,114,15997,25,212,9375,7665,0,0,0,1710
+5,2024-05-05T22:01:00Z,56165,Boukyaku Battery (TV),False,AIR,6.96,9628,,803,51,7969,24,143,5579,4814,0,0,0,765
+5,2024-05-05T22:01:00Z,56230,Jiisan Baasan Wakagaeru,True,AIR,7.07,38825,,3509,273,35649,43,284,23507,19412,0,0,0,4095
+5,2024-05-05T22:01:00Z,56690,Re:Monster,True,AIR,7.01,50874,,2572,193,19270,43,394,28332,25437,0,0,0,2895
+5,2024-05-05T22:01:00Z,56738,Shinigami Bocchan to Kuro Maid 3rd Season,True,AIR,7.67,13417,,230,77,19498,22,81,7863,6708,0,0,0,1155
+5,2024-05-05T22:01:00Z,56768,"Tadaima, Okaeri",True,AIR,7.34,11451,,892,157,11017,19,127,8080,5725,0,0,0,2355
+5,2024-05-05T22:01:00Z,56838,"One Room, Hiatari Futsuu, Tenshi-tsuki.",True,AIR,7.10,23444,,1546,198,16008,33,267,14692,11722,0,0,0,2970
+5,2024-05-05T22:01:00Z,56923,Lv2 kara Cheat datta Motoyuusha Kouho no Mattari Isekai Life,True,AIR,7.02,48146,,1529,294,27262,41,260,28483,24073,0,0,0,4410
+5,2024-05-05T22:01:00Z,56980,Karasu wa Aruji wo Erabanai,True,AIR,7.34,7803,,505,40,8845,9,109,4501,3901,0,0,0,600
+5,2024-05-05T22:01:00Z,57031,Vampire Dormitory,True,AIR,6.16,11455,,1475,140,13228,18,122,7827,5727,0,0,0,2100
+5,2024-05-05T22:01:00Z,57100,The New Gate,False,AIR,6.70,26864,,1216,163,21513,30,159,15877,13432,0,0,0,2445
+5,2024-05-05T22:01:00Z,57391,Astro Note,True,AIR,6.41,10027,,1491,31,9274,35,194,5478,5013,0,0,0,465
+5,2024-05-05T22:01:00Z,57614,Shadowverse Flame: Arc-hen,False,AIR,6.35,449,,83,8,933,0,0,344,224,0,0,0,120
+5,2024-05-05T22:01:00Z,57623,Nijiyon Animation 2,False,AIR,7.07,2522,,117,8,2019,6,42,1381,1261,0,0,0,120
+5,2024-05-05T22:01:00Z,57798,Shinkalion: Change the World,False,AIR,5.81,1098,,324,20,2306,0,14,849,549,0,0,0,300
+5,2024-05-05T22:01:00Z,57946,Himitsu no AiPri,False,AIR,6.25,820,,151,9,987,4,30,545,410,0,0,0,135
+5,2024-05-05T22:01:00Z,58080,Kenka Dokugaku,True,AIR,6.91,18887,,1265,128,12498,40,167,11363,9443,0,0,0,1920
+6,2024-05-12T22:01:00Z,39894,Hibike! Euphonium 3,True,AIR,8.69,18920,,220,280,35040,135,382,14855,4730,10125,0,0,0
+6,2024-05-12T22:01:00Z,48418,"Maou Gakuin no Futekigousha II: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou Part 2",True,AIR,7.15,29450,,1166,681,102480,70,198,12612,7362,5250,0,0,0
+6,2024-05-12T22:01:00Z,49458,Kono Subarashii Sekai ni Shukufuku wo! 3,False,AIR,8.52,121776,,852,3989,215268,274,708,50994,30444,20550,0,0,0
+6,2024-05-12T22:01:00Z,50713,Mahouka Koukou no Rettousei 3rd Season,True,AIR,7.55,38551,,856,351,51939,71,305,14962,9637,5325,0,0,0
+6,2024-05-12T22:01:00Z,50869,Kami wa Game ni Ueteiru.,True,AIR,5.98,27340,,4484,166,24140,47,227,10360,6835,3525,0,0,0
+6,2024-05-12T22:01:00Z,51122,Ookami to Koushinryou: Merchant Meets the Wise Wolf,True,AIR,8.20,80425,,1659,752,64040,197,769,34881,20106,14775,0,0,0
+6,2024-05-12T22:01:00Z,51461,Tonari no Youkai-san,True,AIR,7.03,7412,,840,36,6672,59,175,6278,1853,4425,0,0,0
+6,2024-05-12T22:01:00Z,51859,Touken Ranbu Kai: Kyoden Moyuru Honnouji,False,AIR,5.82,2274,,662,34,6720,5,35,943,568,375,0,0,0
+6,2024-05-12T22:01:00Z,52196,Date A Live V,True,AIR,8.08,27837,,473,949,59109,123,277,16184,6959,9225,0,0,0
+6,2024-05-12T22:01:00Z,52405,Highspeed Etoile,True,AIR,4.83,3750,,1680,70,8045,32,146,3337,937,2400,0,0,0
+6,2024-05-12T22:01:00Z,52588,Kaijuu 8-gou,True,AIR,8.26,134834,,870,1407,94991,344,960,59508,33708,25800,0,0,0
+6,2024-05-12T22:01:00Z,53356,Shuumatsu Train Doko e Iku?,True,AIR,7.50,25223,,1241,110,14837,160,620,18305,6305,12000,0,0,0
+6,2024-05-12T22:01:00Z,53407,Bartender: Kami no Glass,True,AIR,7.51,39711,,1827,221,31344,109,404,18102,9927,8175,0,0,0
+6,2024-05-12T22:01:00Z,53410,Yuru Camp△ Season 3,True,AIR,8.44,27372,,384,392,38653,132,441,16743,6843,9900,0,0,0
+6,2024-05-12T22:01:00Z,53434,"Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?",True,AIR,7.56,55302,,1404,330,30896,107,451,21850,13825,8025,0,0,0
+6,2024-05-12T22:01:00Z,53516,"Tensei shitara Dainana Ouji Datta node, Kimama ni Majutsu wo Kiwamemasu",True,AIR,6.95,54620,,2585,440,28536,104,447,21455,13655,7800,0,0,0
+6,2024-05-12T22:01:00Z,53580,Tensei shitara Slime Datta Ken 3rd Season,False,AIR,8.10,121570,,875,3056,140292,293,713,52367,30392,21975,0,0,0
+6,2024-05-12T22:01:00Z,53770,Sentai Daishikkaku,True,AIR,7.64,45072,,1031,440,43160,102,442,18918,11268,7650,0,0,0
+6,2024-05-12T22:01:00Z,53835,Unnamed Memory,True,AIR,7.14,39943,,2421,260,36743,104,331,17785,9985,7800,0,0,0
+6,2024-05-12T22:01:00Z,53865,Yozakura-san Chi no Daisakusen,True,AIR,7.30,30733,,1878,246,31290,104,320,15483,7683,7800,0,0,0
+6,2024-05-12T22:01:00Z,53912,Seiyuu Radio no Uraomote,True,AIR,7.20,17558,,1066,117,17405,83,244,10614,4389,6225,0,0,0
+6,2024-05-12T22:01:00Z,54199,Kaii to Otome to Kamikakushi,True,AIR,7.00,26752,,2057,160,25607,71,284,12013,6688,5325,0,0,0
+6,2024-05-12T22:01:00Z,54233,Sasayaku You ni Koi wo Utau,True,AIR,7.67,26717,,1296,644,38964,128,345,16279,6679,9600,0,0,0
+6,2024-05-12T22:01:00Z,54309,Blue Archive the Animation,True,AIR,7.51,22330,,1920,852,19841,77,377,11357,5582,5775,0,0,0
+6,2024-05-12T22:01:00Z,54758,The iDOLM@STER Shiny Colors,False,AIR,6.48,2404,,329,50,4917,10,54,1351,601,750,0,0,0
+6,2024-05-12T22:01:00Z,54789,Boku no Hero Academia 7th Season,False,AIR,8.04,52997,,188,1276,157981,195,217,27874,13249,14625,0,0,0
+6,2024-05-12T22:01:00Z,54839,Yoru no Kurage wa Oyogenai,True,AIR,8.21,37478,,1049,328,27640,219,584,25794,9369,16425,0,0,0
+6,2024-05-12T22:01:00Z,54859,Rinkai!,False,AIR,5.86,1970,,681,27,4532,20,74,1992,492,1500,0,0,0
+6,2024-05-12T22:01:00Z,54900,Wind Breaker,True,AIR,7.90,102470,,2278,817,50108,204,649,40917,25617,15300,0,0,0
+6,2024-05-12T22:01:00Z,55102,Girls Band Cry,True,AIR,7.99,16620,,791,234,16652,85,330,10530,4155,6375,0,0,0
+6,2024-05-12T22:01:00Z,55194,Ooi! Tonbo,False,AIR,6.80,3723,,575,19,3189,20,100,2430,930,1500,0,0,0
+6,2024-05-12T22:01:00Z,55265,"Tensei Kizoku, Kantei Skill de Nariagaru",True,AIR,7.11,40037,,1313,141,22458,66,238,14959,10009,4950,0,0,0
+6,2024-05-12T22:01:00Z,55597,Hananoi-kun to Koi no Yamai,True,AIR,6.89,37160,,3835,327,34620,117,459,18065,9290,8775,0,0,0
+6,2024-05-12T22:01:00Z,55701,Kimetsu no Yaiba: Hashira Geiko-hen,False,AIR,7.95,29554,,221,2420,247097,33,74,9863,7388,2475,0,0,0
+6,2024-05-12T22:01:00Z,55717,Dekisokonai to Yobareta Motoeiyuu wa Jikka kara Tsuihou sareta node Sukikatte ni Ikiru Koto ni Shita,False,AIR,4.97,23650,,6209,127,16593,49,253,9587,5912,3675,0,0,0
+6,2024-05-12T22:01:00Z,55855,Kuroshitsuji: Kishuku Gakkou-hen,True,AIR,8.13,20284,,400,407,36604,46,151,8521,5071,3450,0,0,0
+6,2024-05-12T22:01:00Z,55877,Henjin no Salad Bowl,True,AIR,7.18,20475,,1308,54,12267,75,314,10743,5118,5625,0,0,0
+6,2024-05-12T22:01:00Z,55888,Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2,False,AIR,8.36,146075,,770,1605,119614,367,902,64043,36518,27525,0,0,0
+6,2024-05-12T22:01:00Z,55911,The Fable,False,AIR,7.06,16062,,1319,125,16342,63,250,8740,4015,4725,0,0,0
+6,2024-05-12T22:01:00Z,56165,Boukyaku Battery (TV),False,AIR,7.03,10239,,896,59,8199,45,164,5934,2559,3375,0,0,0
+6,2024-05-12T22:01:00Z,56230,Jiisan Baasan Wakagaeru,True,AIR,7.07,40185,,4034,297,36424,83,324,16271,10046,6225,0,0,0
+6,2024-05-12T22:01:00Z,56690,Re:Monster,True,AIR,6.87,53275,,3375,219,19721,96,447,20518,13318,7200,0,0,0
+6,2024-05-12T22:01:00Z,56738,Shinigami Bocchan to Kuro Maid 3rd Season,True,AIR,7.70,14008,,257,80,19699,42,101,6652,3502,3150,0,0,0
+6,2024-05-12T22:01:00Z,56768,"Tadaima, Okaeri",True,AIR,7.37,11996,,980,165,11194,37,145,5774,2999,2775,0,0,0
+6,2024-05-12T22:01:00Z,56838,"One Room, Hiatari Futsuu, Tenshi-tsuki.",True,AIR,7.10,24238,,1687,214,16438,66,300,11009,6059,4950,0,0,0
+6,2024-05-12T22:01:00Z,56923,Lv2 kara Cheat datta Motoyuusha Kouho no Mattari Isekai Life,True,AIR,7.02,52453,,1781,326,28141,105,324,20988,13113,7875,0,0,0
+6,2024-05-12T22:01:00Z,56980,Karasu wa Aruji wo Erabanai,True,AIR,7.40,8411,,552,50,9128,23,123,3827,2102,1725,0,0,0
+6,2024-05-12T22:01:00Z,57031,Vampire Dormitory,True,AIR,6.19,12028,,1653,145,13477,32,136,5407,3007,2400,0,0,0
+6,2024-05-12T22:01:00Z,57100,The New Gate,False,AIR,6.71,29587,,1409,181,22084,59,188,11821,7396,4425,0,0,0
+6,2024-05-12T22:01:00Z,57391,Astro Note,True,AIR,6.43,10246,,1669,32,9440,62,221,7211,2561,4650,0,0,0
+6,2024-05-12T22:01:00Z,57614,Shadowverse Flame: Arc-hen,False,AIR,6.39,469,,93,8,941,0,0,117,117,0,0,0,0
+6,2024-05-12T22:01:00Z,57623,Nijiyon Animation 2,False,AIR,7.10,2591,,124,8,2021,14,50,1697,647,1050,0,0,0
+6,2024-05-12T22:01:00Z,57798,Shinkalion: Change the World,False,AIR,5.78,1123,,350,21,2414,0,14,280,280,0,0,0,0
+6,2024-05-12T22:01:00Z,57946,Himitsu no AiPri,False,AIR,6.29,905,,156,10,996,6,32,676,226,450,0,0,0
+6,2024-05-12T22:01:00Z,58080,Kenka Dokugaku,True,AIR,6.93,20449,,1450,140,12906,72,199,10512,5112,5400,0,0,0
+7,2024-05-19T22:01:00Z,39894,Hibike! Euphonium 3,True,AIR,8.68,19715,,250,294,35296,65,447,56757,9857,0,46900,0,0
+7,2024-05-19T22:01:00Z,48418,"Maou Gakuin no Futekigousha II: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou Part 2",True,AIR,7.11,31158,,1401,712,102325,36,234,35004,15579,0,19425,0,0
+7,2024-05-19T22:01:00Z,49458,Kono Subarashii Sekai ni Shukufuku wo! 3,False,AIR,8.52,128536,,996,4089,213843,169,877,108368,64268,0,44100,0,0
+7,2024-05-19T22:01:00Z,50713,Mahouka Koukou no Rettousei 3rd Season,True,AIR,7.54,40173,,1020,365,52167,39,344,47036,20086,0,26950,0,0
+7,2024-05-19T22:01:00Z,50869,Kami wa Game ni Ueteiru.,True,AIR,5.96,27834,,4903,179,24319,15,242,13217,13917,0,-700,0,0
+7,2024-05-19T22:01:00Z,51122,Ookami to Koushinryou: Merchant Meets the Wise Wolf,True,AIR,8.20,82740,,1929,791,65313,69,838,79870,41370,0,38500,0,0
+7,2024-05-19T22:01:00Z,51461,Tonari no Youkai-san,True,AIR,7.02,7583,,928,37,6811,19,194,21641,3791,0,17850,0,0
+7,2024-05-19T22:01:00Z,51859,Touken Ranbu Kai: Kyoden Moyuru Honnouji,False,AIR,5.80,2342,,701,35,6805,3,38,-2329,1171,0,-3500,0,0
+7,2024-05-19T22:01:00Z,52196,Date A Live V,True,AIR,8.07,29106,,582,981,59244,58,335,50778,14553,0,36225,0,0
+7,2024-05-19T22:01:00Z,52405,Highspeed Etoile,True,AIR,4.83,3810,,1750,70,8076,9,155,-18570,1905,0,-20475,0,0
+7,2024-05-19T22:01:00Z,52588,Kaijuu 8-gou,True,AIR,8.26,146820,,1077,1554,95848,126,1086,112960,73410,0,39550,0,0
+7,2024-05-19T22:01:00Z,53356,Shuumatsu Train Doko e Iku?,True,AIR,7.54,26070,,1373,119,15714,63,683,39985,13035,0,26950,0,0
+7,2024-05-19T22:01:00Z,53407,Bartender: Kami no Glass,True,AIR,7.49,40805,,2113,243,32041,49,453,46477,20402,0,26075,0,0
+7,2024-05-19T22:01:00Z,53410,Yuru Camp△ Season 3,True,AIR,8.42,28137,,470,407,38841,71,512,56418,14068,0,42350,0,0
+7,2024-05-19T22:01:00Z,53434,"Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?",True,AIR,7.57,57965,,1608,368,31546,49,500,56457,28982,0,27475,0,0
+7,2024-05-19T22:01:00Z,53516,"Tensei shitara Dainana Ouji Datta node, Kimama ni Majutsu wo Kiwamemasu",True,AIR,6.99,57903,,2866,468,29117,50,497,46276,28951,0,17325,0,0
+7,2024-05-19T22:01:00Z,53580,Tensei shitara Slime Datta Ken 3rd Season,False,AIR,8.05,127326,,1058,3121,138998,120,833,99538,63663,0,35875,0,0
+7,2024-05-19T22:01:00Z,53770,Sentai Daishikkaku,True,AIR,7.65,48400,,1232,477,44427,46,488,53075,24200,0,28875,0,0
+7,2024-05-19T22:01:00Z,53835,Unnamed Memory,True,AIR,7.03,41261,,3151,273,37378,73,404,38655,20630,0,18025,0,0
+7,2024-05-19T22:01:00Z,53865,Yozakura-san Chi no Daisakusen,True,AIR,7.29,32193,,2163,257,32232,55,375,38671,16096,0,22575,0,0
+7,2024-05-19T22:01:00Z,53912,Seiyuu Radio no Uraomote,True,AIR,7.18,18166,,1213,123,17718,44,288,29733,9083,0,20650,0,0
+7,2024-05-19T22:01:00Z,54199,Kaii to Otome to Kamikakushi,True,AIR,6.99,28112,,2375,179,26902,38,322,31381,14056,0,17325,0,0
+7,2024-05-19T22:01:00Z,54233,Sasayaku You ni Koi wo Utau,True,AIR,7.63,27555,,1580,667,39165,70,415,42302,13777,0,28525,0,0
+7,2024-05-19T22:01:00Z,54309,Blue Archive the Animation,True,AIR,7.48,22771,,2148,878,20145,29,406,37285,11385,0,25900,0,0
+7,2024-05-19T22:01:00Z,54758,The iDOLM@STER Shiny Colors,False,AIR,6.41,2485,,356,52,4946,6,60,8417,1242,0,7175,0,0
+7,2024-05-19T22:01:00Z,54789,Boku no Hero Academia 7th Season,False,AIR,8.02,69149,,330,1342,150109,101,318,69924,34574,0,35350,0,0
+7,2024-05-19T22:01:00Z,54839,Yoru no Kurage wa Oyogenai,True,AIR,8.23,39453,,1194,373,29318,95,679,58751,19726,0,39025,0,0
+7,2024-05-19T22:01:00Z,54859,Rinkai!,False,AIR,5.79,2044,,726,27,4571,5,79,-2653,1022,0,-3675,0,0
+7,2024-05-19T22:01:00Z,54900,Wind Breaker,True,AIR,7.90,109196,,2666,905,51993,100,749,87848,54598,0,33250,0,0
+7,2024-05-19T22:01:00Z,55102,Girls Band Cry,True,AIR,8.04,17759,,875,285,17521,45,375,44579,8879,0,35700,0,0
+7,2024-05-19T22:01:00Z,55194,Ooi! Tonbo,False,AIR,6.82,3844,,626,19,3233,9,109,16272,1922,0,14350,0,0
+7,2024-05-19T22:01:00Z,55265,"Tensei Kizoku, Kantei Skill de Nariagaru",True,AIR,7.12,42291,,1476,152,22696,51,289,40745,21145,0,19600,0,0
+7,2024-05-19T22:01:00Z,55597,Hananoi-kun to Koi no Yamai,True,AIR,6.86,37954,,4364,334,34925,43,502,34027,18977,0,15050,0,0
+7,2024-05-19T22:01:00Z,55701,Kimetsu no Yaiba: Hashira Geiko-hen,False,AIR,8.29,95121,,300,2591,208975,154,228,87635,47560,0,40075,0,0
+7,2024-05-19T22:01:00Z,55717,Dekisokonai to Yobareta Motoeiyuu wa Jikka kara Tsuihou sareta node Sukikatte ni Ikiru Koto ni Shita,False,AIR,4.96,24212,,6673,139,16773,15,268,-6094,12106,0,-18200,0,0
+7,2024-05-19T22:01:00Z,55855,Kuroshitsuji: Kishuku Gakkou-hen,True,AIR,8.14,21720,,488,428,36842,51,202,48310,10860,0,37450,0,0
+7,2024-05-19T22:01:00Z,55877,Henjin no Salad Bowl,True,AIR,7.20,21185,,1494,57,12717,56,370,31592,10592,0,21000,0,0
+7,2024-05-19T22:01:00Z,55888,Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2,False,AIR,8.36,154471,,913,1713,118229,100,1002,118535,77235,0,41300,0,0
+7,2024-05-19T22:01:00Z,55911,The Fable,False,AIR,7.08,16696,,1458,132,16698,41,291,27248,8348,0,18900,0,0
+7,2024-05-19T22:01:00Z,56165,Boukyaku Battery (TV),False,AIR,7.08,10708,,985,62,8440,35,199,24254,5354,0,18900,0,0
+7,2024-05-19T22:01:00Z,56230,Jiisan Baasan Wakagaeru,True,AIR,7.06,41302,,4554,316,37159,34,358,39201,20651,0,18550,0,0
+7,2024-05-19T22:01:00Z,56690,Re:Monster,True,AIR,6.81,55542,,3958,241,20125,31,478,41946,27771,0,14175,0,0
+7,2024-05-19T22:01:00Z,56738,Shinigami Bocchan to Kuro Maid 3rd Season,True,AIR,7.73,14584,,282,83,19903,12,113,37567,7292,0,30275,0,0
+7,2024-05-19T22:01:00Z,56768,"Tadaima, Okaeri",True,AIR,7.40,12513,,1076,182,11395,17,162,30756,6256,0,24500,0,0
+7,2024-05-19T22:01:00Z,56838,"One Room, Hiatari Futsuu, Tenshi-tsuki.",True,AIR,7.11,24927,,1817,220,16810,28,328,31888,12463,0,19425,0,0
+7,2024-05-19T22:01:00Z,56923,Lv2 kara Cheat datta Motoyuusha Kouho no Mattari Isekai Life,True,AIR,7.06,56769,,2035,368,29046,76,400,46934,28384,0,18550,0,0
+7,2024-05-19T22:01:00Z,56980,Karasu wa Aruji wo Erabanai,True,AIR,7.45,8967,,609,55,9479,15,138,29858,4483,0,25375,0,0
+7,2024-05-19T22:01:00Z,57031,Vampire Dormitory,True,AIR,6.17,12614,,1839,150,13688,17,153,9282,6307,0,2975,0,0
+7,2024-05-19T22:01:00Z,57100,The New Gate,False,AIR,6.69,32027,,1620,199,22519,27,215,28088,16013,0,12075,0,0
+7,2024-05-19T22:01:00Z,57391,Astro Note,True,AIR,6.45,10501,,1810,35,9544,29,250,13125,5250,0,7875,0,0
+7,2024-05-19T22:01:00Z,57614,Shadowverse Flame: Arc-hen,False,AIR,6.43,487,,98,8,957,0,0,7768,243,0,7525,0,0
+7,2024-05-19T22:01:00Z,57623,Nijiyon Animation 2,False,AIR,7.12,2647,,129,8,2035,5,55,20923,1323,0,19600,0,0
+7,2024-05-19T22:01:00Z,57798,Shinkalion: Change the World,False,AIR,5.79,1130,,370,22,2503,0,14,-3110,565,0,-3675,0,0
+7,2024-05-19T22:01:00Z,57946,Himitsu no AiPri,False,AIR,6.26,974,,169,10,1010,3,35,5037,487,0,4550,0,0
+7,2024-05-19T22:01:00Z,58080,Kenka Dokugaku,True,AIR,6.95,21867,,1616,156,13329,28,227,27558,10933,0,16625,0,0
+8,2024-05-26T22:00:00Z,39894,Hibike! Euphonium 3,True,AIR,8.59,20466,,272,308,35517,144,526,14828,5116,10800,0,-1088,0
+8,2024-05-26T22:00:00Z,48418,"Maou Gakuin no Futekigousha II: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou Part 2",True,AIR,7.00,32540,,1617,752,102195,44,242,4967,8135,3300,0,-6468,0
+8,2024-05-26T22:00:00Z,49458,Kono Subarashii Sekai ni Shukufuku wo! 3,False,AIR,8.49,134325,,1127,4178,212606,278,986,49923,33581,20850,0,-4508,0
+8,2024-05-26T22:00:00Z,50713,Mahouka Koukou no Rettousei 3rd Season,True,AIR,7.46,41467,,1146,375,52460,73,378,11257,10366,5475,0,-4584,0
+8,2024-05-26T22:00:00Z,50869,Kami wa Game ni Ueteiru.,True,AIR,5.95,28194,,5285,186,24468,35,262,-11467,7048,2625,0,-21140,0
+8,2024-05-26T22:00:00Z,51122,Ookami to Koushinryou: Merchant Meets the Wise Wolf,True,AIR,8.16,84578,,2177,817,66365,131,900,22261,21144,9825,0,-8708,0
+8,2024-05-26T22:00:00Z,51461,Tonari no Youkai-san,True,AIR,7.00,7656,,1005,42,6946,43,218,1119,1914,3225,0,-4020,0
+8,2024-05-26T22:00:00Z,51859,Touken Ranbu Kai: Kyoden Moyuru Honnouji,False,FIN,6.16,2495,,721,37,6859,9,44,-1586,623,675,0,-2884,0
+8,2024-05-26T22:00:00Z,52196,Date A Live V,True,AIR,8.02,30272,,621,998,59344,108,385,13184,7568,8100,0,-2484,0
+8,2024-05-26T22:00:00Z,52405,Highspeed Etoile,True,AIR,4.80,3841,,1835,71,8111,22,168,-4730,960,1650,0,-7340,0
+8,2024-05-26T22:00:00Z,52588,Kaijuu 8-gou,True,AIR,8.25,157381,,1291,1700,96772,263,1223,53906,39345,19725,0,-5164,0
+8,2024-05-26T22:00:00Z,53356,Shuumatsu Train Doko e Iku?,True,AIR,7.44,26841,,1491,132,16536,150,770,11996,6710,11250,0,-5964,0
+8,2024-05-26T22:00:00Z,53407,Bartender: Kami no Glass,True,AIR,7.44,41706,,2401,265,32675,79,483,6747,10426,5925,0,-9604,0
+8,2024-05-26T22:00:00Z,53410,Yuru Camp△ Season 3,True,AIR,8.33,28717,,519,413,39042,144,585,15903,7179,10800,0,-2076,0
+8,2024-05-26T22:00:00Z,53434,"Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?",True,AIR,7.54,60213,,1765,389,32152,101,552,15568,15053,7575,0,-7060,0
+8,2024-05-26T22:00:00Z,53516,"Tensei shitara Dainana Ouji Datta node, Kimama ni Majutsu wo Kiwamemasu",True,AIR,7.04,61353,,3058,492,29811,122,569,12256,15338,9150,0,-12232,0
+8,2024-05-26T22:00:00Z,53580,Tensei shitara Slime Datta Ken 3rd Season,False,AIR,8.02,132473,,1216,3170,137981,244,957,46554,33118,18300,0,-4864,0
+8,2024-05-26T22:00:00Z,53770,Sentai Daishikkaku,True,AIR,7.61,50705,,1464,493,45275,98,540,14170,12676,7350,0,-5856,0
+8,2024-05-26T22:00:00Z,53835,Unnamed Memory,True,AIR,6.91,42170,,3659,286,37720,115,446,4531,10542,8625,0,-14636,0
+8,2024-05-26T22:00:00Z,53865,Yozakura-san Chi no Daisakusen,True,AIR,7.25,33070,,2383,269,32811,85,405,5110,8267,6375,0,-9532,0
+8,2024-05-26T22:00:00Z,53912,Seiyuu Radio no Uraomote,True,AIR,7.06,18528,,1368,129,17976,82,326,5310,4632,6150,0,-5472,0
+8,2024-05-26T22:00:00Z,54199,Kaii to Otome to Kamikakushi,True,AIR,6.91,28929,,2649,191,27580,79,363,2561,7232,5925,0,-10596,0
+8,2024-05-26T22:00:00Z,54233,Sasayaku You ni Koi wo Utau,True,AIR,7.50,28031,,1854,678,39404,127,472,9116,7007,9525,0,-7416,0
+8,2024-05-26T22:00:00Z,54309,Blue Archive the Animation,True,AIR,7.45,23123,,2323,893,20456,62,439,1138,5780,4650,0,-9292,0
+8,2024-05-26T22:00:00Z,54758,The iDOLM@STER Shiny Colors,False,AIR,6.35,2548,,372,51,4956,9,63,-176,637,675,0,-1488,0
+8,2024-05-26T22:00:00Z,54789,Boku no Hero Academia 7th Season,False,AIR,7.97,80286,,440,1396,145472,198,415,33161,20071,14850,0,-1760,0
+8,2024-05-26T22:00:00Z,54839,Yoru no Kurage wa Oyogenai,True,AIR,8.18,41200,,1306,429,31483,156,740,16776,10300,11700,0,-5224,0
+8,2024-05-26T22:00:00Z,54859,Rinkai!,False,AIR,5.46,2088,,758,27,4592,11,85,-1685,522,825,0,-3032,0
+8,2024-05-26T22:00:00Z,54900,Wind Breaker,True,AIR,7.90,115436,,2987,1010,53882,232,881,34311,28859,17400,0,-11948,0
+8,2024-05-26T22:00:00Z,55102,Girls Band Cry,True,AIR,8.04,18760,,956,349,18661,114,444,9416,4690,8550,0,-3824,0
+8,2024-05-26T22:00:00Z,55194,Ooi! Tonbo,False,AIR,6.61,3919,,652,19,3291,14,114,-579,979,1050,0,-2608,0
+8,2024-05-26T22:00:00Z,55265,"Tensei Kizoku, Kantei Skill de Nariagaru",True,AIR,7.10,44465,,1626,167,22978,99,337,12037,11116,7425,0,-6504,0
+8,2024-05-26T22:00:00Z,55597,Hananoi-kun to Koi no Yamai,True,AIR,6.77,38607,,4771,343,35243,81,540,-3358,9651,6075,0,-19084,0
+8,2024-05-26T22:00:00Z,55701,Kimetsu no Yaiba: Hashira Geiko-hen,False,AIR,8.29,122456,,364,2733,196995,284,358,50458,30614,21300,0,-1456,0
+8,2024-05-26T22:00:00Z,55717,Dekisokonai to Yobareta Motoeiyuu wa Jikka kara Tsuihou sareta node Sukikatte ni Ikiru Koto ni Shita,False,AIR,4.86,24689,,7118,141,16933,32,285,-19900,6172,2400,0,-28472,0
+8,2024-05-26T22:00:00Z,55855,Kuroshitsuji: Kishuku Gakkou-hen,True,AIR,8.10,22815,,536,448,37093,78,229,9409,5703,5850,0,-2144,0
+8,2024-05-26T22:00:00Z,55877,Henjin no Salad Bowl,True,AIR,7.14,21810,,1614,65,13085,112,426,7396,5452,8400,0,-6456,0
+8,2024-05-26T22:00:00Z,55888,Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2,False,AIR,8.34,161209,,1000,1778,117296,165,1067,48677,40302,12375,0,-4000,0
+8,2024-05-26T22:00:00Z,55911,The Fable,False,AIR,7.10,17225,,1569,135,16961,77,327,3805,4306,5775,0,-6276,0
+8,2024-05-26T22:00:00Z,56165,Boukyaku Battery (TV),False,AIR,7.08,11148,,1058,73,8718,53,217,2530,2787,3975,0,-4232,0
+8,2024-05-26T22:00:00Z,56230,Jiisan Baasan Wakagaeru,True,AIR,7.02,42264,,4975,325,38110,77,401,-3559,10566,5775,0,-19900,0
+8,2024-05-26T22:00:00Z,56690,Re:Monster,True,AIR,6.71,57447,,4532,255,20439,76,523,1933,14361,5700,0,-18128,0
+8,2024-05-26T22:00:00Z,56738,Shinigami Bocchan to Kuro Maid 3rd Season,True,AIR,7.68,15007,,310,91,20130,23,124,4236,3751,1725,0,-1240,0
+8,2024-05-26T22:00:00Z,56768,"Tadaima, Okaeri",True,AIR,7.34,12939,,1155,193,11570,35,180,1239,3234,2625,0,-4620,0
+8,2024-05-26T22:00:00Z,56838,"One Room, Hiatari Futsuu, Tenshi-tsuki.",True,AIR,7.02,25557,,1939,229,17177,54,354,2683,6389,4050,0,-7756,0
+8,2024-05-26T22:00:00Z,56923,Lv2 kara Cheat datta Motoyuusha Kouho no Mattari Isekai Life,True,AIR,7.04,60596,,2306,406,29794,115,439,14550,15149,8625,0,-9224,0
+8,2024-05-26T22:00:00Z,56980,Karasu wa Aruji wo Erabanai,True,AIR,7.34,9401,,662,63,9749,31,154,2027,2350,2325,0,-2648,0
+8,2024-05-26T22:00:00Z,57031,Vampire Dormitory,True,AIR,6.09,13143,,1987,155,13870,40,176,-1663,3285,3000,0,-7948,0
+8,2024-05-26T22:00:00Z,57100,The New Gate,False,AIR,6.68,34078,,1814,215,22963,47,235,4788,8519,3525,0,-7256,0
+8,2024-05-26T22:00:00Z,57391,Astro Note,True,AIR,6.38,10577,,1929,38,9671,47,268,-1547,2644,3525,0,-7716,0
+8,2024-05-26T22:00:00Z,57614,Shadowverse Flame: Arc-hen,False,AIR,6.37,505,,100,8,974,0,0,-274,126,0,0,-400,0
+8,2024-05-26T22:00:00Z,57623,Nijiyon Animation 2,False,AIR,7.09,2711,,133,9,2045,13,63,1120,677,975,0,-532,0
+8,2024-05-26T22:00:00Z,57798,Shinkalion: Change the World,False,AIR,5.75,1143,,388,22,2560,0,14,-1267,285,0,0,-1552,0
+8,2024-05-26T22:00:00Z,57946,Himitsu no AiPri,False,AIR,6.26,1013,,172,10,1024,5,37,-60,253,375,0,-688,0
+8,2024-05-26T22:00:00Z,58080,Kenka Dokugaku,True,AIR,6.96,23048,,1759,170,13687,50,249,2476,5762,3750,0,-7036,0
+9,2024-06-02T22:00:00Z,39894,Hibike! Euphonium 3,True,AIR,8.59,21100,,294,329,35824,79,605,15485,10550,0,0,0,4935
+9,2024-06-02T22:00:00Z,48418,"Maou Gakuin no Futekigousha II: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou Part 2",True,AIR,6.95,33636,,1843,797,102113,38,280,28773,16818,0,0,0,11955
+9,2024-06-02T22:00:00Z,49458,Kono Subarashii Sekai ni Shukufuku wo! 3,False,AIR,8.48,139447,,1255,4236,211643,104,1090,133263,69723,0,0,0,63540
+9,2024-06-02T22:00:00Z,50713,Mahouka Koukou no Rettousei 3rd Season,True,AIR,7.43,42490,,1295,388,52657,34,412,27065,21245,0,0,0,5820
+9,2024-06-02T22:00:00Z,50869,Kami wa Game ni Ueteiru.,True,AIR,5.92,28518,,5639,189,24607,20,282,17094,14259,0,0,0,2835
+9,2024-06-02T22:00:00Z,51122,Ookami to Koushinryou: Merchant Meets the Wise Wolf,True,AIR,8.14,85841,,2477,844,67423,70,970,55580,42920,0,0,0,12660
+9,2024-06-02T22:00:00Z,51461,Tonari no Youkai-san,True,AIR,7.00,7744,,1080,43,7058,22,240,4517,3872,0,0,0,645
+9,2024-06-02T22:00:00Z,51859,Touken Ranbu Kai: Kyoden Moyuru Honnouji,False,FIN,6.14,2576,,744,39,6888,1,45,1873,1288,0,0,0,585
+9,2024-06-02T22:00:00Z,52196,Date A Live V,True,AIR,8.02,31118,,679,1010,59490,45,430,30709,15559,0,0,0,15150
+9,2024-06-02T22:00:00Z,52405,Highspeed Etoile,True,AIR,4.80,3881,,1898,71,8152,13,181,3005,1940,0,0,0,1065
+9,2024-06-02T22:00:00Z,52588,Kaijuu 8-gou,True,AIR,8.26,167268,,1490,1850,97827,153,1376,111384,83634,0,0,0,27750
+9,2024-06-02T22:00:00Z,53356,Shuumatsu Train Doko e Iku?,True,AIR,7.44,27460,,1601,142,17101,65,835,15860,13730,0,0,0,2130
+9,2024-06-02T22:00:00Z,53407,Bartender: Kami no Glass,True,AIR,7.42,42511,,2676,277,33297,35,518,25410,21255,0,0,0,4155
+9,2024-06-02T22:00:00Z,53410,Yuru Camp△ Season 3,True,AIR,8.31,29226,,560,427,39280,62,647,21018,14613,0,0,0,6405
+9,2024-06-02T22:00:00Z,53434,"Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?",True,AIR,7.53,62168,,1936,412,32652,38,590,37264,31084,0,0,0,6180
+9,2024-06-02T22:00:00Z,53516,"Tensei shitara Dainana Ouji Datta node, Kimama ni Majutsu wo Kiwamemasu",True,AIR,7.07,64504,,3235,524,30411,41,610,40112,32252,0,0,0,7860
+9,2024-06-02T22:00:00Z,53580,Tensei shitara Slime Datta Ken 3rd Season,False,AIR,8.01,136980,,1335,3239,137101,109,1066,117075,68490,0,0,0,48585
+9,2024-06-02T22:00:00Z,53770,Sentai Daishikkaku,True,AIR,7.58,52790,,1703,509,46100,49,589,34030,26395,0,0,0,7635
+9,2024-06-02T22:00:00Z,53835,Unnamed Memory,True,AIR,6.83,42746,,4252,303,37996,42,488,25918,21373,0,0,0,4545
+9,2024-06-02T22:00:00Z,53865,Yozakura-san Chi no Daisakusen,True,AIR,7.24,33928,,2627,282,33416,24,429,21194,16964,0,0,0,4230
+9,2024-06-02T22:00:00Z,53912,Seiyuu Radio no Uraomote,True,AIR,7.04,18832,,1507,132,18261,32,358,11396,9416,0,0,0,1980
+9,2024-06-02T22:00:00Z,54199,Kaii to Otome to Kamikakushi,True,AIR,6.88,29676,,2919,195,28253,25,388,17763,14838,0,0,0,2925
+9,2024-06-02T22:00:00Z,54233,Sasayaku You ni Koi wo Utau,True,AIR,7.40,28186,,2222,690,39693,47,519,24443,14093,0,0,0,10350
+9,2024-06-02T22:00:00Z,54309,Blue Archive the Animation,True,AIR,7.42,23410,,2472,910,20757,22,461,25355,11705,0,0,0,13650
+9,2024-06-02T22:00:00Z,54758,The iDOLM@STER Shiny Colors,False,AIR,6.28,2560,,393,46,4985,2,65,1970,1280,0,0,0,690
+9,2024-06-02T22:00:00Z,54789,Boku no Hero Academia 7th Season,False,AIR,7.91,88476,,584,1438,142477,70,485,65808,44238,0,0,0,21570
+9,2024-06-02T22:00:00Z,54839,Yoru no Kurage wa Oyogenai,True,AIR,8.19,42506,,1444,471,32674,134,874,28318,21253,0,0,0,7065
+9,2024-06-02T22:00:00Z,54859,Rinkai!,False,AIR,5.43,2112,,792,27,4597,3,88,1461,1056,0,0,0,405
+9,2024-06-02T22:00:00Z,54900,Wind Breaker,True,AIR,7.87,121360,,3416,1111,55669,139,1020,77345,60680,0,0,0,16665
+9,2024-06-02T22:00:00Z,55102,Girls Band Cry,True,AIR,8.09,20124,,1025,391,20228,58,502,15927,10062,0,0,0,5865
+9,2024-06-02T22:00:00Z,55194,Ooi! Tonbo,False,AIR,6.61,3954,,687,22,3334,12,126,2307,1977,0,0,0,330
+9,2024-06-02T22:00:00Z,55265,"Tensei Kizoku, Kantei Skill de Nariagaru",True,AIR,7.09,46288,,1843,183,23237,27,364,25889,23144,0,0,0,2745
+9,2024-06-02T22:00:00Z,55597,Hananoi-kun to Koi no Yamai,True,AIR,6.73,39106,,5260,353,35514,45,585,24848,19553,0,0,0,5295
+9,2024-06-02T22:00:00Z,55701,Kimetsu no Yaiba: Hashira Geiko-hen,False,AIR,8.24,141067,,417,2782,190291,123,481,112263,70533,0,0,0,41730
+9,2024-06-02T22:00:00Z,55717,Dekisokonai to Yobareta Motoeiyuu wa Jikka kara Tsuihou sareta node Sukikatte ni Ikiru Koto ni Shita,False,AIR,4.82,25019,,7547,149,17045,17,302,14744,12509,0,0,0,2235
+9,2024-06-02T22:00:00Z,55855,Kuroshitsuji: Kishuku Gakkou-hen,True,AIR,8.10,23902,,578,465,37383,53,282,18926,11951,0,0,0,6975
+9,2024-06-02T22:00:00Z,55877,Henjin no Salad Bowl,True,AIR,7.15,22302,,1729,65,13416,33,459,12126,11151,0,0,0,975
+9,2024-06-02T22:00:00Z,55888,Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2,False,AIR,8.34,167384,,1090,1850,116503,139,1206,111442,83692,0,0,0,27750
+9,2024-06-02T22:00:00Z,55911,The Fable,False,AIR,7.13,17718,,1673,146,17232,33,360,11049,8859,0,0,0,2190
+9,2024-06-02T22:00:00Z,56165,Boukyaku Battery (TV),False,AIR,7.09,11430,,1120,80,8927,0,217,6915,5715,0,0,0,1200
+9,2024-06-02T22:00:00Z,56230,Jiisan Baasan Wakagaeru,True,AIR,7.00,43018,,5426,335,38879,30,431,26534,21509,0,0,0,5025
+9,2024-06-02T22:00:00Z,56690,Re:Monster,True,AIR,6.66,59032,,5030,269,20724,24,547,33551,29516,0,0,0,4035
+9,2024-06-02T22:00:00Z,56738,Shinigami Bocchan to Kuro Maid 3rd Season,True,AIR,7.69,15398,,334,95,20357,8,132,9124,7699,0,0,0,1425
+9,2024-06-02T22:00:00Z,56768,"Tadaima, Okaeri",True,AIR,7.35,13312,,1222,204,11727,14,194,9716,6656,0,0,0,3060
+9,2024-06-02T22:00:00Z,56838,"One Room, Hiatari Futsuu, Tenshi-tsuki.",True,AIR,7.02,26108,,2067,237,17557,40,394,16609,13054,0,0,0,3555
+9,2024-06-02T22:00:00Z,56923,Lv2 kara Cheat datta Motoyuusha Kouho no Mattari Isekai Life,True,AIR,7.03,63682,,2566,443,30485,41,480,38486,31841,0,0,0,6645
+9,2024-06-02T22:00:00Z,56980,Karasu wa Aruji wo Erabanai,True,AIR,7.36,9746,,718,67,10013,14,168,5878,4873,0,0,0,1005
+9,2024-06-02T22:00:00Z,57031,Vampire Dormitory,True,AIR,6.07,13548,,2143,160,14038,18,194,9174,6774,0,0,0,2400
+9,2024-06-02T22:00:00Z,57100,The New Gate,False,AIR,6.67,35820,,2043,234,23332,28,263,21420,17910,0,0,0,3510
+9,2024-06-02T22:00:00Z,57391,Astro Note,True,AIR,6.37,10667,,2026,40,9830,16,284,5933,5333,0,0,0,600
+9,2024-06-02T22:00:00Z,57614,Shadowverse Flame: Arc-hen,False,AIR,6.35,517,,102,10,1002,0,0,408,258,0,0,0,150
+9,2024-06-02T22:00:00Z,57623,Nijiyon Animation 2,False,AIR,7.06,2747,,140,10,2055,6,69,1523,1373,0,0,0,150
+9,2024-06-02T22:00:00Z,57798,Shinkalion: Change the World,False,AIR,5.73,1155,,410,23,2632,0,14,922,577,0,0,0,345
+9,2024-06-02T22:00:00Z,57946,Himitsu no AiPri,False,AIR,6.23,1020,,178,10,1050,3,40,660,510,0,0,0,150
+9,2024-06-02T22:00:00Z,58080,Kenka Dokugaku,True,AIR,6.98,24098,,1914,177,14012,42,291,14704,12049,0,0,0,2655
+10,2024-06-09T22:03:00Z,39894,Hibike! Euphonium 3,True,AIR,8.60,21706,,303,354,36059,170,696,63676,5426,12750,45500,0,0
+10,2024-06-09T22:03:00Z,48418,"Maou Gakuin no Futekigousha II: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou Part 2",True,AIR,6.90,34905,,2070,781,102099,68,310,29576,8726,5100,15750,0,0
+10,2024-06-09T22:03:00Z,49458,Kono Subarashii Sekai ni Shukufuku wo! 3,False,AIR,8.48,145003,,1386,4323,210744,230,1216,96900,36250,17250,43400,0,0
+10,2024-06-09T22:03:00Z,50713,Mahouka Koukou no Rettousei 3rd Season,True,AIR,7.40,43599,,1420,393,52866,59,437,39824,10899,4425,24500,0,0
+10,2024-06-09T22:03:00Z,50869,Kami wa Game ni Ueteiru.,True,AIR,5.91,28953,,5980,194,24742,39,301,8588,7238,2925,-1575,0,0
+10,2024-06-09T22:03:00Z,51122,Ookami to Koushinryou: Merchant Meets the Wise Wolf,True,AIR,8.12,87036,,2767,857,68443,132,1032,68759,21759,9900,37100,0,0
+10,2024-06-09T22:03:00Z,51461,Tonari no Youkai-san,True,AIR,7.00,7816,,1152,43,7168,43,261,22679,1954,3225,17500,0,0
+10,2024-06-09T22:03:00Z,51859,Touken Ranbu Kai: Kyoden Moyuru Honnouji,False,FIN,6.15,2640,,771,39,6940,1,45,3360,660,75,2625,0,0
+10,2024-06-09T22:03:00Z,52196,Date A Live V,True,AIR,8.02,32094,,723,1030,59669,131,516,53198,8023,9825,35350,0,0
+10,2024-06-09T22:03:00Z,52405,Highspeed Etoile,True,AIR,4.82,3935,,1939,75,8185,28,196,-17567,983,2100,-20650,0,0
+10,2024-06-09T22:03:00Z,52588,Kaijuu 8-gou,True,AIR,8.27,177019,,1675,2008,98962,308,1531,107079,44254,23100,39725,0,0
+10,2024-06-09T22:03:00Z,53356,Shuumatsu Train Doko e Iku?,True,AIR,7.46,28043,,1696,143,17678,117,887,41335,7010,8775,25550,0,0
+10,2024-06-09T22:03:00Z,53407,Bartender: Kami no Glass,True,AIR,7.40,43218,,2952,283,33946,65,548,40179,10804,4875,24500,0,0
+10,2024-06-09T22:03:00Z,53410,Yuru Camp△ Season 3,True,AIR,8.29,29781,,604,427,39456,116,701,56220,7445,8700,40075,0,0
+10,2024-06-09T22:03:00Z,53434,"Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?",True,AIR,7.52,64144,,2104,430,33085,85,637,49011,16036,6375,26600,0,0
+10,2024-06-09T22:03:00Z,53516,"Tensei shitara Dainana Ouji Datta node, Kimama ni Majutsu wo Kiwamemasu",True,AIR,7.11,67835,,3410,564,31074,111,680,44708,16958,8325,19425,0,0
+10,2024-06-09T22:03:00Z,53580,Tensei shitara Slime Datta Ken 3rd Season,False,AIR,8.01,141935,,1471,3297,136280,194,1151,85208,35483,14550,35175,0,0
+10,2024-06-09T22:03:00Z,53770,Sentai Daishikkaku,True,AIR,7.56,54529,,1928,524,46863,99,639,48357,13632,7425,27300,0,0
+10,2024-06-09T22:03:00Z,53835,Unnamed Memory,True,AIR,6.77,43429,,4762,316,38338,89,535,31007,10857,6675,13475,0,0
+10,2024-06-09T22:03:00Z,53865,Yozakura-san Chi no Daisakusen,True,AIR,7.23,34623,,2847,283,33887,58,463,34530,8655,4350,21525,0,0
+10,2024-06-09T22:03:00Z,53912,Seiyuu Radio no Uraomote,True,AIR,7.03,19208,,1613,136,18481,71,397,28152,4802,5325,18025,0,0
+10,2024-06-09T22:03:00Z,54199,Kaii to Otome to Kamikakushi,True,AIR,6.86,30277,,3179,200,28811,67,430,27644,7569,5025,15050,0,0
+10,2024-06-09T22:03:00Z,54233,Sasayaku You ni Koi wo Utau,True,AIR,7.33,28356,,2521,688,39973,66,538,35314,7089,4950,23275,0,0
+10,2024-06-09T22:03:00Z,54309,Blue Archive the Animation,True,AIR,7.39,23722,,2625,918,21084,43,482,33480,5930,3225,24325,0,0
+10,2024-06-09T22:03:00Z,54758,The iDOLM@STER Shiny Colors,False,AIR,6.24,2575,,412,45,4995,5,68,5218,643,375,4200,0,0
+10,2024-06-09T22:03:00Z,54789,Boku no Hero Academia 7th Season,False,AIR,7.90,95491,,711,1485,140335,156,571,68822,23872,11700,33250,0,0
+10,2024-06-09T22:03:00Z,54839,Yoru no Kurage wa Oyogenai,True,AIR,8.19,43680,,1550,501,33703,248,988,67845,10920,18600,38325,0,0
+10,2024-06-09T22:03:00Z,54859,Rinkai!,False,AIR,5.42,2130,,804,29,4632,7,92,-9093,532,525,-10150,0,0
+10,2024-06-09T22:03:00Z,54900,Wind Breaker,True,AIR,7.84,127024,,3886,1192,57202,224,1105,80756,31756,16800,32200,0,0
+10,2024-06-09T22:03:00Z,55102,Girls Band Cry,True,AIR,8.15,21403,,1084,447,21389,117,561,51750,5350,8775,37625,0,0
+10,2024-06-09T22:03:00Z,55194,Ooi! Tonbo,False,AIR,6.64,4014,,712,22,3374,22,136,13853,1003,1650,11200,0,0
+10,2024-06-09T22:03:00Z,55265,"Tensei Kizoku, Kantei Skill de Nariagaru",True,AIR,7.07,47961,,2034,190,23469,69,406,35890,11990,5175,18725,0,0
+10,2024-06-09T22:03:00Z,55597,Hananoi-kun to Koi no Yamai,True,AIR,6.70,39773,,5677,365,35803,77,617,27968,9943,5775,12250,0,0
+10,2024-06-09T22:03:00Z,55701,Kimetsu no Yaiba: Hashira Geiko-hen,False,AIR,8.19,156392,,480,2861,185774,284,642,98723,39098,21300,38325,0,0
+10,2024-06-09T22:03:00Z,55717,Dekisokonai to Yobareta Motoeiyuu wa Jikka kara Tsuihou sareta node Sukikatte ni Ikiru Koto ni Shita,False,AIR,4.80,25481,,7939,151,17206,47,332,-11105,6370,3525,-21000,0,0
+10,2024-06-09T22:03:00Z,55855,Kuroshitsuji: Kishuku Gakkou-hen,True,AIR,8.10,24967,,602,488,37749,95,324,50116,6241,7125,36750,0,0
+10,2024-06-09T22:03:00Z,55877,Henjin no Salad Bowl,True,AIR,7.16,22805,,1855,73,13759,74,500,31551,5701,5550,20300,0,0
+10,2024-06-09T22:03:00Z,55888,Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2,False,AIR,8.35,174537,,1194,1957,115689,318,1385,108609,43634,23850,41125,0,0
+10,2024-06-09T22:03:00Z,55911,The Fable,False,AIR,7.16,18205,,1771,157,17435,76,403,30551,4551,5700,20300,0,0
+10,2024-06-09T22:03:00Z,56165,Boukyaku Battery (TV),False,AIR,7.11,11769,,1189,86,9233,26,243,24317,2942,1950,19425,0,0
+10,2024-06-09T22:03:00Z,56230,Jiisan Baasan Wakagaeru,True,AIR,6.99,43738,,5879,343,39521,71,472,33584,10934,5325,17325,0,0
+10,2024-06-09T22:03:00Z,56690,Re:Monster,True,AIR,6.61,60861,,5549,285,21010,77,600,31665,15215,5775,10675,0,0
+10,2024-06-09T22:03:00Z,56738,Shinigami Bocchan to Kuro Maid 3rd Season,True,AIR,7.69,15828,,358,99,20527,22,146,35182,3957,1650,29575,0,0
+10,2024-06-09T22:03:00Z,56768,"Tadaima, Okaeri",True,AIR,7.36,13723,,1278,213,11915,34,214,29780,3430,2550,23800,0,0
+10,2024-06-09T22:03:00Z,56838,"One Room, Hiatari Futsuu, Tenshi-tsuki.",True,AIR,7.01,26610,,2206,253,17943,75,429,29952,6652,5625,17675,0,0
+10,2024-06-09T22:03:00Z,56923,Lv2 kara Cheat datta Motoyuusha Kouho no Mattari Isekai Life,True,AIR,7.01,66903,,2855,467,31054,81,520,40475,16725,6075,17675,0,0
+10,2024-06-09T22:03:00Z,56980,Karasu wa Aruji wo Erabanai,True,AIR,7.39,10142,,769,73,10624,39,193,29785,2535,2925,24325,0,0
+10,2024-06-09T22:03:00Z,57031,Vampire Dormitory,True,AIR,6.04,13948,,2304,165,14181,62,238,8837,3487,4650,700,0,0
+10,2024-06-09T22:03:00Z,57100,The New Gate,False,AIR,6.64,37506,,2252,245,23663,85,320,26951,9376,6375,11200,0,0
+10,2024-06-09T22:03:00Z,57391,Astro Note,True,AIR,6.36,10772,,2132,41,9932,35,303,11618,2693,2625,6300,0,0
+10,2024-06-09T22:03:00Z,57614,Shadowverse Flame: Arc-hen,False,AIR,6.41,528,,105,10,1013,0,0,7307,132,0,7175,0,0
+10,2024-06-09T22:03:00Z,57623,Nijiyon Animation 2,False,AIR,7.07,2789,,145,10,2057,16,79,20622,697,1200,18725,0,0
+10,2024-06-09T22:03:00Z,57798,Shinkalion: Change the World,False,AIR,5.71,1179,,424,23,2682,0,14,-4781,294,0,-5075,0,0
+10,2024-06-09T22:03:00Z,57946,Himitsu no AiPri,False,AIR,6.25,1031,,183,11,1064,5,42,5007,257,375,4375,0,0
+10,2024-06-09T22:03:00Z,58080,Kenka Dokugaku,True,AIR,6.98,25096,,2077,188,14340,72,321,28824,6274,5400,17150,0,0
+11,2024-06-16T22:01:00Z,39894,Hibike! Euphonium 3,True,AIR,8.60,22392,,315,378,36332,80,776,9936,11196,0,0,-1260,0
+11,2024-06-16T22:01:00Z,48418,"Maou Gakuin no Futekigousha II: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou Part 2",True,AIR,6.83,35972,,2371,788,102032,31,341,8502,17986,0,0,-9484,0
+11,2024-06-16T22:01:00Z,49458,Kono Subarashii Sekai ni Shukufuku wo! 3,False,AIR,8.48,150540,,1519,4410,209691,125,1341,69194,75270,0,0,-6076,0
+11,2024-06-16T22:01:00Z,50713,Mahouka Koukou no Rettousei 3rd Season,True,AIR,7.37,44676,,1570,404,53099,25,462,16058,22338,0,0,-6280,0
+11,2024-06-16T22:01:00Z,50869,Kami wa Game ni Ueteiru.,True,AIR,5.91,29407,,6342,200,24885,24,325,-10665,14703,0,0,-25368,0
+11,2024-06-16T22:01:00Z,51122,Ookami to Koushinryou: Merchant Meets the Wise Wolf,True,AIR,8.11,88315,,3104,880,69356,76,1108,31741,44157,0,0,-12416,0
+11,2024-06-16T22:01:00Z,51461,Tonari no Youkai-san,True,AIR,7.02,7931,,1210,47,7297,26,287,-875,3965,0,0,-4840,0
+11,2024-06-16T22:01:00Z,51859,Touken Ranbu Kai: Kyoden Moyuru Honnouji,False,FIN,6.15,2688,,800,39,6986,3,48,-1856,1344,0,0,-3200,0
+11,2024-06-16T22:01:00Z,52196,Date A Live V,True,AIR,8.00,33080,,784,1047,59822,78,594,13404,16540,0,0,-3136,0
+11,2024-06-16T22:01:00Z,52405,Highspeed Etoile,True,AIR,4.85,3977,,1992,78,8218,12,208,-5980,1988,0,0,-7968,0
+11,2024-06-16T22:01:00Z,52588,Kaijuu 8-gou,True,AIR,8.30,187773,,1845,2236,100238,232,1763,86506,93886,0,0,-7380,0
+11,2024-06-16T22:01:00Z,53356,Shuumatsu Train Doko e Iku?,True,AIR,7.46,28672,,1806,153,18233,59,946,7112,14336,0,0,-7224,0
+11,2024-06-16T22:01:00Z,53407,Bartender: Kami no Glass,True,AIR,7.39,44137,,3243,295,34576,47,595,9096,22068,0,0,-12972,0
+11,2024-06-16T22:01:00Z,53410,Yuru Camp△ Season 3,True,AIR,8.28,30315,,648,439,39613,59,760,12565,15157,0,0,-2592,0
+11,2024-06-16T22:01:00Z,53434,"Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?",True,FIN,7.41,73055,,2314,472,32483,99,736,27271,36527,0,0,-9256,0
+11,2024-06-16T22:01:00Z,53516,"Tensei shitara Dainana Ouji Datta node, Kimama ni Majutsu wo Kiwamemasu",True,AIR,7.16,71324,,3595,601,31518,55,735,21282,35662,0,0,-14380,0
+11,2024-06-16T22:01:00Z,53580,Tensei shitara Slime Datta Ken 3rd Season,False,AIR,7.99,146948,,1646,3363,135391,100,1251,66890,73474,0,0,-6584,0
+11,2024-06-16T22:01:00Z,53770,Sentai Daishikkaku,True,AIR,7.53,56276,,2204,542,47583,68,707,19322,28138,0,0,-8816,0
+11,2024-06-16T22:01:00Z,53835,Unnamed Memory,True,AIR,6.72,44242,,5321,331,38680,44,579,837,22121,0,0,-21284,0
+11,2024-06-16T22:01:00Z,53865,Yozakura-san Chi no Daisakusen,True,AIR,7.22,35423,,3102,301,34382,34,497,5303,17711,0,0,-12408,0
+11,2024-06-16T22:01:00Z,53912,Seiyuu Radio no Uraomote,True,AIR,7.01,19490,,1735,140,18712,24,421,2805,9745,0,0,-6940,0
+11,2024-06-16T22:01:00Z,54199,Kaii to Otome to Kamikakushi,True,AIR,6.84,30905,,3436,201,29412,44,474,1708,15452,0,0,-13744,0
+11,2024-06-16T22:01:00Z,54233,Sasayaku You ni Koi wo Utau,True,AIR,7.28,28432,,2832,698,40223,2,540,2888,14216,0,0,-11328,0
+11,2024-06-16T22:01:00Z,54309,Blue Archive the Animation,True,AIR,7.36,24037,,2761,930,21339,30,512,974,12018,0,0,-11044,0
+11,2024-06-16T22:01:00Z,54758,The iDOLM@STER Shiny Colors,False,AIR,6.21,2604,,431,46,5011,3,71,-422,1302,0,0,-1724,0
+11,2024-06-16T22:01:00Z,54789,Boku no Hero Academia 7th Season,False,AIR,7.88,102082,,853,1543,138443,75,646,47629,51041,0,0,-3412,0
+11,2024-06-16T22:01:00Z,54839,Yoru no Kurage wa Oyogenai,True,AIR,8.17,44998,,1670,551,34826,97,1085,15819,22499,0,0,-6680,0
+11,2024-06-16T22:01:00Z,54859,Rinkai!,False,AIR,5.44,2151,,830,29,4657,6,98,-2245,1075,0,0,-3320,0
+11,2024-06-16T22:01:00Z,54900,Wind Breaker,True,AIR,7.82,132468,,4415,1301,58580,86,1191,48574,66234,0,0,-17660,0
+11,2024-06-16T22:01:00Z,55102,Girls Band Cry,True,AIR,8.23,22942,,1141,598,22822,80,641,6907,11471,0,0,-4564,0
+11,2024-06-16T22:01:00Z,55194,Ooi! Tonbo,False,AIR,6.69,4052,,748,24,3415,16,152,-966,2026,0,0,-2992,0
+11,2024-06-16T22:01:00Z,55265,"Tensei Kizoku, Kantei Skill de Nariagaru",True,AIR,7.05,49729,,2265,195,23667,28,434,15804,24864,0,0,-9060,0
+11,2024-06-16T22:01:00Z,55597,Hananoi-kun to Koi no Yamai,True,AIR,6.67,40354,,6148,375,36017,36,653,-4415,20177,0,0,-24592,0
+11,2024-06-16T22:01:00Z,55701,Kimetsu no Yaiba: Hashira Geiko-hen,False,AIR,8.13,170055,,569,2976,181943,136,778,82751,85027,0,0,-2276,0
+11,2024-06-16T22:01:00Z,55717,Dekisokonai to Yobareta Motoeiyuu wa Jikka kara Tsuihou sareta node Sukikatte ni Ikiru Koto ni Shita,False,FIN,5.18,28796,,8507,163,16762,38,370,-19630,14398,0,0,-34028,0
+11,2024-06-16T22:01:00Z,55855,Kuroshitsuji: Kishuku Gakkou-hen,True,AIR,8.11,26066,,640,501,38029,45,369,10473,13033,0,0,-2560,0
+11,2024-06-16T22:01:00Z,55877,Henjin no Salad Bowl,True,AIR,7.16,23416,,1966,81,14117,29,529,3844,11708,0,0,-7864,0
+11,2024-06-16T22:01:00Z,55888,Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2,False,AIR,8.38,181666,,1303,2093,114687,326,1711,85621,90833,0,0,-5212,0
+11,2024-06-16T22:01:00Z,55911,The Fable,False,AIR,7.21,18757,,1878,169,17702,41,444,1866,9378,0,0,-7512,0
+11,2024-06-16T22:01:00Z,56165,Boukyaku Battery (TV),False,AIR,7.14,12230,,1242,94,9565,36,279,1147,6115,0,0,-4968,0
+11,2024-06-16T22:01:00Z,56230,Jiisan Baasan Wakagaeru,True,FIN,7.35,45287,,6289,368,40003,71,543,-2513,22643,0,0,-25156,0
+11,2024-06-16T22:01:00Z,56690,Re:Monster,True,AIR,6.57,62957,,6045,302,21251,35,635,7298,31478,0,0,-24180,0
+11,2024-06-16T22:01:00Z,56738,Shinigami Bocchan to Kuro Maid 3rd Season,True,AIR,7.75,16337,,368,104,20707,27,173,6696,8168,0,0,-1472,0
+11,2024-06-16T22:01:00Z,56768,"Tadaima, Okaeri",True,AIR,7.39,14116,,1354,224,12093,22,236,1642,7058,0,0,-5416,0
+11,2024-06-16T22:01:00Z,56838,"One Room, Hiatari Futsuu, Tenshi-tsuki.",True,FIN,7.12,28849,,2356,270,18148,44,473,5000,14424,0,0,-9424,0
+11,2024-06-16T22:01:00Z,56923,Lv2 kara Cheat datta Motoyuusha Kouho no Mattari Isekai Life,True,AIR,6.99,70108,,3159,496,31515,53,573,22418,35054,0,0,-12636,0
+11,2024-06-16T22:01:00Z,56980,Karasu wa Aruji wo Erabanai,True,AIR,7.43,10551,,821,78,10985,23,216,1991,5275,0,0,-3284,0
+11,2024-06-16T22:01:00Z,57031,Vampire Dormitory,True,AIR,6.02,14332,,2483,170,14325,26,264,-2766,7166,0,0,-9932,0
+11,2024-06-16T22:01:00Z,57100,The New Gate,False,AIR,6.60,39305,,2498,254,23981,28,348,9660,19652,0,0,-9992,0
+11,2024-06-16T22:01:00Z,57391,Astro Note,True,AIR,6.37,10892,,2238,42,10072,36,339,-3506,5446,0,0,-8952,0
+11,2024-06-16T22:01:00Z,57614,Shadowverse Flame: Arc-hen,False,AIR,6.37,545,,110,10,1023,0,0,-168,272,0,0,-440,0
+11,2024-06-16T22:01:00Z,57623,Nijiyon Animation 2,False,AIR,7.06,2818,,147,10,2070,9,88,821,1409,0,0,-588,0
+11,2024-06-16T22:01:00Z,57798,Shinkalion: Change the World,False,AIR,5.71,1194,,439,23,2738,0,14,-1159,597,0,0,-1756,0
+11,2024-06-16T22:01:00Z,57946,Himitsu no AiPri,False,AIR,6.29,1045,,186,11,1077,2,44,-222,522,0,0,-744,0
+11,2024-06-16T22:01:00Z,58080,Kenka Dokugaku,True,AIR,6.99,26088,,2234,199,14678,31,352,4108,13044,0,0,-8936,0
+12,2024-06-23T22:00:00Z,39894,Hibike! Euphonium 3,True,AIR,8.61,23111,,347,426,36562,239,935,30092,5777,17925,0,0,6390
+12,2024-06-23T22:00:00Z,48418,"Maou Gakuin no Futekigousha II: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou Part 2",True,AIR,6.77,37159,,2659,799,101758,49,359,24949,9289,3675,0,0,11985
+12,2024-06-23T22:00:00Z,49458,Kono Subarashii Sekai ni Shukufuku wo! 3,False,FIN,8.46,168576,,1694,4615,204074,317,1533,135144,42144,23775,0,0,69225
+12,2024-06-23T22:00:00Z,50713,Mahouka Koukou no Rettousei 3rd Season,True,AIR,7.32,45962,,1798,412,53160,68,505,22770,11490,5100,0,0,6180
+12,2024-06-23T22:00:00Z,50869,Kami wa Game ni Ueteiru.,True,AIR,5.89,30126,,6915,210,24888,48,349,14281,7531,3600,0,0,3150
+12,2024-06-23T22:00:00Z,51122,Ookami to Koushinryou: Merchant Meets the Wise Wolf,True,AIR,8.10,89569,,3518,913,70336,139,1171,46512,22392,10425,0,0,13695
+12,2024-06-23T22:00:00Z,51461,Tonari no Youkai-san,True,AIR,7.03,8066,,1286,47,7425,46,307,6171,2016,3450,0,0,705
+12,2024-06-23T22:00:00Z,51859,Touken Ranbu Kai: Kyoden Moyuru Honnouji,False,FIN,6.13,2730,,832,38,7051,8,53,1852,682,600,0,0,570
+12,2024-06-23T22:00:00Z,52196,Date A Live V,True,AIR,7.97,34152,,844,1065,59866,156,672,36213,8538,11700,0,0,15975
+12,2024-06-23T22:00:00Z,52405,Highspeed Etoile,True,FIN,6.08,4273,,2072,85,8195,27,223,4368,1068,2025,0,0,1275
+12,2024-06-23T22:00:00Z,52588,Kaijuu 8-gou,True,AIR,8.33,200958,,2048,2491,101177,439,1970,120529,50239,32925,0,0,37365
+12,2024-06-23T22:00:00Z,53356,Shuumatsu Train Doko e Iku?,True,AIR,7.45,29286,,1925,164,18789,75,962,15406,7321,5625,0,0,2460
+12,2024-06-23T22:00:00Z,53407,Bartender: Kami no Glass,True,FIN,7.43,47817,,3633,337,34811,125,673,26384,11954,9375,0,0,5055
+12,2024-06-23T22:00:00Z,53410,Yuru Camp△ Season 3,True,FIN,8.08,32292,,701,452,39416,127,828,24378,8073,9525,0,0,6780
+12,2024-06-23T22:00:00Z,53434,"Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?",True,FIN,7.37,79213,,2573,513,31877,114,751,36048,19803,8550,0,0,7695
+12,2024-06-23T22:00:00Z,53516,"Tensei shitara Dainana Ouji Datta node, Kimama ni Majutsu wo Kiwamemasu",True,FIN,7.53,90298,,3885,691,29875,150,830,44189,22574,11250,0,0,10365
+12,2024-06-23T22:00:00Z,53580,Tensei shitara Slime Datta Ken 3rd Season,False,AIR,7.96,152176,,1906,3406,134186,226,1377,106084,38044,16950,0,0,51090
+12,2024-06-23T22:00:00Z,53770,Sentai Daishikkaku,True,AIR,7.49,58136,,2564,552,48421,112,751,31214,14534,8400,0,0,8280
+12,2024-06-23T22:00:00Z,53835,Unnamed Memory,True,AIR,6.67,45388,,6070,348,38982,96,631,23767,11347,7200,0,0,5220
+12,2024-06-23T22:00:00Z,53865,Yozakura-san Chi no Daisakusen,True,AIR,7.21,36554,,3464,312,34920,59,522,18243,9138,4425,0,0,4680
+12,2024-06-23T22:00:00Z,53912,Seiyuu Radio no Uraomote,True,AIR,6.98,19881,,1901,140,18927,50,447,10820,4970,3750,0,0,2100
+12,2024-06-23T22:00:00Z,54199,Kaii to Otome to Kamikakushi,True,AIR,6.80,31612,,3790,208,29981,69,499,16198,7903,5175,0,0,3120
+12,2024-06-23T22:00:00Z,54233,Sasayaku You ni Koi wo Utau,True,AIR,7.22,28524,,3214,705,40435,38,576,20556,7131,2850,0,0,10575
+12,2024-06-23T22:00:00Z,54309,Blue Archive the Animation,True,FIN,7.31,24759,,2961,945,21850,75,557,25989,6189,5625,0,0,14175
+12,2024-06-23T22:00:00Z,54758,The iDOLM@STER Shiny Colors,False,FIN,6.18,2727,,455,47,5022,10,78,2136,681,750,0,0,705
+12,2024-06-23T22:00:00Z,54789,Boku no Hero Academia 7th Season,False,AIR,7.87,108421,,1016,1569,136639,182,753,64290,27105,13650,0,0,23535
+12,2024-06-23T22:00:00Z,54839,Yoru no Kurage wa Oyogenai,True,FIN,8.02,48103,,1838,651,35931,211,1199,37615,12025,15825,0,0,9765
+12,2024-06-23T22:00:00Z,54859,Rinkai!,False,AIR,5.46,2179,,863,30,4679,12,104,1894,544,900,0,0,450
+12,2024-06-23T22:00:00Z,54900,Wind Breaker,True,AIR,7.80,138583,,5022,1384,59695,155,1260,67030,34645,11625,0,0,20760
+12,2024-06-23T22:00:00Z,55102,Girls Band Cry,True,AIR,8.29,24681,,1192,709,24477,141,702,27380,6170,10575,0,0,10635
+12,2024-06-23T22:00:00Z,55194,Ooi! Tonbo,False,AIR,6.71,4129,,781,26,3487,30,166,3672,1032,2250,0,0,390
+12,2024-06-23T22:00:00Z,55265,"Tensei Kizoku, Kantei Skill de Nariagaru",True,FIN,7.13,54761,,2554,211,23424,58,464,21205,13690,4350,0,0,3165
+12,2024-06-23T22:00:00Z,55597,Hananoi-kun to Koi no Yamai,True,FIN,6.73,42806,,6724,387,35863,93,710,23481,10701,6975,0,0,5805
+12,2024-06-23T22:00:00Z,55701,Kimetsu no Yaiba: Hashira Geiko-hen,False,AIR,8.06,183402,,664,3059,178070,262,904,111385,45850,19650,0,0,45885
+12,2024-06-23T22:00:00Z,55717,Dekisokonai to Yobareta Motoeiyuu wa Jikka kara Tsuihou sareta node Sukikatte ni Ikiru Koto ni Shita,False,FIN,5.17,30236,,9195,169,16457,43,375,13319,7559,3225,0,0,2535
+12,2024-06-23T22:00:00Z,55855,Kuroshitsuji: Kishuku Gakkou-hen,True,FIN,8.02,27948,,696,521,38179,85,409,21177,6987,6375,0,0,7815
+12,2024-06-23T22:00:00Z,55877,Henjin no Salad Bowl,True,FIN,7.31,26576,,2156,101,14347,112,612,16559,6644,8400,0,0,1515
+12,2024-06-23T22:00:00Z,55888,Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2,False,AIR,8.44,190716,,1418,2265,113050,699,2084,134079,47679,52425,0,0,33975
+12,2024-06-23T22:00:00Z,55911,The Fable,False,AIR,7.26,19391,,2016,180,18070,78,481,13397,4847,5850,0,0,2700
+12,2024-06-23T22:00:00Z,56165,Boukyaku Battery (TV),False,AIR,7.18,12778,,1325,102,9921,59,302,9149,3194,4425,0,0,1530
+12,2024-06-23T22:00:00Z,56230,Jiisan Baasan Wakagaeru,True,FIN,7.50,49336,,6875,419,40188,158,630,30469,12334,11850,0,0,6285
+12,2024-06-23T22:00:00Z,56690,Re:Monster,True,FIN,6.61,76107,,6714,343,19923,117,717,32946,19026,8775,0,0,5145
+12,2024-06-23T22:00:00Z,56738,Shinigami Bocchan to Kuro Maid 3rd Season,True,FIN,8.01,17744,,393,126,20718,75,221,11951,4436,5625,0,0,1890
+12,2024-06-23T22:00:00Z,56768,"Tadaima, Okaeri",True,AIR,7.39,14562,,1438,234,12200,46,260,10600,3640,3450,0,0,3510
+12,2024-06-23T22:00:00Z,56838,"One Room, Hiatari Futsuu, Tenshi-tsuki.",True,FIN,7.08,31328,,2552,280,18155,54,483,16082,7832,4050,0,0,4200
+12,2024-06-23T22:00:00Z,56923,Lv2 kara Cheat datta Motoyuusha Kouho no Mattari Isekai Life,True,AIR,6.94,73950,,3648,516,31652,99,619,33652,18487,7425,0,0,7740
+12,2024-06-23T22:00:00Z,56980,Karasu wa Aruji wo Erabanai,True,AIR,7.48,11026,,870,79,11346,53,246,7916,2756,3975,0,0,1185
+12,2024-06-23T22:00:00Z,57031,Vampire Dormitory,True,FIN,6.20,15046,,2678,172,14420,56,294,10541,3761,4200,0,0,2580
+12,2024-06-23T22:00:00Z,57100,The New Gate,False,AIR,6.55,41680,,2787,259,24172,60,380,18805,10420,4500,0,0,3885
+12,2024-06-23T22:00:00Z,57391,Astro Note,True,FIN,6.60,11804,,2377,51,10130,79,382,9641,2951,5925,0,0,765
+12,2024-06-23T22:00:00Z,57614,Shadowverse Flame: Arc-hen,False,AIR,6.36,560,,116,10,1035,0,0,290,140,0,0,0,150
+12,2024-06-23T22:00:00Z,57623,Nijiyon Animation 2,False,FIN,6.84,3055,,148,10,2046,22,101,2563,763,1650,0,0,150
+12,2024-06-23T22:00:00Z,57798,Shinkalion: Change the World,False,AIR,5.68,1202,,455,23,2805,0,14,645,300,0,0,0,345
+12,2024-06-23T22:00:00Z,57946,Himitsu no AiPri,False,AIR,6.33,1052,,195,11,1083,4,46,728,263,300,0,0,165
+12,2024-06-23T22:00:00Z,58080,Kenka Dokugaku,True,AIR,7.03,27376,,2462,207,15088,53,374,13924,6844,3975,0,0,3105
+13,2024-06-30T22:01:00Z,39894,Hibike! Euphonium 3,True,FIN,8.73,25087,,398,686,36648,207,1142,156539,12543,31050,95550,-3184,20580
+13,2024-06-30T22:01:00Z,48418,"Maou Gakuin no Futekigousha II: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou Part 2",True,AIR,6.69,38215,,3114,807,101462,25,384,46305,19107,3750,24150,-24912,24210
+13,2024-06-30T22:01:00Z,49458,Kono Subarashii Sekai ni Shukufuku wo! 3,False,FIN,8.44,180847,,1873,4718,200023,49,1582,309729,90423,7350,85400,-14984,141540
+13,2024-06-30T22:01:00Z,50713,Mahouka Koukou no Rettousei 3rd Season,True,FIN,7.11,50216,,2085,429,52239,57,562,68698,25108,8550,38850,-16680,12870
+13,2024-06-30T22:01:00Z,50869,Kami wa Game ni Ueteiru.,True,FIN,6.23,33501,,7613,215,24503,33,382,-24704,16750,4950,8050,-60904,6450
+13,2024-06-30T22:01:00Z,51122,Ookami to Koushinryou: Merchant Meets the Wise Wolf,True,AIR,8.09,90659,,4055,952,71356,65,1236,124349,45329,9750,73150,-32440,28560
+13,2024-06-30T22:01:00Z,51461,Tonari no Youkai-san,True,FIN,7.30,8563,,1401,54,7521,61,368,49343,4281,9150,45500,-11208,1620
+13,2024-06-30T22:01:00Z,51859,Touken Ranbu Kai: Kyoden Moyuru Honnouji,False,FIN,6.13,2792,,870,38,7080,0,53,126,1396,0,4550,-6960,1140
+13,2024-06-30T22:01:00Z,52196,Date A Live V,True,FIN,7.75,38432,,945,1152,58725,156,828,130866,19216,23400,61250,-7560,34560
+13,2024-06-30T22:01:00Z,52405,Highspeed Etoile,True,FIN,6.11,4441,,2156,85,8192,3,226,-8178,2220,450,3850,-17248,2550
+13,2024-06-30T22:01:00Z,52588,Kaijuu 8-gou,True,FIN,8.38,229256,,2261,2943,99698,198,2168,297830,114628,29700,83300,-18088,88290
+13,2024-06-30T22:01:00Z,53356,Shuumatsu Train Doko e Iku?,True,FIN,7.46,32422,,2146,198,19299,95,1057,70333,16211,14250,51100,-17168,5940
+13,2024-06-30T22:01:00Z,53407,Bartender: Kami no Glass,True,FIN,7.41,49649,,4084,356,35031,2,675,52482,24824,300,49350,-32672,10680
+13,2024-06-30T22:01:00Z,53410,Yuru Camp△ Season 3,True,FIN,8.06,33810,,767,469,39224,24,852,100539,16905,3600,72100,-6136,14070
+13,2024-06-30T22:01:00Z,53434,"Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?",True,FIN,7.34,84368,,2912,526,31450,14,765,83668,42184,2100,46900,-23296,15780
+13,2024-06-30T22:01:00Z,53516,"Tensei shitara Dainana Ouji Datta node, Kimama ni Majutsu wo Kiwamemasu",True,FIN,7.51,98848,,4191,738,29425,22,852,94186,49424,3300,52850,-33528,22140
+13,2024-06-30T22:01:00Z,53580,Tensei shitara Slime Datta Ken 3rd Season,False,AIR,7.93,157376,,2237,3458,132969,92,1469,245882,78688,13800,67550,-17896,103740
+13,2024-06-30T22:01:00Z,53770,Sentai Daishikkaku,True,FIN,7.46,61832,,3003,583,48911,76,827,86882,30916,11400,51100,-24024,17490
+13,2024-06-30T22:01:00Z,53835,Unnamed Memory,True,FIN,6.65,50928,,7068,404,38511,106,737,19690,25464,15900,22750,-56544,12120
+13,2024-06-30T22:01:00Z,53865,Yozakura-san Chi no Daisakusen,True,AIR,7.21,37745,,3894,327,35435,32,554,44680,18872,4800,42350,-31152,9810
+13,2024-06-30T22:01:00Z,53912,Seiyuu Radio no Uraomote,True,FIN,7.01,21806,,2122,150,18901,52,499,41577,10903,7800,35350,-16976,4500
+13,2024-06-30T22:01:00Z,54199,Kaii to Otome to Kamikakushi,True,FIN,6.79,34768,,4241,225,30122,70,569,28356,17384,10500,27650,-33928,6750
+13,2024-06-30T22:01:00Z,54233,Sasayaku You ni Koi wo Utau,True,AIR,7.12,28209,,3786,710,40569,41,617,50466,14104,6150,39200,-30288,21300
+13,2024-06-30T22:01:00Z,54309,Blue Archive the Animation,True,FIN,7.14,26322,,3228,974,21872,30,587,60957,13161,4500,39900,-25824,29220
+13,2024-06-30T22:01:00Z,54758,The iDOLM@STER Shiny Colors,False,FIN,6.12,2809,,492,46,5016,0,78,3048,1404,0,4200,-3936,1380
+13,2024-06-30T22:01:00Z,54789,Boku no Hero Academia 7th Season,False,AIR,7.86,114646,,1212,1617,134799,76,829,172637,57323,11400,65100,-9696,48510
+13,2024-06-30T22:01:00Z,54839,Yoru no Kurage wa Oyogenai,True,FIN,7.91,50973,,2145,708,36402,57,1256,104966,25486,8550,66850,-17160,21240
+13,2024-06-30T22:01:00Z,54859,Rinkai!,False,FIN,5.62,2373,,907,31,4685,10,114,-16940,1186,1500,-13300,-7256,930
+13,2024-06-30T22:01:00Z,54900,Wind Breaker,True,FIN,7.85,153932,,5803,1579,59460,162,1422,166962,76966,24300,64750,-46424,47370
+13,2024-06-30T22:01:00Z,55102,Girls Band Cry,True,FIN,8.49,28035,,1285,953,26236,110,812,135977,14017,16500,87150,-10280,28590
+13,2024-06-30T22:01:00Z,55194,Ooi! Tonbo,False,FIN,7.03,4459,,827,26,3522,22,188,35743,2229,3300,36050,-6616,780
+13,2024-06-30T22:01:00Z,55265,"Tensei Kizoku, Kantei Skill de Nariagaru",True,FIN,7.16,66565,,2922,245,22159,57,521,66406,33282,8550,40600,-23376,7350
+13,2024-06-30T22:01:00Z,55597,Hananoi-kun to Koi no Yamai,True,FIN,6.72,44526,,7370,402,35608,6,716,1463,22263,900,25200,-58960,12060
+13,2024-06-30T22:01:00Z,55701,Kimetsu no Yaiba: Hashira Geiko-hen,False,FIN,8.12,203146,,758,3179,172139,233,1137,300029,101573,34950,74200,-6064,95370
+13,2024-06-30T22:01:00Z,55717,Dekisokonai to Yobareta Motoeiyuu wa Jikka kara Tsuihou sareta node Sukikatte ni Ikiru Koto ni Shita,False,FIN,5.17,31327,,10033,174,16283,8,383,-87231,15663,1200,-29050,-80264,5220
+13,2024-06-30T22:01:00Z,55855,Kuroshitsuji: Kishuku Gakkou-hen,True,FIN,7.94,30065,,770,540,38019,27,436,97022,15032,4050,67900,-6160,16200
+13,2024-06-30T22:01:00Z,55877,Henjin no Salad Bowl,True,FIN,7.31,28364,,2402,108,14510,12,624,45856,14182,1800,45850,-19216,3240
+13,2024-06-30T22:01:00Z,55888,Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2,False,FIN,8.53,208208,,1669,2534,109039,285,2369,298072,104104,42750,88550,-13352,76020
+13,2024-06-30T22:01:00Z,55911,The Fable,False,AIR,7.33,20106,,2175,184,18474,33,514,49673,10053,4950,46550,-17400,5520
+13,2024-06-30T22:01:00Z,56165,Boukyaku Battery (TV),False,AIR,7.23,13477,,1416,122,10422,54,356,50220,6738,8100,43050,-11328,3660
+13,2024-06-30T22:01:00Z,56230,Jiisan Baasan Wakagaeru,True,FIN,7.49,51191,,7544,427,40353,15,645,32453,25595,2250,52150,-60352,12810
+13,2024-06-30T22:01:00Z,56690,Re:Monster,True,FIN,6.59,81136,,7417,355,19429,18,735,15232,40568,2700,20650,-59336,10650
+13,2024-06-30T22:01:00Z,56738,Shinigami Bocchan to Kuro Maid 3rd Season,True,FIN,8.13,20000,,415,148,20618,20,241,88670,10000,3000,74550,-3320,4440
+13,2024-06-30T22:01:00Z,56768,"Tadaima, Okaeri",True,FIN,7.82,15862,,1575,260,12141,30,290,71331,7931,4500,63700,-12600,7800
+13,2024-06-30T22:01:00Z,56838,"One Room, Hiatari Futsuu, Tenshi-tsuki.",True,FIN,7.06,32833,,2802,286,18225,10,493,41180,16416,1500,37100,-22416,8580
+13,2024-06-30T22:01:00Z,56923,Lv2 kara Cheat datta Motoyuusha Kouho no Mattari Isekai Life,True,FIN,6.85,90958,,4255,561,29741,61,680,67169,45479,9150,29750,-34040,16830
+13,2024-06-30T22:01:00Z,56980,Karasu wa Aruji wo Erabanai,True,AIR,7.56,11667,,942,95,11816,39,285,61597,5833,5850,54600,-7536,2850
+13,2024-06-30T22:01:00Z,57031,Vampire Dormitory,True,FIN,6.15,16457,,2927,174,14315,25,319,-968,8228,3750,5250,-23416,5220
+13,2024-06-30T22:01:00Z,57100,The New Gate,False,FIN,6.44,49297,,3174,275,23625,80,460,34906,24648,12000,15400,-25392,8250
+13,2024-06-30T22:01:00Z,57391,Astro Note,True,FIN,6.60,12246,,2565,56,10177,9,391,9633,6123,1350,21000,-20520,1680
+13,2024-06-30T22:01:00Z,57614,Shadowverse Flame: Arc-hen,False,AIR,6.29,575,,129,10,1039,0,0,9705,287,0,10150,-1032,300
+13,2024-06-30T22:01:00Z,57623,Nijiyon Animation 2,False,FIN,6.83,3174,,158,12,2019,2,103,30033,1587,300,29050,-1264,360
+13,2024-06-30T22:01:00Z,57798,Shinkalion: Change the World,False,AIR,5.61,1212,,487,24,2863,1,15,-16070,606,150,-13650,-3896,720
+13,2024-06-30T22:01:00Z,57946,Himitsu no AiPri,False,AIR,6.24,1070,,209,11,1094,3,49,8043,535,450,8400,-1672,330
+13,2024-06-30T22:01:00Z,58080,Kenka Dokugaku,True,FIN,7.33,32162,,2740,223,15381,45,419,54151,16081,6750,46550,-21920,6690

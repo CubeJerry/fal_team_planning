@@ -1,0 +1,39 @@
+{
+  "season_slug": "winter_2026",
+  "source_type": "retrospective_sheet",
+  "source_sheet_id": "18-kYRFaghDM37EmVXYVzjCD0JKfIaN5qrnCmjFeRrI0",
+  "source_sheet_url": "https://docs.google.com/spreadsheets/d/18-kYRFaghDM37EmVXYVzjCD0JKfIaN5qrnCmjFeRrI0",
+  "is_fakefal": true,
+  "participants": 38,
+  "season_status": "ended",
+  "season_start_utc": "2025-12-28T22:00:00Z",
+  "season_end_utc": "2026-03-29T22:00:00Z",
+  "ace_threshold": 45000,
+  "disqualified_listed": [
+    "Sousou no Frieren 2nd Season",
+    "Jigokuraku 2nd Season",
+    "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen",
+    "[Oshi no Ko] 3rd Season",
+    "[Oshi no Ko] 3rd Season",
+    "SPECIAL THANKS TO SAMII & PEPE"
+  ],
+  "weeks_recorded": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "shows_count": 50,
+  "eligible_count": 46,
+  "history_rows": 700
+}

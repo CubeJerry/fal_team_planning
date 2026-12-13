@@ -31,6 +31,7 @@ from season_config import (  # noqa: E402
     get_enabled_seasons,
     parse_utc,
     resolve_season_config,
+    season_sort_key,
 )
 
 RAW_REPO_BASE = "https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main"
@@ -527,25 +528,52 @@ def write_daily_growth_csv(
     return len(out_rows)
 
 
+def sort_key_watching(row: dict[str, Any]) -> tuple[int, int, int]:
+    watching = row["watching"] if row["watching"] is not None else -1
+    ptw = row["plan_to_watch"] if row["plan_to_watch"] is not None else -1
+    favs = row["favorites"] if row["favorites"] is not None else -1
+    return (watching, ptw, favs)
+
+
+def load_season_meta(season_dir: Path) -> dict[str, Any]:
+    meta_path = season_dir / "season_meta.json"
+    if not meta_path.exists():
+        return {}
+    try:
+        return json.loads(meta_path.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return {}
+
+
 def build_summary_data(
     snapshots: list[tuple[str, datetime, dict[int, dict[str, Any]]]],
     season_cfg: SeasonConfig,
+    season_meta: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     if not snapshots:
         raise ValueError("No snapshots available in history CSV.")
 
+    smeta = season_meta or {}
     earliest_ts, earliest_dt, earliest_rows = snapshots[0]
     latest_ts, latest_dt, latest_rows = snapshots[-1]
     prev_snapshot = snapshots[-2] if len(snapshots) >= 2 else None
     span_hours = (latest_dt - earliest_dt).total_seconds() / 3600.0
     reg_close_dt = parse_utc(season_cfg.registration_closes_utc)
 
-    all_latest_sorted = sorted(latest_rows.values(), key=sort_key_popularity, reverse=True)
+    source_type = str(smeta.get("source_type") or "live_api")
+    is_retrospective = source_type == "retrospective_sheet"
+    max_watching = max((r["watching"] or 0) for r in latest_rows.values()) if latest_rows else 0
+    is_aired_or_ended = is_retrospective or max_watching >= 5000
+    rank_key = sort_key_watching if is_aired_or_ended else sort_key_popularity
+
+    all_latest_sorted = sorted(latest_rows.values(), key=rank_key, reverse=True)
     eligible_shows = [r for r in all_latest_sorted if r["fal_eligible"]]
     borderline_shows = [
         r for r in all_latest_sorted if (not r["fal_eligible"]) and r["eligibility_note"].startswith("Borderline")
     ]
-    blacklisted_shows = [r for r in all_latest_sorted if "Explicitly blacklisted" in r["eligibility_note"]]
+    blacklisted_shows = [
+        r for r in all_latest_sorted if "blacklisted" in r["eligibility_note"].lower()
+    ]
     ineligible_other_count = (
         len(all_latest_sorted) - len(eligible_shows) - len(borderline_shows) - len(blacklisted_shows)
     )
@@ -607,6 +635,7 @@ def build_summary_data(
                 "title": row["title"],
                 "aired_from": row["aired_from"] or "TBA",
                 "plan_to_watch": row["plan_to_watch"],
+                "watching": row["watching"],
                 "favorites": row["favorites"],
                 "episodes": row["episodes"],
                 "is_sequel": row["is_sequel"],
@@ -637,6 +666,23 @@ def build_summary_data(
 
     snapshot_timestamps = [ts for ts, _, _ in snapshots]
     unique_utc_dates = sorted({dt.strftime("%Y-%m-%d") for _, dt, _ in snapshots})
+    ace_threshold = int(smeta.get("ace_threshold") or season_cfg.ace_threshold)
+    season_status = str(
+        smeta.get("season_status")
+        or ("preseason" if (reg_close_dt - latest_dt).total_seconds() > 0 else "ongoing")
+    )
+
+    longitudinal_files: dict[str, str] = {
+        "shows_csv": f"data/{season_cfg.slug}/shows.csv",
+        "history_csv": f"data/{season_cfg.slug}/history.csv",
+        "daily_growth_csv": f"data/{season_cfg.slug}/daily_growth.csv",
+        "raw_shows_url": f"{RAW_REPO_BASE}/data/{season_cfg.slug}/shows.csv",
+        "raw_history_url": f"{RAW_REPO_BASE}/data/{season_cfg.slug}/history.csv",
+        "raw_daily_growth_url": f"{RAW_REPO_BASE}/data/{season_cfg.slug}/daily_growth.csv",
+    }
+    if is_retrospective:
+        longitudinal_files["fal_weekly_csv"] = f"data/{season_cfg.slug}/fal_weekly.csv"
+        longitudinal_files["raw_fal_weekly_url"] = f"{RAW_REPO_BASE}/data/{season_cfg.slug}/fal_weekly.csv"
 
     return {
         "metadata": {
@@ -644,7 +690,13 @@ def build_summary_data(
             "season": season_cfg.display_name,
             "year": season_cfg.year,
             "season_name": season_cfg.season,
-            "dates_estimated": season_cfg.dates_estimated,
+            "source_type": source_type,
+            "source_sheet_url": smeta.get("source_sheet_url"),
+            "is_fakefal": bool(smeta.get("is_fakefal", False)),
+            "participants": smeta.get("participants"),
+            "season_status": season_status,
+            "leaderboard_ranked_by": "watching" if is_aired_or_ended else "plan_to_watch",
+            "dates_estimated": False if is_retrospective else season_cfg.dates_estimated,
             "latest_timestamp_utc": latest_ts,
             "earliest_timestamp_utc": earliest_ts,
             "total_snapshots": len(snapshots),
@@ -659,22 +711,15 @@ def build_summary_data(
             "unknown_episodes_eligible_count": len(unknown_episodes_all),
             "fal_milestones_utc": {
                 "registration_opens": season_cfg.registration_opens_utc,
-                "registration_closes": season_cfg.registration_closes_utc,
+                "registration_closes": smeta.get("season_start_utc") or season_cfg.registration_closes_utc,
                 "week_1_cutoff_date": season_cfg.week_1_cutoff_date,
                 "week_2_cutoff_date": season_cfg.week_2_cutoff_date,
                 "week_5_dq_cutoff_date": season_cfg.week_5_dq_cutoff_date,
-                "game_ends": season_cfg.game_ends_utc,
-                "ace_threshold": season_cfg.ace_threshold,
+                "game_ends": smeta.get("season_end_utc") or season_cfg.game_ends_utc,
+                "ace_threshold": ace_threshold,
             },
             "days_until_registration_close": round((reg_close_dt - latest_dt).total_seconds() / 86400.0, 2),
-            "longitudinal_files": {
-                "shows_csv": f"data/{season_cfg.slug}/shows.csv",
-                "history_csv": f"data/{season_cfg.slug}/history.csv",
-                "daily_growth_csv": f"data/{season_cfg.slug}/daily_growth.csv",
-                "raw_shows_url": f"{RAW_REPO_BASE}/data/{season_cfg.slug}/shows.csv",
-                "raw_history_url": f"{RAW_REPO_BASE}/data/{season_cfg.slug}/history.csv",
-                "raw_daily_growth_url": f"{RAW_REPO_BASE}/data/{season_cfg.slug}/daily_growth.csv",
-            },
+            "longitudinal_files": longitudinal_files,
             "snapshot_timestamps_utc": snapshot_timestamps,
         },
         "leaderboard_eligible": eligible_shows,
@@ -791,12 +836,21 @@ def render_markdown(summary: dict[str, Any]) -> str:
     meta = summary["metadata"]
     milestones = meta["fal_milestones_utc"]
     est_badge = " _(auto-estimated until official MAL rules publish)_" if meta["dates_estimated"] else ""
+    is_retro = meta.get("source_type") == "retrospective_sheet"
+    ranked_by_watching = meta.get("leaderboard_ranked_by") == "watching"
     lines: list[str] = []
 
-    lines.append(f"# {meta['season']} FAL — Latest MAL Pre-Season Summary")
+    if is_retro:
+        ff_tag = " (FakeFAL)" if meta.get("is_fakefal") else ""
+        lines.append(f"# {meta['season']} FAL{ff_tag} — Retrospective Season Summary")
+    else:
+        lines.append(f"# {meta['season']} FAL — Latest MAL Pre-Season Summary")
     lines.append("")
     lines.append("## Snapshot Overview")
-    lines.append(f"- **Season Folder:** `data/{meta['season_slug']}/`")
+    lines.append(f"- **Season Folder:** `data/{meta['season_slug']}/` (`{meta.get('source_type', 'live_api')}` | status: `{meta.get('season_status', 'preseason')}`)")
+    if is_retro and meta.get("source_sheet_url"):
+        part_str = f"{meta['participants']:,}" if meta.get("participants") else "Unknown"
+        lines.append(f"- **Source Archive:** [Shared FAL Spreadsheet]({meta['source_sheet_url']}) | Participants: `{part_str}` | Ace Cap: **`{milestones['ace_threshold']:,}`**")
     lines.append(f"- **Latest Snapshot (UTC):** `{meta['latest_timestamp_utc']}`")
     lines.append(
         f"- **Longitudinal History Preserved:** `{meta['total_snapshots']}` total snapshots across "
@@ -806,48 +860,78 @@ def render_markdown(summary: dict[str, Any]) -> str:
     lines.append(
         f"- **Tracked {meta['season']} Entries:** `{meta['total_tracked_entries']}` total "
         f"(`{meta['eligible_count']}` eligible, `{meta['borderline_count']}` borderline/verify, "
-        f"`{meta['blacklisted_count']}` explicitly blacklisted, `{meta['other_ineligible_count']}` other ineligible)"
+        f"`{meta['blacklisted_count']}` blacklisted, `{meta['other_ineligible_count']}` other ineligible)"
     )
-    lines.append(
-        f"- **Key {meta['season']} FAL Milestones{est_badge}:** Registration opens `{milestones['registration_opens']}`, "
-        f"closes **`{milestones['registration_closes']}`** "
-        f"(`{meta['days_until_registration_close']:.1f}` days left), "
-        f"Week 1 cutoff `{milestones['week_1_cutoff_date']}`, "
-        f"Ace Cap = **`{milestones['ace_threshold']:,}`** Watching+Completed."
+    if not is_retro:
+        lines.append(
+            f"- **Key {meta['season']} FAL Milestones{est_badge}:** Registration opens `{milestones['registration_opens']}`, "
+            f"closes **`{milestones['registration_closes']}`** "
+            f"(`{meta['days_until_registration_close']:.1f}` days left), "
+            f"Week 1 cutoff `{milestones['week_1_cutoff_date']}`, "
+            f"Ace Cap = **`{milestones['ace_threshold']:,}`** Watching+Completed."
+        )
+    else:
+        lines.append(
+            f"- **Season Window (UTC):** `{milestones['registration_closes']}` → `{milestones['game_ends']}` | "
+            f"Ace Cap = **`{milestones['ace_threshold']:,}`** Watching+Completed."
+        )
+    extra_weekly = (
+        f" | [`fal_weekly.csv`]({meta['longitudinal_files']['raw_fal_weekly_url']}) (weekly FAL points & discussion)"
+        if "raw_fal_weekly_url" in meta["longitudinal_files"]
+        else ""
     )
     lines.append(
         f"- **Full Longitudinal Datasets:** [`shows.csv`]({meta['longitudinal_files']['raw_shows_url']}) (metadata) | "
         f"[`history.csv`]({meta['longitudinal_files']['raw_history_url']}) (slim append-only snapshots) | "
         f"[`daily_growth.csv`]({meta['longitudinal_files']['raw_daily_growth_url']}) "
-        f"(daily time-series with DoD & cumulative deltas). Query arbitrary dates via `python scripts/query_history.py --season {meta['season_slug']} --days-ago 5`."
+        f"(daily time-series){extra_weekly}. Query arbitrary dates via `python scripts/query_history.py --season {meta['season_slug']} --days-ago 5`."
     )
     lines.append("")
 
     # 1. Leaderboard
-    lines.append("## 1. Leaderboard — FAL Eligible Shows (Ranked by Plan-to-Watch)")
-    lines.append("")
-    lines.append(
-        "| # | Title (MAL ID) | PTW | Members | Favs | Fav/PTW | Seq? | Eps | Aired From | FAL Week | Studios | Source |"
-    )
-    lines.append(
-        "| :---: | :--- | ---: | ---: | ---: | ---: | :---: | :---: | :---: | :---: | :--- | :--- |"
-    )
-    for idx, r in enumerate(summary["leaderboard_eligible"], start=1):
-        eps_str = str(r["episodes"]) if r["episodes"] is not None else "?"
-        aired_str = r["aired_from"] if r["aired_from"] else "TBA"
-        title_cell = (
-            f"[{esc(r['title'])}]({r['mal_url']}) (`{r['mal_id']}`)"
-            if r["mal_url"]
-            else f"{esc(r['title'])} (`{r['mal_id']}`)"
-        )
-        if r["eligibility_note"] != "Eligible":
-            title_cell += f" _[{esc(r['eligibility_note'])}]_"
+    if ranked_by_watching:
+        lines.append("## 1. Leaderboard — FAL Eligible Shows (Ranked by Watching + Completed)")
+        lines.append("")
+        lines.append("| # | Title (MAL ID) | Watching (W+C) | PTW | Dropped | Favs | Score | Seq? | Eps | FAL Week |")
+        lines.append("| :---: | :--- | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |")
+        for idx, r in enumerate(summary["leaderboard_eligible"], start=1):
+            eps_str = str(r["episodes"]) if r["episodes"] is not None else "?"
+            score_str = f"{r['score']:.2f}" if r["score"] is not None else "—"
+            title_cell = (
+                f"[{esc(r['title'])}]({r['mal_url']}) (`{r['mal_id']}`)"
+                if r["mal_url"]
+                else f"{esc(r['title'])} (`{r['mal_id']}`)"
+            )
+            lines.append(
+                f"| {idx} | {title_cell} | {fmt_int(r['watching'])} | {fmt_int(r['plan_to_watch'])} | "
+                f"{fmt_int(r['dropped'])} | {fmt_int(r['favorites'])} | {score_str} | "
+                f"{'Yes' if r['is_sequel'] else 'No'} | {eps_str} | {esc(r['fal_premiere_week'])} |"
+            )
+    else:
+        lines.append("## 1. Leaderboard — FAL Eligible Shows (Ranked by Plan-to-Watch)")
+        lines.append("")
         lines.append(
-            f"| {idx} | {title_cell} | {fmt_int(r['plan_to_watch'])} | {fmt_int(r['members'])} | "
-            f"{fmt_int(r['favorites'])} | {fmt_ratio_pct(r['fav_to_ptw_ratio'])} | "
-            f"{'Yes' if r['is_sequel'] else 'No'} | {eps_str} | {aired_str} | "
-            f"{esc(r['fal_premiere_week'])} | {esc(r['studios'] or 'TBA')} | {esc(r['source'] or 'Unknown')} |"
+            "| # | Title (MAL ID) | PTW | Members | Favs | Fav/PTW | Seq? | Eps | Aired From | FAL Week | Studios | Source |"
         )
+        lines.append(
+            "| :---: | :--- | ---: | ---: | ---: | ---: | :---: | :---: | :---: | :---: | :--- | :--- |"
+        )
+        for idx, r in enumerate(summary["leaderboard_eligible"], start=1):
+            eps_str = str(r["episodes"]) if r["episodes"] is not None else "?"
+            aired_str = r["aired_from"] if r["aired_from"] else "TBA"
+            title_cell = (
+                f"[{esc(r['title'])}]({r['mal_url']}) (`{r['mal_id']}`)"
+                if r["mal_url"]
+                else f"{esc(r['title'])} (`{r['mal_id']}`)"
+            )
+            if r["eligibility_note"] != "Eligible":
+                title_cell += f" _[{esc(r['eligibility_note'])}]_"
+            lines.append(
+                f"| {idx} | {title_cell} | {fmt_int(r['plan_to_watch'])} | {fmt_int(r['members'])} | "
+                f"{fmt_int(r['favorites'])} | {fmt_ratio_pct(r['fav_to_ptw_ratio'])} | "
+                f"{'Yes' if r['is_sequel'] else 'No'} | {eps_str} | {aired_str} | "
+                f"{esc(r['fal_premiere_week'])} | {esc(r['studios'] or 'TBA')} | {esc(r['source'] or 'Unknown')} |"
+            )
     lines.append("")
 
     if summary["borderline_shows"]:
@@ -869,8 +953,9 @@ def render_markdown(summary: dict[str, Any]) -> str:
     if summary["blacklisted_shows"]:
         lines.append(f"### Explicitly Blacklisted {meta['season']} Shows (Ineligible per FAL Rules)")
         for r in summary["blacklisted_shows"]:
+            extra_stat = f"Watching: `{fmt_int(r['watching'])}`, " if ranked_by_watching else ""
             lines.append(
-                f"- **{esc(r['title'])}** (`{r['mal_id']}`) — Members: `{fmt_int(r['members'])}`, "
+                f"- **{esc(r['title'])}** (`{r['mal_id']}`) — {extra_stat}Members: `{fmt_int(r['members'])}`, "
                 f"Favs: `{fmt_int(r['favorites'])}`, Aired: `{r['aired_from'] or 'TBA'}`"
             )
         lines.append("")
@@ -926,26 +1011,27 @@ def render_markdown(summary: dict[str, Any]) -> str:
         lines.append("")
 
     # 4. Unknown Episode Count Watchlist
-    lines.append("## 4. Unknown Episode Count Watchlist (Top Eligible Shows)")
-    lines.append(
-        f"_Showing top `{len(summary['unknown_episodes_watchlist'])}` of `{meta['unknown_episodes_eligible_count']}` "
-        "eligible shows where MAL `episodes` is still unknown/null — target list for daily research "
-        "(official announcements, Blu-ray listings, `SugoiLITE` / reliable leaks)._"
-    )
-    lines.append("")
-    if summary["unknown_episodes_watchlist"]:
-        lines.append("| # | Title (MAL ID) | PTW | Favs | Seq? | Aired From | FAL Week | Studios | Source |")
-        lines.append("| :---: | :--- | ---: | ---: | :---: | :---: | :---: | :--- | :--- |")
-        for idx, r in enumerate(summary["unknown_episodes_watchlist"], start=1):
-            lines.append(
-                f"| {idx} | {esc(r['title'])} (`{r['mal_id']}`) | {fmt_int(r['plan_to_watch'])} | "
-                f"{fmt_int(r['favorites'])} | {'Yes' if r['is_sequel'] else 'No'} | "
-                f"{esc(r['aired_from'])} | {esc(r['fal_premiere_week'])} | "
-                f"{esc(r['studios'] or 'TBA')} | {esc(r['source'] or 'Unknown')} |"
-            )
-    else:
-        lines.append("_All eligible shows currently have confirmed episode counts on MAL._")
-    lines.append("")
+    if not is_retro:
+        lines.append("## 4. Unknown Episode Count Watchlist (Top Eligible Shows)")
+        lines.append(
+            f"_Showing top `{len(summary['unknown_episodes_watchlist'])}` of `{meta['unknown_episodes_eligible_count']}` "
+            "eligible shows where MAL `episodes` is still unknown/null — target list for daily research "
+            "(official announcements, Blu-ray listings, `SugoiLITE` / reliable leaks)._"
+        )
+        lines.append("")
+        if summary["unknown_episodes_watchlist"]:
+            lines.append("| # | Title (MAL ID) | PTW | Favs | Seq? | Aired From | FAL Week | Studios | Source |")
+            lines.append("| :---: | :--- | ---: | ---: | :---: | :---: | :---: | :--- | :--- |")
+            for idx, r in enumerate(summary["unknown_episodes_watchlist"], start=1):
+                lines.append(
+                    f"| {idx} | {esc(r['title'])} (`{r['mal_id']}`) | {fmt_int(r['plan_to_watch'])} | "
+                    f"{fmt_int(r['favorites'])} | {'Yes' if r['is_sequel'] else 'No'} | "
+                    f"{esc(r['aired_from'])} | {esc(r['fal_premiere_week'])} | "
+                    f"{esc(r['studios'] or 'TBA')} | {esc(r['source'] or 'Unknown')} |"
+                )
+        else:
+            lines.append("_All eligible shows currently have confirmed episode counts on MAL._")
+        lines.append("")
 
     # 5. New / Changed Entries
     lines.append("## 5. New & Changed Entries Since Previous Snapshot")
@@ -1016,13 +1102,22 @@ def render_markdown(summary: dict[str, Any]) -> str:
 
 
 def update_master_index(data_root: Path = DATA_ROOT, config_path: Path = CONFIG_PATH) -> Path:
-    """Scan all data/<season>/ subdirectories and regenerate data/index.json."""
+    """Scan all data/<season>/ subdirectories chronologically and regenerate data/index.json."""
     global_enabled, enabled_seasons = get_enabled_seasons(config_path)
     enabled_slugs = {s.slug for s in enabled_seasons}
 
     seasons_index: list[dict[str, Any]] = []
     if data_root.exists():
-        for subdir in sorted(p for p in data_root.iterdir() if p.is_dir()):
+        subdirs = [p for p in data_root.iterdir() if p.is_dir()]
+
+        def _dir_sort_key(p: Path) -> tuple[int, int, str]:
+            try:
+                yr, ord_idx = season_sort_key(p.name)
+                return (yr, ord_idx, p.name)
+            except ValueError:
+                return (9999, 99, p.name)
+
+        for subdir in sorted(subdirs, key=_dir_sort_key):
             summary_json = subdir / "latest_summary.json"
             history_csv = subdir / "history.csv"
             if not summary_json.exists() and not history_csv.exists():
@@ -1034,11 +1129,32 @@ def update_master_index(data_root: Path = DATA_ROOT, config_path: Path = CONFIG_
                     meta = json.loads(summary_json.read_text(encoding="utf-8")).get("metadata") or {}
                 except Exception:  # noqa: BLE001
                     meta = {}
+            smeta = load_season_meta(subdir)
+            files_map = {
+                "shows_csv": f"data/{slug}/shows.csv",
+                "history_csv": f"data/{slug}/history.csv",
+                "daily_growth_csv": f"data/{slug}/daily_growth.csv",
+                "latest_summary_md": f"data/{slug}/latest_summary.md",
+                "latest_summary_json": f"data/{slug}/latest_summary.json",
+            }
+            raw_map = {k: f"{RAW_REPO_BASE}/{v}" for k, v in files_map.items()}
+            if (subdir / "fal_weekly.csv").exists():
+                files_map["fal_weekly_csv"] = f"data/{slug}/fal_weekly.csv"
+                raw_map["fal_weekly_csv"] = f"{RAW_REPO_BASE}/data/{slug}/fal_weekly.csv"
+            if (subdir / "season_meta.json").exists():
+                files_map["season_meta_json"] = f"data/{slug}/season_meta.json"
+                raw_map["season_meta_json"] = f"{RAW_REPO_BASE}/data/{slug}/season_meta.json"
 
             seasons_index.append(
                 {
                     "season_slug": slug,
                     "display_name": meta.get("season", slug),
+                    "source_type": meta.get("source_type") or smeta.get("source_type") or "live_api",
+                    "season_status": meta.get("season_status") or smeta.get("season_status") or "preseason",
+                    "is_fakefal": bool(meta.get("is_fakefal", smeta.get("is_fakefal", False))),
+                    "participants": meta.get("participants", smeta.get("participants")),
+                    "ace_threshold": (meta.get("fal_milestones_utc") or {}).get("ace_threshold")
+                    or smeta.get("ace_threshold"),
                     "enabled_in_config": slug in enabled_slugs,
                     "total_snapshots": meta.get("total_snapshots", 0),
                     "unique_utc_dates_count": meta.get("unique_utc_dates_count", 0),
@@ -1046,27 +1162,16 @@ def update_master_index(data_root: Path = DATA_ROOT, config_path: Path = CONFIG_
                     "latest_timestamp_utc": meta.get("latest_timestamp_utc"),
                     "history_span_days": meta.get("history_span_days", 0.0),
                     "eligible_count": meta.get("eligible_count", 0),
-                    "files": {
-                        "shows_csv": f"data/{slug}/shows.csv",
-                        "history_csv": f"data/{slug}/history.csv",
-                        "daily_growth_csv": f"data/{slug}/daily_growth.csv",
-                        "latest_summary_md": f"data/{slug}/latest_summary.md",
-                        "latest_summary_json": f"data/{slug}/latest_summary.json",
-                    },
-                    "raw_urls": {
-                        "shows_csv": f"{RAW_REPO_BASE}/data/{slug}/shows.csv",
-                        "history_csv": f"{RAW_REPO_BASE}/data/{slug}/history.csv",
-                        "daily_growth_csv": f"{RAW_REPO_BASE}/data/{slug}/daily_growth.csv",
-                        "latest_summary_md": f"{RAW_REPO_BASE}/data/{slug}/latest_summary.md",
-                        "latest_summary_json": f"{RAW_REPO_BASE}/data/{slug}/latest_summary.json",
-                    },
+                    "files": files_map,
+                    "raw_urls": raw_map,
                 }
             )
 
     payload = {
         "updated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "tracking_enabled": global_enabled,
-        "enabled_seasons": sorted(enabled_slugs),
+        "enabled_seasons": sorted(enabled_slugs, key=season_sort_key),
+        "total_seasons_in_database": len(seasons_index),
         "seasons": seasons_index,
     }
     index_path = data_root / "index.json"
@@ -1090,7 +1195,8 @@ def run_for_season(
     daily_path = output_daily_override or season_cfg.daily_growth_csv
 
     snapshots = load_snapshots(csv_path, shows_path=shows_path)
-    summary = build_summary_data(snapshots, season_cfg)
+    smeta = load_season_meta(csv_path.parent)
+    summary = build_summary_data(snapshots, season_cfg, season_meta=smeta)
 
     json_path.parent.mkdir(parents=True, exist_ok=True)
     md_path.parent.mkdir(parents=True, exist_ok=True)

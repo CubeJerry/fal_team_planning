@@ -1,0 +1,40 @@
+{
+  "season_slug": "fall_2026",
+  "source_type": "retrospective_sheet",
+  "source_sheet_id": "1UIWjO1Yr-sGsh3rxnEiUyW-dQP_rsnA-_c6b6c4mx4k",
+  "source_sheet_url": "https://docs.google.com/spreadsheets/d/1UIWjO1Yr-sGsh3rxnEiUyW-dQP_rsnA-_c6b6c4mx4k",
+  "is_fakefal": false,
+  "participants": 17025,
+  "season_status": "ongoing",
+  "season_start_utc": "2026-09-27T22:00:00Z",
+  "season_end_utc": "2026-12-27T22:00:00Z",
+  "ace_threshold": 50000,
+  "disqualified_listed": [
+    "Kusuriya no Hitorigoto 3rd Season",
+    "Black Clover 2nd Season",
+    "ALL ONA",
+    "Restricted Anime:",
+    "Tensei shitara Ken deshita II",
+    "Ao no Hako Season 2",
+    "Tokyo Revengers: Santen Sensou-hen",
+    "Ao Ashi Season 2"
+  ],
+  "weeks_recorded": [
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "shows_count": 60,
+  "eligible_count": 58,
+  "history_rows": 780
+}

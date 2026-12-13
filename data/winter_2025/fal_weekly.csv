@@ -1,0 +1,847 @@
+fal_week,timestamp_utc,mal_id,title,fal_eligible,status,score,watching,completed,dropped,favorites,plan_to_watch,discussion,all_discussion,pts_total,pts_watching,pts_discussion,pts_score,pts_dropped,pts_favorites
+-4,2024-12-01T23:01:00Z,51119,Grisaia: Phantom Trigger,True,NYA,,0,,0,23,15186,,,,,,,,
+-4,2024-12-01T23:01:00Z,53924,Jibaku Shounen Hanako-kun 2,True,NYA,,0,,0,181,35254,,,,,,,,
+-4,2024-12-01T23:01:00Z,54717,Mahoutsukai Precure!! Mirai Days,True,NYA,,0,,0,8,2548,,,,,,,,
+-4,2024-12-01T23:01:00Z,54769,Sousei no Aquarion: Myth of Emotions,True,NYA,,0,,0,3,1548,,,,,,,,
+-4,2024-12-01T23:01:00Z,55318,Medalist,True,NYA,,0,,0,14,10211,,,,,,,,
+-4,2024-12-01T23:01:00Z,55842,Okinawa de Suki ni Natta Ko ga Hougen Sugite Tsurasugiru,True,NYA,,0,,0,21,12390,,,,,,,,
+-4,2024-12-01T23:01:00Z,55997,"Guild no Uketsukejou desu ga, Zangyou wa Iya nanode Boss wo Solo Toubatsu Shiyou to Omoimasu",True,NYA,,0,,0,45,18445,,,,,,,,
+-4,2024-12-01T23:01:00Z,56135,UniteUp! Uni:Birth,True,NYA,,0,,0,8,2177,,,,,,,,
+-4,2024-12-01T23:01:00Z,56653,BanG Dream! Ave Mujica,True,NYA,,0,,0,28,5622,3,3,,,,,,
+-4,2024-12-01T23:01:00Z,56701,Watashi no Shiawase na Kekkon 2nd Season,True,NYA,,0,,0,183,54675,,,,,,,,
+-4,2024-12-01T23:01:00Z,57050,Kisaki Kyouiku kara Nigetai Watashi,True,NYA,,0,,0,21,6198,,,,,,,,
+-4,2024-12-01T23:01:00Z,57152,Mahoutsukai no Yakusoku,True,NYA,,0,,0,28,6534,,,,,,,,
+-4,2024-12-01T23:01:00Z,57592,Dr. Stone: Science Future,False,NYA,,0,,0,255,89415,,,,,,,,
+-4,2024-12-01T23:01:00Z,57616,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 2nd Season,True,NYA,,0,,0,363,54957,,,,,,,,
+-4,2024-12-01T23:01:00Z,57648,Nihon e Youkoso Elf-san.,True,NYA,,0,,0,48,10731,,,,,,,,
+-4,2024-12-01T23:01:00Z,57719,Akuyaku Reijou Tensei Ojisan,True,NYA,,0,,0,22,10215,,,,,,,,
+-4,2024-12-01T23:01:00Z,58066,Sorairo Utility (TV),True,NYA,,0,,0,8,4929,,,,,,,,
+-4,2024-12-01T23:01:00Z,58082,NEET Kunoichi to Nazeka Dousei Hajimemashita,True,NYA,,0,,0,33,10643,,,,,,,,
+-4,2024-12-01T23:01:00Z,58216,Übel Blatt,True,NYA,,0,,0,22,14281,2,2,,,,,,
+-4,2024-12-01T23:01:00Z,58259,"Douse, Koishite Shimaunda.",True,NYA,,0,,0,13,7140,,,,,,,,
+-4,2024-12-01T23:01:00Z,58265,Babanbabanban Vampire,True,NYA,,0,,0,7,5711,,,,,,,,
+-4,2024-12-01T23:01:00Z,58271,Honey Lemon Soda,True,NYA,,0,,0,60,24290,,,,,,,,
+-4,2024-12-01T23:01:00Z,58437,"Botsuraku Yotei no Kizoku dakedo, Hima Datta kara Mahou wo Kiwametemita",True,NYA,,0,,0,25,8442,,,,,,,,
+-4,2024-12-01T23:01:00Z,58473,"S-Rank Monster no ""Behemoth"" dakedo, Neko to Machigawarete Elf Musume no Pet toshite Kurashitemasu",True,NYA,,0,,0,43,10397,,,,,,,,
+-4,2024-12-01T23:01:00Z,58484,Ishura 2nd Season,True,NYA,,0,,0,35,13819,,,,,,,,
+-4,2024-12-01T23:01:00Z,58502,Zenshuu.,True,NYA,,0,,0,37,13300,,,,,,,,
+-4,2024-12-01T23:01:00Z,58514,Kusuriya no Hitorigoto 2nd Season,False,NYA,,0,,0,404,92729,,,,,,,,
+-4,2024-12-01T23:01:00Z,58567,Ore dake Level Up na Ken Season 2: Arise from the Shadow,False,NYA,,0,,0,1102,143728,4,4,,,,,,
+-4,2024-12-01T23:01:00Z,58600,Ameku Takao no Suiri Karte,True,NYA,,0,,0,13,8097,,,,,,,,
+-4,2024-12-01T23:01:00Z,58739,Momentary Lily,True,NYA,,0,,0,5,4072,,,,,,,,
+-4,2024-12-01T23:01:00Z,58822,Izure Saikyou no Renkinjutsushi?,True,NYA,,0,,0,44,10962,,,,,,,,
+-4,2024-12-01T23:01:00Z,58853,Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai,True,NYA,,0,,0,67,16621,,,,,,,,
+-4,2024-12-01T23:01:00Z,58939,Sakamoto Days,True,NYA,,0,,0,345,75149,,,,,,,,
+-4,2024-12-01T23:01:00Z,59002,"Hazure Skill ""Kinomi Master"": Skill no Mi (Tabetara Shinu) wo Mugen ni Taberareru You ni Natta Ken ni Tsuite",True,NYA,,0,,0,22,5418,,,,,,,,
+-4,2024-12-01T23:01:00Z,59055,"Hana wa Saku, Shura no Gotoku",True,NYA,,0,,0,11,8228,,,,,,,,
+-4,2024-12-01T23:01:00Z,59113,Farmagia,True,NYA,,0,,0,4,1320,,,,,,,,
+-4,2024-12-01T23:01:00Z,59135,Class no Daikirai na Joshi to Kekkon suru Koto ni Natta.,True,NYA,,0,,0,147,22310,,,,,,,,
+-4,2024-12-01T23:01:00Z,59136,Tasokare Hotel,True,NYA,,0,,0,16,3852,,,,,,,,
+-4,2024-12-01T23:01:00Z,59142,Unnamed Memory Act.2,True,NYA,,0,,0,116,22902,,,,,,,,
+-4,2024-12-01T23:01:00Z,59144,"Fuguushoku ""Kanteishi"" ga Jitsu wa Saikyou Datta",True,NYA,,0,,0,21,7866,,,,,,,,
+-4,2024-12-01T23:01:00Z,59226,Ao no Exorcist: Yosuga-hen,True,NYA,,0,,0,5,19052,,,,,,,,
+-4,2024-12-01T23:01:00Z,59265,Magic Maker: Isekai Mahou no Tsukurikata,True,NYA,,0,,0,13,4299,,,,,,,,
+-4,2024-12-01T23:01:00Z,59349,Salaryman ga Isekai ni Ittara Shitennou ni Natta Hanashi,True,NYA,,0,,0,34,9389,,,,,,,,
+-4,2024-12-01T23:01:00Z,59361,Kono Kaisha ni Suki na Hito ga Imasu,True,NYA,,0,,0,50,14533,,,,,,,,
+-4,2024-12-01T23:01:00Z,59514,Sentai Red Isekai de Boukensha ni Naru,True,NYA,,0,,0,24,5901,,,,,,,,
+-4,2024-12-01T23:01:00Z,59561,Around 40 Otoko no Isekai Tsuuhan,True,NYA,,0,,0,9,3858,,,,,,,,
+-4,2024-12-01T23:01:00Z,59730,"A-Rank Party wo Ridatsu shita Ore wa, Moto Oshiego-tachi to Meikyuu Shinbu wo Mezasu.",True,NYA,,0,,0,21,7426,,,,,,,,
+-3,2024-12-08T23:00:00Z,51119,Grisaia: Phantom Trigger,True,NYA,,0,,0,24,15691,,,,,,,,
+-3,2024-12-08T23:00:00Z,53924,Jibaku Shounen Hanako-kun 2,True,NYA,,0,,0,189,36066,,,,,,,,
+-3,2024-12-08T23:00:00Z,54717,Mahoutsukai Precure!! Mirai Days,True,NYA,,0,,0,8,2609,,,,,,,,
+-3,2024-12-08T23:00:00Z,54769,Sousei no Aquarion: Myth of Emotions,True,NYA,,0,,0,3,1659,,,,,,,,
+-3,2024-12-08T23:00:00Z,55318,Medalist,True,NYA,,0,,0,15,10736,,,,,,,,
+-3,2024-12-08T23:00:00Z,55842,Okinawa de Suki ni Natta Ko ga Hougen Sugite Tsurasugiru,True,NYA,,0,,0,23,13369,,,,,,,,
+-3,2024-12-08T23:00:00Z,55997,"Guild no Uketsukejou desu ga, Zangyou wa Iya nanode Boss wo Solo Toubatsu Shiyou to Omoimasu",True,NYA,,0,,0,46,19602,,,,,,,,
+-3,2024-12-08T23:00:00Z,56135,UniteUp! Uni:Birth,True,NYA,,0,,0,8,2217,,,,,,,,
+-3,2024-12-08T23:00:00Z,56653,BanG Dream! Ave Mujica,True,NYA,,0,,0,29,5798,3,3,,,,,,
+-3,2024-12-08T23:00:00Z,56701,Watashi no Shiawase na Kekkon 2nd Season,True,NYA,,0,,0,190,56142,,,,,,,,
+-3,2024-12-08T23:00:00Z,57050,Kisaki Kyouiku kara Nigetai Watashi,True,NYA,,0,,0,22,6696,,,,,,,,
+-3,2024-12-08T23:00:00Z,57152,Mahoutsukai no Yakusoku,True,NYA,,0,,0,29,6924,,,,,,,,
+-3,2024-12-08T23:00:00Z,57592,Dr. Stone: Science Future,False,NYA,,0,,0,263,91190,,,,,,,,
+-3,2024-12-08T23:00:00Z,57616,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 2nd Season,True,NYA,,0,,0,379,56126,,,,,,,,
+-3,2024-12-08T23:00:00Z,57648,Nihon e Youkoso Elf-san.,True,NYA,,0,,0,52,12386,,,,,,,,
+-3,2024-12-08T23:00:00Z,57719,Akuyaku Reijou Tensei Ojisan,True,NYA,,0,,0,23,10979,,,,,,,,
+-3,2024-12-08T23:00:00Z,58066,Sorairo Utility (TV),True,NYA,,0,,0,8,5239,,,,,,,,
+-3,2024-12-08T23:00:00Z,58082,NEET Kunoichi to Nazeka Dousei Hajimemashita,True,NYA,,0,,0,36,11568,,,,,,,,
+-3,2024-12-08T23:00:00Z,58216,Übel Blatt,True,NYA,,0,,0,25,15346,3,3,,,,,,
+-3,2024-12-08T23:00:00Z,58259,"Douse, Koishite Shimaunda.",True,NYA,,0,,0,14,7664,,,,,,,,
+-3,2024-12-08T23:00:00Z,58265,Babanbabanban Vampire,True,NYA,,0,,0,7,5955,,,,,,,,
+-3,2024-12-08T23:00:00Z,58271,Honey Lemon Soda,True,NYA,,0,,0,65,26194,,,,,,,,
+-3,2024-12-08T23:00:00Z,58437,"Botsuraku Yotei no Kizoku dakedo, Hima Datta kara Mahou wo Kiwametemita",True,NYA,,0,,0,26,9096,,,,,,,,
+-3,2024-12-08T23:00:00Z,58473,"S-Rank Monster no ""Behemoth"" dakedo, Neko to Machigawarete Elf Musume no Pet toshite Kurashitemasu",True,NYA,,0,,0,49,11615,,,,,,,,
+-3,2024-12-08T23:00:00Z,58484,Ishura 2nd Season,True,NYA,,0,,0,42,14218,,,,,,,,
+-3,2024-12-08T23:00:00Z,58502,Zenshuu.,True,NYA,,0,,0,38,14822,,,,,,,,
+-3,2024-12-08T23:00:00Z,58514,Kusuriya no Hitorigoto 2nd Season,False,NYA,,0,,0,422,95538,,,,,,,,
+-3,2024-12-08T23:00:00Z,58567,Ore dake Level Up na Ken Season 2: Arise from the Shadow,False,NYA,,0,,0,1164,147576,11,11,,,,,,
+-3,2024-12-08T23:00:00Z,58600,Ameku Takao no Suiri Karte,True,NYA,,0,,0,13,9036,,,,,,,,
+-3,2024-12-08T23:00:00Z,58739,Momentary Lily,True,NYA,,0,,0,5,4411,,,,,,,,
+-3,2024-12-08T23:00:00Z,58822,Izure Saikyou no Renkinjutsushi?,True,NYA,,0,,0,47,11724,,,,,,,,
+-3,2024-12-08T23:00:00Z,58853,Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai,True,NYA,,0,,0,77,18023,,,,,,,,
+-3,2024-12-08T23:00:00Z,58939,Sakamoto Days,True,NYA,,0,,0,359,79286,,,,,,,,
+-3,2024-12-08T23:00:00Z,59002,"Hazure Skill ""Kinomi Master"": Skill no Mi (Tabetara Shinu) wo Mugen ni Taberareru You ni Natta Ken ni Tsuite",True,NYA,,0,,0,26,6162,,,,,,,,
+-3,2024-12-08T23:00:00Z,59055,"Hana wa Saku, Shura no Gotoku",True,NYA,,0,,0,11,8978,,,,,,,,
+-3,2024-12-08T23:00:00Z,59113,Farmagia,True,NYA,,0,,0,4,1622,,,,,,,,
+-3,2024-12-08T23:00:00Z,59135,Class no Daikirai na Joshi to Kekkon suru Koto ni Natta.,True,NYA,,0,,0,156,23930,,,,,,,,
+-3,2024-12-08T23:00:00Z,59136,Tasokare Hotel,True,NYA,,0,,0,16,4187,,,,,,,,
+-3,2024-12-08T23:00:00Z,59142,Unnamed Memory Act.2,True,NYA,,0,,0,120,23439,,,,,,,,
+-3,2024-12-08T23:00:00Z,59144,"Fuguushoku ""Kanteishi"" ga Jitsu wa Saikyou Datta",True,NYA,,0,,0,24,8878,,,,,,,,
+-3,2024-12-08T23:00:00Z,59226,Ao no Exorcist: Yosuga-hen,True,NYA,,0,,0,6,19528,,,,,,,,
+-3,2024-12-08T23:00:00Z,59265,Magic Maker: Isekai Mahou no Tsukurikata,True,NYA,,0,,0,13,4940,,,,,,,,
+-3,2024-12-08T23:00:00Z,59349,Salaryman ga Isekai ni Ittara Shitennou ni Natta Hanashi,True,NYA,,0,,0,39,10547,,,,,,,,
+-3,2024-12-08T23:00:00Z,59361,Kono Kaisha ni Suki na Hito ga Imasu,True,NYA,,0,,0,58,16012,,,,,,,,
+-3,2024-12-08T23:00:00Z,59514,Sentai Red Isekai de Boukensha ni Naru,True,NYA,,0,,0,25,6383,,,,,,,,
+-3,2024-12-08T23:00:00Z,59561,Around 40 Otoko no Isekai Tsuuhan,True,NYA,,0,,0,11,4714,,,,,,,,
+-3,2024-12-08T23:00:00Z,59730,"A-Rank Party wo Ridatsu shita Ore wa, Moto Oshiego-tachi to Meikyuu Shinbu wo Mezasu.",True,NYA,,0,,0,22,8136,,,,,,,,
+-2,2024-12-15T23:01:00Z,51119,Grisaia: Phantom Trigger,True,NYA,,0,,0,29,16338,,,,,,,,
+-2,2024-12-15T23:01:00Z,53924,Jibaku Shounen Hanako-kun 2,True,NYA,,0,,0,194,36992,,,,,,,,
+-2,2024-12-15T23:01:00Z,54717,Mahoutsukai Precure!! Mirai Days,True,NYA,,0,,0,8,2664,,,,,,,,
+-2,2024-12-15T23:01:00Z,54769,Sousei no Aquarion: Myth of Emotions,True,NYA,,0,,0,5,1759,,,,,,,,
+-2,2024-12-15T23:01:00Z,55318,Medalist,True,NYA,,0,,0,17,11369,4,4,,,,,,
+-2,2024-12-15T23:01:00Z,55842,Okinawa de Suki ni Natta Ko ga Hougen Sugite Tsurasugiru,True,NYA,,0,,0,24,14313,,,,,,,,
+-2,2024-12-15T23:01:00Z,55997,"Guild no Uketsukejou desu ga, Zangyou wa Iya nanode Boss wo Solo Toubatsu Shiyou to Omoimasu",True,NYA,,0,,0,51,21402,,,,,,,,
+-2,2024-12-15T23:01:00Z,56135,UniteUp! Uni:Birth,True,NYA,,0,,0,8,2260,,,,,,,,
+-2,2024-12-15T23:01:00Z,56653,BanG Dream! Ave Mujica,True,NYA,,0,,0,34,5992,4,4,,,,,,
+-2,2024-12-15T23:01:00Z,56701,Watashi no Shiawase na Kekkon 2nd Season,True,NYA,,0,,0,202,57730,,,,,,,,
+-2,2024-12-15T23:01:00Z,57050,Kisaki Kyouiku kara Nigetai Watashi,True,NYA,,0,,0,25,7277,,,,,,,,
+-2,2024-12-15T23:01:00Z,57152,Mahoutsukai no Yakusoku,True,NYA,,0,,0,32,7438,,,,,,,,
+-2,2024-12-15T23:01:00Z,57592,Dr. Stone: Science Future,False,NYA,,0,,0,269,93667,,,,,,,,
+-2,2024-12-15T23:01:00Z,57616,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 2nd Season,True,NYA,,0,,0,391,57463,,,,,,,,
+-2,2024-12-15T23:01:00Z,57648,Nihon e Youkoso Elf-san.,True,NYA,,0,,0,57,13796,,,,,,,,
+-2,2024-12-15T23:01:00Z,57719,Akuyaku Reijou Tensei Ojisan,True,NYA,,0,,0,32,12018,,,,,,,,
+-2,2024-12-15T23:01:00Z,58066,Sorairo Utility (TV),True,NYA,,0,,0,10,5554,,,,,,,,
+-2,2024-12-15T23:01:00Z,58082,NEET Kunoichi to Nazeka Dousei Hajimemashita,True,NYA,,0,,0,38,12601,,,,,,,,
+-2,2024-12-15T23:01:00Z,58216,Übel Blatt,True,NYA,,0,,0,31,16686,3,3,,,,,,
+-2,2024-12-15T23:01:00Z,58259,"Douse, Koishite Shimaunda.",True,NYA,,0,,0,16,8284,,,,,,,,
+-2,2024-12-15T23:01:00Z,58265,Babanbabanban Vampire,True,NYA,,0,,0,8,6280,,,,,,,,
+-2,2024-12-15T23:01:00Z,58271,Honey Lemon Soda,True,NYA,,0,,0,69,28175,,,,,,,,
+-2,2024-12-15T23:01:00Z,58437,"Botsuraku Yotei no Kizoku dakedo, Hima Datta kara Mahou wo Kiwametemita",True,NYA,,0,,0,28,9910,,,,,,,,
+-2,2024-12-15T23:01:00Z,58473,"S-Rank Monster no ""Behemoth"" dakedo, Neko to Machigawarete Elf Musume no Pet toshite Kurashitemasu",True,NYA,,0,,0,56,12941,,,,,,,,
+-2,2024-12-15T23:01:00Z,58484,Ishura 2nd Season,True,NYA,,0,,0,45,14666,,,,,,,,
+-2,2024-12-15T23:01:00Z,58502,Zenshuu.,True,NYA,,0,,0,39,16589,,,,,,,,
+-2,2024-12-15T23:01:00Z,58514,Kusuriya no Hitorigoto 2nd Season,False,NYA,,0,,0,448,99064,,,,,,,,
+-2,2024-12-15T23:01:00Z,58567,Ore dake Level Up na Ken Season 2: Arise from the Shadow,False,NYA,,0,,0,1235,151614,16,16,,,,,,
+-2,2024-12-15T23:01:00Z,58600,Ameku Takao no Suiri Karte,True,NYA,,0,,0,13,10061,,,,,,,,
+-2,2024-12-15T23:01:00Z,58739,Momentary Lily,True,NYA,,0,,0,6,5086,,,,,,,,
+-2,2024-12-15T23:01:00Z,58822,Izure Saikyou no Renkinjutsushi?,True,NYA,,0,,0,52,12796,,,,,,,,
+-2,2024-12-15T23:01:00Z,58853,Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai,True,NYA,,0,,0,84,19754,,,,,,,,
+-2,2024-12-15T23:01:00Z,58939,Sakamoto Days,True,NYA,,0,,0,379,84101,,,,,,,,
+-2,2024-12-15T23:01:00Z,59002,"Hazure Skill ""Kinomi Master"": Skill no Mi (Tabetara Shinu) wo Mugen ni Taberareru You ni Natta Ken ni Tsuite",True,NYA,,0,,0,29,7048,,,,,,,,
+-2,2024-12-15T23:01:00Z,59055,"Hana wa Saku, Shura no Gotoku",True,NYA,,0,,0,11,9722,,,,,,,,
+-2,2024-12-15T23:01:00Z,59113,Farmagia,True,NYA,,0,,0,5,1996,,,,,,,,
+-2,2024-12-15T23:01:00Z,59135,Class no Daikirai na Joshi to Kekkon suru Koto ni Natta.,True,NYA,,0,,0,165,25840,,,,,,,,
+-2,2024-12-15T23:01:00Z,59136,Tasokare Hotel,True,NYA,,0,,0,16,4838,,,,,,,,
+-2,2024-12-15T23:01:00Z,59142,Unnamed Memory Act.2,True,NYA,,0,,0,122,24227,,,,,,,,
+-2,2024-12-15T23:01:00Z,59144,"Fuguushoku ""Kanteishi"" ga Jitsu wa Saikyou Datta",True,NYA,,0,,0,28,10018,,,,,,,,
+-2,2024-12-15T23:01:00Z,59226,Ao no Exorcist: Yosuga-hen,True,NYA,,0,,0,7,20168,,,,,,,,
+-2,2024-12-15T23:01:00Z,59265,Magic Maker: Isekai Mahou no Tsukurikata,True,NYA,,0,,0,14,5723,,,,,,,,
+-2,2024-12-15T23:01:00Z,59349,Salaryman ga Isekai ni Ittara Shitennou ni Natta Hanashi,True,NYA,,0,,0,47,11882,,,,,,,,
+-2,2024-12-15T23:01:00Z,59361,Kono Kaisha ni Suki na Hito ga Imasu,True,NYA,,0,,0,61,17690,,,,,,,,
+-2,2024-12-15T23:01:00Z,59514,Sentai Red Isekai de Boukensha ni Naru,True,NYA,,0,,0,29,7411,,,,,,,,
+-2,2024-12-15T23:01:00Z,59561,Around 40 Otoko no Isekai Tsuuhan,True,NYA,,0,,0,16,5791,,,,,,,,
+-2,2024-12-15T23:01:00Z,59730,"A-Rank Party wo Ridatsu shita Ore wa, Moto Oshiego-tachi to Meikyuu Shinbu wo Mezasu.",True,NYA,,0,,0,25,9034,,,,,,,,
+-1,2024-12-22T23:00:00Z,51119,Grisaia: Phantom Trigger,True,NYA,,0,,0,33,17875,,,,,,,,
+-1,2024-12-22T23:00:00Z,53924,Jibaku Shounen Hanako-kun 2,True,NYA,,0,,0,202,39266,,,,,,,,
+-1,2024-12-22T23:00:00Z,54717,Mahoutsukai Precure!! Mirai Days,True,NYA,,0,,0,9,2751,,,,,,,,
+-1,2024-12-22T23:00:00Z,54769,Sousei no Aquarion: Myth of Emotions,True,NYA,,0,,0,5,1947,,,,,,,,
+-1,2024-12-22T23:00:00Z,55318,Medalist,True,NYA,,0,,0,20,12688,4,4,,,,,,
+-1,2024-12-22T23:00:00Z,55842,Okinawa de Suki ni Natta Ko ga Hougen Sugite Tsurasugiru,True,NYA,,0,,0,25,16016,,,,,,,,
+-1,2024-12-22T23:00:00Z,55997,"Guild no Uketsukejou desu ga, Zangyou wa Iya nanode Boss wo Solo Toubatsu Shiyou to Omoimasu",True,NYA,,0,,0,59,25656,,,,,,,,
+-1,2024-12-22T23:00:00Z,56135,UniteUp! Uni:Birth,True,NYA,,0,,0,8,2363,,,,,,,,
+-1,2024-12-22T23:00:00Z,56653,BanG Dream! Ave Mujica,True,NYA,,0,,0,38,6357,4,4,,,,,,
+-1,2024-12-22T23:00:00Z,56701,Watashi no Shiawase na Kekkon 2nd Season,True,NYA,,0,,0,210,61262,,,,,,,,
+-1,2024-12-22T23:00:00Z,57050,Kisaki Kyouiku kara Nigetai Watashi,True,NYA,,0,,0,28,8507,,,,,,,,
+-1,2024-12-22T23:00:00Z,57152,Mahoutsukai no Yakusoku,True,NYA,,0,,0,36,8673,,,,,,,,
+-1,2024-12-22T23:00:00Z,57592,Dr. Stone: Science Future,False,NYA,,0,,0,287,99897,,,,,,,,
+-1,2024-12-22T23:00:00Z,57616,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 2nd Season,True,NYA,,0,,0,411,60579,,,,,,,,
+-1,2024-12-22T23:00:00Z,57648,Nihon e Youkoso Elf-san.,True,NYA,,0,,0,60,16092,,,,,,,,
+-1,2024-12-22T23:00:00Z,57719,Akuyaku Reijou Tensei Ojisan,True,NYA,,0,,0,33,13877,,,,,,,,
+-1,2024-12-22T23:00:00Z,58066,Sorairo Utility (TV),True,NYA,,0,,0,11,6234,,,,,,,,
+-1,2024-12-22T23:00:00Z,58082,NEET Kunoichi to Nazeka Dousei Hajimemashita,True,NYA,,0,,0,43,14599,,,,,,,,
+-1,2024-12-22T23:00:00Z,58216,Übel Blatt,True,NYA,,0,,0,36,19505,3,3,,,,,,
+-1,2024-12-22T23:00:00Z,58259,"Douse, Koishite Shimaunda.",True,NYA,,0,,0,20,9499,,,,,,,,
+-1,2024-12-22T23:00:00Z,58265,Babanbabanban Vampire,True,NYA,,0,,0,9,6927,,,,,,,,
+-1,2024-12-22T23:00:00Z,58271,Honey Lemon Soda,True,NYA,,0,,0,78,32393,,,,,,,,
+-1,2024-12-22T23:00:00Z,58437,"Botsuraku Yotei no Kizoku dakedo, Hima Datta kara Mahou wo Kiwametemita",True,NYA,,0,,0,31,11522,,,,,,,,
+-1,2024-12-22T23:00:00Z,58473,"S-Rank Monster no ""Behemoth"" dakedo, Neko to Machigawarete Elf Musume no Pet toshite Kurashitemasu",True,NYA,,0,,0,58,15079,,,,,,,,
+-1,2024-12-22T23:00:00Z,58484,Ishura 2nd Season,True,NYA,,0,,0,46,15582,,,,,,,,
+-1,2024-12-22T23:00:00Z,58502,Zenshuu.,True,NYA,,0,,0,43,20354,,,,,,,,
+-1,2024-12-22T23:00:00Z,58514,Kusuriya no Hitorigoto 2nd Season,False,NYA,,0,,0,511,108632,,,,,,,,
+-1,2024-12-22T23:00:00Z,58567,Ore dake Level Up na Ken Season 2: Arise from the Shadow,False,PRE,,1414,,23,1331,161371,19,19,,,,,,
+-1,2024-12-22T23:00:00Z,58600,Ameku Takao no Suiri Karte,True,NYA,,0,,0,15,12024,,,,,,,,
+-1,2024-12-22T23:00:00Z,58739,Momentary Lily,True,NYA,,0,,0,6,5993,,,,,,,,
+-1,2024-12-22T23:00:00Z,58822,Izure Saikyou no Renkinjutsushi?,True,NYA,,0,,0,59,14627,,,,,,,,
+-1,2024-12-22T23:00:00Z,58853,Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai,True,NYA,,0,,0,95,23407,,,,,,,,
+-1,2024-12-22T23:00:00Z,58939,Sakamoto Days,True,NYA,,0,,0,417,95729,,,,,,,,
+-1,2024-12-22T23:00:00Z,59002,"Hazure Skill ""Kinomi Master"": Skill no Mi (Tabetara Shinu) wo Mugen ni Taberareru You ni Natta Ken ni Tsuite",True,NYA,,0,,0,34,9130,,,,,,,,
+-1,2024-12-22T23:00:00Z,59055,"Hana wa Saku, Shura no Gotoku",True,NYA,,0,,0,13,11078,,,,,,,,
+-1,2024-12-22T23:00:00Z,59113,Farmagia,True,NYA,,0,,0,6,2888,,,,,,,,
+-1,2024-12-22T23:00:00Z,59135,Class no Daikirai na Joshi to Kekkon suru Koto ni Natta.,True,NYA,,0,,0,183,29730,,,,,,,,
+-1,2024-12-22T23:00:00Z,59136,Tasokare Hotel,True,NYA,,0,,0,16,6218,,,,,,,,
+-1,2024-12-22T23:00:00Z,59142,Unnamed Memory Act.2,True,NYA,,0,,0,128,25873,,,,,,,,
+-1,2024-12-22T23:00:00Z,59144,"Fuguushoku ""Kanteishi"" ga Jitsu wa Saikyou Datta",True,NYA,,0,,0,41,12482,,,,,,,,
+-1,2024-12-22T23:00:00Z,59226,Ao no Exorcist: Yosuga-hen,True,NYA,,0,,0,12,22290,,,,,,,,
+-1,2024-12-22T23:00:00Z,59265,Magic Maker: Isekai Mahou no Tsukurikata,True,NYA,,0,,0,16,7322,,,,,,,,
+-1,2024-12-22T23:00:00Z,59349,Salaryman ga Isekai ni Ittara Shitennou ni Natta Hanashi,True,NYA,,0,,0,49,14684,,,,,,,,
+-1,2024-12-22T23:00:00Z,59361,Kono Kaisha ni Suki na Hito ga Imasu,True,NYA,,0,,0,65,21451,,,,,,,,
+-1,2024-12-22T23:00:00Z,59514,Sentai Red Isekai de Boukensha ni Naru,True,NYA,,0,,0,32,9091,,,,,,,,
+-1,2024-12-22T23:00:00Z,59561,Around 40 Otoko no Isekai Tsuuhan,True,NYA,,0,,0,17,7939,,,,,,,,
+-1,2024-12-22T23:00:00Z,59730,"A-Rank Party wo Ridatsu shita Ore wa, Moto Oshiego-tachi to Meikyuu Shinbu wo Mezasu.",True,NYA,,0,,0,28,10856,,,,,,,,
+0,2024-12-29T22:01:00Z,51119,Grisaia: Phantom Trigger,True,NYA,,0,,0,46,19486,,,,,,,,
+0,2024-12-29T22:01:00Z,53924,Jibaku Shounen Hanako-kun 2,True,NYA,,0,,0,220,41716,,,,,,,,
+0,2024-12-29T22:01:00Z,54717,Mahoutsukai Precure!! Mirai Days,True,NYA,,0,,0,10,2847,,,,,,,,
+0,2024-12-29T22:01:00Z,54769,Sousei no Aquarion: Myth of Emotions,True,NYA,,0,,0,5,2107,,,,,,,,
+0,2024-12-29T22:01:00Z,55318,Medalist,True,NYA,,0,,0,25,13919,4,4,,,,,,
+0,2024-12-29T22:01:00Z,55842,Okinawa de Suki ni Natta Ko ga Hougen Sugite Tsurasugiru,True,NYA,,0,,0,27,17842,,,,,,,,
+0,2024-12-29T22:01:00Z,55997,"Guild no Uketsukejou desu ga, Zangyou wa Iya nanode Boss wo Solo Toubatsu Shiyou to Omoimasu",True,NYA,,0,,0,77,30322,,,,,,,,
+0,2024-12-29T22:01:00Z,56135,UniteUp! Uni:Birth,True,NYA,,0,,0,9,2463,,,,,,,,
+0,2024-12-29T22:01:00Z,56653,BanG Dream! Ave Mujica,True,NYA,,0,,0,44,6750,5,5,,,,,,
+0,2024-12-29T22:01:00Z,56701,Watashi no Shiawase na Kekkon 2nd Season,True,PRE,,788,,29,226,65261,,,,,,,,
+0,2024-12-29T22:01:00Z,57050,Kisaki Kyouiku kara Nigetai Watashi,True,NYA,,0,,0,29,10018,,,,,,,,
+0,2024-12-29T22:01:00Z,57152,Mahoutsukai no Yakusoku,True,NYA,,0,,0,38,10016,,,,,,,,
+0,2024-12-29T22:01:00Z,57592,Dr. Stone: Science Future,False,NYA,,0,,0,311,106768,,,,,,,,
+0,2024-12-29T22:01:00Z,57616,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 2nd Season,True,PRE,,687,,33,427,63879,,,,,,,,
+0,2024-12-29T22:01:00Z,57648,Nihon e Youkoso Elf-san.,True,NYA,,0,,0,62,18704,,,,,,,,
+0,2024-12-29T22:01:00Z,57719,Akuyaku Reijou Tensei Ojisan,True,NYA,,0,,0,39,15820,,,,,,,,
+0,2024-12-29T22:01:00Z,58066,Sorairo Utility (TV),True,NYA,,0,,0,14,6925,,,,,,,,
+0,2024-12-29T22:01:00Z,58082,NEET Kunoichi to Nazeka Dousei Hajimemashita,True,NYA,,0,,0,45,16924,,,,,,,,
+0,2024-12-29T22:01:00Z,58216,Übel Blatt,True,NYA,,0,,0,47,22518,5,5,,,,,,
+0,2024-12-29T22:01:00Z,58259,"Douse, Koishite Shimaunda.",True,NYA,,0,,0,24,10877,,,,,,,,
+0,2024-12-29T22:01:00Z,58265,Babanbabanban Vampire,True,NYA,,0,,0,12,7620,,,,,,,,
+0,2024-12-29T22:01:00Z,58271,Honey Lemon Soda,True,NYA,,0,,0,97,37068,,,,,,,,
+0,2024-12-29T22:01:00Z,58437,"Botsuraku Yotei no Kizoku dakedo, Hima Datta kara Mahou wo Kiwametemita",True,NYA,,0,,0,35,13452,,,,,,,,
+0,2024-12-29T22:01:00Z,58473,"S-Rank Monster no ""Behemoth"" dakedo, Neko to Machigawarete Elf Musume no Pet toshite Kurashitemasu",True,PRE,,3192,,126,78,17988,43,43,,,,,,
+0,2024-12-29T22:01:00Z,58484,Ishura 2nd Season,True,NYA,,0,,0,50,16566,,,,,,,,
+0,2024-12-29T22:01:00Z,58502,Zenshuu.,True,NYA,,0,,0,51,24450,,,,,,,,
+0,2024-12-29T22:01:00Z,58514,Kusuriya no Hitorigoto 2nd Season,False,NYA,,0,,0,590,118980,,,,,,,,
+0,2024-12-29T22:01:00Z,58567,Ore dake Level Up na Ken Season 2: Arise from the Shadow,False,PRE,,2819,,41,1451,172104,21,21,,,,,,
+0,2024-12-29T22:01:00Z,58600,Ameku Takao no Suiri Karte,True,NYA,,0,,0,17,14175,,,,,,,,
+0,2024-12-29T22:01:00Z,58739,Momentary Lily,True,NYA,,0,,0,6,6976,,,,,,,,
+0,2024-12-29T22:01:00Z,58822,Izure Saikyou no Renkinjutsushi?,True,NYA,,0,,0,64,16686,,,,,,,,
+0,2024-12-29T22:01:00Z,58853,Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai,True,PRE,,527,,19,102,27543,,,,,,,,
+0,2024-12-29T22:01:00Z,58939,Sakamoto Days,True,NYA,,0,,0,473,108390,,,,,,,,
+0,2024-12-29T22:01:00Z,59002,"Hazure Skill ""Kinomi Master"": Skill no Mi (Tabetara Shinu) wo Mugen ni Taberareru You ni Natta Ken ni Tsuite",True,PRE,,362,,13,41,11583,,,,,,,,
+0,2024-12-29T22:01:00Z,59055,"Hana wa Saku, Shura no Gotoku",True,NYA,,0,,0,16,12430,,,,,,,,
+0,2024-12-29T22:01:00Z,59113,Farmagia,True,NYA,,0,,0,6,3743,,,,,,,,
+0,2024-12-29T22:01:00Z,59135,Class no Daikirai na Joshi to Kekkon suru Koto ni Natta.,True,NYA,,0,,0,200,34084,,,,,,,,
+0,2024-12-29T22:01:00Z,59136,Tasokare Hotel,True,NYA,,0,,0,18,7726,,,,,,,,
+0,2024-12-29T22:01:00Z,59142,Unnamed Memory Act.2,True,NYA,,0,,0,135,27739,,,,,,,,
+0,2024-12-29T22:01:00Z,59144,"Fuguushoku ""Kanteishi"" ga Jitsu wa Saikyou Datta",True,NYA,,0,,0,53,15343,,,,,,,,
+0,2024-12-29T22:01:00Z,59226,Ao no Exorcist: Yosuga-hen,True,NYA,,0,,0,16,25612,,,,,,,,
+0,2024-12-29T22:01:00Z,59265,Magic Maker: Isekai Mahou no Tsukurikata,True,NYA,,0,,0,18,8949,,,,,,,,
+0,2024-12-29T22:01:00Z,59349,Salaryman ga Isekai ni Ittara Shitennou ni Natta Hanashi,True,PRE,,453,,12,56,17950,,,,,,,,
+0,2024-12-29T22:01:00Z,59361,Kono Kaisha ni Suki na Hito ga Imasu,True,NYA,,0,,0,78,25642,,,,,,,,
+0,2024-12-29T22:01:00Z,59514,Sentai Red Isekai de Boukensha ni Naru,True,NYA,,0,,0,39,10245,,,,,,,,
+0,2024-12-29T22:01:00Z,59561,Around 40 Otoko no Isekai Tsuuhan,True,NYA,,0,,0,22,10404,,,,,,,,
+0,2024-12-29T22:01:00Z,59730,"A-Rank Party wo Ridatsu shita Ore wa, Moto Oshiego-tachi to Meikyuu Shinbu wo Mezasu.",True,NYA,,0,,0,32,13093,,,,,,,,
+1,2025-01-05T22:00:00Z,51119,Grisaia: Phantom Trigger,True,AIR,6.82,4112,,249,60,18734,26,26,2056,2056,0,0,0,0
+1,2025-01-05T22:00:00Z,53924,Jibaku Shounen Hanako-kun 2,True,PRE,,738,,50,234,44515,,,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,54717,Mahoutsukai Precure!! Mirai Days,True,NYA,,0,,0,10,2973,,,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,54769,Sousei no Aquarion: Myth of Emotions,True,NYA,,0,,0,5,2302,,,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,55318,Medalist,True,AIR,7.58,4924,,78,33,13167,56,56,2462,2462,0,0,0,0
+1,2025-01-05T22:00:00Z,55842,Okinawa de Suki ni Natta Ko ga Hougen Sugite Tsurasugiru,True,AIR,6.90,7333,,295,36,16641,81,81,3666,3666,0,0,0,0
+1,2025-01-05T22:00:00Z,55997,"Guild no Uketsukejou desu ga, Zangyou wa Iya nanode Boss wo Solo Toubatsu Shiyou to Omoimasu",True,NYA,,0,,0,92,35903,,,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,56135,UniteUp! Uni:Birth,True,NYA,,0,,0,9,2620,,,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,56653,BanG Dream! Ave Mujica,True,AIR,7.96,3357,,139,67,5874,62,62,1678,1678,0,0,0,0
+1,2025-01-05T22:00:00Z,56701,Watashi no Shiawase na Kekkon 2nd Season,True,PRE,,1852,,51,260,69917,,,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,57050,Kisaki Kyouiku kara Nigetai Watashi,True,AIR,6.61,2129,,67,40,11010,21,21,1064,1064,0,0,0,0
+1,2025-01-05T22:00:00Z,57152,Mahoutsukai no Yakusoku,True,NYA,,0,,0,41,11809,,,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,57592,Dr. Stone: Science Future,False,PRE,,2280,,34,352,113683,,,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,57616,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 2nd Season,True,PRE,,1859,,71,460,67862,,,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,57648,Nihon e Youkoso Elf-san.,True,NYA,,0,,0,69,21925,,,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,57719,Akuyaku Reijou Tensei Ojisan,True,PRE,,678,,22,41,18322,,,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,58066,Sorairo Utility (TV),True,AIR,6.75,3263,,156,17,6245,48,48,1631,1631,0,0,0,0
+1,2025-01-05T22:00:00Z,58082,NEET Kunoichi to Nazeka Dousei Hajimemashita,True,AIR,6.34,6483,,405,61,16827,60,60,3241,3241,0,0,0,0
+1,2025-01-05T22:00:00Z,58216,Übel Blatt,True,NYA,,0,,0,57,26348,6,6,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,58259,"Douse, Koishite Shimaunda.",True,PRE,,379,,16,30,12710,,,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,58265,Babanbabanban Vampire,True,NYA,,0,,0,15,8501,,,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,58271,Honey Lemon Soda,True,NYA,,0,,0,124,43427,,,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,58437,"Botsuraku Yotei no Kizoku dakedo, Hima Datta kara Mahou wo Kiwametemita",True,NYA,,0,,0,43,16009,,,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,58473,"S-Rank Monster no ""Behemoth"" dakedo, Neko to Machigawarete Elf Musume no Pet toshite Kurashitemasu",True,AIR,6.37,12084,,576,113,18908,134,134,6042,6042,0,0,0,0
+1,2025-01-05T22:00:00Z,58484,Ishura 2nd Season,True,NYA,,0,,0,55,17931,,,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,58502,Zenshuu.,True,AIR,7.05,3531,,72,64,28110,56,56,1765,1765,0,0,0,0
+1,2025-01-05T22:00:00Z,58514,Kusuriya no Hitorigoto 2nd Season,False,NYA,,0,,0,689,131923,,,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,58567,Ore dake Level Up na Ken Season 2: Arise from the Shadow,False,AIR,8.82,62756,,109,1832,152070,208,208,31378,31378,0,0,0,0
+1,2025-01-05T22:00:00Z,58600,Ameku Takao no Suiri Karte,True,AIR,7.47,13502,,346,64,13646,133,133,6751,6751,0,0,0,0
+1,2025-01-05T22:00:00Z,58739,Momentary Lily,True,AIR,6.08,4802,,553,22,6351,91,91,2401,2401,0,0,0,0
+1,2025-01-05T22:00:00Z,58822,Izure Saikyou no Renkinjutsushi?,True,PRE,,2998,,76,97,26971,57,57,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,58853,Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai,True,PRE,,1296,,29,125,32424,,,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,58939,Sakamoto Days,True,NYA,,0,,0,547,125715,2,2,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,59002,"Hazure Skill ""Kinomi Master"": Skill no Mi (Tabetara Shinu) wo Mugen ni Taberareru You ni Natta Ken ni Tsuite",True,PRE,,10871,,271,89,17261,76,76,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,59055,"Hana wa Saku, Shura no Gotoku",True,PRE,,454,,16,23,14150,,,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,59113,Farmagia,True,NYA,,0,,0,7,4934,,,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,59135,Class no Daikirai na Joshi to Kekkon suru Koto ni Natta.,True,AIR,7.15,19430,,360,265,30627,116,116,9715,9715,0,0,0,0
+1,2025-01-05T22:00:00Z,59136,Tasokare Hotel,True,PRE,,2205,,93,31,9683,34,34,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,59142,Unnamed Memory Act.2,True,NYA,,0,,0,150,30030,,,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,59144,"Fuguushoku ""Kanteishi"" ga Jitsu wa Saikyou Datta",True,NYA,,0,,0,62,19278,,,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,59226,Ao no Exorcist: Yosuga-hen,True,AIR,7.56,6637,,48,36,24808,26,26,3318,3318,0,0,0,0
+1,2025-01-05T22:00:00Z,59265,Magic Maker: Isekai Mahou no Tsukurikata,True,PRE,,477,,11,24,10986,,,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,59349,Salaryman ga Isekai ni Ittara Shitennou ni Natta Hanashi,True,PRE,,10966,,337,80,21989,61,61,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,59361,Kono Kaisha ni Suki na Hito ga Imasu,True,NYA,,0,,0,105,31202,,,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,59514,Sentai Red Isekai de Boukensha ni Naru,True,NYA,,0,,0,46,11942,,,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,59561,Around 40 Otoko no Isekai Tsuuhan,True,NYA,,0,,0,33,13865,,,0,0,0,0,0,0
+1,2025-01-05T22:00:00Z,59730,"A-Rank Party wo Ridatsu shita Ore wa, Moto Oshiego-tachi to Meikyuu Shinbu wo Mezasu.",True,NYA,,0,,0,37,16074,,,0,0,0,0,0,0
+2,2025-01-12T22:01:00Z,51119,Grisaia: Phantom Trigger,True,AIR,6.79,5299,,463,64,18742,38,38,4174,1324,2850,0,0,0
+2,2025-01-12T22:01:00Z,53924,Jibaku Shounen Hanako-kun 2,True,AIR,7.71,4663,,110,264,44060,28,28,3265,1165,2100,0,0,0
+2,2025-01-12T22:01:00Z,54717,Mahoutsukai Precure!! Mirai Days,True,AIR,,422,,54,11,2830,12,12,1005,105,900,0,0,0
+2,2025-01-12T22:01:00Z,54769,Sousei no Aquarion: Myth of Emotions,True,AIR,5.78,796,,197,6,2101,16,16,1399,199,1200,0,0,0
+2,2025-01-12T22:01:00Z,55318,Medalist,True,AIR,7.80,11624,,191,46,12597,136,136,13106,2906,10200,0,0,0
+2,2025-01-12T22:01:00Z,55842,Okinawa de Suki ni Natta Ko ga Hougen Sugite Tsurasugiru,True,AIR,6.89,14862,,815,43,15894,164,164,16015,3715,12300,0,0,0
+2,2025-01-12T22:01:00Z,55997,"Guild no Uketsukejou desu ga, Zangyou wa Iya nanode Boss wo Solo Toubatsu Shiyou to Omoimasu",True,AIR,7.26,18760,,265,120,31019,75,75,10315,4690,5625,0,0,0
+2,2025-01-12T22:01:00Z,56135,UniteUp! Uni:Birth,True,AIR,6.94,541,,63,10,2331,4,4,435,135,300,0,0,0
+2,2025-01-12T22:01:00Z,56653,BanG Dream! Ave Mujica,True,AIR,8.06,5088,,234,103,6099,115,115,9897,1272,8625,0,0,0
+2,2025-01-12T22:01:00Z,56701,Watashi no Shiawase na Kekkon 2nd Season,True,AIR,7.91,25699,,167,306,57166,59,59,10849,6424,4425,0,0,0
+2,2025-01-12T22:01:00Z,57050,Kisaki Kyouiku kara Nigetai Watashi,True,AIR,6.55,9015,,450,53,9586,78,78,8103,2253,5850,0,0,0
+2,2025-01-12T22:01:00Z,57152,Mahoutsukai no Yakusoku,True,AIR,5.88,5397,,702,45,9969,44,44,4649,1349,3300,0,0,0
+2,2025-01-12T22:01:00Z,57592,Dr. Stone: Science Future,False,AIR,8.16,40130,,142,406,93772,88,88,16632,10032,6600,0,0,0
+2,2025-01-12T22:01:00Z,57616,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 2nd Season,True,AIR,8.28,10768,,142,517,64793,73,73,8167,2692,5475,0,0,0
+2,2025-01-12T22:01:00Z,57648,Nihon e Youkoso Elf-san.,True,AIR,7.43,12477,,165,90,19116,75,75,8744,3119,5625,0,0,0
+2,2025-01-12T22:01:00Z,57719,Akuyaku Reijou Tensei Ojisan,True,AIR,7.55,13684,,237,69,15710,97,97,10696,3421,7275,0,0,0
+2,2025-01-12T22:01:00Z,58066,Sorairo Utility (TV),True,AIR,6.71,5056,,334,18,5973,70,70,6514,1264,5250,0,0,0
+2,2025-01-12T22:01:00Z,58082,NEET Kunoichi to Nazeka Dousei Hajimemashita,True,AIR,6.26,12371,,1081,71,16080,108,108,11192,3092,8100,0,0,0
+2,2025-01-12T22:01:00Z,58216,Übel Blatt,True,AIR,6.90,9824,,290,66,23366,59,59,6881,2456,4425,0,0,0
+2,2025-01-12T22:01:00Z,58259,"Douse, Koishite Shimaunda.",True,AIR,6.61,6151,,401,47,11322,41,41,4612,1537,3075,0,0,0
+2,2025-01-12T22:01:00Z,58265,Babanbabanban Vampire,True,AIR,6.15,2185,,223,18,7757,32,32,2946,546,2400,0,0,0
+2,2025-01-12T22:01:00Z,58271,Honey Lemon Soda,True,AIR,7.12,20772,,606,173,36541,111,111,13518,5193,8325,0,0,0
+2,2025-01-12T22:01:00Z,58437,"Botsuraku Yotei no Kizoku dakedo, Hima Datta kara Mahou wo Kiwametemita",True,AIR,6.63,15564,,512,51,12749,64,64,8691,3891,4800,0,0,0
+2,2025-01-12T22:01:00Z,58473,"S-Rank Monster no ""Behemoth"" dakedo, Neko to Machigawarete Elf Musume no Pet toshite Kurashitemasu",True,AIR,6.27,18299,,1120,122,18353,183,183,18299,4574,13725,0,0,0
+2,2025-01-12T22:01:00Z,58484,Ishura 2nd Season,True,AIR,7.37,6061,,78,60,15080,27,27,3540,1515,2025,0,0,0
+2,2025-01-12T22:01:00Z,58502,Zenshuu.,True,AIR,7.31,27155,,612,111,25625,197,197,21563,6788,14775,0,0,0
+2,2025-01-12T22:01:00Z,58514,Kusuriya no Hitorigoto 2nd Season,False,AIR,8.78,45340,,60,852,111791,115,115,19960,11335,8625,0,0,0
+2,2025-01-12T22:01:00Z,58567,Ore dake Level Up na Ken Season 2: Arise from the Shadow,False,AIR,8.84,132923,,222,2241,126610,467,467,68255,33230,35025,0,0,0
+2,2025-01-12T22:01:00Z,58600,Ameku Takao no Suiri Karte,True,AIR,7.44,22861,,752,89,16818,233,233,23190,5715,17475,0,0,0
+2,2025-01-12T22:01:00Z,58739,Momentary Lily,True,AIR,5.95,6470,,1114,27,6489,163,163,13842,1617,12225,0,0,0
+2,2025-01-12T22:01:00Z,58822,Izure Saikyou no Renkinjutsushi?,True,AIR,6.86,19481,,404,106,18970,95,95,11995,4870,7125,0,0,0
+2,2025-01-12T22:01:00Z,58853,Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai,True,AIR,6.74,23605,,817,162,26508,102,102,13551,5901,7650,0,0,0
+2,2025-01-12T22:01:00Z,58939,Sakamoto Days,True,AIR,8.07,47919,,258,717,114361,192,192,26379,11979,14400,0,0,0
+2,2025-01-12T22:01:00Z,59002,"Hazure Skill ""Kinomi Master"": Skill no Mi (Tabetara Shinu) wo Mugen ni Taberareru You ni Natta Ken ni Tsuite",True,AIR,6.50,22734,,749,108,14875,150,150,16933,5683,11250,0,0,0
+2,2025-01-12T22:01:00Z,59055,"Hana wa Saku, Shura no Gotoku",True,AIR,7.42,8610,,253,33,11932,69,69,7327,2152,5175,0,0,0
+2,2025-01-12T22:01:00Z,59113,Farmagia,True,AIR,5.75,3036,,453,12,4538,39,39,3684,759,2925,0,0,0
+2,2025-01-12T22:01:00Z,59135,Class no Daikirai na Joshi to Kekkon suru Koto ni Natta.,True,AIR,7.14,34447,,890,314,29363,205,205,23986,8611,15375,0,0,0
+2,2025-01-12T22:01:00Z,59136,Tasokare Hotel,True,AIR,6.84,6135,,330,35,8825,71,71,6858,1533,5325,0,0,0
+2,2025-01-12T22:01:00Z,59142,Unnamed Memory Act.2,True,AIR,7.43,10622,,151,165,24038,37,37,5430,2655,2775,0,0,0
+2,2025-01-12T22:01:00Z,59144,"Fuguushoku ""Kanteishi"" ga Jitsu wa Saikyou Datta",True,AIR,6.62,15391,,314,76,16902,55,55,7972,3847,4125,0,0,0
+2,2025-01-12T22:01:00Z,59226,Ao no Exorcist: Yosuga-hen,True,AIR,7.68,12914,,118,50,23286,55,55,7353,3228,4125,0,0,0
+2,2025-01-12T22:01:00Z,59265,Magic Maker: Isekai Mahou no Tsukurikata,True,AIR,6.47,11154,,377,30,9090,58,58,7138,2788,4350,0,0,0
+2,2025-01-12T22:01:00Z,59349,Salaryman ga Isekai ni Ittara Shitennou ni Natta Hanashi,True,AIR,6.59,23718,,1001,92,19004,121,121,15004,5929,9075,0,0,0
+2,2025-01-12T22:01:00Z,59361,Kono Kaisha ni Suki na Hito ga Imasu,True,AIR,7.46,19492,,330,155,28527,95,95,11998,4873,7125,0,0,0
+2,2025-01-12T22:01:00Z,59514,Sentai Red Isekai de Boukensha ni Naru,True,AIR,6.61,2190,,81,50,12635,37,37,3322,547,2775,0,0,0
+2,2025-01-12T22:01:00Z,59561,Around 40 Otoko no Isekai Tsuuhan,True,AIR,6.88,13466,,243,41,11957,67,67,8391,3366,5025,0,0,0
+2,2025-01-12T22:01:00Z,59730,"A-Rank Party wo Ridatsu shita Ore wa, Moto Oshiego-tachi to Meikyuu Shinbu wo Mezasu.",True,AIR,6.93,8907,,174,45,14924,54,54,6276,2226,4050,0,0,0
+3,2025-01-19T22:05:00Z,51119,Grisaia: Phantom Trigger,True,AIR,6.69,5717,,591,65,18992,11,49,14933,2858,0,12075,0,0
+3,2025-01-19T22:05:00Z,53924,Jibaku Shounen Hanako-kun 2,True,AIR,7.87,12717,,192,289,40630,41,69,39083,6358,0,32725,0,0
+3,2025-01-19T22:05:00Z,54717,Mahoutsukai Precure!! Mirai Days,True,AIR,7.14,827,,86,12,2658,15,27,20363,413,0,19950,0,0
+3,2025-01-19T22:05:00Z,54769,Sousei no Aquarion: Myth of Emotions,True,AIR,5.68,1050,,323,6,2095,12,28,-5075,525,0,-5600,0,0
+3,2025-01-19T22:05:00Z,55318,Medalist,True,AIR,7.87,14557,,298,58,13291,51,187,40003,7278,0,32725,0,0
+3,2025-01-19T22:05:00Z,55842,Okinawa de Suki ni Natta Ko ga Hougen Sugite Tsurasugiru,True,AIR,6.88,17571,,1235,50,16640,64,228,24185,8785,0,15400,0,0
+3,2025-01-19T22:05:00Z,55997,"Guild no Uketsukejou desu ga, Zangyou wa Iya nanode Boss wo Solo Toubatsu Shiyou to Omoimasu",True,AIR,7.22,30343,,598,145,30323,87,162,36521,15171,0,21350,0,0
+3,2025-01-19T22:05:00Z,56135,UniteUp! Uni:Birth,True,AIR,6.98,842,,105,10,2226,8,12,17571,421,0,17150,0,0
+3,2025-01-19T22:05:00Z,56653,BanG Dream! Ave Mujica,True,AIR,8.19,6001,,295,131,6540,61,176,41325,3000,0,38325,0,0
+3,2025-01-19T22:05:00Z,56701,Watashi no Shiawase na Kekkon 2nd Season,True,AIR,7.91,33192,,265,328,55325,49,108,50021,16596,0,33425,0,0
+3,2025-01-19T22:05:00Z,57050,Kisaki Kyouiku kara Nigetai Watashi,True,AIR,6.28,10614,,877,56,9666,57,135,10207,5307,0,4900,0,0
+3,2025-01-19T22:05:00Z,57152,Mahoutsukai no Yakusoku,True,AIR,5.68,6116,,1179,46,9904,21,65,-2542,3058,0,-5600,0,0
+3,2025-01-19T22:05:00Z,57592,Dr. Stone: Science Future,False,AIR,8.15,57154,,218,434,87576,65,153,66202,28577,0,37625,0,0
+3,2025-01-19T22:05:00Z,57616,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 2nd Season,True,AIR,8.21,33718,,302,589,52688,97,170,55534,16859,0,38675,0,0
+3,2025-01-19T22:05:00Z,57648,Nihon e Youkoso Elf-san.,True,AIR,7.44,18874,,318,113,19080,55,130,34637,9437,0,25200,0,0
+3,2025-01-19T22:05:00Z,57719,Akuyaku Reijou Tensei Ojisan,True,AIR,7.58,20045,,439,81,16057,73,170,37672,10022,0,27650,0,0
+3,2025-01-19T22:05:00Z,58066,Sorairo Utility (TV),True,AIR,6.78,5650,,455,20,6101,21,91,16475,2825,0,13650,0,0
+3,2025-01-19T22:05:00Z,58082,NEET Kunoichi to Nazeka Dousei Hajimemashita,True,AIR,6.17,14015,,1601,78,16491,35,143,9982,7007,0,2975,0,0
+3,2025-01-19T22:05:00Z,58216,Übel Blatt,True,AIR,6.79,15378,,733,76,22329,35,94,21514,7689,0,13825,0,0
+3,2025-01-19T22:05:00Z,58259,"Douse, Koishite Shimaunda.",True,AIR,6.37,7988,,860,52,11277,33,74,10469,3994,0,6475,0,0
+3,2025-01-19T22:05:00Z,58265,Babanbabanban Vampire,True,AIR,5.98,3915,,522,25,7163,35,67,1607,1957,0,-350,0,0
+3,2025-01-19T22:05:00Z,58271,Honey Lemon Soda,True,AIR,7.02,27304,,1288,198,35926,92,203,31502,13652,0,17850,0,0
+3,2025-01-19T22:05:00Z,58437,"Botsuraku Yotei no Kizoku dakedo, Hima Datta kara Mahou wo Kiwametemita",True,AIR,6.49,19811,,920,57,12735,44,108,18480,9905,0,8575,0,0
+3,2025-01-19T22:05:00Z,58473,"S-Rank Monster no ""Behemoth"" dakedo, Neko to Machigawarete Elf Musume no Pet toshite Kurashitemasu",True,AIR,6.17,21276,,1572,127,18893,46,229,13613,10638,0,2975,0,0
+3,2025-01-19T22:05:00Z,58484,Ishura 2nd Season,True,AIR,7.43,8061,,135,63,14725,30,57,29055,4030,0,25025,0,0
+3,2025-01-19T22:05:00Z,58502,Zenshuu.,True,AIR,7.31,35134,,1202,137,27779,101,298,40492,17567,0,22925,0,0
+3,2025-01-19T22:05:00Z,58514,Kusuriya no Hitorigoto 2nd Season,False,AIR,8.76,71269,,109,971,102330,100,215,83934,35634,0,48300,0,0
+3,2025-01-19T22:05:00Z,58567,Ore dake Level Up na Ken Season 2: Arise from the Shadow,False,AIR,8.83,167442,,331,2516,118821,200,667,133246,83721,0,49525,0,0
+3,2025-01-19T22:05:00Z,58600,Ameku Takao no Suiri Karte,True,AIR,7.41,26783,,1051,104,18646,23,256,38066,13391,0,24675,0,0
+3,2025-01-19T22:05:00Z,58739,Momentary Lily,True,AIR,5.81,6837,,1596,31,6799,45,208,93,3418,0,-3325,0,0
+3,2025-01-19T22:05:00Z,58822,Izure Saikyou no Renkinjutsushi?,True,AIR,6.86,25177,,605,119,18330,46,141,27638,12588,0,15050,0,0
+3,2025-01-19T22:05:00Z,58853,Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai,True,AIR,6.64,28777,,1499,184,26720,55,157,25588,14388,0,11200,0,0
+3,2025-01-19T22:05:00Z,58939,Sakamoto Days,True,AIR,8.01,101046,,859,927,102698,194,386,85698,50523,0,35175,0,0
+3,2025-01-19T22:05:00Z,59002,"Hazure Skill ""Kinomi Master"": Skill no Mi (Tabetara Shinu) wo Mugen ni Taberareru You ni Natta Ken ni Tsuite",True,AIR,6.20,26695,,1644,122,15121,70,220,16847,13347,0,3500,0,0
+3,2025-01-19T22:05:00Z,59055,"Hana wa Saku, Shura no Gotoku",True,AIR,7.44,10696,,446,40,12313,50,119,30548,5348,0,25200,0,0
+3,2025-01-19T22:05:00Z,59113,Farmagia,True,AIR,5.52,4002,,864,15,4410,21,60,-6399,2001,0,-8400,0,0
+3,2025-01-19T22:05:00Z,59135,Class no Daikirai na Joshi to Kekkon suru Koto ni Natta.,True,AIR,7.17,40943,,1327,341,29859,61,266,40946,20471,0,20475,0,0
+3,2025-01-19T22:05:00Z,59136,Tasokare Hotel,True,AIR,6.84,7456,,511,39,9027,40,111,18428,3728,0,14700,0,0
+3,2025-01-19T22:05:00Z,59142,Unnamed Memory Act.2,True,AIR,7.37,13228,,255,178,23307,30,67,30589,6614,0,23975,0,0
+3,2025-01-19T22:05:00Z,59144,"Fuguushoku ""Kanteishi"" ga Jitsu wa Saikyou Datta",True,AIR,6.62,22311,,656,91,17234,41,96,22005,11155,0,10850,0,0
+3,2025-01-19T22:05:00Z,59226,Ao no Exorcist: Yosuga-hen,True,AIR,7.70,15246,,154,53,23722,35,90,37373,7623,0,29750,0,0
+3,2025-01-19T22:05:00Z,59265,Magic Maker: Isekai Mahou no Tsukurikata,True,AIR,6.38,14584,,726,37,9215,40,98,13942,7292,0,6650,0,0
+3,2025-01-19T22:05:00Z,59349,Salaryman ga Isekai ni Ittara Shitennou ni Natta Hanashi,True,AIR,6.53,28338,,1568,100,19502,39,160,23444,14169,0,9275,0,0
+3,2025-01-19T22:05:00Z,59361,Kono Kaisha ni Suki na Hito ga Imasu,True,AIR,7.43,25084,,609,170,29673,44,139,37567,12542,0,25025,0,0
+3,2025-01-19T22:05:00Z,59514,Sentai Red Isekai de Boukensha ni Naru,True,AIR,6.80,10665,,580,63,11461,79,116,19332,5332,0,14000,0,0
+3,2025-01-19T22:05:00Z,59561,Around 40 Otoko no Isekai Tsuuhan,True,AIR,6.84,18902,,474,49,12076,41,108,24151,9451,0,14700,0,0
+3,2025-01-19T22:05:00Z,59730,"A-Rank Party wo Ridatsu shita Ore wa, Moto Oshiego-tachi to Meikyuu Shinbu wo Mezasu.",True,AIR,6.92,16659,,411,57,14118,53,107,24429,8329,0,16100,0,0
+4,2025-01-26T22:00:00Z,51119,Grisaia: Phantom Trigger,True,AIR,6.66,5905,,683,69,19175,23,61,469,1476,1725,0,-2732,0
+4,2025-01-26T22:00:00Z,53924,Jibaku Shounen Hanako-kun 2,True,AIR,7.91,15277,,231,309,40350,71,99,8220,3819,5325,0,-924,0
+4,2025-01-26T22:00:00Z,54717,Mahoutsukai Precure!! Mirai Days,True,AIR,7.18,982,,110,13,2638,25,37,1680,245,1875,0,-440,0
+4,2025-01-26T22:00:00Z,54769,Sousei no Aquarion: Myth of Emotions,True,AIR,5.61,1106,,394,6,2103,23,39,425,276,1725,0,-1576,0
+4,2025-01-26T22:00:00Z,55318,Medalist,True,AIR,7.94,16244,,371,74,13747,116,252,11277,4061,8700,0,-1484,0
+4,2025-01-26T22:00:00Z,55842,Okinawa de Suki ni Natta Ko ga Hougen Sugite Tsurasugiru,True,AIR,6.85,18881,,1570,57,17176,110,274,6690,4720,8250,0,-6280,0
+4,2025-01-26T22:00:00Z,55997,"Guild no Uketsukejou desu ga, Zangyou wa Iya nanode Boss wo Solo Toubatsu Shiyou to Omoimasu",True,AIR,7.20,36297,,984,172,30522,163,238,17363,9074,12225,0,-3936,0
+4,2025-01-26T22:00:00Z,56135,UniteUp! Uni:Birth,True,AIR,6.99,946,,132,11,2230,14,18,758,236,1050,0,-528,0
+4,2025-01-26T22:00:00Z,56653,BanG Dream! Ave Mujica,True,AIR,8.23,6853,,337,158,7094,118,233,9215,1713,8850,0,-1348,0
+4,2025-01-26T22:00:00Z,56701,Watashi no Shiawase na Kekkon 2nd Season,True,AIR,7.89,37029,,381,346,54908,98,157,15083,9257,7350,0,-1524,0
+4,2025-01-26T22:00:00Z,57050,Kisaki Kyouiku kara Nigetai Watashi,True,AIR,5.83,11001,,1527,58,9708,122,200,5792,2750,9150,0,-6108,0
+4,2025-01-26T22:00:00Z,57152,Mahoutsukai no Yakusoku,True,AIR,5.60,6326,,1539,50,9944,38,82,-1725,1581,2850,0,-6156,0
+4,2025-01-26T22:00:00Z,57592,Dr. Stone: Science Future,False,AIR,8.17,65427,,263,467,85792,151,239,26629,16356,11325,0,-1052,0
+4,2025-01-26T22:00:00Z,57616,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 2nd Season,True,AIR,8.17,39661,,431,627,50840,175,248,21316,9915,13125,0,-1724,0
+4,2025-01-26T22:00:00Z,57648,Nihon e Youkoso Elf-san.,True,AIR,7.40,21743,,537,127,19656,87,162,9812,5435,6525,0,-2148,0
+4,2025-01-26T22:00:00Z,57719,Akuyaku Reijou Tensei Ojisan,True,AIR,7.58,23360,,618,99,16533,126,223,12818,5840,9450,0,-2472,0
+4,2025-01-26T22:00:00Z,58066,Sorairo Utility (TV),True,AIR,6.79,5934,,577,22,6215,45,115,2550,1483,3375,0,-2308,0
+4,2025-01-26T22:00:00Z,58082,NEET Kunoichi to Nazeka Dousei Hajimemashita,True,AIR,6.11,14793,,2008,82,16910,63,171,391,3698,4725,0,-8032,0
+4,2025-01-26T22:00:00Z,58216,Übel Blatt,True,AIR,6.62,17016,,1323,85,22206,75,134,4587,4254,5625,0,-5292,0
+4,2025-01-26T22:00:00Z,58259,"Douse, Koishite Shimaunda.",True,AIR,6.20,8662,,1288,55,11511,53,94,988,2165,3975,0,-5152,0
+4,2025-01-26T22:00:00Z,58265,Babanbabanban Vampire,True,AIR,5.95,4372,,713,25,7075,47,79,1766,1093,3525,0,-2852,0
+4,2025-01-26T22:00:00Z,58271,Honey Lemon Soda,True,AIR,6.95,30078,,1952,209,36016,144,255,10511,7519,10800,0,-7808,0
+4,2025-01-26T22:00:00Z,58437,"Botsuraku Yotei no Kizoku dakedo, Hima Datta kara Mahou wo Kiwametemita",True,AIR,6.39,22148,,1312,63,12902,89,153,6964,5537,6675,0,-5248,0
+4,2025-01-26T22:00:00Z,58473,"S-Rank Monster no ""Behemoth"" dakedo, Neko to Machigawarete Elf Musume no Pet toshite Kurashitemasu",True,AIR,6.12,22982,,1914,139,19425,83,266,4314,5745,6225,0,-7656,0
+4,2025-01-26T22:00:00Z,58484,Ishura 2nd Season,True,AIR,7.40,9013,,175,67,14743,57,84,5828,2253,4275,0,-700,0
+4,2025-01-26T22:00:00Z,58502,Zenshuu.,True,AIR,7.25,38851,,1861,155,29076,187,384,16293,9712,14025,0,-7444,0
+4,2025-01-26T22:00:00Z,58514,Kusuriya no Hitorigoto 2nd Season,False,AIR,8.76,83832,,160,1061,99791,183,298,34043,20958,13725,0,-640,0
+4,2025-01-26T22:00:00Z,58567,Ore dake Level Up na Ken Season 2: Arise from the Shadow,False,AIR,8.81,189718,,420,2773,114822,391,858,75074,47429,29325,0,-1680,0
+4,2025-01-26T22:00:00Z,58600,Ameku Takao no Suiri Karte,True,AIR,7.37,29337,,1427,117,19906,80,313,7626,7334,6000,0,-5708,0
+4,2025-01-26T22:00:00Z,58739,Momentary Lily,True,AIR,5.71,6911,,1922,33,6939,70,233,-711,1727,5250,0,-7688,0
+4,2025-01-26T22:00:00Z,58822,Izure Saikyou no Renkinjutsushi?,True,AIR,6.81,28746,,862,130,18309,89,184,10413,7186,6675,0,-3448,0
+4,2025-01-26T22:00:00Z,58853,Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai,True,AIR,6.54,31681,,2197,196,27317,100,202,6632,7920,7500,0,-8788,0
+4,2025-01-26T22:00:00Z,58939,Sakamoto Days,True,AIR,7.96,123018,,1430,1024,101118,325,517,49409,30754,24375,0,-5720,0
+4,2025-01-26T22:00:00Z,59002,"Hazure Skill ""Kinomi Master"": Skill no Mi (Tabetara Shinu) wo Mugen ni Taberareru You ni Natta Ken ni Tsuite",True,AIR,6.03,28675,,2348,132,15435,115,265,6401,7168,8625,0,-9392,0
+4,2025-01-26T22:00:00Z,59055,"Hana wa Saku, Shura no Gotoku",True,AIR,7.41,11460,,677,48,12695,89,158,6832,2865,6675,0,-2708,0
+4,2025-01-26T22:00:00Z,59113,Farmagia,True,AIR,5.38,4194,,1172,19,4493,32,71,-1240,1048,2400,0,-4688,0
+4,2025-01-26T22:00:00Z,59135,Class no Daikirai na Joshi to Kekkon suru Koto ni Natta.,True,AIR,7.16,44772,,1718,374,30537,125,330,13696,11193,9375,0,-6872,0
+4,2025-01-26T22:00:00Z,59136,Tasokare Hotel,True,AIR,6.82,8050,,662,43,9260,93,164,6339,2012,6975,0,-2648,0
+4,2025-01-26T22:00:00Z,59142,Unnamed Memory Act.2,True,AIR,7.33,14398,,359,185,23180,51,88,5988,3599,3825,0,-1436,0
+4,2025-01-26T22:00:00Z,59144,"Fuguushoku ""Kanteishi"" ga Jitsu wa Saikyou Datta",True,AIR,6.47,26081,,1146,104,17904,85,140,8311,6520,6375,0,-4584,0
+4,2025-01-26T22:00:00Z,59226,Ao no Exorcist: Yosuga-hen,True,AIR,7.74,16830,,180,65,24083,59,114,7912,4207,4425,0,-720,0
+4,2025-01-26T22:00:00Z,59265,Magic Maker: Isekai Mahou no Tsukurikata,True,AIR,6.35,16533,,1019,43,9586,77,135,5832,4133,5775,0,-4076,0
+4,2025-01-26T22:00:00Z,59349,Salaryman ga Isekai ni Ittara Shitennou ni Natta Hanashi,True,AIR,6.50,31386,,2065,109,19939,68,189,4686,7846,5100,0,-8260,0
+4,2025-01-26T22:00:00Z,59361,Kono Kaisha ni Suki na Hito ga Imasu,True,AIR,7.40,27676,,884,184,31116,87,182,9908,6919,6525,0,-3536,0
+4,2025-01-26T22:00:00Z,59514,Sentai Red Isekai de Boukensha ni Naru,True,AIR,6.79,13203,,914,76,11730,120,157,8644,3300,9000,0,-3656,0
+4,2025-01-26T22:00:00Z,59561,Around 40 Otoko no Isekai Tsuuhan,True,AIR,6.77,21675,,744,62,12427,84,151,8742,5418,6300,0,-2976,0
+4,2025-01-26T22:00:00Z,59730,"A-Rank Party wo Ridatsu shita Ore wa, Moto Oshiego-tachi to Meikyuu Shinbu wo Mezasu.",True,AIR,6.93,20341,,602,68,14229,89,143,9352,5085,6675,0,-2408,0
+5,2025-02-02T22:00:00Z,51119,Grisaia: Phantom Trigger,True,AIR,6.63,6082,,754,75,19364,7,68,4166,3041,0,0,0,1125
+5,2025-02-02T22:00:00Z,53924,Jibaku Shounen Hanako-kun 2,True,AIR,7.96,17278,,280,338,40447,38,137,13709,8639,0,0,0,5070
+5,2025-02-02T22:00:00Z,54717,Mahoutsukai Precure!! Mirai Days,True,AIR,7.20,1058,,117,15,2644,14,51,754,529,0,0,0,225
+5,2025-02-02T22:00:00Z,54769,Sousei no Aquarion: Myth of Emotions,True,AIR,5.57,1147,,437,7,2127,10,49,678,573,0,0,0,105
+5,2025-02-02T22:00:00Z,55318,Medalist,True,AIR,8.04,17817,,432,93,14501,57,309,10303,8908,0,0,0,1395
+5,2025-02-02T22:00:00Z,55842,Okinawa de Suki ni Natta Ko ga Hougen Sugite Tsurasugiru,True,AIR,6.85,19754,,1844,65,17716,48,322,10852,9877,0,0,0,975
+5,2025-02-02T22:00:00Z,55997,"Guild no Uketsukejou desu ga, Zangyou wa Iya nanode Boss wo Solo Toubatsu Shiyou to Omoimasu",True,AIR,7.13,40422,,1387,190,31023,69,307,23061,20211,0,0,0,2850
+5,2025-02-02T22:00:00Z,56135,UniteUp! Uni:Birth,True,AIR,6.99,1009,,143,12,2232,6,24,684,504,0,0,0,180
+5,2025-02-02T22:00:00Z,56653,BanG Dream! Ave Mujica,True,AIR,8.27,7429,,370,177,7460,44,277,6369,3714,0,0,0,2655
+5,2025-02-02T22:00:00Z,56701,Watashi no Shiawase na Kekkon 2nd Season,True,AIR,7.87,39725,,500,370,54861,37,194,25412,19862,0,0,0,5550
+5,2025-02-02T22:00:00Z,57050,Kisaki Kyouiku kara Nigetai Watashi,True,AIR,5.57,11202,,2066,64,9799,34,234,6561,5601,0,0,0,960
+5,2025-02-02T22:00:00Z,57152,Mahoutsukai no Yakusoku,True,AIR,5.51,6455,,1793,55,10065,17,99,4052,3227,0,0,0,825
+5,2025-02-02T22:00:00Z,57592,Dr. Stone: Science Future,False,AIR,8.20,71702,,313,505,84917,84,323,43426,35851,0,0,0,7575
+5,2025-02-02T22:00:00Z,57616,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 2nd Season,True,AIR,8.13,44093,,575,649,49967,93,341,31781,22046,0,0,0,9735
+5,2025-02-02T22:00:00Z,57648,Nihon e Youkoso Elf-san.,True,AIR,7.36,23560,,761,136,20321,26,188,13820,11780,0,0,0,2040
+5,2025-02-02T22:00:00Z,57719,Akuyaku Reijou Tensei Ojisan,True,AIR,7.62,25901,,783,111,17054,91,314,14615,12950,0,0,0,1665
+5,2025-02-02T22:00:00Z,58066,Sorairo Utility (TV),True,AIR,6.80,6147,,650,25,6353,15,130,3448,3073,0,0,0,375
+5,2025-02-02T22:00:00Z,58082,NEET Kunoichi to Nazeka Dousei Hajimemashita,True,AIR,6.05,15355,,2327,90,17538,16,187,9027,7677,0,0,0,1350
+5,2025-02-02T22:00:00Z,58216,Übel Blatt,True,AIR,6.41,17711,,1950,91,22356,33,167,10220,8855,0,0,0,1365
+5,2025-02-02T22:00:00Z,58259,"Douse, Koishite Shimaunda.",True,AIR,6.09,9113,,1582,57,11740,19,113,5411,4556,0,0,0,855
+5,2025-02-02T22:00:00Z,58265,Babanbabanban Vampire,True,AIR,5.93,4704,,829,29,7079,15,94,2787,2352,0,0,0,435
+5,2025-02-02T22:00:00Z,58271,Honey Lemon Soda,True,AIR,6.88,31857,,2507,220,36386,55,310,19228,15928,0,0,0,3300
+5,2025-02-02T22:00:00Z,58437,"Botsuraku Yotei no Kizoku dakedo, Hima Datta kara Mahou wo Kiwametemita",True,AIR,6.24,23822,,1776,71,13203,33,186,12976,11911,0,0,0,1065
+5,2025-02-02T22:00:00Z,58473,"S-Rank Monster no ""Behemoth"" dakedo, Neko to Machigawarete Elf Musume no Pet toshite Kurashitemasu",True,AIR,6.05,24083,,2271,144,19906,35,301,14201,12041,0,0,0,2160
+5,2025-02-02T22:00:00Z,58484,Ishura 2nd Season,True,AIR,7.36,9672,,216,70,14871,19,103,5886,4836,0,0,0,1050
+5,2025-02-02T22:00:00Z,58502,Zenshuu.,True,AIR,7.22,41652,,2402,173,30411,98,482,23421,20826,0,0,0,2595
+5,2025-02-02T22:00:00Z,58514,Kusuriya no Hitorigoto 2nd Season,False,AIR,8.75,93220,,214,1141,98604,75,373,63725,46610,0,0,0,17115
+5,2025-02-02T22:00:00Z,58567,Ore dake Level Up na Ken Season 2: Arise from the Shadow,False,AIR,8.81,208704,,510,3082,112130,206,1064,150582,104352,0,0,0,46230
+5,2025-02-02T22:00:00Z,58600,Ameku Takao no Suiri Karte,True,AIR,7.33,30982,,1712,125,20741,60,373,17366,15491,0,0,0,1875
+5,2025-02-02T22:00:00Z,58739,Momentary Lily,True,AIR,5.65,6972,,2145,34,7158,33,266,3996,3486,0,0,0,510
+5,2025-02-02T22:00:00Z,58822,Izure Saikyou no Renkinjutsushi?,True,AIR,6.72,31263,,1144,144,18505,36,220,17791,15631,0,0,0,2160
+5,2025-02-02T22:00:00Z,58853,Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai,True,AIR,6.49,33546,,2736,211,27942,42,244,19938,16773,0,0,0,3165
+5,2025-02-02T22:00:00Z,58939,Sakamoto Days,True,AIR,7.91,137761,,2108,1113,101112,133,650,85575,68880,0,0,0,16695
+5,2025-02-02T22:00:00Z,59002,"Hazure Skill ""Kinomi Master"": Skill no Mi (Tabetara Shinu) wo Mugen ni Taberareru You ni Natta Ken ni Tsuite",True,AIR,5.96,30284,,2887,149,15807,34,299,17377,15142,0,0,0,2235
+5,2025-02-02T22:00:00Z,59055,"Hana wa Saku, Shura no Gotoku",True,AIR,7.37,11888,,844,52,13081,23,181,6724,5944,0,0,0,780
+5,2025-02-02T22:00:00Z,59113,Farmagia,True,AIR,5.31,4359,,1377,20,4587,11,82,2479,2179,0,0,0,300
+5,2025-02-02T22:00:00Z,59135,Class no Daikirai na Joshi to Kekkon suru Koto ni Natta.,True,AIR,7.14,47889,,2050,407,31426,83,413,30049,23944,0,0,0,6105
+5,2025-02-02T22:00:00Z,59136,Tasokare Hotel,True,AIR,6.79,8424,,793,47,9500,44,208,4917,4212,0,0,0,705
+5,2025-02-02T22:00:00Z,59142,Unnamed Memory Act.2,True,AIR,7.29,15321,,445,185,23193,18,106,10435,7660,0,0,0,2775
+5,2025-02-02T22:00:00Z,59144,"Fuguushoku ""Kanteishi"" ga Jitsu wa Saikyou Datta",True,AIR,6.42,29076,,1552,126,18684,26,166,16428,14538,0,0,0,1890
+5,2025-02-02T22:00:00Z,59226,Ao no Exorcist: Yosuga-hen,True,AIR,7.76,18202,,204,73,24413,32,146,10196,9101,0,0,0,1095
+5,2025-02-02T22:00:00Z,59265,Magic Maker: Isekai Mahou no Tsukurikata,True,AIR,6.32,17958,,1271,41,9918,26,161,9594,8979,0,0,0,615
+5,2025-02-02T22:00:00Z,59349,Salaryman ga Isekai ni Ittara Shitennou ni Natta Hanashi,True,AIR,6.48,33467,,2463,118,20478,41,230,18503,16733,0,0,0,1770
+5,2025-02-02T22:00:00Z,59361,Kono Kaisha ni Suki na Hito ga Imasu,True,AIR,7.41,29944,,1117,204,32721,49,231,18032,14972,0,0,0,3060
+5,2025-02-02T22:00:00Z,59514,Sentai Red Isekai de Boukensha ni Naru,True,AIR,6.75,14809,,1183,86,12046,27,184,8694,7404,0,0,0,1290
+5,2025-02-02T22:00:00Z,59561,Around 40 Otoko no Isekai Tsuuhan,True,AIR,6.69,23776,,989,68,12822,40,191,12908,11888,0,0,0,1020
+5,2025-02-02T22:00:00Z,59730,"A-Rank Party wo Ridatsu shita Ore wa, Moto Oshiego-tachi to Meikyuu Shinbu wo Mezasu.",True,AIR,6.90,23238,,815,84,14530,46,189,12879,11619,0,0,0,1260
+6,2025-02-09T22:01:00Z,51119,Grisaia: Phantom Trigger,True,AIR,6.60,6186,,824,78,19587,14,75,2596,1546,1050,0,0,0
+6,2025-02-09T22:01:00Z,53924,Jibaku Shounen Hanako-kun 2,True,AIR,7.99,18636,,320,361,40726,75,174,10284,4659,5625,0,0,0
+6,2025-02-09T22:01:00Z,54717,Mahoutsukai Precure!! Mirai Days,True,AIR,7.16,1132,,127,16,2642,24,61,2083,283,1800,0,0,0
+6,2025-02-09T22:01:00Z,54769,Sousei no Aquarion: Myth of Emotions,True,AIR,5.58,1182,,467,7,2148,21,60,1870,295,1575,0,0,0
+6,2025-02-09T22:01:00Z,55318,Medalist,True,AIR,8.10,19425,,476,113,15636,119,371,13781,4856,8925,0,0,0
+6,2025-02-09T22:01:00Z,55842,Okinawa de Suki ni Natta Ko ga Hougen Sugite Tsurasugiru,True,AIR,6.85,20454,,2083,75,18209,81,355,11188,5113,6075,0,0,0
+6,2025-02-09T22:01:00Z,55997,"Guild no Uketsukejou desu ga, Zangyou wa Iya nanode Boss wo Solo Toubatsu Shiyou to Omoimasu",True,AIR,7.07,43449,,1863,204,31582,116,354,19562,10862,8700,0,0,0
+6,2025-02-09T22:01:00Z,56135,UniteUp! Uni:Birth,True,AIR,6.90,1039,,159,13,2245,14,32,1309,259,1050,0,0,0
+6,2025-02-09T22:01:00Z,56653,BanG Dream! Ave Mujica,True,AIR,8.28,7909,,410,204,7847,78,311,7827,1977,5850,0,0,0
+6,2025-02-09T22:01:00Z,56701,Watashi no Shiawase na Kekkon 2nd Season,True,AIR,7.85,41778,,600,384,54934,72,229,15844,10444,5400,0,0,0
+6,2025-02-09T22:01:00Z,57050,Kisaki Kyouiku kara Nigetai Watashi,True,AIR,5.47,11326,,2420,67,9906,65,265,7706,2831,4875,0,0,0
+6,2025-02-09T22:01:00Z,57152,Mahoutsukai no Yakusoku,True,AIR,5.44,6521,,1997,59,10174,31,113,3955,1630,2325,0,0,0
+6,2025-02-09T22:01:00Z,57592,Dr. Stone: Science Future,False,AIR,8.22,76801,,365,540,84397,147,386,30225,19200,11025,0,0,0
+6,2025-02-09T22:01:00Z,57616,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 2nd Season,True,AIR,8.09,47219,,728,685,49584,173,421,24779,11804,12975,0,0,0
+6,2025-02-09T22:01:00Z,57648,Nihon e Youkoso Elf-san.,True,AIR,7.31,24835,,971,143,20938,49,211,9883,6208,3675,0,0,0
+6,2025-02-09T22:01:00Z,57719,Akuyaku Reijou Tensei Ojisan,True,AIR,7.62,27755,,911,128,17684,142,365,17588,6938,10650,0,0,0
+6,2025-02-09T22:01:00Z,58066,Sorairo Utility (TV),True,AIR,6.80,6289,,713,25,6503,29,144,3747,1572,2175,0,0,0
+6,2025-02-09T22:01:00Z,58082,NEET Kunoichi to Nazeka Dousei Hajimemashita,True,AIR,6.01,15719,,2601,96,17926,42,213,7079,3929,3150,0,0,0
+6,2025-02-09T22:01:00Z,58216,Übel Blatt,True,AIR,6.29,18155,,2490,95,22538,56,190,8738,4538,4200,0,0,0
+6,2025-02-09T22:01:00Z,58259,"Douse, Koishite Shimaunda.",True,AIR,6.03,9420,,1807,62,11961,38,132,5205,2355,2850,0,0,0
+6,2025-02-09T22:01:00Z,58265,Babanbabanban Vampire,True,AIR,5.95,4940,,926,34,7117,30,109,3485,1235,2250,0,0,0
+6,2025-02-09T22:01:00Z,58271,Honey Lemon Soda,True,AIR,6.86,33293,,2913,245,36823,103,358,16048,8323,7725,0,0,0
+6,2025-02-09T22:01:00Z,58437,"Botsuraku Yotei no Kizoku dakedo, Hima Datta kara Mahou wo Kiwametemita",True,AIR,6.15,25089,,2163,72,13380,59,212,10697,6272,4425,0,0,0
+6,2025-02-09T22:01:00Z,58473,"S-Rank Monster no ""Behemoth"" dakedo, Neko to Machigawarete Elf Musume no Pet toshite Kurashitemasu",True,AIR,6.00,24823,,2614,151,20205,68,334,11305,6205,5100,0,0,0
+6,2025-02-09T22:01:00Z,58484,Ishura 2nd Season,True,AIR,7.35,10203,,248,78,15027,44,128,5850,2550,3300,0,0,0
+6,2025-02-09T22:01:00Z,58502,Zenshuu.,True,AIR,7.20,43540,,2834,191,31572,175,559,24010,10885,13125,0,0,0
+6,2025-02-09T22:01:00Z,58514,Kusuriya no Hitorigoto 2nd Season,False,AIR,8.75,100857,,255,1229,98180,157,455,36989,25214,11775,0,0,0
+6,2025-02-09T22:01:00Z,58567,Ore dake Level Up na Ken Season 2: Arise from the Shadow,False,AIR,8.84,226447,,596,3485,110043,529,1387,96286,56611,39675,0,0,0
+6,2025-02-09T22:01:00Z,58600,Ameku Takao no Suiri Karte,True,AIR,7.26,32025,,2101,135,21554,127,440,17531,8006,9525,0,0,0
+6,2025-02-09T22:01:00Z,58739,Momentary Lily,True,AIR,5.60,7062,,2334,38,7540,69,302,6940,1765,5175,0,0,0
+6,2025-02-09T22:01:00Z,58822,Izure Saikyou no Renkinjutsushi?,True,AIR,6.69,33290,,1341,154,18682,65,249,13197,8322,4875,0,0,0
+6,2025-02-09T22:01:00Z,58853,Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai,True,AIR,6.47,35247,,3158,236,28682,90,292,15561,8811,6750,0,0,0
+6,2025-02-09T22:01:00Z,58939,Sakamoto Days,True,AIR,7.86,148937,,2898,1183,101492,214,731,53284,37234,16050,0,0,0
+6,2025-02-09T22:01:00Z,59002,"Hazure Skill ""Kinomi Master"": Skill no Mi (Tabetara Shinu) wo Mugen ni Taberareru You ni Natta Ken ni Tsuite",True,AIR,5.92,31564,,3349,160,16126,63,328,12616,7891,4725,0,0,0
+6,2025-02-09T22:01:00Z,59055,"Hana wa Saku, Shura no Gotoku",True,AIR,7.33,12189,,1003,56,13582,53,211,7022,3047,3975,0,0,0
+6,2025-02-09T22:01:00Z,59113,Farmagia,True,AIR,5.25,4456,,1545,23,4683,18,89,2464,1114,1350,0,0,0
+6,2025-02-09T22:01:00Z,59135,Class no Daikirai na Joshi to Kekkon suru Koto ni Natta.,True,AIR,7.12,50377,,2380,438,32298,143,473,23319,12594,10725,0,0,0
+6,2025-02-09T22:01:00Z,59136,Tasokare Hotel,True,AIR,6.76,8696,,896,53,9796,73,237,7649,2174,5475,0,0,0
+6,2025-02-09T22:01:00Z,59142,Unnamed Memory Act.2,True,AIR,7.25,15959,,531,192,23292,35,123,6614,3989,2625,0,0,0
+6,2025-02-09T22:01:00Z,59144,"Fuguushoku ""Kanteishi"" ga Jitsu wa Saikyou Datta",True,AIR,6.38,31420,,1917,133,19262,49,189,11530,7855,3675,0,0,0
+6,2025-02-09T22:01:00Z,59226,Ao no Exorcist: Yosuga-hen,True,AIR,7.77,19188,,227,77,24827,66,180,9747,4797,4950,0,0,0
+6,2025-02-09T22:01:00Z,59265,Magic Maker: Isekai Mahou no Tsukurikata,True,AIR,6.36,19225,,1468,46,10350,63,198,9531,4806,4725,0,0,0
+6,2025-02-09T22:01:00Z,59349,Salaryman ga Isekai ni Ittara Shitennou ni Natta Hanashi,True,AIR,6.47,35118,,2826,130,20990,74,263,14329,8779,5550,0,0,0
+6,2025-02-09T22:01:00Z,59361,Kono Kaisha ni Suki na Hito ga Imasu,True,AIR,7.41,31852,,1319,220,34445,96,278,15163,7963,7200,0,0,0
+6,2025-02-09T22:01:00Z,59514,Sentai Red Isekai de Boukensha ni Naru,True,AIR,6.73,16112,,1465,88,12353,59,216,8453,4028,4425,0,0,0
+6,2025-02-09T22:01:00Z,59561,Around 40 Otoko no Isekai Tsuuhan,True,AIR,6.64,25376,,1213,79,13221,88,239,12944,6344,6600,0,0,0
+6,2025-02-09T22:01:00Z,59730,"A-Rank Party wo Ridatsu shita Ore wa, Moto Oshiego-tachi to Meikyuu Shinbu wo Mezasu.",True,AIR,6.86,25320,,1028,89,14903,77,220,12105,6330,5775,0,0,0
+7,2025-02-16T22:01:00Z,51119,Grisaia: Phantom Trigger,True,AIR,6.60,6334,,868,79,19761,9,84,13667,3167,0,10500,0,0
+7,2025-02-16T22:01:00Z,53924,Jibaku Shounen Hanako-kun 2,True,AIR,8.01,19769,,353,378,41036,42,216,45059,9884,0,35175,0,0
+7,2025-02-16T22:01:00Z,54717,Mahoutsukai Precure!! Mirai Days,True,AIR,7.14,1172,,136,17,2660,10,71,20536,586,0,19950,0,0
+7,2025-02-16T22:01:00Z,54769,Sousei no Aquarion: Myth of Emotions,True,AIR,5.53,1198,,485,7,2173,5,65,-7626,599,0,-8225,0,0
+7,2025-02-16T22:01:00Z,55318,Medalist,True,AIR,8.13,20700,,529,131,16954,39,410,47625,10350,0,37275,0,0
+7,2025-02-16T22:01:00Z,55842,Okinawa de Suki ni Natta Ko ga Hougen Sugite Tsurasugiru,True,AIR,6.86,21045,,2256,80,18719,36,391,25572,10522,0,15050,0,0
+7,2025-02-16T22:01:00Z,55997,"Guild no Uketsukejou desu ga, Zangyou wa Iya nanode Boss wo Solo Toubatsu Shiyou to Omoimasu",True,AIR,7.02,45886,,2259,220,32174,34,388,40793,22943,0,17850,0,0
+7,2025-02-16T22:01:00Z,56135,UniteUp! Uni:Birth,True,AIR,6.91,1074,,169,13,2245,5,37,16462,537,0,15925,0,0
+7,2025-02-16T22:01:00Z,56653,BanG Dream! Ave Mujica,True,AIR,8.26,8358,,447,231,8413,61,372,43729,4179,0,39550,0,0
+7,2025-02-16T22:01:00Z,56701,Watashi no Shiawase na Kekkon 2nd Season,True,AIR,7.82,43441,,716,398,55069,30,259,53570,21720,0,31850,0,0
+7,2025-02-16T22:01:00Z,57050,Kisaki Kyouiku kara Nigetai Watashi,True,AIR,5.39,11484,,2735,72,9983,26,291,-4933,5742,0,-10675,0,0
+7,2025-02-16T22:01:00Z,57152,Mahoutsukai no Yakusoku,True,AIR,5.38,6578,,2176,62,10301,12,125,-7561,3289,0,-10850,0,0
+7,2025-02-16T22:01:00Z,57592,Dr. Stone: Science Future,False,AIR,8.23,81173,,415,572,84093,72,458,79611,40586,0,39025,0,0
+7,2025-02-16T22:01:00Z,57616,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 2nd Season,True,AIR,8.09,49958,,839,717,49440,77,498,61554,24979,0,36575,0,0
+7,2025-02-16T22:01:00Z,57648,Nihon e Youkoso Elf-san.,True,AIR,7.27,25932,,1176,151,21599,35,246,35191,12966,0,22225,0,0
+7,2025-02-16T22:01:00Z,57719,Akuyaku Reijou Tensei Ojisan,True,AIR,7.60,29297,,1060,144,18232,42,407,42648,14648,0,28000,0,0
+7,2025-02-16T22:01:00Z,58066,Sorairo Utility (TV),True,AIR,6.81,6399,,759,26,6685,19,163,17374,3199,0,14175,0,0
+7,2025-02-16T22:01:00Z,58082,NEET Kunoichi to Nazeka Dousei Hajimemashita,True,AIR,5.98,15956,,2842,100,18228,27,240,7628,7978,0,-350,0,0
+7,2025-02-16T22:01:00Z,58216,Übel Blatt,True,AIR,6.21,18492,,2933,104,22672,23,213,12921,9246,0,3675,0,0
+7,2025-02-16T22:01:00Z,58259,"Douse, Koishite Shimaunda.",True,AIR,5.99,9682,,1959,66,12211,23,155,4666,4841,0,-175,0,0
+7,2025-02-16T22:01:00Z,58265,Babanbabanban Vampire,True,AIR,5.94,5121,,1019,37,7156,15,124,1510,2560,0,-1050,0,0
+7,2025-02-16T22:01:00Z,58271,Honey Lemon Soda,True,AIR,6.83,34416,,3310,266,37332,81,439,31733,17208,0,14525,0,0
+7,2025-02-16T22:01:00Z,58437,"Botsuraku Yotei no Kizoku dakedo, Hima Datta kara Mahou wo Kiwametemita",True,AIR,6.08,26139,,2525,80,13566,23,235,14469,13069,0,1400,0,0
+7,2025-02-16T22:01:00Z,58473,"S-Rank Monster no ""Behemoth"" dakedo, Neko to Machigawarete Elf Musume no Pet toshite Kurashitemasu",True,AIR,5.95,25498,,2883,162,20554,28,362,11874,12749,0,-875,0,0
+7,2025-02-16T22:01:00Z,58484,Ishura 2nd Season,True,AIR,7.33,10656,,280,85,15150,23,151,28603,5328,0,23275,0,0
+7,2025-02-16T22:01:00Z,58502,Zenshuu.,True,AIR,7.20,45252,,3244,214,33228,55,614,43626,22626,0,21000,0,0
+7,2025-02-16T22:01:00Z,58514,Kusuriya no Hitorigoto 2nd Season,False,AIR,8.76,107421,,298,1328,98081,93,548,102010,53710,0,48300,0,0
+7,2025-02-16T22:01:00Z,58567,Ore dake Level Up na Ken Season 2: Arise from the Shadow,False,AIR,8.85,244943,,673,3885,108418,195,1582,172346,122471,0,49875,0,0
+7,2025-02-16T22:01:00Z,58600,Ameku Takao no Suiri Karte,True,AIR,7.24,32780,,2365,144,22247,11,451,38090,16390,0,21700,0,0
+7,2025-02-16T22:01:00Z,58739,Momentary Lily,True,AIR,5.59,7217,,2448,42,7934,33,335,-3567,3608,0,-7175,0,0
+7,2025-02-16T22:01:00Z,58822,Izure Saikyou no Renkinjutsushi?,True,AIR,6.67,35138,,1518,163,18906,23,272,29294,17569,0,11725,0,0
+7,2025-02-16T22:01:00Z,58853,Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai,True,AIR,6.43,36657,,3545,246,29310,33,325,25853,18328,0,7525,0,0
+7,2025-02-16T22:01:00Z,58939,Sakamoto Days,True,AIR,7.81,157717,,3737,1254,102249,106,837,110533,78858,0,31675,0,0
+7,2025-02-16T22:01:00Z,59002,"Hazure Skill ""Kinomi Master"": Skill no Mi (Tabetara Shinu) wo Mugen ni Taberareru You ni Natta Ken ni Tsuite",True,AIR,5.84,32676,,3782,179,16428,33,361,13538,16338,0,-2800,0,0
+7,2025-02-16T22:01:00Z,59055,"Hana wa Saku, Shura no Gotoku",True,AIR,7.32,12457,,1115,61,14228,25,236,29328,6228,0,23100,0,0
+7,2025-02-16T22:01:00Z,59113,Farmagia,True,AIR,5.23,4553,,1668,23,4781,7,96,-11199,2276,0,-13475,0,0
+7,2025-02-16T22:01:00Z,59135,Class no Daikirai na Joshi to Kekkon suru Koto ni Natta.,True,AIR,7.11,52546,,2710,455,33030,51,524,45698,26273,0,19425,0,0
+7,2025-02-16T22:01:00Z,59136,Tasokare Hotel,True,AIR,6.78,8896,,1000,58,10030,14,251,18098,4448,0,13650,0,0
+7,2025-02-16T22:01:00Z,59142,Unnamed Memory Act.2,True,AIR,7.18,16438,,620,195,23374,17,140,28869,8219,0,20650,0,0
+7,2025-02-16T22:01:00Z,59144,"Fuguushoku ""Kanteishi"" ga Jitsu wa Saikyou Datta",True,AIR,6.31,33389,,2379,148,19866,40,229,22119,16694,0,5425,0,0
+7,2025-02-16T22:01:00Z,59226,Ao no Exorcist: Yosuga-hen,True,AIR,7.79,20086,,244,86,25222,35,215,41368,10043,0,31325,0,0
+7,2025-02-16T22:01:00Z,59265,Magic Maker: Isekai Mahou no Tsukurikata,True,AIR,6.36,20422,,1650,54,10875,25,223,16511,10211,0,6300,0,0
+7,2025-02-16T22:01:00Z,59349,Salaryman ga Isekai ni Ittara Shitennou ni Natta Hanashi,True,AIR,6.45,36472,,3181,135,21456,23,286,26111,18236,0,7875,0,0
+7,2025-02-16T22:01:00Z,59361,Kono Kaisha ni Suki na Hito ga Imasu,True,AIR,7.41,33302,,1533,233,35649,33,311,41326,16651,0,24675,0,0
+7,2025-02-16T22:01:00Z,59514,Sentai Red Isekai de Boukensha ni Naru,True,AIR,6.69,17014,,1693,95,12669,37,253,20582,8507,0,12075,0,0
+7,2025-02-16T22:01:00Z,59561,Around 40 Otoko no Isekai Tsuuhan,True,AIR,6.59,26808,,1419,90,13716,53,292,23729,13404,0,10325,0,0
+7,2025-02-16T22:01:00Z,59730,"A-Rank Party wo Ridatsu shita Ore wa, Moto Oshiego-tachi to Meikyuu Shinbu wo Mezasu.",True,AIR,6.82,27194,,1212,99,15235,49,269,27947,13597,0,14350,0,0
+8,2025-02-23T22:01:00Z,51119,Grisaia: Phantom Trigger,True,AIR,6.57,6447,,905,79,19930,17,92,-734,1611,1275,0,-3620,0
+8,2025-02-23T22:01:00Z,53924,Jibaku Shounen Hanako-kun 2,True,AIR,8.01,20803,,412,396,41419,60,234,8052,5200,4500,0,-1648,0
+8,2025-02-23T22:01:00Z,54717,Mahoutsukai Precure!! Mirai Days,True,AIR,7.14,1204,,142,18,2675,16,77,933,301,1200,0,-568,0
+8,2025-02-23T22:01:00Z,54769,Sousei no Aquarion: Myth of Emotions,True,AIR,5.48,1213,,512,8,2183,12,72,-845,303,900,0,-2048,0
+8,2025-02-23T22:01:00Z,55318,Medalist,True,AIR,8.14,21923,,571,150,18053,79,450,9121,5480,5925,0,-2284,0
+8,2025-02-23T22:01:00Z,55842,Okinawa de Suki ni Natta Ko ga Hougen Sugite Tsurasugiru,True,AIR,6.85,21572,,2416,87,19126,73,428,1204,5393,5475,0,-9664,0
+8,2025-02-23T22:01:00Z,55997,"Guild no Uketsukejou desu ga, Zangyou wa Iya nanode Boss wo Solo Toubatsu Shiyou to Omoimasu",True,AIR,6.98,48075,,2698,236,32668,88,442,7826,12018,6600,0,-10792,0
+8,2025-02-23T22:01:00Z,56135,UniteUp! Uni:Birth,True,AIR,6.93,1107,,181,14,2252,11,43,377,276,825,0,-724,0
+8,2025-02-23T22:01:00Z,56653,BanG Dream! Ave Mujica,True,AIR,8.24,8779,,470,255,8876,92,403,7214,2194,6900,0,-1880,0
+8,2025-02-23T22:01:00Z,56701,Watashi no Shiawase na Kekkon 2nd Season,True,AIR,7.79,45026,,863,413,55347,53,282,11779,11256,3975,0,-3452,0
+8,2025-02-23T22:01:00Z,57050,Kisaki Kyouiku kara Nigetai Watashi,True,AIR,5.36,11618,,3008,75,10073,49,314,-5453,2904,3675,0,-12032,0
+8,2025-02-23T22:01:00Z,57152,Mahoutsukai no Yakusoku,True,AIR,5.35,6625,,2344,64,10351,23,136,-5995,1656,1725,0,-9376,0
+8,2025-02-23T22:01:00Z,57592,Dr. Stone: Science Future,False,AIR,8.24,85458,,472,610,83968,145,531,30351,21364,10875,0,-1888,0
+8,2025-02-23T22:01:00Z,57616,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 2nd Season,True,AIR,8.08,52551,,965,750,49427,183,604,23002,13137,13725,0,-3860,0
+8,2025-02-23T22:01:00Z,57648,Nihon e Youkoso Elf-san.,True,AIR,7.23,26878,,1397,158,22210,64,275,5931,6719,4800,0,-5588,0
+8,2025-02-23T22:01:00Z,57719,Akuyaku Reijou Tensei Ojisan,True,AIR,7.59,30663,,1225,153,18791,80,445,8765,7665,6000,0,-4900,0
+8,2025-02-23T22:01:00Z,58066,Sorairo Utility (TV),True,AIR,6.82,6536,,806,26,6827,32,176,810,1634,2400,0,-3224,0
+8,2025-02-23T22:01:00Z,58082,NEET Kunoichi to Nazeka Dousei Hajimemashita,True,AIR,5.94,16164,,3084,105,18493,44,257,-4995,4041,3300,0,-12336,0
+8,2025-02-23T22:01:00Z,58216,Übel Blatt,True,AIR,6.16,18775,,3309,110,22777,47,237,-5018,4693,3525,0,-13236,0
+8,2025-02-23T22:01:00Z,58259,"Douse, Koishite Shimaunda.",True,AIR,5.94,9945,,2129,67,12513,37,169,-3255,2486,2775,0,-8516,0
+8,2025-02-23T22:01:00Z,58265,Babanbabanban Vampire,True,AIR,5.91,5252,,1117,41,7157,25,134,-1280,1313,1875,0,-4468,0
+8,2025-02-23T22:01:00Z,58271,Honey Lemon Soda,True,AIR,6.81,35611,,3664,293,37839,139,497,4671,8902,10425,0,-14656,0
+8,2025-02-23T22:01:00Z,58437,"Botsuraku Yotei no Kizoku dakedo, Hima Datta kara Mahou wo Kiwametemita",True,AIR,6.00,27029,,2891,85,13709,40,252,-1807,6757,3000,0,-11564,0
+8,2025-02-23T22:01:00Z,58473,"S-Rank Monster no ""Behemoth"" dakedo, Neko to Machigawarete Elf Musume no Pet toshite Kurashitemasu",True,AIR,5.90,26060,,3184,168,20825,59,393,-1796,6515,4425,0,-12736,0
+8,2025-02-23T22:01:00Z,58484,Ishura 2nd Season,True,AIR,7.33,11077,,318,93,15290,38,166,4347,2769,2850,0,-1272,0
+8,2025-02-23T22:01:00Z,58502,Zenshuu.,True,AIR,7.20,47351,,3560,238,34970,134,693,7647,11837,10050,0,-14240,0
+8,2025-02-23T22:01:00Z,58514,Kusuriya no Hitorigoto 2nd Season,False,AIR,8.77,114235,,338,1425,98074,185,640,41081,28558,13875,0,-1352,0
+8,2025-02-23T22:01:00Z,58567,Ore dake Level Up na Ken Season 2: Arise from the Shadow,False,AIR,8.86,263335,,747,4316,107141,476,1863,98545,65833,35700,0,-2988,0
+8,2025-02-23T22:01:00Z,58600,Ameku Takao no Suiri Karte,True,AIR,7.21,33886,,2672,157,23505,67,507,2808,8471,5025,0,-10688,0
+8,2025-02-23T22:01:00Z,58739,Momentary Lily,True,AIR,5.58,7314,,2567,44,8226,63,365,-3715,1828,4725,0,-10268,0
+8,2025-02-23T22:01:00Z,58822,Izure Saikyou no Renkinjutsushi?,True,AIR,6.65,36810,,1704,172,19106,46,295,5836,9202,3450,0,-6816,0
+8,2025-02-23T22:01:00Z,58853,Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai,True,AIR,6.40,37947,,3936,257,29875,67,359,-1233,9486,5025,0,-15744,0
+8,2025-02-23T22:01:00Z,58939,Sakamoto Days,True,AIR,7.78,165636,,4559,1337,103213,184,915,36973,41409,13800,0,-18236,0
+8,2025-02-23T22:01:00Z,59002,"Hazure Skill ""Kinomi Master"": Skill no Mi (Tabetara Shinu) wo Mugen ni Taberareru You ni Natta Ken ni Tsuite",True,AIR,5.78,33642,,4248,181,16713,64,392,-3782,8410,4800,0,-16992,0
+8,2025-02-23T22:01:00Z,59055,"Hana wa Saku, Shura no Gotoku",True,AIR,7.33,12706,,1220,63,14742,51,262,2121,3176,3825,0,-4880,0
+8,2025-02-23T22:01:00Z,59113,Farmagia,True,AIR,5.18,4633,,1773,25,4884,16,105,-4734,1158,1200,0,-7092,0
+8,2025-02-23T22:01:00Z,59135,Class no Daikirai na Joshi to Kekkon suru Koto ni Natta.,True,AIR,7.08,54579,,3059,475,33892,137,610,11683,13644,10275,0,-12236,0
+8,2025-02-23T22:01:00Z,59136,Tasokare Hotel,True,AIR,6.79,9062,,1090,62,10255,31,268,230,2265,2325,0,-4360,0
+8,2025-02-23T22:01:00Z,59142,Unnamed Memory Act.2,True,AIR,7.15,16867,,709,198,23495,26,149,3330,4216,1950,0,-2836,0
+8,2025-02-23T22:01:00Z,59144,"Fuguushoku ""Kanteishi"" ga Jitsu wa Saikyou Datta",True,AIR,6.28,35097,,2763,156,20403,63,252,2447,8774,4725,0,-11052,0
+8,2025-02-23T22:01:00Z,59226,Ao no Exorcist: Yosuga-hen,True,AIR,7.80,20923,,260,99,25622,67,247,9215,5230,5025,0,-1040,0
+8,2025-02-23T22:01:00Z,59265,Magic Maker: Isekai Mahou no Tsukurikata,True,AIR,6.37,21621,,1831,58,11336,48,246,1681,5405,3600,0,-7324,0
+8,2025-02-23T22:01:00Z,59349,Salaryman ga Isekai ni Ittara Shitennou ni Natta Hanashi,True,AIR,6.42,37783,,3525,143,21942,51,314,-830,9445,3825,0,-14100,0
+8,2025-02-23T22:01:00Z,59361,Kono Kaisha ni Suki na Hito ga Imasu,True,AIR,7.40,34585,,1775,251,36910,69,347,6721,8646,5175,0,-7100,0
+8,2025-02-23T22:01:00Z,59514,Sentai Red Isekai de Boukensha ni Naru,True,AIR,6.68,18237,,1927,104,13414,98,314,4201,4559,7350,0,-7708,0
+8,2025-02-23T22:01:00Z,59561,Around 40 Otoko no Isekai Tsuuhan,True,AIR,6.54,28161,,1651,98,14218,106,345,8386,7040,7950,0,-6604,0
+8,2025-02-23T22:01:00Z,59730,"A-Rank Party wo Ridatsu shita Ore wa, Moto Oshiego-tachi to Meikyuu Shinbu wo Mezasu.",True,AIR,6.79,28957,,1414,109,15622,111,331,9908,7239,8325,0,-5656,0
+9,2025-03-02T22:01:00Z,51119,Grisaia: Phantom Trigger,True,AIR,6.57,6498,,954,80,20094,11,103,4449,3249,0,0,0,1200
+9,2025-03-02T22:01:00Z,53924,Jibaku Shounen Hanako-kun 2,True,AIR,8.02,21712,,449,416,41768,29,263,17096,10856,0,0,0,6240
+9,2025-03-02T22:01:00Z,54717,Mahoutsukai Precure!! Mirai Days,True,AIR,7.17,1231,,145,18,2706,6,83,885,615,0,0,0,270
+9,2025-03-02T22:01:00Z,54769,Sousei no Aquarion: Myth of Emotions,True,AIR,5.46,1229,,525,8,2191,4,76,734,614,0,0,0,120
+9,2025-03-02T22:01:00Z,55318,Medalist,True,AIR,8.15,22780,,606,159,18746,35,485,13775,11390,0,0,0,2385
+9,2025-03-02T22:01:00Z,55842,Okinawa de Suki ni Natta Ko ga Hougen Sugite Tsurasugiru,True,AIR,6.85,22017,,2559,104,19431,34,462,12568,11008,0,0,0,1560
+9,2025-03-02T22:01:00Z,55997,"Guild no Uketsukejou desu ga, Zangyou wa Iya nanode Boss wo Solo Toubatsu Shiyou to Omoimasu",True,AIR,6.93,49775,,3086,242,33123,53,495,28517,24887,0,0,0,3630
+9,2025-03-02T22:01:00Z,56135,UniteUp! Uni:Birth,True,AIR,6.93,1132,,190,14,2261,7,50,776,566,0,0,0,210
+9,2025-03-02T22:01:00Z,56653,BanG Dream! Ave Mujica,True,AIR,8.24,9126,,495,281,9195,40,443,8778,4563,0,0,0,4215
+9,2025-03-02T22:01:00Z,56701,Watashi no Shiawase na Kekkon 2nd Season,True,AIR,7.76,46407,,997,435,55558,54,336,29728,23203,0,0,0,6525
+9,2025-03-02T22:01:00Z,57050,Kisaki Kyouiku kara Nigetai Watashi,True,AIR,5.33,11809,,3201,77,10165,11,325,7059,5904,0,0,0,1155
+9,2025-03-02T22:01:00Z,57152,Mahoutsukai no Yakusoku,True,AIR,5.33,6695,,2450,64,10470,13,149,4307,3347,0,0,0,960
+9,2025-03-02T22:01:00Z,57592,Dr. Stone: Science Future,False,AIR,8.26,89188,,510,649,83892,83,614,54329,44594,0,0,0,9735
+9,2025-03-02T22:01:00Z,57616,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 2nd Season,True,AIR,8.08,54720,,1081,782,49472,90,694,39090,27360,0,0,0,11730
+9,2025-03-02T22:01:00Z,57648,Nihon e Youkoso Elf-san.,True,AIR,7.23,27772,,1521,163,22839,36,311,16331,13886,0,0,0,2445
+9,2025-03-02T22:01:00Z,57719,Akuyaku Reijou Tensei Ojisan,True,AIR,7.58,31816,,1370,160,19312,37,482,18308,15908,0,0,0,2400
+9,2025-03-02T22:01:00Z,58066,Sorairo Utility (TV),True,AIR,6.82,6624,,846,27,6939,20,196,3717,3312,0,0,0,405
+9,2025-03-02T22:01:00Z,58082,NEET Kunoichi to Nazeka Dousei Hajimemashita,True,AIR,5.92,16342,,3316,110,18772,15,272,9821,8171,0,0,0,1650
+9,2025-03-02T22:01:00Z,58216,Übel Blatt,True,AIR,6.12,19033,,3625,113,22869,16,253,11211,9516,0,0,0,1695
+9,2025-03-02T22:01:00Z,58259,"Douse, Koishite Shimaunda.",True,AIR,5.91,10173,,2280,68,12703,16,185,6106,5086,0,0,0,1020
+9,2025-03-02T22:01:00Z,58265,Babanbabanban Vampire,True,AIR,5.92,5396,,1199,44,7214,11,145,3358,2698,0,0,0,660
+9,2025-03-02T22:01:00Z,58271,Honey Lemon Soda,True,AIR,6.80,36581,,3998,312,38245,44,541,22970,18290,0,0,0,4680
+9,2025-03-02T22:01:00Z,58437,"Botsuraku Yotei no Kizoku dakedo, Hima Datta kara Mahou wo Kiwametemita",True,AIR,5.96,28015,,3165,89,13881,34,286,15342,14007,0,0,0,1335
+9,2025-03-02T22:01:00Z,58473,"S-Rank Monster no ""Behemoth"" dakedo, Neko to Machigawarete Elf Musume no Pet toshite Kurashitemasu",True,AIR,5.88,26586,,3434,173,21046,26,419,15888,13293,0,0,0,2595
+9,2025-03-02T22:01:00Z,58484,Ishura 2nd Season,True,AIR,7.32,11466,,355,101,15494,34,200,7248,5733,0,0,0,1515
+9,2025-03-02T22:01:00Z,58502,Zenshuu.,True,AIR,7.23,49158,,3855,272,36305,90,783,28659,24579,0,0,0,4080
+9,2025-03-02T22:01:00Z,58514,Kusuriya no Hitorigoto 2nd Season,False,AIR,8.77,119927,,379,1503,98277,77,717,82508,59963,0,0,0,22545
+9,2025-03-02T22:01:00Z,58567,Ore dake Level Up na Ken Season 2: Arise from the Shadow,False,AIR,8.86,277964,,824,4686,106146,243,2106,209272,138982,0,0,0,70290
+9,2025-03-02T22:01:00Z,58600,Ameku Takao no Suiri Karte,True,AIR,7.20,34816,,2912,173,24326,50,557,20003,17408,0,0,0,2595
+9,2025-03-02T22:01:00Z,58739,Momentary Lily,True,AIR,5.58,7421,,2644,45,8442,27,392,4385,3710,0,0,0,675
+9,2025-03-02T22:01:00Z,58822,Izure Saikyou no Renkinjutsushi?,True,AIR,6.63,38312,,1887,178,19344,44,339,21826,19156,0,0,0,2670
+9,2025-03-02T22:01:00Z,58853,Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai,True,AIR,6.38,38963,,4281,270,30349,50,409,23531,19481,0,0,0,4050
+9,2025-03-02T22:01:00Z,58939,Sakamoto Days,True,AIR,7.76,172028,,5359,1418,103929,108,1023,107284,86014,0,0,0,21270
+9,2025-03-02T22:01:00Z,59002,"Hazure Skill ""Kinomi Master"": Skill no Mi (Tabetara Shinu) wo Mugen ni Taberareru You ni Natta Ken ni Tsuite",True,AIR,5.73,34414,,4677,188,16969,28,420,20027,17207,0,0,0,2820
+9,2025-03-02T22:01:00Z,59055,"Hana wa Saku, Shura no Gotoku",True,AIR,7.33,12864,,1309,69,15027,33,295,7467,6432,0,0,0,1035
+9,2025-03-02T22:01:00Z,59113,Farmagia,True,AIR,5.19,4705,,1876,27,4972,10,115,2757,2352,0,0,0,405
+9,2025-03-02T22:01:00Z,59135,Class no Daikirai na Joshi to Kekkon suru Koto ni Natta.,True,AIR,7.04,56299,,3361,508,34461,67,677,35769,28149,0,0,0,7620
+9,2025-03-02T22:01:00Z,59136,Tasokare Hotel,True,AIR,6.80,9270,,1159,61,10461,14,282,5550,4635,0,0,0,915
+9,2025-03-02T22:01:00Z,59142,Unnamed Memory Act.2,True,AIR,7.15,17314,,792,212,23599,18,167,11837,8657,0,0,0,3180
+9,2025-03-02T22:01:00Z,59144,"Fuguushoku ""Kanteishi"" ga Jitsu wa Saikyou Datta",True,AIR,6.25,36569,,3112,166,20901,17,269,20774,18284,0,0,0,2490
+9,2025-03-02T22:01:00Z,59226,Ao no Exorcist: Yosuga-hen,True,AIR,7.84,21727,,274,107,25999,48,295,12468,10863,0,0,0,1605
+9,2025-03-02T22:01:00Z,59265,Magic Maker: Isekai Mahou no Tsukurikata,True,AIR,6.37,22597,,1974,61,11707,25,271,12213,11298,0,0,0,915
+9,2025-03-02T22:01:00Z,59349,Salaryman ga Isekai ni Ittara Shitennou ni Natta Hanashi,True,AIR,6.41,38903,,3846,151,22453,28,342,21716,19451,0,0,0,2265
+9,2025-03-02T22:01:00Z,59361,Kono Kaisha ni Suki na Hito ga Imasu,True,AIR,7.40,35642,,1955,267,37869,48,395,21826,17821,0,0,0,4005
+9,2025-03-02T22:01:00Z,59514,Sentai Red Isekai de Boukensha ni Naru,True,AIR,6.67,19075,,2118,112,13840,34,348,11217,9537,0,0,0,1680
+9,2025-03-02T22:01:00Z,59561,Around 40 Otoko no Isekai Tsuuhan,True,AIR,6.52,29392,,1868,103,14617,48,393,16241,14696,0,0,0,1545
+9,2025-03-02T22:01:00Z,59730,"A-Rank Party wo Ridatsu shita Ore wa, Moto Oshiego-tachi to Meikyuu Shinbu wo Mezasu.",True,AIR,6.75,30416,,1616,118,16023,50,381,16978,15208,0,0,0,1770
+10,2025-03-09T22:00:00Z,51119,Grisaia: Phantom Trigger,True,AIR,6.53,6568,,1006,79,20309,25,117,12792,1642,1875,9275,0,0
+10,2025-03-09T22:00:00Z,53924,Jibaku Shounen Hanako-kun 2,True,AIR,8.02,22512,,503,437,42132,56,290,45178,5628,4200,35350,0,0
+10,2025-03-09T22:00:00Z,54717,Mahoutsukai Precure!! Mirai Days,True,AIR,7.15,1259,,151,18,2726,10,87,21189,314,750,20125,0,0
+10,2025-03-09T22:00:00Z,54769,Sousei no Aquarion: Myth of Emotions,True,AIR,5.45,1237,,542,8,2216,10,82,-8566,309,750,-9625,0,0
+10,2025-03-09T22:00:00Z,55318,Medalist,True,AIR,8.17,23656,,666,172,19481,80,530,49889,5914,6000,37975,0,0
+10,2025-03-09T22:00:00Z,55842,Okinawa de Suki ni Natta Ko ga Hougen Sugite Tsurasugiru,True,AIR,6.85,22561,,2724,107,20032,62,490,25165,5640,4650,14875,0,0
+10,2025-03-09T22:00:00Z,55997,"Guild no Uketsukejou desu ga, Zangyou wa Iya nanode Boss wo Solo Toubatsu Shiyou to Omoimasu",True,AIR,6.90,51360,,3530,262,33572,93,535,35565,12840,6975,15750,0,0
+10,2025-03-09T22:00:00Z,56135,UniteUp! Uni:Birth,True,AIR,6.94,1156,,196,15,2278,8,51,17339,289,600,16450,0,0
+10,2025-03-09T22:00:00Z,56653,BanG Dream! Ave Mujica,True,AIR,8.22,9484,,528,307,9486,84,487,47521,2371,6300,38850,0,0
+10,2025-03-09T22:00:00Z,56701,Watashi no Shiawase na Kekkon 2nd Season,True,AIR,7.74,47751,,1167,456,55811,116,398,51087,11937,8700,30450,0,0
+10,2025-03-09T22:00:00Z,57050,Kisaki Kyouiku kara Nigetai Watashi,True,AIR,5.31,11935,,3404,79,10267,30,344,-6842,2983,2250,-12075,0,0
+10,2025-03-09T22:00:00Z,57152,Mahoutsukai no Yakusoku,True,AIR,5.31,6740,,2591,67,10593,22,158,-8740,1685,1650,-12075,0,0
+10,2025-03-09T22:00:00Z,57592,Dr. Stone: Science Future,False,AIR,8.27,93020,,571,693,83804,166,697,75430,23255,12450,39725,0,0
+10,2025-03-09T22:00:00Z,57616,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 2nd Season,True,AIR,8.07,56668,,1219,812,49567,185,789,64267,14167,13875,36225,0,0
+10,2025-03-09T22:00:00Z,57648,Nihon e Youkoso Elf-san.,True,AIR,7.22,28652,,1660,173,23441,62,337,33163,7163,4650,21350,0,0
+10,2025-03-09T22:00:00Z,57719,Akuyaku Reijou Tensei Ojisan,True,AIR,7.55,32984,,1517,162,19748,83,528,41596,8246,6225,27125,0,0
+10,2025-03-09T22:00:00Z,58066,Sorairo Utility (TV),True,AIR,6.82,6724,,895,28,7122,42,218,19181,1681,3150,14350,0,0
+10,2025-03-09T22:00:00Z,58082,NEET Kunoichi to Nazeka Dousei Hajimemashita,True,AIR,5.90,16539,,3488,116,19093,38,295,5234,4134,2850,-1750,0,0
+10,2025-03-09T22:00:00Z,58216,Übel Blatt,True,AIR,6.09,19292,,3973,114,22969,51,288,10223,4823,3825,1575,0,0
+10,2025-03-09T22:00:00Z,58259,"Douse, Koishite Shimaunda.",True,AIR,5.88,10355,,2436,70,12903,36,205,3188,2588,2700,-2100,0,0
+10,2025-03-09T22:00:00Z,58265,Babanbabanban Vampire,True,AIR,5.92,5554,,1268,44,7304,22,156,1638,1388,1650,-1400,0,0
+10,2025-03-09T22:00:00Z,58271,Honey Lemon Soda,True,AIR,6.82,37535,,4276,329,38729,111,608,32058,9383,8325,14350,0,0
+10,2025-03-09T22:00:00Z,58437,"Botsuraku Yotei no Kizoku dakedo, Hima Datta kara Mahou wo Kiwametemita",True,AIR,5.91,28887,,3421,92,14074,63,315,10371,7221,4725,-1575,0,0
+10,2025-03-09T22:00:00Z,58473,"S-Rank Monster no ""Behemoth"" dakedo, Neko to Machigawarete Elf Musume no Pet toshite Kurashitemasu",True,AIR,5.83,27006,,3696,181,21299,56,449,7976,6751,4200,-2975,0,0
+10,2025-03-09T22:00:00Z,58484,Ishura 2nd Season,True,AIR,7.33,11880,,379,103,15699,60,226,30745,2970,4500,23275,0,0
+10,2025-03-09T22:00:00Z,58502,Zenshuu.,True,AIR,7.26,50924,,4177,303,37570,168,861,47381,12731,12600,22050,0,0
+10,2025-03-09T22:00:00Z,58514,Kusuriya no Hitorigoto 2nd Season,False,AIR,8.78,125555,,435,1593,98531,158,798,91888,31388,11850,48650,0,0
+10,2025-03-09T22:00:00Z,58567,Ore dake Level Up na Ken Season 2: Arise from the Shadow,False,AIR,8.86,293077,,920,5048,105103,450,2313,157069,73269,33750,50050,0,0
+10,2025-03-09T22:00:00Z,58600,Ameku Takao no Suiri Karte,True,AIR,7.20,35605,,3167,183,25068,107,614,37926,8901,8025,21000,0,0
+10,2025-03-09T22:00:00Z,58739,Momentary Lily,True,AIR,5.59,7458,,2752,47,8664,63,428,-586,1864,4725,-7175,0,0
+10,2025-03-09T22:00:00Z,58822,Izure Saikyou no Renkinjutsushi?,True,AIR,6.61,39876,,2087,185,19582,78,373,26494,9969,5850,10675,0,0
+10,2025-03-09T22:00:00Z,58853,Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai,True,AIR,6.36,40023,,4600,281,30862,86,445,22755,10005,6450,6300,0,0
+10,2025-03-09T22:00:00Z,58939,Sakamoto Days,True,AIR,7.73,178226,,6203,1518,104675,208,1123,90431,44556,15600,30275,0,0
+10,2025-03-09T22:00:00Z,59002,"Hazure Skill ""Kinomi Master"": Skill no Mi (Tabetara Shinu) wo Mugen ni Taberareru You ni Natta Ken ni Tsuite",True,AIR,5.69,35236,,5122,198,17208,56,448,7584,8809,4200,-5425,0,0
+10,2025-03-09T22:00:00Z,59055,"Hana wa Saku, Shura no Gotoku",True,AIR,7.31,13043,,1405,73,15372,60,322,30685,3260,4500,22925,0,0
+10,2025-03-09T22:00:00Z,59113,Farmagia,True,AIR,5.17,4794,,1955,27,5066,26,131,-11377,1198,1950,-14525,0,0
+10,2025-03-09T22:00:00Z,59135,Class no Daikirai na Joshi to Kekkon suru Koto ni Natta.,True,AIR,7.01,58004,,3698,532,35148,149,759,43351,14501,11175,17675,0,0
+10,2025-03-09T22:00:00Z,59136,Tasokare Hotel,True,AIR,6.82,9483,,1219,64,10703,45,313,20095,2370,3375,14350,0,0
+10,2025-03-09T22:00:00Z,59142,Unnamed Memory Act.2,True,AIR,7.12,17721,,863,214,23749,28,177,26130,4430,2100,19600,0,0
+10,2025-03-09T22:00:00Z,59144,"Fuguushoku ""Kanteishi"" ga Jitsu wa Saikyou Datta",True,AIR,6.22,38005,,3496,170,21410,42,294,16501,9501,3150,3850,0,0
+10,2025-03-09T22:00:00Z,59226,Ao no Exorcist: Yosuga-hen,True,AIR,7.86,22540,,294,115,26436,89,336,44860,5635,6675,32550,0,0
+10,2025-03-09T22:00:00Z,59265,Magic Maker: Isekai Mahou no Tsukurikata,True,AIR,6.37,23523,,2124,64,12045,44,290,15655,5880,3300,6475,0,0
+10,2025-03-09T22:00:00Z,59349,Salaryman ga Isekai ni Ittara Shitennou ni Natta Hanashi,True,AIR,6.40,40181,,4148,162,22923,59,373,21470,10045,4425,7000,0,0
+10,2025-03-09T22:00:00Z,59361,Kono Kaisha ni Suki na Hito ga Imasu,True,AIR,7.40,36737,,2149,284,39032,88,435,40284,9184,6600,24500,0,0
+10,2025-03-09T22:00:00Z,59514,Sentai Red Isekai de Boukensha ni Naru,True,AIR,6.66,19868,,2323,115,14256,67,381,21542,4967,5025,11550,0,0
+10,2025-03-09T22:00:00Z,59561,Around 40 Otoko no Isekai Tsuuhan,True,AIR,6.47,30502,,2102,110,15027,83,428,22075,7625,6225,8225,0,0
+10,2025-03-09T22:00:00Z,59730,"A-Rank Party wo Ridatsu shita Ore wa, Moto Oshiego-tachi to Meikyuu Shinbu wo Mezasu.",True,AIR,6.73,31828,,1804,123,16335,92,423,27632,7957,6900,12775,0,0
+11,2025-03-16T22:01:00Z,51119,Grisaia: Phantom Trigger,True,AIR,6.49,6667,,1044,79,20515,9,126,-843,3333,0,0,-4176,0
+11,2025-03-16T22:01:00Z,53924,Jibaku Shounen Hanako-kun 2,True,AIR,8.01,23369,,544,450,42517,24,314,9508,11684,0,0,-2176,0
+11,2025-03-16T22:01:00Z,54717,Mahoutsukai Precure!! Mirai Days,True,AIR,7.12,1290,,158,18,2747,6,93,13,645,0,0,-632,0
+11,2025-03-16T22:01:00Z,54769,Sousei no Aquarion: Myth of Emotions,True,AIR,5.41,1249,,564,8,2252,8,90,-1632,624,0,0,-2256,0
+11,2025-03-16T22:01:00Z,55318,Medalist,True,AIR,8.19,24499,,707,187,20107,38,568,9421,12249,0,0,-2828,0
+11,2025-03-16T22:01:00Z,55842,Okinawa de Suki ni Natta Ko ga Hougen Sugite Tsurasugiru,True,AIR,6.85,23101,,2900,112,20470,46,536,-50,11550,0,0,-11600,0
+11,2025-03-16T22:01:00Z,55997,"Guild no Uketsukejou desu ga, Zangyou wa Iya nanode Boss wo Solo Toubatsu Shiyou to Omoimasu",True,AIR,6.87,53019,,3971,275,33999,47,582,10625,26509,0,0,-15884,0
+11,2025-03-16T22:01:00Z,56135,UniteUp! Uni:Birth,True,AIR,6.94,1172,,204,18,2293,4,55,-230,586,0,0,-816,0
+11,2025-03-16T22:01:00Z,56653,BanG Dream! Ave Mujica,True,AIR,8.21,9911,,548,339,9805,62,549,2763,4955,0,0,-2192,0
+11,2025-03-16T22:01:00Z,56701,Watashi no Shiawase na Kekkon 2nd Season,True,AIR,7.71,48997,,1308,473,56016,41,439,19266,24498,0,0,-5232,0
+11,2025-03-16T22:01:00Z,57050,Kisaki Kyouiku kara Nigetai Watashi,True,AIR,5.31,12095,,3622,82,10355,25,369,-8441,6047,0,0,-14488,0
+11,2025-03-16T22:01:00Z,57152,Mahoutsukai no Yakusoku,True,AIR,5.28,6783,,2742,68,10668,11,169,-7577,3391,0,0,-10968,0
+11,2025-03-16T22:01:00Z,57592,Dr. Stone: Science Future,False,AIR,8.28,96805,,629,720,83733,63,760,45886,48402,0,0,-2516,0
+11,2025-03-16T22:01:00Z,57616,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 2nd Season,True,AIR,8.04,58647,,1367,852,49629,75,864,23855,29323,0,0,-5468,0
+11,2025-03-16T22:01:00Z,57648,Nihon e Youkoso Elf-san.,True,AIR,7.20,29514,,1811,181,23917,23,360,7513,14757,0,0,-7244,0
+11,2025-03-16T22:01:00Z,57719,Akuyaku Reijou Tensei Ojisan,True,AIR,7.53,34076,,1689,169,20138,28,556,10282,17038,0,0,-6756,0
+11,2025-03-16T22:01:00Z,58066,Sorairo Utility (TV),True,AIR,6.82,6825,,935,31,7262,27,245,-328,3412,0,0,-3740,0
+11,2025-03-16T22:01:00Z,58082,NEET Kunoichi to Nazeka Dousei Hajimemashita,True,AIR,5.88,16699,,3672,120,19458,24,319,-6339,8349,0,0,-14688,0
+11,2025-03-16T22:01:00Z,58216,Übel Blatt,True,AIR,6.06,19558,,4261,117,23097,17,305,-7265,9779,0,0,-17044,0
+11,2025-03-16T22:01:00Z,58259,"Douse, Koishite Shimaunda.",True,AIR,5.86,10540,,2560,73,13069,15,220,-4970,5270,0,0,-10240,0
+11,2025-03-16T22:01:00Z,58265,Babanbabanban Vampire,True,AIR,5.96,5726,,1329,48,7376,14,170,-2453,2863,0,0,-5316,0
+11,2025-03-16T22:01:00Z,58271,Honey Lemon Soda,True,AIR,6.81,38412,,4606,342,39198,41,649,782,19206,0,0,-18424,0
+11,2025-03-16T22:01:00Z,58437,"Botsuraku Yotei no Kizoku dakedo, Hima Datta kara Mahou wo Kiwametemita",True,AIR,5.87,29934,,3689,98,14195,26,341,211,14967,0,0,-14756,0
+11,2025-03-16T22:01:00Z,58473,"S-Rank Monster no ""Behemoth"" dakedo, Neko to Machigawarete Elf Musume no Pet toshite Kurashitemasu",True,FIN,5.92,28983,,3944,187,21282,39,488,-1285,14491,0,0,-15776,0
+11,2025-03-16T22:01:00Z,58484,Ishura 2nd Season,True,AIR,7.32,12324,,395,107,15879,27,253,4582,6162,0,0,-1580,0
+11,2025-03-16T22:01:00Z,58502,Zenshuu.,True,AIR,7.28,52620,,4502,334,38760,93,954,8302,26310,0,0,-18008,0
+11,2025-03-16T22:01:00Z,58514,Kusuriya no Hitorigoto 2nd Season,False,AIR,8.78,131405,,496,1704,98905,100,898,63718,65702,0,0,-1984,0
+11,2025-03-16T22:01:00Z,58567,Ore dake Level Up na Ken Season 2: Arise from the Shadow,False,AIR,8.86,307642,,1019,5497,104055,332,2645,149745,153821,0,0,-4076,0
+11,2025-03-16T22:01:00Z,58600,Ameku Takao no Suiri Karte,True,AIR,7.18,36207,,3425,189,25594,11,625,4403,18103,0,0,-13700,0
+11,2025-03-16T22:01:00Z,58739,Momentary Lily,True,AIR,5.58,7502,,2848,47,8810,32,460,-7641,3751,0,0,-11392,0
+11,2025-03-16T22:01:00Z,58822,Izure Saikyou no Renkinjutsushi?,True,AIR,6.61,41746,,2253,196,19722,39,412,11861,20873,0,0,-9012,0
+11,2025-03-16T22:01:00Z,58853,Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai,True,AIR,6.35,41060,,4930,291,31260,53,498,810,20530,0,0,-19720,0
+11,2025-03-16T22:01:00Z,58939,Sakamoto Days,True,FIN,7.71,186546,,7079,1599,104846,116,1239,64957,93273,0,0,-28316,0
+11,2025-03-16T22:01:00Z,59002,"Hazure Skill ""Kinomi Master"": Skill no Mi (Tabetara Shinu) wo Mugen ni Taberareru You ni Natta Ken ni Tsuite",True,AIR,5.65,36214,,5560,206,17440,29,477,-4133,18107,0,0,-22240,0
+11,2025-03-16T22:01:00Z,59055,"Hana wa Saku, Shura no Gotoku",True,AIR,7.29,13135,,1493,80,15659,20,342,595,6567,0,0,-5972,0
+11,2025-03-16T22:01:00Z,59113,Farmagia,True,AIR,5.16,4891,,2043,26,5162,11,142,-5727,2445,0,0,-8172,0
+11,2025-03-16T22:01:00Z,59135,Class no Daikirai na Joshi to Kekkon suru Koto ni Natta.,True,AIR,7.00,59811,,4038,555,35719,61,820,13753,29905,0,0,-16152,0
+11,2025-03-16T22:01:00Z,59136,Tasokare Hotel,True,AIR,6.84,9723,,1292,66,10936,37,350,-307,4861,0,0,-5168,0
+11,2025-03-16T22:01:00Z,59142,Unnamed Memory Act.2,True,AIR,7.09,18134,,959,220,23892,34,211,5231,9067,0,0,-3836,0
+11,2025-03-16T22:01:00Z,59144,"Fuguushoku ""Kanteishi"" ga Jitsu wa Saikyou Datta",True,AIR,6.17,39407,,3976,178,21793,23,317,3799,19703,0,0,-15904,0
+11,2025-03-16T22:01:00Z,59226,Ao no Exorcist: Yosuga-hen,True,AIR,7.87,23407,,314,123,26822,34,370,10447,11703,0,0,-1256,0
+11,2025-03-16T22:01:00Z,59265,Magic Maker: Isekai Mahou no Tsukurikata,True,AIR,6.38,24480,,2284,70,12404,27,317,3104,12240,0,0,-9136,0
+11,2025-03-16T22:01:00Z,59349,Salaryman ga Isekai ni Ittara Shitennou ni Natta Hanashi,True,AIR,6.39,41504,,4489,170,23279,30,403,2796,20752,0,0,-17956,0
+11,2025-03-16T22:01:00Z,59361,Kono Kaisha ni Suki na Hito ga Imasu,True,AIR,7.41,37767,,2338,305,40138,59,494,9531,18883,0,0,-9352,0
+11,2025-03-16T22:01:00Z,59514,Sentai Red Isekai de Boukensha ni Naru,True,AIR,6.64,20626,,2517,125,14583,22,403,245,10313,0,0,-10068,0
+11,2025-03-16T22:01:00Z,59561,Around 40 Otoko no Isekai Tsuuhan,True,AIR,6.43,31729,,2345,119,15494,34,462,6484,15864,0,0,-9380,0
+11,2025-03-16T22:01:00Z,59730,"A-Rank Party wo Ridatsu shita Ore wa, Moto Oshiego-tachi to Meikyuu Shinbu wo Mezasu.",True,AIR,6.71,33243,,2017,132,16704,25,448,8553,16621,0,0,-8068,0
+12,2025-03-23T22:01:00Z,51119,Grisaia: Phantom Trigger,True,AIR,6.44,6777,,1103,80,20649,28,145,4994,1694,2100,0,0,1200
+12,2025-03-23T22:01:00Z,53924,Jibaku Shounen Hanako-kun 2,True,AIR,8.01,24148,,591,460,42813,44,334,16237,6037,3300,0,0,6900
+12,2025-03-23T22:01:00Z,54717,Mahoutsukai Precure!! Mirai Days,True,AIR,7.14,1318,,167,18,2767,8,95,1199,329,600,0,0,270
+12,2025-03-23T22:01:00Z,54769,Sousei no Aquarion: Myth of Emotions,True,AIR,5.44,1274,,588,8,2274,16,98,1638,318,1200,0,0,120
+12,2025-03-23T22:01:00Z,55318,Medalist,True,AIR,8.21,25528,,767,204,20815,83,613,15667,6382,6225,0,0,3060
+12,2025-03-23T22:01:00Z,55842,Okinawa de Suki ni Natta Ko ga Hougen Sugite Tsurasugiru,True,FIN,7.09,25099,,3102,120,20854,151,641,19399,6274,11325,0,0,1800
+12,2025-03-23T22:01:00Z,55997,"Guild no Uketsukejou desu ga, Zangyou wa Iya nanode Boss wo Solo Toubatsu Shiyou to Omoimasu",True,AIR,6.81,54801,,4531,286,34253,103,638,25715,13700,7725,0,0,4290
+12,2025-03-23T22:01:00Z,56135,UniteUp! Uni:Birth,True,AIR,6.88,1185,,211,18,2308,5,56,941,296,375,0,0,270
+12,2025-03-23T22:01:00Z,56653,BanG Dream! Ave Mujica,True,AIR,8.15,10347,,577,367,10114,102,589,15741,2586,7650,0,0,5505
+12,2025-03-23T22:01:00Z,56701,Watashi no Shiawase na Kekkon 2nd Season,True,AIR,7.69,50302,,1486,494,56144,71,469,25310,12575,5325,0,0,7410
+12,2025-03-23T22:01:00Z,57050,Kisaki Kyouiku kara Nigetai Watashi,True,FIN,5.43,12638,,3893,83,10364,56,400,8604,3159,4200,0,0,1245
+12,2025-03-23T22:01:00Z,57152,Mahoutsukai no Yakusoku,True,AIR,5.27,6828,,2902,71,10739,21,179,4347,1707,1575,0,0,1065
+12,2025-03-23T22:01:00Z,57592,Dr. Stone: Science Future,False,AIR,8.30,100837,,685,759,83460,169,866,49269,25209,12675,0,0,11385
+12,2025-03-23T22:01:00Z,57616,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 2nd Season,True,AIR,8.03,60761,,1528,881,49635,166,955,40855,15190,12450,0,0,13215
+12,2025-03-23T22:01:00Z,57648,Nihon e Youkoso Elf-san.,True,AIR,7.19,30577,,2000,185,24341,58,395,14769,7644,4350,0,0,2775
+12,2025-03-23T22:01:00Z,57719,Akuyaku Reijou Tensei Ojisan,True,AIR,7.50,35271,,1901,176,20546,72,600,16857,8817,5400,0,0,2640
+12,2025-03-23T22:01:00Z,58066,Sorairo Utility (TV),True,FIN,7.13,7360,,993,34,7412,70,288,7600,1840,5250,0,0,510
+12,2025-03-23T22:01:00Z,58082,NEET Kunoichi to Nazeka Dousei Hajimemashita,True,AIR,5.85,16271,,3983,123,19635,59,354,10337,4067,4425,0,0,1845
+12,2025-03-23T22:01:00Z,58216,Übel Blatt,True,AIR,6.04,19855,,4610,120,23129,40,328,9763,4963,3000,0,0,1800
+12,2025-03-23T22:01:00Z,58259,"Douse, Koishite Shimaunda.",True,AIR,5.84,10695,,2735,77,13184,31,236,6153,2673,2325,0,0,1155
+12,2025-03-23T22:01:00Z,58265,Babanbabanban Vampire,True,AIR,5.97,5882,,1397,51,7428,25,181,4110,1470,1875,0,0,765
+12,2025-03-23T22:01:00Z,58271,Honey Lemon Soda,True,AIR,6.81,39526,,4991,369,39602,148,756,26516,9881,11100,0,0,5535
+12,2025-03-23T22:01:00Z,58437,"Botsuraku Yotei no Kizoku dakedo, Hima Datta kara Mahou wo Kiwametemita",True,FIN,6.06,37550,,4072,106,13300,74,389,16527,9387,5550,0,0,1590
+12,2025-03-23T22:01:00Z,58473,"S-Rank Monster no ""Behemoth"" dakedo, Neko to Machigawarete Elf Musume no Pet toshite Kurashitemasu",True,FIN,5.84,31260,,4302,193,20980,53,502,14685,7815,3975,0,0,2895
+12,2025-03-23T22:01:00Z,58484,Ishura 2nd Season,True,AIR,7.29,12794,,442,111,16055,53,279,8838,3198,3975,0,0,1665
+12,2025-03-23T22:01:00Z,58502,Zenshuu.,True,FIN,7.53,56007,,4889,409,39863,218,1079,36486,14001,16350,0,0,6135
+12,2025-03-23T22:01:00Z,58514,Kusuriya no Hitorigoto 2nd Season,False,AIR,8.79,137577,,551,1821,99159,262,1060,81359,34394,19650,0,0,27315
+12,2025-03-23T22:01:00Z,58567,Ore dake Level Up na Ken Season 2: Arise from the Shadow,False,AIR,8.88,329119,,1115,6228,102051,910,3223,243949,82279,68250,0,0,93420
+12,2025-03-23T22:01:00Z,58600,Ameku Takao no Suiri Karte,True,AIR,7.16,36786,,3771,197,26193,64,678,16951,9196,4800,0,0,2955
+12,2025-03-23T22:01:00Z,58739,Momentary Lily,True,AIR,5.58,7556,,2969,51,8955,55,483,6779,1889,4125,0,0,765
+12,2025-03-23T22:01:00Z,58822,Izure Saikyou no Renkinjutsushi?,True,FIN,6.61,52051,,2515,209,18298,111,484,24472,13012,8325,0,0,3135
+12,2025-03-23T22:01:00Z,58853,Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai,True,AIR,6.34,42264,,5372,299,31561,109,554,23226,10566,8175,0,0,4485
+12,2025-03-23T22:01:00Z,58939,Sakamoto Days,True,FIN,7.65,197709,,8055,1677,103651,187,1310,88607,49427,14025,0,0,25155
+12,2025-03-23T22:01:00Z,59002,"Hazure Skill ""Kinomi Master"": Skill no Mi (Tabetara Shinu) wo Mugen ni Taberareru You ni Natta Ken ni Tsuite",True,FIN,5.78,41842,,6232,217,16699,88,536,20315,10460,6600,0,0,3255
+12,2025-03-23T22:01:00Z,59055,"Hana wa Saku, Shura no Gotoku",True,AIR,7.27,13267,,1594,82,16009,57,379,8821,3316,4275,0,0,1230
+12,2025-03-23T22:01:00Z,59113,Farmagia,True,AIR,5.13,4961,,2154,27,5252,22,153,3295,1240,1650,0,0,405
+12,2025-03-23T22:01:00Z,59135,Class no Daikirai na Joshi to Kekkon suru Koto ni Natta.,True,FIN,6.88,67116,,4483,605,35297,211,970,41679,16779,15825,0,0,9075
+12,2025-03-23T22:01:00Z,59136,Tasokare Hotel,True,FIN,7.16,10588,,1369,72,11175,86,399,10177,2647,6450,0,0,1080
+12,2025-03-23T22:01:00Z,59142,Unnamed Memory Act.2,True,AIR,7.07,18651,,1071,227,23979,60,237,12567,4662,4500,0,0,3405
+12,2025-03-23T22:01:00Z,59144,"Fuguushoku ""Kanteishi"" ga Jitsu wa Saikyou Datta",True,AIR,6.15,41266,,4483,182,22063,52,346,16946,10316,3900,0,0,2730
+12,2025-03-23T22:01:00Z,59226,Ao no Exorcist: Yosuga-hen,True,FIN,7.95,25371,,334,140,26958,89,425,15117,6342,6675,0,0,2100
+12,2025-03-23T22:01:00Z,59265,Magic Maker: Isekai Mahou no Tsukurikata,True,AIR,6.41,25769,,2458,76,12644,71,361,12907,6442,5325,0,0,1140
+12,2025-03-23T22:01:00Z,59349,Salaryman ga Isekai ni Ittara Shitennou ni Natta Hanashi,True,FIN,6.62,49215,,4966,186,22542,92,465,21993,12303,6900,0,0,2790
+12,2025-03-23T22:01:00Z,59361,Kono Kaisha ni Suki na Hito ga Imasu,True,AIR,7.40,38950,,2608,314,41143,107,542,22472,9737,8025,0,0,4710
+12,2025-03-23T22:01:00Z,59514,Sentai Red Isekai de Boukensha ni Naru,True,AIR,6.59,21406,,2800,129,14946,53,434,11261,5351,3975,0,0,1935
+12,2025-03-23T22:01:00Z,59561,Around 40 Otoko no Isekai Tsuuhan,True,AIR,6.39,33330,,2641,126,15801,66,494,15172,8332,4950,0,0,1890
+12,2025-03-23T22:01:00Z,59730,"A-Rank Party wo Ridatsu shita Ore wa, Moto Oshiego-tachi to Meikyuu Shinbu wo Mezasu.",True,AIR,6.69,34921,,2272,142,17110,54,477,14910,8730,4050,0,0,2130
+13,2025-03-30T22:01:00Z,51119,Grisaia: Phantom Trigger,True,FIN,6.40,7290,,1183,84,20689,16,161,13101,3645,2400,14000,-9464,2520
+13,2025-03-30T22:01:00Z,53924,Jibaku Shounen Hanako-kun 2,True,FIN,7.96,25570,,656,484,42993,46,380,97557,12785,6900,68600,-5248,14520
+13,2025-03-30T22:01:00Z,54717,Mahoutsukai Precure!! Mirai Days,True,FIN,7.27,1411,,174,20,2764,10,105,45863,705,1500,44450,-1392,600
+13,2025-03-30T22:01:00Z,54769,Sousei no Aquarion: Myth of Emotions,True,FIN,5.59,1415,,612,8,2278,14,112,-16199,707,2100,-14350,-4896,240
+13,2025-03-30T22:01:00Z,55318,Medalist,True,FIN,8.39,28209,,842,276,21674,107,720,115348,14104,16050,83650,-6736,8280
+13,2025-03-30T22:01:00Z,55842,Okinawa de Suki ni Natta Ko ga Hougen Sugite Tsurasugiru,True,FIN,7.10,27015,,3370,129,21068,12,653,30717,13507,1800,38500,-26960,3870
+13,2025-03-30T22:01:00Z,55997,"Guild no Uketsukejou desu ga, Zangyou wa Iya nanode Boss wo Solo Toubatsu Shiyou to Omoimasu",True,FIN,6.73,61399,,5270,309,33629,83,721,35809,30699,12450,25550,-42160,9270
+13,2025-03-30T22:01:00Z,56135,UniteUp! Uni:Birth,True,AIR,6.87,1214,,220,19,2319,3,59,30317,607,450,30450,-1760,570
+13,2025-03-30T22:01:00Z,56653,BanG Dream! Ave Mujica,True,FIN,8.14,11482,,619,444,10272,75,664,100259,5741,11250,74900,-4952,13320
+13,2025-03-30T22:01:00Z,56701,Watashi no Shiawase na Kekkon 2nd Season,True,AIR,7.66,51612,,1697,498,56135,5,474,86020,25806,750,58100,-13576,14940
+13,2025-03-30T22:01:00Z,57050,Kisaki Kyouiku kara Nigetai Watashi,True,FIN,5.59,13723,,4260,88,10253,13,413,-36979,6861,1950,-14350,-34080,2640
+13,2025-03-30T22:01:00Z,57152,Mahoutsukai no Yakusoku,True,FIN,5.56,7324,,3210,76,10668,12,191,-33338,3662,1800,-15400,-25680,2280
+13,2025-03-30T22:01:00Z,57592,Dr. Stone: Science Future,False,FIN,8.26,112934,,753,824,80837,134,1000,174363,56467,20100,79100,-6024,24720
+13,2025-03-30T22:01:00Z,57616,Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo 2nd Season,True,FIN,8.06,65038,,1725,928,49110,121,1076,136809,32519,18150,72100,-13800,27840
+13,2025-03-30T22:01:00Z,57648,Nihon e Youkoso Elf-san.,True,FIN,7.29,34849,,2242,198,24401,78,473,62278,17424,11700,45150,-17936,5940
+13,2025-03-30T22:01:00Z,57719,Akuyaku Reijou Tensei Ojisan,True,FIN,7.48,40365,,2192,207,20345,86,686,73556,20182,12900,51800,-17536,6210
+13,2025-03-30T22:01:00Z,58066,Sorairo Utility (TV),True,FIN,7.14,7766,,1052,36,7587,9,297,37797,3883,1350,39900,-8416,1080
+13,2025-03-30T22:01:00Z,58082,NEET Kunoichi to Nazeka Dousei Hajimemashita,True,FIN,6.11,17554,,4393,125,19669,7,361,-17717,8777,1050,3850,-35144,3750
+13,2025-03-30T22:01:00Z,58216,Übel Blatt,True,FIN,6.20,21584,,5119,125,22914,42,370,-13110,10792,6300,7000,-40952,3750
+13,2025-03-30T22:01:00Z,58259,"Douse, Koishite Shimaunda.",True,FIN,6.05,11438,,3005,79,13195,33,269,-9251,5719,4950,1750,-24040,2370
+13,2025-03-30T22:01:00Z,58265,Babanbabanban Vampire,True,FIN,6.57,6275,,1498,58,7418,30,211,17343,3137,4500,19950,-11984,1740
+13,2025-03-30T22:01:00Z,58271,Honey Lemon Soda,True,FIN,7.15,43790,,5473,417,39496,116,872,48271,21895,17400,40250,-43784,12510
+13,2025-03-30T22:01:00Z,58437,"Botsuraku Yotei no Kizoku dakedo, Hima Datta kara Mahou wo Kiwametemita",True,FIN,6.06,40550,,4504,112,12910,7,396,-9247,20275,1050,2100,-36032,3360
+13,2025-03-30T22:01:00Z,58473,"S-Rank Monster no ""Behemoth"" dakedo, Neko to Machigawarete Elf Musume no Pet toshite Kurashitemasu",True,FIN,5.81,32619,,4745,200,20847,14,516,-20201,16309,2100,-6650,-37960,6000
+13,2025-03-30T22:01:00Z,58484,Ishura 2nd Season,True,FIN,7.22,14896,,498,119,15891,53,332,57684,7448,7950,42700,-3984,3570
+13,2025-03-30T22:01:00Z,58502,Zenshuu.,True,FIN,7.60,63952,,5405,564,40531,123,1202,80106,31976,18450,56000,-43240,16920
+13,2025-03-30T22:01:00Z,58514,Kusuriya no Hitorigoto 2nd Season,False,AIR,8.81,145334,,604,1978,99031,132,1192,245325,72667,19800,98350,-4832,59340
+13,2025-03-30T22:01:00Z,58567,Ore dake Level Up na Ken Season 2: Arise from the Shadow,False,FIN,8.86,375811,,1239,7293,93778,417,3640,559433,187905,62550,100100,-9912,218790
+13,2025-03-30T22:01:00Z,58600,Ameku Takao no Suiri Karte,True,AIR,7.12,37290,,4255,207,26614,46,724,36915,18645,6900,39200,-34040,6210
+13,2025-03-30T22:01:00Z,58739,Momentary Lily,True,FIN,5.92,7970,,3134,53,9040,50,533,-14797,3985,7500,-2800,-25072,1590
+13,2025-03-30T22:01:00Z,58822,Izure Saikyou no Renkinjutsushi?,True,FIN,6.60,57543,,2781,220,17559,9,493,35473,28771,1350,21000,-22248,6600
+13,2025-03-30T22:01:00Z,58853,Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai,True,FIN,6.58,48791,,5978,332,31016,81,635,18981,24395,12150,20300,-47824,9960
+13,2025-03-30T22:01:00Z,58939,Sakamoto Days,True,FIN,7.62,209150,,9286,1755,102396,55,1365,147887,104575,8250,56700,-74288,52650
+13,2025-03-30T22:01:00Z,59002,"Hazure Skill ""Kinomi Master"": Skill no Mi (Tabetara Shinu) wo Mugen ni Taberareru You ni Natta Ken ni Tsuite",True,FIN,5.77,44699,,6964,225,16291,11,547,-33013,22349,1650,-8050,-55712,6750
+13,2025-03-30T22:01:00Z,59055,"Hana wa Saku, Shura no Gotoku",True,FIN,7.18,14264,,1737,84,16174,68,447,47256,7132,10200,41300,-13896,2520
+13,2025-03-30T22:01:00Z,59113,Farmagia,True,FIN,5.69,5396,,2332,29,5265,25,178,-22188,2698,3750,-10850,-18656,870
+13,2025-03-30T22:01:00Z,59135,Class no Daikirai na Joshi to Kekkon suru Koto ni Natta.,True,FIN,6.82,72604,,5071,630,34652,40,1010,49334,36302,6000,28700,-40568,18900
+13,2025-03-30T22:01:00Z,59136,Tasokare Hotel,True,FIN,7.17,11214,,1487,79,11451,8,407,38231,5607,1200,40950,-11896,2370
+13,2025-03-30T22:01:00Z,59142,Unnamed Memory Act.2,True,FIN,7.06,21246,,1220,241,23462,64,301,54793,10623,9600,37100,-9760,7230
+13,2025-03-30T22:01:00Z,59144,"Fuguushoku ""Kanteishi"" ga Jitsu wa Saikyou Datta",True,FIN,6.33,49037,,5183,200,21450,62,408,9904,24518,9300,11550,-41464,6000
+13,2025-03-30T22:01:00Z,59226,Ao no Exorcist: Yosuga-hen,True,FIN,7.97,27594,,354,155,27039,40,465,90565,13797,6000,68950,-2832,4650
+13,2025-03-30T22:01:00Z,59265,Magic Maker: Isekai Mahou no Tsukurikata,True,FIN,6.84,32806,,2717,87,12142,65,426,36427,16403,9750,29400,-21736,2610
+13,2025-03-30T22:01:00Z,59349,Salaryman ga Isekai ni Ittara Shitennou ni Natta Hanashi,True,FIN,6.61,52601,,5477,197,22327,19,484,12594,26300,2850,21350,-43816,5910
+13,2025-03-30T22:01:00Z,59361,Kono Kaisha ni Suki na Hito ga Imasu,True,FIN,7.56,43297,,2990,349,41531,71,613,73448,21648,10650,54600,-23920,10470
+13,2025-03-30T22:01:00Z,59514,Sentai Red Isekai de Boukensha ni Naru,True,FIN,6.85,23024,,3175,140,15200,52,486,27862,11512,7800,29750,-25400,4200
+13,2025-03-30T22:01:00Z,59561,Around 40 Otoko no Isekai Tsuuhan,True,AIR,6.33,35539,,3059,132,15935,67,561,18857,17769,10050,11550,-24472,3960
+13,2025-03-30T22:01:00Z,59730,"A-Rank Party wo Ridatsu shita Ore wa, Moto Oshiego-tachi to Meikyuu Shinbu wo Mezasu.",True,AIR,6.67,36770,,2715,149,17525,38,515,30285,18385,5700,23450,-21720,4470

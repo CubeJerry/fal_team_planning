@@ -1,0 +1,793 @@
+fal_week,timestamp_utc,mal_id,title,fal_eligible,status,score,watching,completed,dropped,favorites,plan_to_watch,discussion,all_discussion,pts_total,pts_watching,pts_discussion,pts_score,pts_dropped,pts_favorites
+-4,2024-06-02T23:00:00Z,49785,Fairy Tail: 100-nen Quest,False,NYA,,0,,0,1034,88651,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,49981,"Kimi to Boku no Saigo no Senjou, Aruiwa Sekai ga Hajimaru Seisen Season II",True,NYA,,0,,0,285,49920,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,52367,Isekai Shikkaku,True,NYA,,0,,0,141,27355,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,52481,Gimai Seikatsu,True,NYA,,0,,0,414,44284,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,52635,Kami no Tou: Ouji no Kikan,False,NYA,,0,,0,425,85332,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,53128,Atri: My Dear Moments,True,NYA,,0,,0,100,19820,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,53626,"Bye Bye, Earth",True,NYA,,0,,0,14,8501,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,53802,2.5-jigen no Ririsa,True,NYA,,0,,0,185,27356,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,54284,VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta,True,NYA,,0,,0,31,9475,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,54724,Nige Jouzu no Wakagimi,True,NYA,,0,,0,10,9998,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,54730,Kinnikuman: Kanpeki Chоujin Shiso-hen,True,NYA,,0,,0,12,3069,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,54744,Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san,False,NYA,,0,,0,1398,83240,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,54835,Kono Sekai wa Fukanzen Sugiru,True,NYA,,0,,0,16,9103,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,54855,Senpai wa Otokonoko,True,NYA,,0,,0,58,17154,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,54913,"Shinmai Ossan Boukensha, Saikyou Party ni Shinu hodo Kitaerarete Muteki ni Naru.",True,NYA,,0,,0,15,6923,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,54968,Giji Harem,True,NYA,,0,,0,137,22342,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,55749,Megami no Café Terrace 2nd Season,True,NYA,,0,,0,169,27173,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,55844,Tasogare Out Focus,True,NYA,,0,,0,70,11728,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,55848,Isekai Suicide Squad,True,NYA,,0,,0,246,51686,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,55996,Koi wa Futago de Warikirenai,True,NYA,,0,,0,47,13248,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,56062,Naze Boku no Sekai wo Daremo Oboeteinai no ka?,True,NYA,,0,,0,55,14983,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,56063,NieR:Automata Ver1.1a Part 2,True,NYA,,0,,0,86,37613,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,56189,Grendizer U,True,NYA,,0,,0,9,2552,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,56348,Dungeon no Naka no Hito,True,NYA,,0,,0,11,5943,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,56449,Madougushi Dahliya wa Utsumukanai,True,NYA,,0,,0,37,10922,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,57058,"Ore wa Subete wo ""Parry"" suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Naritai",True,NYA,,0,,0,25,7900,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,57099,Na Nare Hana Nare,True,NYA,,0,,0,24,7636,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,57217,Katsute Mahou Shoujo to Aku wa Tekitai shiteita.,True,NYA,,0,,0,44,13850,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,57325,Ramen Akaneko,True,NYA,,0,,0,7,2597,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,57380,Isekai Yururi Kikou: Kosodateshinagara Boukensha Shimasu,True,NYA,,0,,0,44,9057,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,57524,Make Heroine ga Oosugiru!,True,NYA,,0,,0,51,13118,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,57567,Shy 2nd Season,True,NYA,,0,,0,13,9673,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,57646,Mob kara Hajimaru Tansaku Eiyuutan,True,NYA,,0,,0,30,7631,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,57810,Shoushimin Series,True,NYA,,0,,0,34,15121,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,57845,Elf-san wa Yaserarenai.,True,NYA,,0,,0,49,8536,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,57876,Maougun Saikyou no Majutsushi wa Ningen datta,True,NYA,,0,,0,61,13299,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,57892,"Hazurewaku no ""Joutai Ijou Skill"" de Saikyou ni Natta Ore ga Subete wo Juurin suru made",True,NYA,,0,,0,78,13214,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,57945,Tasuuketsu,True,NYA,,0,,0,1,1054,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,57947,Mayonaka Punch,True,NYA,,0,,0,14,6328,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,58059,Tsue to Tsurugi no Wistoria,True,NYA,,0,,0,45,14228,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,58272,Boku no Tsuma wa Kanjou ga Nai,True,NYA,,0,,0,27,9829,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,58357,Tensui no Sakuna-hime,True,NYA,,0,,0,5,2035,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,58426,Shikanoko Nokonoko Koshitantan,True,NYA,,0,,0,72,18042,0,0,,,,,,
+-4,2024-06-02T23:00:00Z,58488,Sengoku Youko: Senma Konton-hen,True,NYA,,0,,0,9,6889,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,49785,Fairy Tail: 100-nen Quest,False,NYA,,0,,0,1060,89745,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,49981,"Kimi to Boku no Saigo no Senjou, Aruiwa Sekai ga Hajimaru Seisen Season II",True,NYA,,0,,0,294,50592,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,52367,Isekai Shikkaku,True,NYA,,0,,0,150,29149,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,52481,Gimai Seikatsu,True,NYA,,0,,0,431,46359,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,52635,Kami no Tou: Ouji no Kikan,False,NYA,,0,,0,438,87153,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,53128,Atri: My Dear Moments,True,NYA,,0,,0,113,21766,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,53626,"Bye Bye, Earth",True,NYA,,0,,0,16,9277,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,53802,2.5-jigen no Ririsa,True,NYA,,0,,0,201,28458,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,54284,VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta,True,NYA,,0,,0,31,10101,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,54724,Nige Jouzu no Wakagimi,True,NYA,,0,,0,12,11255,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,54730,Kinnikuman: Kanpeki Chоujin Shiso-hen,True,NYA,,0,,0,12,3194,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,54744,Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san,False,NYA,,0,,0,1438,86156,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,54835,Kono Sekai wa Fukanzen Sugiru,True,NYA,,0,,0,17,9506,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,54855,Senpai wa Otokonoko,True,NYA,,0,,0,60,18169,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,54913,"Shinmai Ossan Boukensha, Saikyou Party ni Shinu hodo Kitaerarete Muteki ni Naru.",True,NYA,,0,,0,18,7529,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,54968,Giji Harem,True,NYA,,0,,0,157,23982,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,55749,Megami no Café Terrace 2nd Season,True,NYA,,0,,0,176,27815,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,55844,Tasogare Out Focus,True,NYA,,0,,0,79,12534,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,55848,Isekai Suicide Squad,True,NYA,,0,,0,255,54357,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,55996,Koi wa Futago de Warikirenai,True,NYA,,0,,0,51,13965,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,56062,Naze Boku no Sekai wo Daremo Oboeteinai no ka?,True,NYA,,0,,0,64,16393,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,56063,NieR:Automata Ver1.1a Part 2,True,NYA,,0,,0,87,38633,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,56189,Grendizer U,True,NYA,,0,,0,9,2731,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,56348,Dungeon no Naka no Hito,True,NYA,,0,,0,11,6499,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,56449,Madougushi Dahliya wa Utsumukanai,True,NYA,,0,,0,43,11801,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,57058,"Ore wa Subete wo ""Parry"" suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Naritai",True,NYA,,0,,0,34,9000,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,57099,Na Nare Hana Nare,True,NYA,,0,,0,25,8237,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,57217,Katsute Mahou Shoujo to Aku wa Tekitai shiteita.,True,NYA,,0,,0,47,15051,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,57325,Ramen Akaneko,True,NYA,,0,,0,8,2760,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,57380,Isekai Yururi Kikou: Kosodateshinagara Boukensha Shimasu,True,NYA,,0,,0,50,9742,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,57524,Make Heroine ga Oosugiru!,True,NYA,,0,,0,57,14521,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,57567,Shy 2nd Season,True,NYA,,0,,0,16,9996,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,57646,Mob kara Hajimaru Tansaku Eiyuutan,True,NYA,,0,,0,36,8315,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,57810,Shoushimin Series,True,NYA,,0,,0,42,17147,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,57845,Elf-san wa Yaserarenai.,True,NYA,,0,,0,52,9396,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,57876,Maougun Saikyou no Majutsushi wa Ningen datta,True,NYA,,0,,0,71,14994,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,57892,"Hazurewaku no ""Joutai Ijou Skill"" de Saikyou ni Natta Ore ga Subete wo Juurin suru made",True,NYA,,0,,0,91,14632,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,57945,Tasuuketsu,True,NYA,,0,,0,1,1265,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,57947,Mayonaka Punch,True,NYA,,0,,0,16,7046,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,58059,Tsue to Tsurugi no Wistoria,True,NYA,,0,,0,57,15747,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,58272,Boku no Tsuma wa Kanjou ga Nai,True,NYA,,0,,0,29,10777,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,58357,Tensui no Sakuna-hime,True,NYA,,0,,0,5,2385,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,58426,Shikanoko Nokonoko Koshitantan,True,NYA,,0,,0,131,26906,0,0,,,,,,
+-3,2024-06-09T23:00:00Z,58488,Sengoku Youko: Senma Konton-hen,True,NYA,,0,,0,8,7208,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,49785,Fairy Tail: 100-nen Quest,False,NYA,,0,,0,1076,91002,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,49981,"Kimi to Boku no Saigo no Senjou, Aruiwa Sekai ga Hajimaru Seisen Season II",True,NYA,,0,,0,309,51656,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,52367,Isekai Shikkaku,True,NYA,,0,,0,158,31533,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,52481,Gimai Seikatsu,True,NYA,,0,,0,452,49091,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,52635,Kami no Tou: Ouji no Kikan,False,NYA,,0,,0,455,89996,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,53128,Atri: My Dear Moments,True,NYA,,0,,0,125,23495,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,53626,"Bye Bye, Earth",True,NYA,,0,,0,19,10318,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,53802,2.5-jigen no Ririsa,True,NYA,,0,,0,209,30056,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,54284,VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta,True,NYA,,0,,0,35,10933,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,54724,Nige Jouzu no Wakagimi,True,NYA,,0,,0,15,13403,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,54730,Kinnikuman: Kanpeki Chоujin Shiso-hen,True,NYA,,0,,0,12,3317,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,54744,Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san,False,NYA,,0,,0,1497,89580,1,1,,,,,,
+-2,2024-06-16T23:00:00Z,54835,Kono Sekai wa Fukanzen Sugiru,True,NYA,,0,,0,19,10058,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,54855,Senpai wa Otokonoko,True,NYA,,0,,0,67,19818,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,54913,"Shinmai Ossan Boukensha, Saikyou Party ni Shinu hodo Kitaerarete Muteki ni Naru.",True,NYA,,0,,0,17,8367,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,54968,Giji Harem,True,NYA,,0,,0,176,26723,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,55749,Megami no Café Terrace 2nd Season,True,NYA,,0,,0,181,28711,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,55844,Tasogare Out Focus,True,NYA,,0,,0,88,13376,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,55848,Isekai Suicide Squad,True,NYA,,0,,0,261,57580,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,55996,Koi wa Futago de Warikirenai,True,NYA,,0,,0,54,14816,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,56062,Naze Boku no Sekai wo Daremo Oboeteinai no ka?,True,NYA,,0,,0,69,17978,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,56063,NieR:Automata Ver1.1a Part 2,True,NYA,,0,,0,90,39993,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,56189,Grendizer U,True,NYA,,0,,0,10,2938,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,56348,Dungeon no Naka no Hito,True,NYA,,0,,0,14,7700,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,56449,Madougushi Dahliya wa Utsumukanai,True,NYA,,0,,0,46,13060,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,57058,"Ore wa Subete wo ""Parry"" suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Naritai",True,NYA,,0,,0,39,10566,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,57099,Na Nare Hana Nare,True,NYA,,0,,0,28,9315,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,57217,Katsute Mahou Shoujo to Aku wa Tekitai shiteita.,True,NYA,,0,,0,54,16457,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,57325,Ramen Akaneko,True,NYA,,0,,0,8,2953,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,57380,Isekai Yururi Kikou: Kosodateshinagara Boukensha Shimasu,True,NYA,,0,,0,52,10664,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,57524,Make Heroine ga Oosugiru!,True,NYA,,0,,0,60,16155,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,57567,Shy 2nd Season,True,NYA,,0,,0,21,10505,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,57646,Mob kara Hajimaru Tansaku Eiyuutan,True,NYA,,0,,0,38,9433,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,57810,Shoushimin Series,True,NYA,,0,,0,52,19423,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,57845,Elf-san wa Yaserarenai.,True,NYA,,0,,0,54,10360,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,57876,Maougun Saikyou no Majutsushi wa Ningen datta,True,NYA,,0,,0,80,16849,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,57892,"Hazurewaku no ""Joutai Ijou Skill"" de Saikyou ni Natta Ore ga Subete wo Juurin suru made",True,NYA,,0,,0,96,16400,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,57945,Tasuuketsu,True,NYA,,0,,0,4,1611,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,57947,Mayonaka Punch,True,NYA,,0,,0,16,7752,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,58059,Tsue to Tsurugi no Wistoria,True,NYA,,0,,0,61,17703,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,58272,Boku no Tsuma wa Kanjou ga Nai,True,NYA,,0,,0,36,12465,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,58357,Tensui no Sakuna-hime,True,NYA,,0,,0,6,2862,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,58426,Shikanoko Nokonoko Koshitantan,True,NYA,,0,,0,164,32706,0,0,,,,,,
+-2,2024-06-16T23:00:00Z,58488,Sengoku Youko: Senma Konton-hen,True,NYA,,0,,0,8,7622,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,49785,Fairy Tail: 100-nen Quest,False,NYA,,0,,0,1105,94307,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,49981,"Kimi to Boku no Saigo no Senjou, Aruiwa Sekai ga Hajimaru Seisen Season II",True,NYA,,0,,0,326,54577,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,52367,Isekai Shikkaku,True,NYA,,0,,0,186,37574,1,1,,,,,,
+-1,2024-06-23T23:00:00Z,52481,Gimai Seikatsu,True,NYA,,0,,0,493,55558,6,6,,,,,,
+-1,2024-06-23T23:00:00Z,52635,Kami no Tou: Ouji no Kikan,False,NYA,,0,,0,493,99121,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,53128,Atri: My Dear Moments,True,NYA,,0,,0,138,27354,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,53626,"Bye Bye, Earth",True,NYA,,0,,0,20,12769,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,53802,2.5-jigen no Ririsa,True,NYA,,0,,0,225,33816,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,54284,VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta,True,NYA,,0,,0,37,12719,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,54724,Nige Jouzu no Wakagimi,True,NYA,,0,,0,22,16272,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,54730,Kinnikuman: Kanpeki Chоujin Shiso-hen,True,NYA,,0,,0,12,3676,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,54744,Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san,False,NYA,,0,,0,1577,97552,1,1,,,,,,
+-1,2024-06-23T23:00:00Z,54835,Kono Sekai wa Fukanzen Sugiru,True,NYA,,0,,0,20,11443,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,54855,Senpai wa Otokonoko,True,NYA,,0,,0,94,24107,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,54913,"Shinmai Ossan Boukensha, Saikyou Party ni Shinu hodo Kitaerarete Muteki ni Naru.",True,NYA,,0,,0,19,10545,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,54968,Giji Harem,True,NYA,,0,,0,200,33231,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,55749,Megami no Café Terrace 2nd Season,True,NYA,,0,,0,189,30815,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,55844,Tasogare Out Focus,True,NYA,,0,,0,105,15265,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,55848,Isekai Suicide Squad,True,NYA,,0,,0,283,66014,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,55996,Koi wa Futago de Warikirenai,True,NYA,,0,,0,64,17187,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,56062,Naze Boku no Sekai wo Daremo Oboeteinai no ka?,True,NYA,,0,,0,101,22925,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,56063,NieR:Automata Ver1.1a Part 2,True,NYA,,0,,0,99,43479,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,56189,Grendizer U,True,NYA,,0,,0,10,3428,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,56348,Dungeon no Naka no Hito,True,NYA,,0,,0,20,9853,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,56449,Madougushi Dahliya wa Utsumukanai,True,NYA,,0,,0,52,15459,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,57058,"Ore wa Subete wo ""Parry"" suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Naritai",True,NYA,,0,,0,49,14042,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,57099,Na Nare Hana Nare,True,NYA,,0,,0,31,10895,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,57217,Katsute Mahou Shoujo to Aku wa Tekitai shiteita.,True,NYA,,0,,0,64,19919,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,57325,Ramen Akaneko,True,NYA,,0,,0,11,3415,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,57380,Isekai Yururi Kikou: Kosodateshinagara Boukensha Shimasu,True,NYA,,0,,0,65,13023,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,57524,Make Heroine ga Oosugiru!,True,NYA,,0,,0,67,19542,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,57567,Shy 2nd Season,True,NYA,,0,,0,24,11591,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,57646,Mob kara Hajimaru Tansaku Eiyuutan,True,NYA,,0,,0,42,11595,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,57810,Shoushimin Series,True,NYA,,0,,0,97,25819,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,57845,Elf-san wa Yaserarenai.,True,NYA,,0,,0,59,12473,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,57876,Maougun Saikyou no Majutsushi wa Ningen datta,True,NYA,,0,,0,110,21707,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,57892,"Hazurewaku no ""Joutai Ijou Skill"" de Saikyou ni Natta Ore ga Subete wo Juurin suru made",True,NYA,,0,,0,113,21335,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,57945,Tasuuketsu,True,NYA,,0,,0,8,3120,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,57947,Mayonaka Punch,True,NYA,,0,,0,19,9554,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,58059,Tsue to Tsurugi no Wistoria,True,NYA,,0,,0,78,23113,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,58272,Boku no Tsuma wa Kanjou ga Nai,True,NYA,,0,,0,40,15181,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,58357,Tensui no Sakuna-hime,True,NYA,,0,,0,7,4059,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,58426,Shikanoko Nokonoko Koshitantan,True,NYA,,0,,0,201,42786,0,0,,,,,,
+-1,2024-06-23T23:00:00Z,58488,Sengoku Youko: Senma Konton-hen,True,NYA,,0,,0,12,8487,0,0,,,,,,
+0,2024-06-30T22:06:00Z,49785,Fairy Tail: 100-nen Quest,False,NYA,,0,,0,1137,97418,0,0,,,,,,
+0,2024-06-30T22:06:00Z,49981,"Kimi to Boku no Saigo no Senjou, Aruiwa Sekai ga Hajimaru Seisen Season II",True,NYA,,0,,0,359,57608,0,0,,,,,,
+0,2024-06-30T22:06:00Z,52367,Isekai Shikkaku,True,PRE,,673,,11,210,43387,1,1,,,,,,
+0,2024-06-30T22:06:00Z,52481,Gimai Seikatsu,True,PRE,,743,,30,527,60957,9,9,,,,,,
+0,2024-06-30T22:06:00Z,52635,Kami no Tou: Ouji no Kikan,False,PRE,,1222,,20,552,107538,0,0,,,,,,
+0,2024-06-30T22:06:00Z,53128,Atri: My Dear Moments,True,NYA,,0,,0,153,30525,0,0,,,,,,
+0,2024-06-30T22:06:00Z,53626,"Bye Bye, Earth",True,NYA,,0,,0,28,15531,0,0,,,,,,
+0,2024-06-30T22:06:00Z,53802,2.5-jigen no Ririsa,True,NYA,,0,,0,243,37409,0,0,,,,,,
+0,2024-06-30T22:06:00Z,54284,VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta,True,NYA,,0,,0,43,14482,0,0,,,,,,
+0,2024-06-30T22:06:00Z,54724,Nige Jouzu no Wakagimi,True,NYA,,0,,0,25,19131,0,0,,,,,,
+0,2024-06-30T22:06:00Z,54730,Kinnikuman: Kanpeki Chоujin Shiso-hen,True,NYA,,0,,0,14,4076,0,0,,,,,,
+0,2024-06-30T22:06:00Z,54744,Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san,False,PRE,,1562,,38,1679,105918,1,1,,,,,,
+0,2024-06-30T22:06:00Z,54835,Kono Sekai wa Fukanzen Sugiru,True,NYA,,0,,0,21,12944,0,0,,,,,,
+0,2024-06-30T22:06:00Z,54855,Senpai wa Otokonoko,True,NYA,,0,,0,99,27497,0,0,,,,,,
+0,2024-06-30T22:06:00Z,54913,"Shinmai Ossan Boukensha, Saikyou Party ni Shinu hodo Kitaerarete Muteki ni Naru.",True,NYA,,0,,0,22,13176,0,0,,,,,,
+0,2024-06-30T22:06:00Z,54968,Giji Harem,True,NYA,,0,,0,212,41013,0,0,,,,,,
+0,2024-06-30T22:06:00Z,55749,Megami no Café Terrace 2nd Season,True,NYA,,0,,0,199,32966,0,0,,,,,,
+0,2024-06-30T22:06:00Z,55844,Tasogare Out Focus,True,NYA,,0,,0,121,17291,0,0,,,,,,
+0,2024-06-30T22:06:00Z,55848,Isekai Suicide Squad,True,PRE,,11742,,331,360,72218,150,150,,,,,,
+0,2024-06-30T22:06:00Z,55996,Koi wa Futago de Warikirenai,True,NYA,,0,,0,69,19500,1,1,,,,,,
+0,2024-06-30T22:06:00Z,56062,Naze Boku no Sekai wo Daremo Oboeteinai no ka?,True,PRE,,555,,15,121,26693,0,0,,,,,,
+0,2024-06-30T22:06:00Z,56063,NieR:Automata Ver1.1a Part 2,True,NYA,,0,,0,106,46737,0,0,,,,,,
+0,2024-06-30T22:06:00Z,56189,Grendizer U,True,NYA,,0,,0,14,3856,0,0,,,,,,
+0,2024-06-30T22:06:00Z,56348,Dungeon no Naka no Hito,True,NYA,,0,,0,26,11875,0,0,,,,,,
+0,2024-06-30T22:06:00Z,56449,Madougushi Dahliya wa Utsumukanai,True,NYA,,0,,0,58,17875,0,0,,,,,,
+0,2024-06-30T22:06:00Z,57058,"Ore wa Subete wo ""Parry"" suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Naritai",True,NYA,,0,,0,60,18107,0,0,,,,,,
+0,2024-06-30T22:06:00Z,57099,Na Nare Hana Nare,True,PRE,,268,,12,32,12393,0,0,,,,,,
+0,2024-06-30T22:06:00Z,57217,Katsute Mahou Shoujo to Aku wa Tekitai shiteita.,True,NYA,,0,,0,77,23487,0,0,,,,,,
+0,2024-06-30T22:06:00Z,57325,Ramen Akaneko,True,NYA,,0,,0,13,3818,0,0,,,,,,
+0,2024-06-30T22:06:00Z,57380,Isekai Yururi Kikou: Kosodateshinagara Boukensha Shimasu,True,NYA,,0,,0,76,15334,0,0,,,,,,
+0,2024-06-30T22:06:00Z,57524,Make Heroine ga Oosugiru!,True,NYA,,0,,0,74,23777,0,0,,,,,,
+0,2024-06-30T22:06:00Z,57567,Shy 2nd Season,True,NYA,,0,,0,28,12697,0,0,,,,,,
+0,2024-06-30T22:06:00Z,57646,Mob kara Hajimaru Tansaku Eiyuutan,True,NYA,,0,,0,45,13788,0,0,,,,,,
+0,2024-06-30T22:06:00Z,57810,Shoushimin Series,True,NYA,,0,,0,110,30825,0,0,,,,,,
+0,2024-06-30T22:06:00Z,57845,Elf-san wa Yaserarenai.,True,NYA,,0,,0,66,14948,0,0,,,,,,
+0,2024-06-30T22:06:00Z,57876,Maougun Saikyou no Majutsushi wa Ningen datta,True,PRE,,9647,,271,165,26682,47,47,,,,,,
+0,2024-06-30T22:06:00Z,57892,"Hazurewaku no ""Joutai Ijou Skill"" de Saikyou ni Natta Ore ga Subete wo Juurin suru made",True,NYA,,0,,0,137,26476,0,0,,,,,,
+0,2024-06-30T22:06:00Z,57945,Tasuuketsu,True,NYA,,0,,0,8,4670,0,0,,,,,,
+0,2024-06-30T22:06:00Z,57947,Mayonaka Punch,True,NYA,,0,,0,18,11435,0,0,,,,,,
+0,2024-06-30T22:06:00Z,58059,Tsue to Tsurugi no Wistoria,True,NYA,,0,,0,97,27966,0,0,,,,,,
+0,2024-06-30T22:06:00Z,58272,Boku no Tsuma wa Kanjou ga Nai,True,PRE,,3397,,168,50,17448,60,60,,,,,,
+0,2024-06-30T22:06:00Z,58357,Tensui no Sakuna-hime,True,NYA,,0,,0,9,5385,0,0,,,,,,
+0,2024-06-30T22:06:00Z,58426,Shikanoko Nokonoko Koshitantan,True,NYA,,0,,0,238,54215,0,0,,,,,,
+0,2024-06-30T22:06:00Z,58488,Sengoku Youko: Senma Konton-hen,True,NYA,,0,,0,13,9246,0,0,,,,,,
+1,2024-07-07T22:01:00Z,49785,Fairy Tail: 100-nen Quest,False,AIR,8.20,9042,,57,1205,94615,62,62,4521,4521,0,0,0,0
+1,2024-07-07T22:01:00Z,49981,"Kimi to Boku no Saigo no Senjou, Aruiwa Sekai ga Hajimaru Seisen Season II",True,NYA,,0,,0,387,60987,0,0,0,0,0,0,0,0
+1,2024-07-07T22:01:00Z,52367,Isekai Shikkaku,True,PRE,,2010,,21,228,48511,4,4,0,0,0,0,0,0
+1,2024-07-07T22:01:00Z,52481,Gimai Seikatsu,True,AIR,7.43,30659,,413,614,50928,155,155,15329,15329,0,0,0,0
+1,2024-07-07T22:01:00Z,52635,Kami no Tou: Ouji no Kikan,False,AIR,7.84,16698,,126,638,107095,54,54,8349,8349,0,0,0,0
+1,2024-07-07T22:01:00Z,53128,Atri: My Dear Moments,True,PRE,,1245,,24,173,33248,3,3,0,0,0,0,0,0
+1,2024-07-07T22:01:00Z,53626,"Bye Bye, Earth",True,PRE,,680,,16,34,17584,0,0,0,0,0,0,0,0
+1,2024-07-07T22:01:00Z,53802,2.5-jigen no Ririsa,True,AIR,7.30,17197,,315,282,32942,110,110,8598,8598,0,0,0,0
+1,2024-07-07T22:01:00Z,54284,VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta,True,AIR,7.03,2526,,103,51,15063,33,33,1263,1263,0,0,0,0
+1,2024-07-07T22:01:00Z,54724,Nige Jouzu no Wakagimi,True,AIR,7.83,12831,,143,53,18688,92,92,6415,6415,0,0,0,0
+1,2024-07-07T22:01:00Z,54730,Kinnikuman: Kanpeki Chоujin Shiso-hen,True,NYA,,0,,0,15,4440,0,0,0,0,0,0,0,0
+1,2024-07-07T22:01:00Z,54744,Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san,False,AIR,8.15,62895,,454,2046,84696,278,278,31447,31447,0,0,0,0
+1,2024-07-07T22:01:00Z,54835,Kono Sekai wa Fukanzen Sugiru,True,AIR,6.64,7796,,271,29,11393,37,37,3898,3898,0,0,0,0
+1,2024-07-07T22:01:00Z,54855,Senpai wa Otokonoko,True,AIR,7.07,13617,,530,136,23400,98,98,6808,6808,0,0,0,0
+1,2024-07-07T22:01:00Z,54913,"Shinmai Ossan Boukensha, Saikyou Party ni Shinu hodo Kitaerarete Muteki ni Naru.",True,AIR,7.13,22708,,322,58,12702,81,81,11354,11354,0,0,0,0
+1,2024-07-07T22:01:00Z,54968,Giji Harem,True,AIR,7.63,27460,,593,268,35335,132,132,13730,13730,0,0,0,0
+1,2024-07-07T22:01:00Z,55749,Megami no Café Terrace 2nd Season,True,AIR,7.54,12108,,91,231,26723,46,46,6054,6054,0,0,0,0
+1,2024-07-07T22:01:00Z,55844,Tasogare Out Focus,True,AIR,7.24,6756,,334,160,15616,32,32,3378,3378,0,0,0,0
+1,2024-07-07T22:01:00Z,55848,Isekai Suicide Squad,True,AIR,7.16,30628,,1046,418,69219,261,261,15314,15314,0,0,0,0
+1,2024-07-07T22:01:00Z,55996,Koi wa Futago de Warikirenai,True,PRE,,740,,24,79,21420,1,1,0,0,0,0,0,0
+1,2024-07-07T22:01:00Z,56062,Naze Boku no Sekai wo Daremo Oboeteinai no ka?,True,PRE,,1225,,21,134,29630,0,0,0,0,0,0,0,0
+1,2024-07-07T22:01:00Z,56063,NieR:Automata Ver1.1a Part 2,True,AIR,7.78,11960,,80,127,41665,55,55,5980,5980,0,0,0,0
+1,2024-07-07T22:01:00Z,56189,Grendizer U,True,AIR,6.11,1051,,128,19,3631,25,25,525,525,0,0,0,0
+1,2024-07-07T22:01:00Z,56348,Dungeon no Naka no Hito,True,AIR,6.75,6241,,179,36,10821,37,37,3120,3120,0,0,0,0
+1,2024-07-07T22:01:00Z,56449,Madougushi Dahliya wa Utsumukanai,True,AIR,6.95,8496,,156,71,16778,33,33,4248,4248,0,0,0,0
+1,2024-07-07T22:01:00Z,57058,"Ore wa Subete wo ""Parry"" suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Naritai",True,AIR,7.18,19984,,222,109,17333,63,63,9992,9992,0,0,0,0
+1,2024-07-07T22:01:00Z,57099,Na Nare Hana Nare,True,AIR,6.61,2564,,118,35,12382,35,35,1282,1282,0,0,0,0
+1,2024-07-07T22:01:00Z,57217,Katsute Mahou Shoujo to Aku wa Tekitai shiteita.,True,NYA,,0,,0,88,26250,0,0,0,0,0,0,0,0
+1,2024-07-07T22:01:00Z,57325,Ramen Akaneko,True,AIR,6.43,2527,,268,16,3213,30,30,1263,1263,0,0,0,0
+1,2024-07-07T22:01:00Z,57380,Isekai Yururi Kikou: Kosodateshinagara Boukensha Shimasu,True,AIR,6.57,2482,,103,91,16507,18,18,1241,1241,0,0,0,0
+1,2024-07-07T22:01:00Z,57524,Make Heroine ga Oosugiru!,True,PRE,,846,,12,83,26656,0,0,0,0,0,0,0,0
+1,2024-07-07T22:01:00Z,57567,Shy 2nd Season,True,AIR,7.09,6055,,115,35,9797,28,28,3027,3027,0,0,0,0
+1,2024-07-07T22:01:00Z,57646,Mob kara Hajimaru Tansaku Eiyuutan,True,AIR,6.58,9100,,353,60,13059,54,54,4550,4550,0,0,0,0
+1,2024-07-07T22:01:00Z,57810,Shoushimin Series,True,AIR,7.55,14039,,183,137,29273,103,103,7019,7019,0,0,0,0
+1,2024-07-07T22:01:00Z,57845,Elf-san wa Yaserarenai.,True,AIR,6.22,6341,,388,86,13938,56,56,3170,3170,0,0,0,0
+1,2024-07-07T22:01:00Z,57876,Maougun Saikyou no Majutsushi wa Ningen datta,True,AIR,6.57,25945,,1150,207,23353,108,108,12972,12972,0,0,0,0
+1,2024-07-07T22:01:00Z,57892,"Hazurewaku no ""Joutai Ijou Skill"" de Saikyou ni Natta Ore ga Subete wo Juurin suru made",True,AIR,6.77,23930,,349,197,24040,108,108,11965,11965,0,0,0,0
+1,2024-07-07T22:01:00Z,57945,Tasuuketsu,True,AIR,5.48,5626,,569,15,4325,91,91,2813,2813,0,0,0,0
+1,2024-07-07T22:01:00Z,57947,Mayonaka Punch,True,PRE,,488,,19,19,12979,0,0,0,0,0,0,0,0
+1,2024-07-07T22:01:00Z,58059,Tsue to Tsurugi no Wistoria,True,AIR,8.04,11903,,87,127,28076,97,97,5951,5951,0,0,0,0
+1,2024-07-07T22:01:00Z,58272,Boku no Tsuma wa Kanjou ga Nai,True,AIR,6.52,13103,,932,75,14862,167,167,6551,6551,0,0,0,0
+1,2024-07-07T22:01:00Z,58357,Tensui no Sakuna-hime,True,AIR,6.59,3170,,201,11,4992,30,30,1585,1585,0,0,0,0
+1,2024-07-07T22:01:00Z,58426,Shikanoko Nokonoko Koshitantan,True,AIR,8.18,26786,,439,425,56805,228,228,13393,13393,0,0,0,0
+1,2024-07-07T22:01:00Z,58488,Sengoku Youko: Senma Konton-hen,True,NYA,,0,,0,14,10350,0,0,0,0,0,0,0,0
+2,2024-07-14T22:01:00Z,49785,Fairy Tail: 100-nen Quest,False,AIR,8.20,25618,,208,1274,85878,116,116,15104,6404,8700,0,0,0
+2,2024-07-14T22:01:00Z,49981,"Kimi to Boku no Saigo no Senjou, Aruiwa Sekai ga Hajimaru Seisen Season II",True,AIR,7.20,11505,,188,419,54689,28,28,4976,2876,2100,0,0,0
+2,2024-07-14T22:01:00Z,52367,Isekai Shikkaku,True,AIR,7.33,31439,,441,287,41487,140,140,18359,7859,10500,0,0,0
+2,2024-07-14T22:01:00Z,52481,Gimai Seikatsu,True,AIR,7.41,42728,,920,667,48913,264,264,30482,10682,19800,0,0,0
+2,2024-07-14T22:01:00Z,52635,Kami no Tou: Ouji no Kikan,False,AIR,7.76,54594,,353,716,91320,162,162,25798,13648,12150,0,0,0
+2,2024-07-14T22:01:00Z,53128,Atri: My Dear Moments,True,AIR,7.42,9656,,200,191,30016,57,57,6689,2414,4275,0,0,0
+2,2024-07-14T22:01:00Z,53626,"Bye Bye, Earth",True,AIR,7.02,10013,,251,42,15390,58,58,6853,2503,4350,0,0,0
+2,2024-07-14T22:01:00Z,53802,2.5-jigen no Ririsa,True,AIR,7.29,27079,,731,310,32540,198,198,21619,6769,14850,0,0,0
+2,2024-07-14T22:01:00Z,54284,VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta,True,AIR,7.28,14888,,620,72,14123,125,125,13097,3722,9375,0,0,0
+2,2024-07-14T22:01:00Z,54724,Nige Jouzu no Wakagimi,True,AIR,7.97,30239,,375,110,21033,200,200,22559,7559,15000,0,0,0
+2,2024-07-14T22:01:00Z,54730,Kinnikuman: Kanpeki Chоujin Shiso-hen,True,AIR,,478,,59,19,4494,3,3,344,119,225,0,0,0
+2,2024-07-14T22:01:00Z,54744,Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san,False,AIR,8.17,93782,,970,2358,82658,603,603,68670,23445,45225,0,0,0
+2,2024-07-14T22:01:00Z,54835,Kono Sekai wa Fukanzen Sugiru,True,AIR,6.51,11828,,767,29,10793,88,88,9557,2957,6600,0,0,0
+2,2024-07-14T22:01:00Z,54855,Senpai wa Otokonoko,True,AIR,7.03,19458,,1114,157,22860,189,189,19039,4864,14175,0,0,0
+2,2024-07-14T22:01:00Z,54913,"Shinmai Ossan Boukensha, Saikyou Party ni Shinu hodo Kitaerarete Muteki ni Naru.",True,AIR,7.07,32672,,629,82,13700,148,148,19268,8168,11100,0,0,0
+2,2024-07-14T22:01:00Z,54968,Giji Harem,True,AIR,7.59,40191,,1392,326,34923,239,239,27972,10047,17925,0,0,0
+2,2024-07-14T22:01:00Z,55749,Megami no Café Terrace 2nd Season,True,AIR,7.55,16989,,166,246,25043,78,78,10097,4247,5850,0,0,0
+2,2024-07-14T22:01:00Z,55844,Tasogare Out Focus,True,AIR,7.28,10316,,550,177,15383,72,72,7979,2579,5400,0,0,0
+2,2024-07-14T22:01:00Z,55848,Isekai Suicide Squad,True,AIR,7.01,40607,,2071,434,66486,345,345,36026,10151,25875,0,0,0
+2,2024-07-14T22:01:00Z,55996,Koi wa Futago de Warikirenai,True,AIR,6.96,11865,,323,97,17479,71,71,8291,2966,5325,0,0,0
+2,2024-07-14T22:01:00Z,56062,Naze Boku no Sekai wo Daremo Oboeteinai no ka?,True,AIR,7.16,12581,,193,152,26858,50,50,6895,3145,3750,0,0,0
+2,2024-07-14T22:01:00Z,56063,NieR:Automata Ver1.1a Part 2,True,AIR,7.80,18244,,157,140,39639,102,102,12211,4561,7650,0,0,0
+2,2024-07-14T22:01:00Z,56189,Grendizer U,True,AIR,6.10,1621,,271,21,3451,40,40,3405,405,3000,0,0,0
+2,2024-07-14T22:01:00Z,56348,Dungeon no Naka no Hito,True,AIR,6.78,9875,,446,37,10097,70,70,7718,2468,5250,0,0,0
+2,2024-07-14T22:01:00Z,56449,Madougushi Dahliya wa Utsumukanai,True,AIR,6.87,14736,,526,82,15466,95,95,10809,3684,7125,0,0,0
+2,2024-07-14T22:01:00Z,57058,"Ore wa Subete wo ""Parry"" suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Naritai",True,AIR,7.23,32608,,447,133,18436,145,145,19027,8152,10875,0,0,0
+2,2024-07-14T22:01:00Z,57099,Na Nare Hana Nare,True,AIR,6.72,8599,,665,43,10209,92,92,9049,2149,6900,0,0,0
+2,2024-07-14T22:01:00Z,57217,Katsute Mahou Shoujo to Aku wa Tekitai shiteita.,True,AIR,7.39,15525,,353,115,21322,73,73,9356,3881,5475,0,0,0
+2,2024-07-14T22:01:00Z,57325,Ramen Akaneko,True,AIR,6.46,3442,,434,18,3171,54,54,4910,860,4050,0,0,0
+2,2024-07-14T22:01:00Z,57380,Isekai Yururi Kikou: Kosodateshinagara Boukensha Shimasu,True,AIR,6.83,15421,,717,116,13701,76,76,9555,3855,5700,0,0,0
+2,2024-07-14T22:01:00Z,57524,Make Heroine ga Oosugiru!,True,AIR,8.04,15216,,103,133,24157,99,99,11229,3804,7425,0,0,0
+2,2024-07-14T22:01:00Z,57567,Shy 2nd Season,True,AIR,7.06,7337,,168,38,9696,57,57,6109,1834,4275,0,0,0
+2,2024-07-14T22:01:00Z,57646,Mob kara Hajimaru Tansaku Eiyuutan,True,AIR,6.40,16285,,1009,67,12464,89,89,10746,4071,6675,0,0,0
+2,2024-07-14T22:01:00Z,57810,Shoushimin Series,True,AIR,7.51,27969,,583,170,27777,252,252,25892,6992,18900,0,0,0
+2,2024-07-14T22:01:00Z,57845,Elf-san wa Yaserarenai.,True,AIR,6.10,11467,,929,95,12785,102,102,10516,2866,7650,0,0,0
+2,2024-07-14T22:01:00Z,57876,Maougun Saikyou no Majutsushi wa Ningen datta,True,AIR,6.43,32903,,2053,217,23037,148,148,19325,8225,11100,0,0,0
+2,2024-07-14T22:01:00Z,57892,"Hazurewaku no ""Joutai Ijou Skill"" de Saikyou ni Natta Ore ga Subete wo Juurin suru made",True,AIR,6.55,37438,,907,233,23881,242,242,27509,9359,18150,0,0,0
+2,2024-07-14T22:01:00Z,57945,Tasuuketsu,True,AIR,5.27,7001,,1158,16,4401,134,134,11800,1750,10050,0,0,0
+2,2024-07-14T22:01:00Z,57947,Mayonaka Punch,True,AIR,7.06,9549,,317,33,10699,71,71,7712,2387,5325,0,0,0
+2,2024-07-14T22:01:00Z,58059,Tsue to Tsurugi no Wistoria,True,AIR,8.11,45956,,368,275,28759,287,287,33014,11489,21525,0,0,0
+2,2024-07-14T22:01:00Z,58272,Boku no Tsuma wa Kanjou ga Nai,True,AIR,6.48,15993,,1577,86,14671,236,236,21698,3998,17700,0,0,0
+2,2024-07-14T22:01:00Z,58357,Tensui no Sakuna-hime,True,AIR,6.63,5240,,455,14,4647,52,52,5210,1310,3900,0,0,0
+2,2024-07-14T22:01:00Z,58426,Shikanoko Nokonoko Koshitantan,True,AIR,8.01,69083,,1678,624,47060,465,465,52145,17270,34875,0,0,0
+2,2024-07-14T22:01:00Z,58488,Sengoku Youko: Senma Konton-hen,True,NYA,,0,,0,14,10894,0,0,0,0,0,0,0,0
+3,2024-07-21T22:00:00Z,49785,Fairy Tail: 100-nen Quest,False,AIR,8.16,30592,,304,1307,84480,46,162,53096,15296,0,37800,0,0
+3,2024-07-21T22:00:00Z,49981,"Kimi to Boku no Saigo no Senjou, Aruiwa Sekai ga Hajimaru Seisen Season II",True,AIR,7.01,15128,,445,427,53363,49,77,25239,7564,0,17675,0,0
+3,2024-07-21T22:00:00Z,52367,Isekai Shikkaku,True,AIR,7.21,40595,,1117,306,41846,61,201,41472,20297,0,21175,0,0
+3,2024-07-21T22:00:00Z,52481,Gimai Seikatsu,True,AIR,7.42,48492,,1343,698,49087,73,337,49096,24246,0,24850,0,0
+3,2024-07-21T22:00:00Z,52635,Kami no Tou: Ouji no Kikan,False,AIR,7.69,66920,,566,756,89128,71,233,63035,33460,0,29575,0,0
+3,2024-07-21T22:00:00Z,53128,Atri: My Dear Moments,True,AIR,7.34,16329,,563,216,28297,56,113,31614,8164,0,23450,0,0
+3,2024-07-21T22:00:00Z,53626,"Bye Bye, Earth",True,AIR,6.93,14063,,607,52,15246,46,104,23306,7031,0,16275,0,0
+3,2024-07-21T22:00:00Z,53802,2.5-jigen no Ririsa,True,AIR,7.28,31518,,1116,333,33569,62,260,38159,15759,0,22400,0,0
+3,2024-07-21T22:00:00Z,54284,VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta,True,AIR,7.18,18185,,1174,82,14921,66,191,29742,9092,0,20650,0,0
+3,2024-07-21T22:00:00Z,54724,Nige Jouzu no Wakagimi,True,AIR,8.01,38841,,645,164,24057,74,274,54595,19420,0,35175,0,0
+3,2024-07-21T22:00:00Z,54730,Kinnikuman: Kanpeki Chоujin Shiso-hen,True,AIR,6.42,1142,,139,21,4131,4,7,7921,571,0,7350,0,0
+3,2024-07-21T22:00:00Z,54744,Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san,False,AIR,8.15,111260,,1314,2577,83487,210,813,93255,55630,0,37625,0,0
+3,2024-07-21T22:00:00Z,54835,Kono Sekai wa Fukanzen Sugiru,True,AIR,6.42,13059,,1222,32,10840,31,119,13879,6529,0,7350,0,0
+3,2024-07-21T22:00:00Z,54855,Senpai wa Otokonoko,True,AIR,7.06,22058,,1583,174,23430,101,290,29579,11029,0,18550,0,0
+3,2024-07-21T22:00:00Z,54913,"Shinmai Ossan Boukensha, Saikyou Party ni Shinu hodo Kitaerarete Muteki ni Naru.",True,AIR,7.01,38014,,962,95,14621,50,198,36682,19007,0,17675,0,0
+3,2024-07-21T22:00:00Z,54968,Giji Harem,True,AIR,7.56,45743,,2090,364,36209,64,303,50171,22871,0,27300,0,0
+3,2024-07-21T22:00:00Z,55749,Megami no Café Terrace 2nd Season,True,AIR,7.52,18908,,228,254,24775,38,116,36054,9454,0,26600,0,0
+3,2024-07-21T22:00:00Z,55844,Tasogare Out Focus,True,AIR,7.30,12098,,708,200,15629,58,130,28799,6049,0,22750,0,0
+3,2024-07-21T22:00:00Z,55848,Isekai Suicide Squad,True,AIR,6.87,43823,,3104,444,66241,58,403,37136,21911,0,15225,0,0
+3,2024-07-21T22:00:00Z,55996,Koi wa Futago de Warikirenai,True,AIR,6.92,15273,,606,112,17404,47,118,23736,7636,0,16100,0,0
+3,2024-07-21T22:00:00Z,56062,Naze Boku no Sekai wo Daremo Oboeteinai no ka?,True,AIR,7.13,22408,,528,168,25812,54,104,30979,11204,0,19775,0,0
+3,2024-07-21T22:00:00Z,56063,NieR:Automata Ver1.1a Part 2,True,AIR,7.85,20552,,218,152,39503,59,161,42651,10276,0,32375,0,0
+3,2024-07-21T22:00:00Z,56189,Grendizer U,True,AIR,6.06,1769,,348,24,3442,16,56,1934,884,0,1050,0,0
+3,2024-07-21T22:00:00Z,56348,Dungeon no Naka no Hito,True,AIR,6.75,11166,,736,38,10185,26,96,18708,5583,0,13125,0,0
+3,2024-07-21T22:00:00Z,56449,Madougushi Dahliya wa Utsumukanai,True,AIR,6.82,16874,,871,91,15688,51,146,22787,8437,0,14350,0,0
+3,2024-07-21T22:00:00Z,57058,"Ore wa Subete wo ""Parry"" suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Naritai",True,AIR,7.18,39488,,790,152,19851,72,217,40394,19744,0,20650,0,0
+3,2024-07-21T22:00:00Z,57099,Na Nare Hana Nare,True,AIR,6.61,9348,,1130,45,10259,34,126,15349,4674,0,10675,0,0
+3,2024-07-21T22:00:00Z,57217,Katsute Mahou Shoujo to Aku wa Tekitai shiteita.,True,AIR,7.39,19637,,685,131,21368,49,122,34143,9818,0,24325,0,0
+3,2024-07-21T22:00:00Z,57325,Ramen Akaneko,True,AIR,6.48,3767,,543,20,3220,26,80,10283,1883,0,8400,0,0
+3,2024-07-21T22:00:00Z,57380,Isekai Yururi Kikou: Kosodateshinagara Boukensha Shimasu,True,AIR,6.79,18735,,1118,127,13765,31,107,23192,9367,0,13825,0,0
+3,2024-07-21T22:00:00Z,57524,Make Heroine ga Oosugiru!,True,AIR,8.15,33061,,247,234,26129,129,228,54155,16530,0,37625,0,0
+3,2024-07-21T22:00:00Z,57567,Shy 2nd Season,True,AIR,7.04,8071,,212,42,9714,22,79,22235,4035,0,18200,0,0
+3,2024-07-21T22:00:00Z,57646,Mob kara Hajimaru Tansaku Eiyuutan,True,AIR,6.27,18690,,1433,75,12625,25,114,14070,9345,0,4725,0,0
+3,2024-07-21T22:00:00Z,57810,Shoushimin Series,True,AIR,7.46,32415,,1051,194,28727,92,344,41757,16207,0,25550,0,0
+3,2024-07-21T22:00:00Z,57845,Elf-san wa Yaserarenai.,True,AIR,5.97,12989,,1363,107,12879,32,134,5969,6494,0,-525,0,0
+3,2024-07-21T22:00:00Z,57876,Maougun Saikyou no Majutsushi wa Ningen datta,True,AIR,6.38,36359,,2616,227,23357,35,183,24829,18179,0,6650,0,0
+3,2024-07-21T22:00:00Z,57892,"Hazurewaku no ""Joutai Ijou Skill"" de Saikyou ni Natta Ore ga Subete wo Juurin suru made",True,AIR,6.44,44158,,1449,260,24486,75,317,29779,22079,0,7700,0,0
+3,2024-07-21T22:00:00Z,57945,Tasuuketsu,True,AIR,5.13,7327,,1666,17,4516,45,179,-11562,3663,0,-15225,0,0
+3,2024-07-21T22:00:00Z,57947,Mayonaka Punch,True,AIR,7.07,11853,,535,38,11388,42,113,24651,5926,0,18725,0,0
+3,2024-07-21T22:00:00Z,58059,Tsue to Tsurugi no Wistoria,True,AIR,8.05,59768,,658,328,31385,103,390,65759,29884,0,35875,0,0
+3,2024-07-21T22:00:00Z,58272,Boku no Tsuma wa Kanjou ga Nai,True,AIR,6.47,17254,,2065,98,14780,63,299,16852,8627,0,8225,0,0
+3,2024-07-21T22:00:00Z,58357,Tensui no Sakuna-hime,True,AIR,6.57,5798,,674,14,4712,32,84,12874,2899,0,9975,0,0
+3,2024-07-21T22:00:00Z,58426,Shikanoko Nokonoko Koshitantan,True,AIR,7.86,83169,,3087,733,48006,167,632,74134,41584,0,32550,0,0
+3,2024-07-21T22:00:00Z,58488,Sengoku Youko: Senma Konton-hen,True,AIR,7.17,3716,,63,19,8619,26,26,22333,1858,0,20475,0,0
+4,2024-07-28T22:01:00Z,49785,Fairy Tail: 100-nen Quest,False,AIR,8.11,34529,,422,1331,83418,105,221,14819,8632,7875,0,-1688,0
+4,2024-07-28T22:01:00Z,49981,"Kimi to Boku no Saigo no Senjou, Aruiwa Sekai ga Hajimaru Seisen Season II",True,AIR,6.98,17175,,631,438,52864,78,106,7619,4293,5850,0,-2524,0
+4,2024-07-28T22:01:00Z,52367,Isekai Shikkaku,True,AIR,7.12,45711,,1756,325,42865,120,260,13403,11427,9000,0,-7024,0
+4,2024-07-28T22:01:00Z,52481,Gimai Seikatsu,True,AIR,7.37,52248,,1799,730,49565,154,418,17416,13062,11550,0,-7196,0
+4,2024-07-28T22:01:00Z,52635,Kami no Tou: Ouji no Kikan,False,AIR,7.55,75298,,952,794,87944,167,329,27541,18824,12525,0,-3808,0
+4,2024-07-28T22:01:00Z,53128,Atri: My Dear Moments,True,AIR,7.27,18132,,937,225,28540,105,162,8660,4533,7875,0,-3748,0
+4,2024-07-28T22:01:00Z,53626,"Bye Bye, Earth",True,AIR,6.82,15861,,1075,61,15684,89,147,6340,3965,6675,0,-4300,0
+4,2024-07-28T22:01:00Z,53802,2.5-jigen no Ririsa,True,AIR,7.25,34110,,1402,349,34418,118,316,11769,8527,8850,0,-5608,0
+4,2024-07-28T22:01:00Z,54284,VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta,True,AIR,7.14,20130,,1678,91,15386,116,241,7020,5032,8700,0,-6712,0
+4,2024-07-28T22:01:00Z,54724,Nige Jouzu no Wakagimi,True,AIR,7.98,43866,,956,199,26157,162,362,19292,10966,12150,0,-3824,0
+4,2024-07-28T22:01:00Z,54730,Kinnikuman: Kanpeki Chоujin Shiso-hen,True,AIR,6.52,1359,,179,22,4052,11,14,448,339,825,0,-716,0
+4,2024-07-28T22:01:00Z,54744,Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san,False,AIR,8.11,124283,,1693,2751,84216,390,993,53548,31070,29250,0,-6772,0
+4,2024-07-28T22:01:00Z,54835,Kono Sekai wa Fukanzen Sugiru,True,AIR,6.37,13719,,1607,32,10951,63,151,1726,3429,4725,0,-6428,0
+4,2024-07-28T22:01:00Z,54855,Senpai wa Otokonoko,True,AIR,7.05,23520,,1991,190,23985,156,345,9616,5880,11700,0,-7964,0
+4,2024-07-28T22:01:00Z,54913,"Shinmai Ossan Boukensha, Saikyou Party ni Shinu hodo Kitaerarete Muteki ni Naru.",True,AIR,7.00,41819,,1229,106,15349,113,261,14013,10454,8475,0,-4916,0
+4,2024-07-28T22:01:00Z,54968,Giji Harem,True,AIR,7.56,49157,,2660,406,37274,138,377,11999,12289,10350,0,-10640,0
+4,2024-07-28T22:01:00Z,55749,Megami no Café Terrace 2nd Season,True,AIR,7.50,20172,,306,260,24709,75,153,9444,5043,5625,0,-1224,0
+4,2024-07-28T22:01:00Z,55844,Tasogare Out Focus,True,AIR,7.29,13320,,847,211,15947,81,153,6017,3330,6075,0,-3388,0
+4,2024-07-28T22:01:00Z,55848,Isekai Suicide Squad,True,AIR,6.79,45653,,3911,465,66350,120,465,4769,11413,9000,0,-15644,0
+4,2024-07-28T22:01:00Z,55996,Koi wa Futago de Warikirenai,True,AIR,6.86,16839,,919,121,17724,77,148,6308,4209,5775,0,-3676,0
+4,2024-07-28T22:01:00Z,56062,Naze Boku no Sekai wo Daremo Oboeteinai no ka?,True,AIR,7.07,26813,,876,189,25929,94,144,10249,6703,7050,0,-3504,0
+4,2024-07-28T22:01:00Z,56063,NieR:Automata Ver1.1a Part 2,True,AIR,7.91,22051,,280,160,39671,122,224,13542,5512,9150,0,-1120,0
+4,2024-07-28T22:01:00Z,56189,Grendizer U,True,AIR,6.09,1871,,408,26,3439,31,71,1160,467,2325,0,-1632,0
+4,2024-07-28T22:01:00Z,56348,Dungeon no Naka no Hito,True,AIR,6.73,11974,,954,41,10380,50,120,2927,2993,3750,0,-3816,0
+4,2024-07-28T22:01:00Z,56449,Madougushi Dahliya wa Utsumukanai,True,AIR,6.79,18335,,1153,96,15999,78,173,5821,4583,5850,0,-4612,0
+4,2024-07-28T22:01:00Z,57058,"Ore wa Subete wo ""Parry"" suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Naritai",True,AIR,7.04,43809,,1316,168,20992,141,286,16263,10952,10575,0,-5264,0
+4,2024-07-28T22:01:00Z,57099,Na Nare Hana Nare,True,AIR,6.59,9722,,1442,47,10458,67,159,1687,2430,5025,0,-5768,0
+4,2024-07-28T22:01:00Z,57217,Katsute Mahou Shoujo to Aku wa Tekitai shiteita.,True,AIR,7.46,22042,,906,148,22028,96,169,9086,5510,7200,0,-3624,0
+4,2024-07-28T22:01:00Z,57325,Ramen Akaneko,True,AIR,6.49,4003,,629,20,3291,39,93,1409,1000,2925,0,-2516,0
+4,2024-07-28T22:01:00Z,57380,Isekai Yururi Kikou: Kosodateshinagara Boukensha Shimasu,True,AIR,6.72,20660,,1441,138,13923,59,135,3826,5165,4425,0,-5764,0
+4,2024-07-28T22:01:00Z,57524,Make Heroine ga Oosugiru!,True,AIR,8.19,44011,,409,289,29522,265,364,29241,11002,19875,0,-1636,0
+4,2024-07-28T22:01:00Z,57567,Shy 2nd Season,True,AIR,7.04,8558,,264,44,9761,46,103,4533,2139,3450,0,-1056,0
+4,2024-07-28T22:01:00Z,57646,Mob kara Hajimaru Tansaku Eiyuutan,True,AIR,6.21,20168,,1754,80,12859,45,134,1401,5042,3375,0,-7016,0
+4,2024-07-28T22:01:00Z,57810,Shoushimin Series,True,AIR,7.40,34641,,1452,211,29744,123,375,12077,8660,9225,0,-5808,0
+4,2024-07-28T22:01:00Z,57845,Elf-san wa Yaserarenai.,True,AIR,5.82,13729,,1756,113,13015,62,164,1058,3432,4650,0,-7024,0
+4,2024-07-28T22:01:00Z,57876,Maougun Saikyou no Majutsushi wa Ningen datta,True,AIR,6.33,38535,,3141,239,23740,67,215,2094,9633,5025,0,-12564,0
+4,2024-07-28T22:01:00Z,57892,"Hazurewaku no ""Joutai Ijou Skill"" de Saikyou ni Natta Ore ga Subete wo Juurin suru made",True,AIR,6.37,48772,,1952,276,25150,145,387,15260,12193,10875,0,-7808,0
+4,2024-07-28T22:01:00Z,57945,Tasuuketsu,True,AIR,5.05,7392,,2048,19,4640,58,192,-1994,1848,4350,0,-8192,0
+4,2024-07-28T22:01:00Z,57947,Mayonaka Punch,True,AIR,7.06,13273,,825,45,12377,84,155,6318,3318,6300,0,-3300,0
+4,2024-07-28T22:01:00Z,58059,Tsue to Tsurugi no Wistoria,True,AIR,8.01,69751,,951,382,33535,150,437,24883,17437,11250,0,-3804,0
+4,2024-07-28T22:01:00Z,58272,Boku no Tsuma wa Kanjou ga Nai,True,AIR,6.44,17937,,2445,108,14989,97,333,1979,4484,7275,0,-9780,0
+4,2024-07-28T22:01:00Z,58357,Tensui no Sakuna-hime,True,AIR,6.53,6061,,868,14,4813,58,110,2393,1515,4350,0,-3472,0
+4,2024-07-28T22:01:00Z,58426,Shikanoko Nokonoko Koshitantan,True,AIR,7.73,91131,,4628,815,49491,292,757,26170,22782,21900,0,-18512,0
+4,2024-07-28T22:01:00Z,58488,Sengoku Youko: Senma Konton-hen,True,AIR,7.20,4866,,95,20,8239,53,53,4811,1216,3975,0,-380,0
+5,2024-08-04T22:01:00Z,49785,Fairy Tail: 100-nen Quest,False,AIR,8.08,36902,,512,1358,82988,36,257,38821,18451,0,0,0,20370
+5,2024-08-04T22:01:00Z,49981,"Kimi to Boku no Saigo no Senjou, Aruiwa Sekai ga Hajimaru Seisen Season II",True,AIR,6.93,18538,,798,452,52659,14,120,16049,9269,0,0,0,6780
+5,2024-08-04T22:01:00Z,52367,Isekai Shikkaku,True,AIR,7.09,50395,,2360,346,43759,57,317,30387,25197,0,0,0,5190
+5,2024-08-04T22:01:00Z,52481,Gimai Seikatsu,True,AIR,7.34,55102,,2183,757,50286,68,486,38906,27551,0,0,0,11355
+5,2024-08-04T22:01:00Z,52635,Kami no Tou: Ouji no Kikan,False,AIR,7.45,81336,,1362,842,87590,85,414,53298,40668,0,0,0,12630
+5,2024-08-04T22:01:00Z,53128,Atri: My Dear Moments,True,AIR,7.22,19293,,1241,230,28820,41,203,13096,9646,0,0,0,3450
+5,2024-08-04T22:01:00Z,53626,"Bye Bye, Earth",True,AIR,6.72,16910,,1540,65,15992,25,172,9430,8455,0,0,0,975
+5,2024-08-04T22:01:00Z,53802,2.5-jigen no Ririsa,True,AIR,7.24,35965,,1684,372,35149,61,377,23562,17982,0,0,0,5580
+5,2024-08-04T22:01:00Z,54284,VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta,True,AIR,7.12,21636,,2053,95,16034,48,289,12243,10818,0,0,0,1425
+5,2024-08-04T22:01:00Z,54724,Nige Jouzu no Wakagimi,True,AIR,7.96,47432,,1234,229,27808,42,404,27151,23716,0,0,0,3435
+5,2024-08-04T22:01:00Z,54730,Kinnikuman: Kanpeki Chоujin Shiso-hen,True,AIR,6.57,1461,,211,23,4040,5,19,1075,730,0,0,0,345
+5,2024-08-04T22:01:00Z,54744,Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san,False,AIR,8.08,134416,,2194,2910,85538,187,1180,110858,67208,0,0,0,43650
+5,2024-08-04T22:01:00Z,54835,Kono Sekai wa Fukanzen Sugiru,True,AIR,6.34,14246,,1872,33,11047,20,171,7618,7123,0,0,0,495
+5,2024-08-04T22:01:00Z,54855,Senpai wa Otokonoko,True,AIR,7.05,24541,,2302,213,24367,46,391,15465,12270,0,0,0,3195
+5,2024-08-04T22:01:00Z,54913,"Shinmai Ossan Boukensha, Saikyou Party ni Shinu hodo Kitaerarete Muteki ni Naru.",True,AIR,6.98,44686,,1487,122,15976,47,308,24173,22343,0,0,0,1830
+5,2024-08-04T22:01:00Z,54968,Giji Harem,True,AIR,7.55,51939,,3136,435,38458,49,426,32494,25969,0,0,0,6525
+5,2024-08-04T22:01:00Z,55749,Megami no Café Terrace 2nd Season,True,AIR,7.48,21212,,366,270,24743,33,186,14656,10606,0,0,0,4050
+5,2024-08-04T22:01:00Z,55844,Tasogare Out Focus,True,AIR,7.28,14212,,972,221,16288,25,178,10421,7106,0,0,0,3315
+5,2024-08-04T22:01:00Z,55848,Isekai Suicide Squad,True,AIR,6.71,47081,,4649,473,66569,58,523,30635,23540,0,0,0,7095
+5,2024-08-04T22:01:00Z,55996,Koi wa Futago de Warikirenai,True,AIR,6.78,17937,,1202,129,18273,49,197,10903,8968,0,0,0,1935
+5,2024-08-04T22:01:00Z,56062,Naze Boku no Sekai wo Daremo Oboeteinai no ka?,True,AIR,6.97,30159,,1308,215,26509,42,186,18304,15079,0,0,0,3225
+5,2024-08-04T22:01:00Z,56063,NieR:Automata Ver1.1a Part 2,True,AIR,7.93,23502,,324,168,39850,42,266,14271,11751,0,0,0,2520
+5,2024-08-04T22:01:00Z,56189,Grendizer U,True,AIR,6.05,1914,,461,28,3455,7,78,1377,957,0,0,0,420
+5,2024-08-04T22:01:00Z,56348,Dungeon no Naka no Hito,True,AIR,6.72,12489,,1116,42,10576,1,121,6874,6244,0,0,0,630
+5,2024-08-04T22:01:00Z,56449,Madougushi Dahliya wa Utsumukanai,True,AIR,6.80,19432,,1371,103,16270,37,210,11261,9716,0,0,0,1545
+5,2024-08-04T22:01:00Z,57058,"Ore wa Subete wo ""Parry"" suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Naritai",True,AIR,6.97,47041,,1712,187,21904,45,331,26325,23520,0,0,0,2805
+5,2024-08-04T22:01:00Z,57099,Na Nare Hana Nare,True,AIR,6.54,9934,,1678,47,10641,34,193,5672,4967,0,0,0,705
+5,2024-08-04T22:01:00Z,57217,Katsute Mahou Shoujo to Aku wa Tekitai shiteita.,True,AIR,7.48,23751,,1074,164,22523,38,207,14335,11875,0,0,0,2460
+5,2024-08-04T22:01:00Z,57325,Ramen Akaneko,True,AIR,6.55,4222,,682,26,3478,20,113,2501,2111,0,0,0,390
+5,2024-08-04T22:01:00Z,57380,Isekai Yururi Kikou: Kosodateshinagara Boukensha Shimasu,True,AIR,6.67,22099,,1730,147,14067,20,155,13254,11049,0,0,0,2205
+5,2024-08-04T22:01:00Z,57524,Make Heroine ga Oosugiru!,True,AIR,8.24,52040,,574,397,32258,127,491,31975,26020,0,0,0,5955
+5,2024-08-04T22:01:00Z,57567,Shy 2nd Season,True,AIR,7.01,8885,,323,44,9913,28,131,5102,4442,0,0,0,660
+5,2024-08-04T22:01:00Z,57646,Mob kara Hajimaru Tansaku Eiyuutan,True,AIR,6.16,21293,,2074,84,13116,16,150,11906,10646,0,0,0,1260
+5,2024-08-04T22:01:00Z,57810,Shoushimin Series,True,AIR,7.36,35906,,1829,229,30519,53,428,21388,17953,0,0,0,3435
+5,2024-08-04T22:01:00Z,57845,Elf-san wa Yaserarenai.,True,AIR,5.76,14209,,2045,119,13183,25,189,8889,7104,0,0,0,1785
+5,2024-08-04T22:01:00Z,57876,Maougun Saikyou no Majutsushi wa Ningen datta,True,AIR,6.30,40483,,3574,254,24172,20,235,24051,20241,0,0,0,3810
+5,2024-08-04T22:01:00Z,57892,"Hazurewaku no ""Joutai Ijou Skill"" de Saikyou ni Natta Ore ga Subete wo Juurin suru made",True,AIR,6.30,52540,,2414,309,25808,57,444,30905,26270,0,0,0,4635
+5,2024-08-04T22:01:00Z,57945,Tasuuketsu,True,AIR,5.02,7514,,2245,21,4738,3,195,4072,3757,0,0,0,315
+5,2024-08-04T22:01:00Z,57947,Mayonaka Punch,True,AIR,7.09,14268,,1000,56,13079,58,213,7974,7134,0,0,0,840
+5,2024-08-04T22:01:00Z,58059,Tsue to Tsurugi no Wistoria,True,AIR,7.97,76193,,1218,428,35104,63,500,44516,38096,0,0,0,6420
+5,2024-08-04T22:01:00Z,58272,Boku no Tsuma wa Kanjou ga Nai,True,AIR,6.44,18542,,2713,119,15225,44,377,11056,9271,0,0,0,1785
+5,2024-08-04T22:01:00Z,58357,Tensui no Sakuna-hime,True,AIR,6.48,6188,,1013,15,4914,20,130,3319,3094,0,0,0,225
+5,2024-08-04T22:01:00Z,58426,Shikanoko Nokonoko Koshitantan,True,AIR,7.64,96610,,5952,896,50856,94,851,61745,48305,0,0,0,13440
+5,2024-08-04T22:01:00Z,58488,Sengoku Youko: Senma Konton-hen,True,AIR,7.19,5395,,127,22,8151,20,73,3027,2697,0,0,0,330
+6,2024-08-11T22:01:00Z,49785,Fairy Tail: 100-nen Quest,False,AIR,8.04,38880,,623,1386,82826,85,306,16095,9720,6375,0,0,0
+6,2024-08-11T22:01:00Z,49981,"Kimi to Boku no Saigo no Senjou, Aruiwa Sekai ga Hajimaru Seisen Season II",True,AIR,6.88,19000,,947,466,52725,20,126,6250,4750,1500,0,0,0
+6,2024-08-11T22:01:00Z,52367,Isekai Shikkaku,True,AIR,7.07,54159,,2886,367,44620,135,395,23664,13539,10125,0,0,0
+6,2024-08-11T22:01:00Z,52481,Gimai Seikatsu,True,AIR,7.32,57422,,2591,796,50902,133,551,24330,14355,9975,0,0,0
+6,2024-08-11T22:01:00Z,52635,Kami no Tou: Ouji no Kikan,False,AIR,7.41,86644,,1711,883,87437,163,492,33886,21661,12225,0,0,0
+6,2024-08-11T22:01:00Z,53128,Atri: My Dear Moments,True,AIR,7.19,20001,,1540,236,29111,78,240,10850,5000,5850,0,0,0
+6,2024-08-11T22:01:00Z,53626,"Bye Bye, Earth",True,AIR,6.63,17717,,1959,68,16313,44,191,7729,4429,3300,0,0,0
+6,2024-08-11T22:01:00Z,53802,2.5-jigen no Ririsa,True,AIR,7.21,37502,,1957,399,35857,104,420,17175,9375,7800,0,0,0
+6,2024-08-11T22:01:00Z,54284,VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta,True,AIR,7.08,22639,,2398,106,16448,87,328,12184,5659,6525,0,0,0
+6,2024-08-11T22:01:00Z,54724,Nige Jouzu no Wakagimi,True,AIR,7.92,50641,,1546,250,29779,100,462,20160,12660,7500,0,0,0
+6,2024-08-11T22:01:00Z,54730,Kinnikuman: Kanpeki Chоujin Shiso-hen,True,AIR,6.56,1536,,236,23,4055,11,25,1209,384,825,0,0,0
+6,2024-08-11T22:01:00Z,54744,Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san,False,AIR,8.04,142992,,2642,3055,86719,341,1334,61323,35748,25575,0,0,0
+6,2024-08-11T22:01:00Z,54835,Kono Sekai wa Fukanzen Sugiru,True,AIR,6.31,14704,,2155,32,11236,46,197,7126,3676,3450,0,0,0
+6,2024-08-11T22:01:00Z,54855,Senpai wa Otokonoko,True,AIR,7.02,25191,,2533,220,24694,53,398,10272,6297,3975,0,0,0
+6,2024-08-11T22:01:00Z,54913,"Shinmai Ossan Boukensha, Saikyou Party ni Shinu hodo Kitaerarete Muteki ni Naru.",True,AIR,6.97,46796,,1642,133,16427,51,312,15524,11699,3825,0,0,0
+6,2024-08-11T22:01:00Z,54968,Giji Harem,True,AIR,7.55,54179,,3584,472,39574,122,499,22694,13544,9150,0,0,0
+6,2024-08-11T22:01:00Z,55749,Megami no Café Terrace 2nd Season,True,AIR,7.46,22034,,435,279,24834,71,224,10833,5508,5325,0,0,0
+6,2024-08-11T22:01:00Z,55844,Tasogare Out Focus,True,AIR,7.29,15021,,1087,236,16583,37,190,6530,3755,2775,0,0,0
+6,2024-08-11T22:01:00Z,55848,Isekai Suicide Squad,True,AIR,6.64,48162,,5403,488,66729,121,586,21115,12040,9075,0,0,0
+6,2024-08-11T22:01:00Z,55996,Koi wa Futago de Warikirenai,True,AIR,6.73,18836,,1489,137,18733,101,249,12284,4709,7575,0,0,0
+6,2024-08-11T22:01:00Z,56062,Naze Boku no Sekai wo Daremo Oboeteinai no ka?,True,AIR,6.86,32578,,1840,233,26956,66,210,13094,8144,4950,0,0,0
+6,2024-08-11T22:01:00Z,56063,NieR:Automata Ver1.1a Part 2,True,AIR,7.94,24614,,365,178,40164,94,318,13203,6153,7050,0,0,0
+6,2024-08-11T22:01:00Z,56189,Grendizer U,True,AIR,6.05,1963,,497,28,3463,12,83,1390,490,900,0,0,0
+6,2024-08-11T22:01:00Z,56348,Dungeon no Naka no Hito,True,AIR,6.71,13000,,1253,44,10788,19,139,4675,3250,1425,0,0,0
+6,2024-08-11T22:01:00Z,56449,Madougushi Dahliya wa Utsumukanai,True,AIR,6.81,20507,,1585,114,16536,60,233,9626,5126,4500,0,0,0
+6,2024-08-11T22:01:00Z,57058,"Ore wa Subete wo ""Parry"" suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Naritai",True,AIR,6.91,49988,,2120,210,22649,98,384,19847,12497,7350,0,0,0
+6,2024-08-11T22:01:00Z,57099,Na Nare Hana Nare,True,AIR,6.51,10090,,1887,46,10852,61,220,7097,2522,4575,0,0,0
+6,2024-08-11T22:01:00Z,57217,Katsute Mahou Shoujo to Aku wa Tekitai shiteita.,True,AIR,7.50,25227,,1237,181,23195,84,253,12606,6306,6300,0,0,0
+6,2024-08-11T22:01:00Z,57325,Ramen Akaneko,True,AIR,6.61,4455,,732,32,3627,39,132,4038,1113,2925,0,0,0
+6,2024-08-11T22:01:00Z,57380,Isekai Yururi Kikou: Kosodateshinagara Boukensha Shimasu,True,AIR,6.62,23339,,2011,162,14258,40,175,8834,5834,3000,0,0,0
+6,2024-08-11T22:01:00Z,57524,Make Heroine ga Oosugiru!,True,AIR,8.29,59512,,700,514,35117,250,614,33628,14878,18750,0,0,0
+6,2024-08-11T22:01:00Z,57567,Shy 2nd Season,True,AIR,7.00,9113,,358,45,10049,30,133,4528,2278,2250,0,0,0
+6,2024-08-11T22:01:00Z,57646,Mob kara Hajimaru Tansaku Eiyuutan,True,AIR,6.09,22307,,2368,86,13388,56,190,9776,5576,4200,0,0,0
+6,2024-08-11T22:01:00Z,57810,Shoushimin Series,True,AIR,7.30,36777,,2334,251,31230,110,485,17444,9194,8250,0,0,0
+6,2024-08-11T22:01:00Z,57845,Elf-san wa Yaserarenai.,True,AIR,5.71,14639,,2298,119,13368,50,214,7409,3659,3750,0,0,0
+6,2024-08-11T22:01:00Z,57876,Maougun Saikyou no Majutsushi wa Ningen datta,True,AIR,6.27,42094,,4045,267,24585,54,269,14573,10523,4050,0,0,0
+6,2024-08-11T22:01:00Z,57892,"Hazurewaku no ""Joutai Ijou Skill"" de Saikyou ni Natta Ore ga Subete wo Juurin suru made",True,AIR,6.28,56122,,2824,336,26576,152,539,25430,14030,11400,0,0,0
+6,2024-08-11T22:01:00Z,57945,Tasuuketsu,True,AIR,5.00,7595,,2402,23,4849,4,196,2198,1898,300,0,0,0
+6,2024-08-11T22:01:00Z,57947,Mayonaka Punch,True,AIR,7.05,14992,,1192,62,13661,89,244,10423,3748,6675,0,0,0
+6,2024-08-11T22:01:00Z,58059,Tsue to Tsurugi no Wistoria,True,AIR,7.91,81809,,1605,483,36566,160,597,32452,20452,12000,0,0,0
+6,2024-08-11T22:01:00Z,58272,Boku no Tsuma wa Kanjou ga Nai,True,AIR,6.43,19008,,2973,129,15472,82,415,10902,4752,6150,0,0,0
+6,2024-08-11T22:01:00Z,58357,Tensui no Sakuna-hime,True,AIR,6.47,6343,,1136,15,5013,41,151,4660,1585,3075,0,0,0
+6,2024-08-11T22:01:00Z,58426,Shikanoko Nokonoko Koshitantan,True,AIR,7.57,101093,,7208,984,52387,197,954,40048,25273,14775,0,0,0
+6,2024-08-11T22:01:00Z,58488,Sengoku Youko: Senma Konton-hen,True,AIR,7.18,5787,,160,22,8194,44,97,4746,1446,3300,0,0,0
+7,2024-08-18T22:00:00Z,49785,Fairy Tail: 100-nen Quest,False,AIR,8.01,40576,,724,1422,82715,68,374,55463,20288,0,35175,0,0
+7,2024-08-18T22:00:00Z,49981,"Kimi to Boku no Saigo no Senjou, Aruiwa Sekai ga Hajimaru Seisen Season II",True,AIR,6.86,19491,,1063,478,52752,1,127,24795,9745,0,15050,0,0
+7,2024-08-18T22:00:00Z,52367,Isekai Shikkaku,True,AIR,7.04,57316,,3384,390,45694,52,447,46858,28658,0,18200,0,0
+7,2024-08-18T22:00:00Z,52481,Gimai Seikatsu,True,AIR,7.30,59803,,2982,823,52250,93,644,52651,29901,0,22750,0,0
+7,2024-08-18T22:00:00Z,52635,Kami no Tou: Ouji no Kikan,False,AIR,7.38,91244,,2082,935,87340,93,585,69772,45622,0,24150,0,0
+7,2024-08-18T22:00:00Z,53128,Atri: My Dear Moments,True,AIR,7.19,20574,,1762,242,29423,47,287,31112,10287,0,20825,0,0
+7,2024-08-18T22:00:00Z,53626,"Bye Bye, Earth",True,AIR,6.54,18162,,2386,72,16528,22,213,18531,9081,0,9450,0,0
+7,2024-08-18T22:00:00Z,53802,2.5-jigen no Ririsa,True,AIR,7.19,38822,,2207,411,36820,46,466,40236,19411,0,20825,0,0
+7,2024-08-18T22:00:00Z,54284,VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta,True,AIR,7.05,23501,,2694,116,17096,43,371,30125,11750,0,18375,0,0
+7,2024-08-18T22:00:00Z,54724,Nige Jouzu no Wakagimi,True,AIR,7.91,53927,,1808,284,32758,50,512,60388,26963,0,33425,0,0
+7,2024-08-18T22:00:00Z,54730,Kinnikuman: Kanpeki Chоujin Shiso-hen,True,AIR,6.58,1580,,268,23,4080,8,33,10940,790,0,10150,0,0
+7,2024-08-18T22:00:00Z,54744,Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san,False,AIR,8.00,150943,,3114,3216,88243,143,1477,110471,75471,0,35000,0,0
+7,2024-08-18T22:00:00Z,54835,Kono Sekai wa Fukanzen Sugiru,True,AIR,6.29,15016,,2410,35,11341,18,215,12583,7508,0,5075,0,0
+7,2024-08-18T22:00:00Z,54855,Senpai wa Otokonoko,True,AIR,7.01,25840,,2776,234,25350,47,445,30595,12920,0,17675,0,0
+7,2024-08-18T22:00:00Z,54913,"Shinmai Ossan Boukensha, Saikyou Party ni Shinu hodo Kitaerarete Muteki ni Naru.",True,AIR,6.96,49125,,1878,153,16977,29,341,41362,24562,0,16800,0,0
+7,2024-08-18T22:00:00Z,54968,Giji Harem,True,AIR,7.58,56790,,3971,522,41192,101,600,56045,28395,0,27650,0,0
+7,2024-08-18T22:00:00Z,55749,Megami no Café Terrace 2nd Season,True,AIR,7.45,22735,,490,295,24928,48,272,36742,11367,0,25375,0,0
+7,2024-08-18T22:00:00Z,55844,Tasogare Out Focus,True,AIR,7.27,15667,,1185,254,16868,17,207,30058,7833,0,22225,0,0
+7,2024-08-18T22:00:00Z,55848,Isekai Suicide Squad,True,FIN,6.63,50895,,6142,508,66502,92,678,36472,25447,0,11025,0,0
+7,2024-08-18T22:00:00Z,55996,Koi wa Futago de Warikirenai,True,AIR,6.69,19525,,1748,149,19276,23,272,21837,9762,0,12075,0,0
+7,2024-08-18T22:00:00Z,56062,Naze Boku no Sekai wo Daremo Oboeteinai no ka?,True,AIR,6.76,34310,,2346,244,27304,25,235,30455,17155,0,13300,0,0
+7,2024-08-18T22:00:00Z,56063,NieR:Automata Ver1.1a Part 2,True,AIR,7.95,25587,,402,184,40616,7,325,46918,12793,0,34125,0,0
+7,2024-08-18T22:00:00Z,56189,Grendizer U,True,AIR,6.03,1994,,524,29,3476,4,87,1522,997,0,525,0,0
+7,2024-08-18T22:00:00Z,56348,Dungeon no Naka no Hito,True,AIR,6.70,13311,,1401,45,11040,20,159,18905,6655,0,12250,0,0
+7,2024-08-18T22:00:00Z,56449,Madougushi Dahliya wa Utsumukanai,True,AIR,6.81,21370,,1792,116,17081,26,259,24860,10685,0,14175,0,0
+7,2024-08-18T22:00:00Z,57058,"Ore wa Subete wo ""Parry"" suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Naritai",True,AIR,6.83,52425,,2603,235,23531,52,436,40737,26212,0,14525,0,0
+7,2024-08-18T22:00:00Z,57099,Na Nare Hana Nare,True,AIR,6.49,10264,,2068,47,11122,20,240,13707,5132,0,8575,0,0
+7,2024-08-18T22:00:00Z,57217,Katsute Mahou Shoujo to Aku wa Tekitai shiteita.,True,AIR,7.51,26482,,1383,193,24131,72,325,39666,13241,0,26425,0,0
+7,2024-08-18T22:00:00Z,57325,Ramen Akaneko,True,AIR,6.64,4616,,766,34,3755,15,147,13508,2308,0,11200,0,0
+7,2024-08-18T22:00:00Z,57380,Isekai Yururi Kikou: Kosodateshinagara Boukensha Shimasu,True,AIR,6.59,24285,,2263,175,14423,16,191,22467,12142,0,10325,0,0
+7,2024-08-18T22:00:00Z,57524,Make Heroine ga Oosugiru!,True,AIR,8.32,66899,,853,656,39096,132,746,74049,33449,0,40600,0,0
+7,2024-08-18T22:00:00Z,57567,Shy 2nd Season,True,AIR,6.98,9293,,405,47,10245,20,153,21796,4646,0,17150,0,0
+7,2024-08-18T22:00:00Z,57646,Mob kara Hajimaru Tansaku Eiyuutan,True,AIR,6.04,23169,,2635,97,13645,29,219,12284,11584,0,700,0,0
+7,2024-08-18T22:00:00Z,57810,Shoushimin Series,True,AIR,7.26,37808,,2792,274,33031,73,558,40954,18904,0,22050,0,0
+7,2024-08-18T22:00:00Z,57845,Elf-san wa Yaserarenai.,True,AIR,5.66,14934,,2515,125,13563,21,235,1517,7467,0,-5950,0,0
+7,2024-08-18T22:00:00Z,57876,Maougun Saikyou no Majutsushi wa Ningen datta,True,AIR,6.24,43467,,4484,289,24907,23,292,25933,21733,0,4200,0,0
+7,2024-08-18T22:00:00Z,57892,"Hazurewaku no ""Joutai Ijou Skill"" de Saikyou ni Natta Ore ga Subete wo Juurin suru made",True,AIR,6.27,58959,,3144,363,27281,9,548,34204,29479,0,4725,0,0
+7,2024-08-18T22:00:00Z,57945,Tasuuketsu,True,AIR,4.94,7640,,2616,26,4956,12,208,-14730,3820,0,-18550,0,0
+7,2024-08-18T22:00:00Z,57947,Mayonaka Punch,True,AIR,7.04,15524,,1340,65,14261,30,274,25962,7762,0,18200,0,0
+7,2024-08-18T22:00:00Z,58059,Tsue to Tsurugi no Wistoria,True,AIR,7.87,87509,,1951,548,38991,109,706,76479,43754,0,32725,0,0
+7,2024-08-18T22:00:00Z,58272,Boku no Tsuma wa Kanjou ga Nai,True,AIR,6.42,19408,,3210,135,15801,39,454,17054,9704,0,7350,0,0
+7,2024-08-18T22:00:00Z,58357,Tensui no Sakuna-hime,True,AIR,6.49,6539,,1234,17,5128,13,164,11844,3269,0,8575,0,0
+7,2024-08-18T22:00:00Z,58426,Shikanoko Nokonoko Koshitantan,True,AIR,7.52,104715,,8439,1060,53956,89,1043,78957,52357,0,26600,0,0
+7,2024-08-18T22:00:00Z,58488,Sengoku Youko: Senma Konton-hen,True,AIR,7.21,6069,,187,26,8251,24,121,24209,3034,0,21175,0,0
+8,2024-08-25T22:00:00Z,49785,Fairy Tail: 100-nen Quest,False,AIR,8.00,41889,,816,1445,82667,112,418,15608,10472,8400,0,-3264,0
+8,2024-08-25T22:00:00Z,49981,"Kimi to Boku no Saigo no Senjou, Aruiwa Sekai ga Hajimaru Seisen Season II",True,AIR,6.85,19818,,1172,481,52831,1,127,341,4954,75,0,-4688,0
+8,2024-08-25T22:00:00Z,52367,Isekai Shikkaku,True,AIR,7.04,59897,,3863,409,46490,111,506,7847,14974,8325,0,-15452,0
+8,2024-08-25T22:00:00Z,52481,Gimai Seikatsu,True,AIR,7.29,61702,,3370,844,52979,167,718,14470,15425,12525,0,-13480,0
+8,2024-08-25T22:00:00Z,52635,Kami no Tou: Ouji no Kikan,False,AIR,7.32,94952,,2550,966,87507,174,666,26588,23738,13050,0,-10200,0
+8,2024-08-25T22:00:00Z,53128,Atri: My Dear Moments,True,AIR,7.19,21048,,1952,250,29783,103,343,5179,5262,7725,0,-7808,0
+8,2024-08-25T22:00:00Z,53626,"Bye Bye, Earth",True,AIR,6.48,18512,,2754,76,16767,50,241,-2638,4628,3750,0,-11016,0
+8,2024-08-25T22:00:00Z,53802,2.5-jigen no Ririsa,True,AIR,7.17,39935,,2480,428,37722,85,505,6438,9983,6375,0,-9920,0
+8,2024-08-25T22:00:00Z,54284,VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta,True,AIR,7.02,24218,,2984,124,17530,82,410,268,6054,6150,0,-11936,0
+8,2024-08-25T22:00:00Z,54724,Nige Jouzu no Wakagimi,True,AIR,7.90,56328,,2085,308,34492,100,562,13242,14082,7500,0,-8340,0
+8,2024-08-25T22:00:00Z,54730,Kinnikuman: Kanpeki Chоujin Shiso-hen,True,AIR,6.59,1614,,293,24,4093,11,36,56,403,825,0,-1172,0
+8,2024-08-25T22:00:00Z,54744,Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san,False,AIR,7.95,157750,,3712,3351,89248,300,1634,47089,39437,22500,0,-14848,0
+8,2024-08-25T22:00:00Z,54835,Kono Sekai wa Fukanzen Sugiru,True,AIR,6.28,15353,,2609,37,11417,34,231,-4048,3838,2550,0,-10436,0
+8,2024-08-25T22:00:00Z,54855,Senpai wa Otokonoko,True,AIR,7.00,26339,,3043,248,25704,95,493,1537,6584,7125,0,-12172,0
+8,2024-08-25T22:00:00Z,54913,"Shinmai Ossan Boukensha, Saikyou Party ni Shinu hodo Kitaerarete Muteki ni Naru.",True,AIR,6.95,51172,,2066,174,17491,68,380,9629,12793,5100,0,-8264,0
+8,2024-08-25T22:00:00Z,54968,Giji Harem,True,AIR,7.58,59069,,4330,576,42516,161,660,9522,14767,12075,0,-17320,0
+8,2024-08-25T22:00:00Z,55749,Megami no Café Terrace 2nd Season,True,AIR,7.44,23348,,553,301,25076,86,310,10075,5837,6450,0,-2212,0
+8,2024-08-25T22:00:00Z,55844,Tasogare Out Focus,True,AIR,7.25,16149,,1295,267,17181,56,246,3057,4037,4200,0,-5180,0
+8,2024-08-25T22:00:00Z,55848,Isekai Suicide Squad,True,FIN,6.61,52765,,6782,513,66242,115,701,-5312,13191,8625,0,-27128,0
+8,2024-08-25T22:00:00Z,55996,Koi wa Futago de Warikirenai,True,AIR,6.67,20170,,1952,160,19674,54,303,1284,5042,4050,0,-7808,0
+8,2024-08-25T22:00:00Z,56062,Naze Boku no Sekai wo Daremo Oboeteinai no ka?,True,AIR,6.67,35730,,2753,253,27535,53,263,1895,8932,3975,0,-11012,0
+8,2024-08-25T22:00:00Z,56063,NieR:Automata Ver1.1a Part 2,True,AIR,7.95,26364,,442,191,41002,37,355,7598,6591,2775,0,-1768,0
+8,2024-08-25T22:00:00Z,56189,Grendizer U,True,AIR,6.01,2016,,550,30,3506,7,90,-1171,504,525,0,-2200,0
+8,2024-08-25T22:00:00Z,56348,Dungeon no Naka no Hito,True,AIR,6.69,13586,,1520,49,11202,40,179,316,3396,3000,0,-6080,0
+8,2024-08-25T22:00:00Z,56449,Madougushi Dahliya wa Utsumukanai,True,AIR,6.81,22065,,1932,118,17493,46,279,1238,5516,3450,0,-7728,0
+8,2024-08-25T22:00:00Z,57058,"Ore wa Subete wo ""Parry"" suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Naritai",True,AIR,6.83,54905,,2996,255,24464,104,488,9542,13726,7800,0,-11984,0
+8,2024-08-25T22:00:00Z,57099,Na Nare Hana Nare,True,AIR,6.46,10317,,2218,47,11287,41,261,-3218,2579,3075,0,-8872,0
+8,2024-08-25T22:00:00Z,57217,Katsute Mahou Shoujo to Aku wa Tekitai shiteita.,True,AIR,7.53,27708,,1492,218,25061,109,362,9134,6927,8175,0,-5968,0
+8,2024-08-25T22:00:00Z,57325,Ramen Akaneko,True,AIR,6.68,4762,,797,38,3851,34,166,552,1190,2550,0,-3188,0
+8,2024-08-25T22:00:00Z,57380,Isekai Yururi Kikou: Kosodateshinagara Boukensha Shimasu,True,AIR,6.57,25150,,2468,181,14564,29,204,-1410,6287,2175,0,-9872,0
+8,2024-08-25T22:00:00Z,57524,Make Heroine ga Oosugiru!,True,AIR,8.34,74183,,1011,800,42397,272,886,34901,18545,20400,0,-4044,0
+8,2024-08-25T22:00:00Z,57567,Shy 2nd Season,True,AIR,6.97,9463,,441,50,10349,40,173,3601,2365,3000,0,-1764,0
+8,2024-08-25T22:00:00Z,57646,Mob kara Hajimaru Tansaku Eiyuutan,True,AIR,5.99,23804,,2917,98,13774,56,246,-1517,5951,4200,0,-11668,0
+8,2024-08-25T22:00:00Z,57810,Shoushimin Series,True,AIR,7.26,38543,,3136,280,34029,133,618,7066,9635,9975,0,-12544,0
+8,2024-08-25T22:00:00Z,57845,Elf-san wa Yaserarenai.,True,AIR,5.63,15160,,2737,127,13717,44,258,-3858,3790,3300,0,-10948,0
+8,2024-08-25T22:00:00Z,57876,Maougun Saikyou no Majutsushi wa Ningen datta,True,AIR,6.22,44637,,4864,295,25210,46,315,-4847,11159,3450,0,-19456,0
+8,2024-08-25T22:00:00Z,57892,"Hazurewaku no ""Joutai Ijou Skill"" de Saikyou ni Natta Ore ga Subete wo Juurin suru made",True,AIR,6.26,61598,,3453,386,27824,60,599,6087,15399,4500,0,-13812,0
+8,2024-08-25T22:00:00Z,57945,Tasuuketsu,True,AIR,4.91,7657,,2800,26,5103,27,223,-7261,1914,2025,0,-11200,0
+8,2024-08-25T22:00:00Z,57947,Mayonaka Punch,True,AIR,7.02,15979,,1484,74,14625,59,303,2483,3994,4425,0,-5936,0
+8,2024-08-25T22:00:00Z,58059,Tsue to Tsurugi no Wistoria,True,AIR,7.84,92733,,2299,598,40527,228,825,31087,23183,17100,0,-9196,0
+8,2024-08-25T22:00:00Z,58272,Boku no Tsuma wa Kanjou ga Nai,True,AIR,6.42,19787,,3409,139,16078,83,498,-2465,4946,6225,0,-13636,0
+8,2024-08-25T22:00:00Z,58357,Tensui no Sakuna-hime,True,AIR,6.49,6618,,1312,17,5202,36,187,-894,1654,2700,0,-5248,0
+8,2024-08-25T22:00:00Z,58426,Shikanoko Nokonoko Koshitantan,True,AIR,7.46,107350,,9645,1129,55255,158,1112,107,26837,11850,0,-38580,0
+8,2024-08-25T22:00:00Z,58488,Sengoku Youko: Senma Konton-hen,True,AIR,7.21,6284,,210,28,8310,55,152,4856,1571,4125,0,-840,0
+9,2024-09-01T22:00:00Z,49785,Fairy Tail: 100-nen Quest,False,AIR,7.98,45626,,935,1471,83632,54,472,44878,22813,0,0,0,22065
+9,2024-09-01T22:00:00Z,49981,"Kimi to Boku no Saigo no Senjou, Aruiwa Sekai ga Hajimaru Seisen Season II",True,AIR,6.84,22268,,1339,490,54191,4,131,18484,11134,0,0,0,7350
+9,2024-09-01T22:00:00Z,52367,Isekai Shikkaku,True,AIR,7.06,69979,,4540,447,49928,85,591,41694,34989,0,0,0,6705
+9,2024-09-01T22:00:00Z,52481,Gimai Seikatsu,True,AIR,7.29,67924,,3900,873,55498,97,815,47057,33962,0,0,0,13095
+9,2024-09-01T22:00:00Z,52635,Kami no Tou: Ouji no Kikan,False,AIR,7.19,104597,,3599,1009,89265,72,738,67433,52298,0,0,0,15135
+9,2024-09-01T22:00:00Z,53128,Atri: My Dear Moments,True,AIR,7.17,22732,,2216,259,31171,72,415,15251,11366,0,0,0,3885
+9,2024-09-01T22:00:00Z,53626,"Bye Bye, Earth",True,AIR,6.43,21941,,3300,82,18591,23,264,12200,10970,0,0,0,1230
+9,2024-09-01T22:00:00Z,53802,2.5-jigen no Ririsa,True,AIR,7.14,44888,,2871,453,40554,39,544,29239,22444,0,0,0,6795
+9,2024-09-01T22:00:00Z,54284,VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta,True,AIR,7.01,26120,,3387,135,18850,38,448,15085,13060,0,0,0,2025
+9,2024-09-01T22:00:00Z,54724,Nige Jouzu no Wakagimi,True,AIR,7.89,62186,,2424,340,38328,76,638,36193,31093,0,0,0,5100
+9,2024-09-01T22:00:00Z,54730,Kinnikuman: Kanpeki Chоujin Shiso-hen,True,AIR,6.62,1731,,329,24,4192,5,41,1225,865,0,0,0,360
+9,2024-09-01T22:00:00Z,54744,Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san,False,AIR,7.91,172945,,4364,3509,92704,176,1810,139107,86472,0,0,0,52635
+9,2024-09-01T22:00:00Z,54835,Kono Sekai wa Fukanzen Sugiru,True,AIR,6.26,17654,,3000,40,12531,21,252,9427,8827,0,0,0,600
+9,2024-09-01T22:00:00Z,54855,Senpai wa Otokonoko,True,AIR,7.01,27750,,3377,259,26774,48,541,17760,13875,0,0,0,3885
+9,2024-09-01T22:00:00Z,54913,"Shinmai Ossan Boukensha, Saikyou Party ni Shinu hodo Kitaerarete Muteki ni Naru.",True,AIR,6.95,60652,,2392,193,19872,46,426,33221,30326,0,0,0,2895
+9,2024-09-01T22:00:00Z,54968,Giji Harem,True,AIR,7.58,64631,,4793,603,45572,63,723,41360,32315,0,0,0,9045
+9,2024-09-01T22:00:00Z,55749,Megami no Café Terrace 2nd Season,True,AIR,7.43,25602,,640,306,25922,32,342,17391,12801,0,0,0,4590
+9,2024-09-01T22:00:00Z,55844,Tasogare Out Focus,True,AIR,7.26,16885,,1414,281,17649,18,264,12657,8442,0,0,0,4215
+9,2024-09-01T22:00:00Z,55848,Isekai Suicide Squad,True,FIN,6.60,57078,,7601,527,67711,8,709,36444,28539,0,0,0,7905
+9,2024-09-01T22:00:00Z,55996,Koi wa Futago de Warikirenai,True,AIR,6.63,22152,,2227,170,20983,34,337,13626,11076,0,0,0,2550
+9,2024-09-01T22:00:00Z,56062,Naze Boku no Sekai wo Daremo Oboeteinai no ka?,True,AIR,6.61,43703,,3468,268,30468,46,309,25871,21851,0,0,0,4020
+9,2024-09-01T22:00:00Z,56063,NieR:Automata Ver1.1a Part 2,True,AIR,7.94,27941,,507,202,42184,49,404,17000,13970,0,0,0,3030
+9,2024-09-01T22:00:00Z,56189,Grendizer U,True,AIR,5.98,2154,,599,30,3641,6,96,1527,1077,0,0,0,450
+9,2024-09-01T22:00:00Z,56348,Dungeon no Naka no Hito,True,AIR,6.69,15124,,1661,52,11945,20,199,8342,7562,0,0,0,780
+9,2024-09-01T22:00:00Z,56449,Madougushi Dahliya wa Utsumukanai,True,AIR,6.81,25169,,2178,121,18773,18,297,14399,12584,0,0,0,1815
+9,2024-09-01T22:00:00Z,57058,"Ore wa Subete wo ""Parry"" suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Naritai",True,AIR,6.81,67005,,3703,283,28077,73,561,37747,33502,0,0,0,4245
+9,2024-09-01T22:00:00Z,57099,Na Nare Hana Nare,True,AIR,6.44,10687,,2408,51,11781,25,286,6108,5343,0,0,0,765
+9,2024-09-01T22:00:00Z,57217,Katsute Mahou Shoujo to Aku wa Tekitai shiteita.,True,AIR,7.52,30751,,1735,230,26958,47,409,18825,15375,0,0,0,3450
+9,2024-09-01T22:00:00Z,57325,Ramen Akaneko,True,AIR,6.71,5120,,838,41,4072,14,180,3175,2560,0,0,0,615
+9,2024-09-01T22:00:00Z,57380,Isekai Yururi Kikou: Kosodateshinagara Boukensha Shimasu,True,AIR,6.56,30142,,2868,188,16274,20,224,17891,15071,0,0,0,2820
+9,2024-09-01T22:00:00Z,57524,Make Heroine ga Oosugiru!,True,AIR,8.34,84379,,1216,907,46857,123,1009,55794,42189,0,0,0,13605
+9,2024-09-01T22:00:00Z,57567,Shy 2nd Season,True,AIR,6.96,10123,,516,51,10977,24,197,5826,5061,0,0,0,765
+9,2024-09-01T22:00:00Z,57646,Mob kara Hajimaru Tansaku Eiyuutan,True,AIR,5.92,28313,,3460,105,15545,34,280,15731,14156,0,0,0,1575
+9,2024-09-01T22:00:00Z,57810,Shoushimin Series,True,AIR,7.25,40670,,3536,298,35713,67,685,24805,20335,0,0,0,4470
+9,2024-09-01T22:00:00Z,57845,Elf-san wa Yaserarenai.,True,AIR,5.61,16734,,3016,128,14611,20,278,10287,8367,0,0,0,1920
+9,2024-09-01T22:00:00Z,57876,Maougun Saikyou no Majutsushi wa Ningen datta,True,AIR,6.20,52503,,5557,307,27889,45,360,30856,26251,0,0,0,4605
+9,2024-09-01T22:00:00Z,57892,"Hazurewaku no ""Joutai Ijou Skill"" de Saikyou ni Natta Ore ga Subete wo Juurin suru made",True,AIR,6.27,73531,,3992,424,31015,47,646,43125,36765,0,0,0,6360
+9,2024-09-01T22:00:00Z,57945,Tasuuketsu,True,AIR,4.88,8266,,3087,28,5671,6,229,4553,4133,0,0,0,420
+9,2024-09-01T22:00:00Z,57947,Mayonaka Punch,True,AIR,7.03,17287,,1666,82,15802,38,341,9873,8643,0,0,0,1230
+9,2024-09-01T22:00:00Z,58059,Tsue to Tsurugi no Wistoria,True,AIR,7.83,108239,,2654,673,44854,110,935,64214,54119,0,0,0,10095
+9,2024-09-01T22:00:00Z,58272,Boku no Tsuma wa Kanjou ga Nai,True,AIR,6.43,21681,,3715,150,17148,42,540,13090,10840,0,0,0,2250
+9,2024-09-01T22:00:00Z,58357,Tensui no Sakuna-hime,True,AIR,6.50,7090,,1416,21,5564,13,200,3860,3545,0,0,0,315
+9,2024-09-01T22:00:00Z,58426,Shikanoko Nokonoko Koshitantan,True,AIR,7.41,114016,,11197,1180,58142,100,1212,74708,57008,0,0,0,17700
+9,2024-09-01T22:00:00Z,58488,Sengoku Youko: Senma Konton-hen,True,AIR,7.20,7037,,266,34,8803,23,175,4028,3518,0,0,0,510
+10,2024-09-08T22:01:00Z,49785,Fairy Tail: 100-nen Quest,False,AIR,7.96,46824,,1022,1487,83762,101,519,53581,11706,7575,34300,0,0
+10,2024-09-08T22:01:00Z,49981,"Kimi to Boku no Saigo no Senjou, Aruiwa Sekai ga Hajimaru Seisen Season II",True,AIR,6.83,22574,,1439,493,54351,4,131,20468,5643,300,14525,0,0
+10,2024-09-08T22:01:00Z,52367,Isekai Shikkaku,True,AIR,7.07,72555,,4934,462,50766,141,647,47438,18138,10575,18725,0,0
+10,2024-09-08T22:01:00Z,52481,Gimai Seikatsu,True,AIR,7.29,70159,,4260,901,56209,155,873,51739,17539,11625,22575,0,0
+10,2024-09-08T22:01:00Z,52635,Kami no Tou: Ouji no Kikan,False,AIR,7.11,107315,,4375,1041,89515,121,787,55328,26828,9075,19425,0,0
+10,2024-09-08T22:01:00Z,53128,Atri: My Dear Moments,True,AIR,7.16,23172,,2377,264,31619,133,476,36068,5793,9975,20300,0,0
+10,2024-09-08T22:01:00Z,53626,"Bye Bye, Earth",True,AIR,6.37,22382,,3598,87,18907,53,294,16045,5595,3975,6475,0,0
+10,2024-09-08T22:01:00Z,53802,2.5-jigen no Ririsa,True,AIR,7.12,45977,,3155,462,41387,87,592,37619,11494,6525,19600,0,0
+10,2024-09-08T22:01:00Z,54284,VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta,True,AIR,6.99,26631,,3645,136,19170,72,482,29382,6657,5400,17325,0,0
+10,2024-09-08T22:01:00Z,54724,Nige Jouzu no Wakagimi,True,AIR,7.91,65278,,2624,390,41036,112,674,58144,16319,8400,33425,0,0
+10,2024-09-08T22:01:00Z,54730,Kinnikuman: Kanpeki Chоujin Shiso-hen,True,AIR,6.63,1772,,345,25,4222,12,48,12368,443,900,11025,0,0
+10,2024-09-08T22:01:00Z,54744,Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san,False,AIR,7.89,179702,,4871,3650,93712,307,1941,101025,44925,23025,33075,0,0
+10,2024-09-08T22:01:00Z,54835,Kono Sekai wa Fukanzen Sugiru,True,AIR,6.25,18017,,3190,40,12699,46,277,12329,4504,3450,4375,0,0
+10,2024-09-08T22:01:00Z,54855,Senpai wa Otokonoko,True,AIR,7.00,28133,,3580,267,27098,107,600,32558,7033,8025,17500,0,0
+10,2024-09-08T22:01:00Z,54913,"Shinmai Ossan Boukensha, Saikyou Party ni Shinu hodo Kitaerarete Muteki ni Naru.",True,AIR,6.96,63227,,2553,211,20512,88,468,39206,15806,6600,16800,0,0
+10,2024-09-08T22:01:00Z,54968,Giji Harem,True,AIR,7.57,66418,,5128,639,46558,117,777,52854,16604,8775,27475,0,0
+10,2024-09-08T22:01:00Z,55749,Megami no Café Terrace 2nd Season,True,AIR,7.42,26252,,695,312,26044,78,388,37263,6563,5850,24850,0,0
+10,2024-09-08T22:01:00Z,55844,Tasogare Out Focus,True,AIR,7.26,17312,,1508,298,17857,41,287,29453,4328,3075,22050,0,0
+10,2024-09-08T22:01:00Z,55848,Isekai Suicide Squad,True,FIN,6.59,58132,,8138,542,67773,17,718,26133,14533,1275,10325,0,0
+10,2024-09-08T22:01:00Z,55996,Koi wa Futago de Warikirenai,True,AIR,6.59,22649,,2419,174,21386,60,363,20487,5662,4500,10325,0,0
+10,2024-09-08T22:01:00Z,56062,Naze Boku no Sekai wo Daremo Oboeteinai no ka?,True,AIR,6.56,45204,,3872,280,30864,71,334,26426,11301,5325,9800,0,0
+10,2024-09-08T22:01:00Z,56063,NieR:Automata Ver1.1a Part 2,True,AIR,7.95,28598,,559,213,42632,101,456,48849,7149,7575,34125,0,0
+10,2024-09-08T22:01:00Z,56189,Grendizer U,True,AIR,5.96,2183,,620,30,3650,10,100,595,545,750,-700,0,0
+10,2024-09-08T22:01:00Z,56348,Dungeon no Naka no Hito,True,AIR,6.70,15482,,1738,52,12103,46,225,19570,3870,3450,12250,0,0
+10,2024-09-08T22:01:00Z,56449,Madougushi Dahliya wa Utsumukanai,True,AIR,6.80,25874,,2344,124,19104,40,319,23468,6468,3000,14000,0,0
+10,2024-09-08T22:01:00Z,57058,"Ore wa Subete wo ""Parry"" suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Naritai",True,AIR,6.80,69746,,4023,308,28840,110,598,39686,17436,8250,14000,0,0
+10,2024-09-08T22:01:00Z,57099,Na Nare Hana Nare,True,AIR,6.43,10794,,2522,55,12106,42,303,13373,2698,3150,7525,0,0
+10,2024-09-08T22:01:00Z,57217,Katsute Mahou Shoujo to Aku wa Tekitai shiteita.,True,AIR,7.53,31751,,1844,241,27597,87,449,41237,7937,6525,26775,0,0
+10,2024-09-08T22:01:00Z,57325,Ramen Akaneko,True,AIR,6.73,5270,,864,42,4175,31,197,16417,1317,2325,12775,0,0
+10,2024-09-08T22:01:00Z,57380,Isekai Yururi Kikou: Kosodateshinagara Boukensha Shimasu,True,AIR,6.55,31184,,3074,193,16442,48,252,21021,7796,3600,9625,0,0
+10,2024-09-08T22:01:00Z,57524,Make Heroine ga Oosugiru!,True,AIR,8.34,89669,,1379,999,49191,250,1136,82117,22417,18750,40950,0,0
+10,2024-09-08T22:01:00Z,57567,Shy 2nd Season,True,AIR,6.94,10306,,560,56,11123,50,223,22776,2576,3750,16450,0,0
+10,2024-09-08T22:01:00Z,57646,Mob kara Hajimaru Tansaku Eiyuutan,True,AIR,5.88,29139,,3728,108,15802,61,307,9759,7284,4575,-2100,0,0
+10,2024-09-08T22:01:00Z,57810,Shoushimin Series,True,AIR,7.25,41297,,3804,320,36443,138,756,42549,10324,10350,21875,0,0
+10,2024-09-08T22:01:00Z,57845,Elf-san wa Yaserarenai.,True,AIR,5.58,16950,,3218,135,14797,41,299,-38,4237,3075,-7350,0,0
+10,2024-09-08T22:01:00Z,57876,Maougun Saikyou no Majutsushi wa Ningen datta,True,AIR,6.19,54159,,5923,319,28337,69,384,22039,13539,5175,3325,0,0
+10,2024-09-08T22:01:00Z,57892,"Hazurewaku no ""Joutai Ijou Skill"" de Saikyou ni Natta Ore ga Subete wo Juurin suru made",True,AIR,6.28,76531,,4311,449,31636,87,686,30557,19132,6525,4900,0,0
+10,2024-09-08T22:01:00Z,57945,Tasuuketsu,True,AIR,4.87,8351,,3237,28,5774,15,238,-16563,2087,1125,-19775,0,0
+10,2024-09-08T22:01:00Z,57947,Mayonaka Punch,True,AIR,7.04,17728,,1776,91,16376,69,372,27807,4432,5175,18200,0,0
+10,2024-09-08T22:01:00Z,58059,Tsue to Tsurugi no Wistoria,True,AIR,7.81,113655,,2961,718,46340,183,1008,73813,28413,13725,31675,0,0
+10,2024-09-08T22:01:00Z,58272,Boku no Tsuma wa Kanjou ga Nai,True,AIR,6.42,22088,,3910,156,17388,88,586,19472,5522,6600,7350,0,0
+10,2024-09-08T22:01:00Z,58357,Tensui no Sakuna-hime,True,AIR,6.49,7169,,1474,23,5652,24,211,12167,1792,1800,8575,0,0
+10,2024-09-08T22:01:00Z,58426,Shikanoko Nokonoko Koshitantan,True,AIR,7.36,116012,,12390,1213,59130,177,1289,66078,29003,13275,23800,0,0
+10,2024-09-08T22:01:00Z,58488,Sengoku Youko: Senma Konton-hen,True,AIR,7.19,7231,,289,36,8897,38,190,25482,1807,2850,20825,0,0
+11,2024-09-15T22:01:00Z,49785,Fairy Tail: 100-nen Quest,False,AIR,7.95,47817,,1112,1503,83832,41,560,19460,23908,0,0,-4448,0
+11,2024-09-15T22:01:00Z,49981,"Kimi to Boku no Saigo no Senjou, Aruiwa Sekai ga Hajimaru Seisen Season II",True,AIR,6.82,22767,,1552,499,54458,0,131,5175,11383,0,0,-6208,0
+11,2024-09-15T22:01:00Z,52367,Isekai Shikkaku,True,AIR,7.07,74875,,5380,482,51614,38,685,15917,37437,0,0,-21520,0
+11,2024-09-15T22:01:00Z,52481,Gimai Seikatsu,True,AIR,7.28,72012,,4569,920,56729,81,954,17730,36006,0,0,-18276,0
+11,2024-09-15T22:01:00Z,52635,Kami no Tou: Ouji no Kikan,False,AIR,7.04,109639,,5084,1074,89710,62,849,34483,54819,0,0,-20336,0
+11,2024-09-15T22:01:00Z,53128,Atri: My Dear Moments,True,AIR,7.17,23564,,2564,271,31999,61,537,1526,11782,0,0,-10256,0
+11,2024-09-15T22:01:00Z,53626,"Bye Bye, Earth",True,FIN,6.22,23259,,3941,94,19033,49,343,-4135,11629,0,0,-15764,0
+11,2024-09-15T22:01:00Z,53802,2.5-jigen no Ririsa,True,AIR,7.11,46915,,3390,476,42121,42,634,9897,23457,0,0,-13560,0
+11,2024-09-15T22:01:00Z,54284,VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta,True,AIR,6.96,26962,,3931,142,19470,32,514,-2243,13481,0,0,-15724,0
+11,2024-09-15T22:01:00Z,54724,Nige Jouzu no Wakagimi,True,AIR,7.92,67749,,2840,415,42643,48,722,22514,33874,0,0,-11360,0
+11,2024-09-15T22:01:00Z,54730,Kinnikuman: Kanpeki Chоujin Shiso-hen,True,AIR,6.71,1817,,357,25,4267,10,58,-520,908,0,0,-1428,0
+11,2024-09-15T22:01:00Z,54744,Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san,False,AIR,7.87,185842,,5329,3782,94307,151,2092,71605,92921,0,0,-21316,0
+11,2024-09-15T22:01:00Z,54835,Kono Sekai wa Fukanzen Sugiru,True,AIR,6.24,18357,,3405,43,12812,31,308,-4442,9178,0,0,-13620,0
+11,2024-09-15T22:01:00Z,54855,Senpai wa Otokonoko,True,AIR,7.00,28444,,3807,277,27422,28,628,-1006,14222,0,0,-15228,0
+11,2024-09-15T22:01:00Z,54913,"Shinmai Ossan Boukensha, Saikyou Party ni Shinu hodo Kitaerarete Muteki ni Naru.",True,AIR,7.00,65840,,2710,237,21131,72,540,22080,32920,0,0,-10840,0
+11,2024-09-15T22:01:00Z,54968,Giji Harem,True,AIR,7.56,67953,,5476,664,47478,49,826,12072,33976,0,0,-21904,0
+11,2024-09-15T22:01:00Z,55749,Megami no Café Terrace 2nd Season,True,AIR,7.41,26903,,746,313,26140,39,427,10467,13451,0,0,-2984,0
+11,2024-09-15T22:01:00Z,55844,Tasogare Out Focus,True,AIR,7.26,17760,,1590,308,18051,11,298,2520,8880,0,0,-6360,0
+11,2024-09-15T22:01:00Z,55848,Isekai Suicide Squad,True,FIN,6.58,59029,,8625,549,67775,6,724,-4986,29514,0,0,-34500,0
+11,2024-09-15T22:01:00Z,55996,Koi wa Futago de Warikirenai,True,AIR,6.56,23031,,2604,178,21657,20,383,1099,11515,0,0,-10416,0
+11,2024-09-15T22:01:00Z,56062,Naze Boku no Sekai wo Daremo Oboeteinai no ka?,True,AIR,6.51,46587,,4291,287,31229,15,349,6129,23293,0,0,-17164,0
+11,2024-09-15T22:01:00Z,56063,NieR:Automata Ver1.1a Part 2,True,AIR,7.95,29271,,608,222,42968,45,501,12203,14635,0,0,-2432,0
+11,2024-09-15T22:01:00Z,56189,Grendizer U,True,AIR,5.93,2221,,640,32,3673,13,113,-1450,1110,0,0,-2560,0
+11,2024-09-15T22:01:00Z,56348,Dungeon no Naka no Hito,True,AIR,6.70,15778,,1838,57,12288,19,244,537,7889,0,0,-7352,0
+11,2024-09-15T22:01:00Z,56449,Madougushi Dahliya wa Utsumukanai,True,AIR,6.78,26597,,2499,128,19422,18,337,3302,13298,0,0,-9996,0
+11,2024-09-15T22:01:00Z,57058,"Ore wa Subete wo ""Parry"" suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Naritai",True,AIR,6.80,72361,,4299,334,29471,39,637,18984,36180,0,0,-17196,0
+11,2024-09-15T22:01:00Z,57099,Na Nare Hana Nare,True,AIR,6.41,10835,,2637,61,12261,18,321,-5131,5417,0,0,-10548,0
+11,2024-09-15T22:01:00Z,57217,Katsute Mahou Shoujo to Aku wa Tekitai shiteita.,True,AIR,7.52,32612,,1994,247,28140,33,482,8330,16306,0,0,-7976,0
+11,2024-09-15T22:01:00Z,57325,Ramen Akaneko,True,AIR,6.77,5399,,892,43,4255,16,213,-869,2699,0,0,-3568,0
+11,2024-09-15T22:01:00Z,57380,Isekai Yururi Kikou: Kosodateshinagara Boukensha Shimasu,True,FIN,6.73,33100,,3269,209,16452,27,279,3474,16550,0,0,-13076,0
+11,2024-09-15T22:01:00Z,57524,Make Heroine ga Oosugiru!,True,AIR,8.34,94587,,1550,1120,51516,89,1225,41093,47293,0,0,-6200,0
+11,2024-09-15T22:01:00Z,57567,Shy 2nd Season,True,AIR,6.92,10473,,598,56,11256,21,244,2844,5236,0,0,-2392,0
+11,2024-09-15T22:01:00Z,57646,Mob kara Hajimaru Tansaku Eiyuutan,True,FIN,5.89,32379,,4014,116,15786,42,349,133,16189,0,0,-16056,0
+11,2024-09-15T22:01:00Z,57810,Shoushimin Series,True,FIN,7.31,42942,,4087,347,37065,102,858,5123,21471,0,0,-16348,0
+11,2024-09-15T22:01:00Z,57845,Elf-san wa Yaserarenai.,True,AIR,5.56,17190,,3386,140,14918,22,321,-4949,8595,0,0,-13544,0
+11,2024-09-15T22:01:00Z,57876,Maougun Saikyou no Majutsushi wa Ningen datta,True,FIN,6.41,60781,,6373,338,27884,64,448,4898,30390,0,0,-25492,0
+11,2024-09-15T22:01:00Z,57892,"Hazurewaku no ""Joutai Ijou Skill"" de Saikyou ni Natta Ore ga Subete wo Juurin suru made",True,AIR,6.27,79274,,4643,463,32178,52,738,21065,39637,0,0,-18572,0
+11,2024-09-15T22:01:00Z,57945,Tasuuketsu,True,AIR,4.84,8402,,3405,28,5877,7,245,-9419,4201,0,0,-13620,0
+11,2024-09-15T22:01:00Z,57947,Mayonaka Punch,True,AIR,7.06,18117,,1905,102,16755,39,411,1438,9058,0,0,-7620,0
+11,2024-09-15T22:01:00Z,58059,Tsue to Tsurugi no Wistoria,True,AIR,7.81,118467,,3237,756,47652,86,1094,46285,59233,0,0,-12948,0
+11,2024-09-15T22:01:00Z,58272,Boku no Tsuma wa Kanjou ga Nai,True,FIN,6.84,23593,,4078,167,17424,48,634,-4516,11796,0,0,-16312,0
+11,2024-09-15T22:01:00Z,58357,Tensui no Sakuna-hime,True,AIR,6.49,7269,,1534,23,5710,13,224,-2502,3634,0,0,-6136,0
+11,2024-09-15T22:01:00Z,58426,Shikanoko Nokonoko Koshitantan,True,AIR,7.32,117611,,13550,1251,60009,90,1379,4605,58805,0,0,-54200,0
+11,2024-09-15T22:01:00Z,58488,Sengoku Youko: Senma Konton-hen,True,AIR,7.19,7425,,323,37,9014,18,208,2420,3712,0,0,-1292,0
+12,2024-09-22T22:01:00Z,49785,Fairy Tail: 100-nen Quest,False,AIR,7.93,48748,,1206,1503,83814,83,602,40957,12187,6225,0,0,22545
+12,2024-09-22T22:01:00Z,49981,"Kimi to Boku no Saigo no Senjou, Aruiwa Sekai ga Hajimaru Seisen Season II",True,AIR,6.81,22760,,1715,466,54577,0,131,12680,5690,0,0,0,6990
+12,2024-09-22T22:01:00Z,52367,Isekai Shikkaku,True,AIR,7.09,77696,,5904,511,52135,100,747,34589,19424,7500,0,0,7665
+12,2024-09-22T22:01:00Z,52481,Gimai Seikatsu,True,FIN,7.42,79406,,5035,1036,56260,220,1093,51891,19851,16500,0,0,15540
+12,2024-09-22T22:01:00Z,52635,Kami no Tou: Ouji no Kikan,False,AIR,6.96,111742,,6036,1088,89584,137,924,54530,27935,10275,0,0,16320
+12,2024-09-22T22:01:00Z,53128,Atri: My Dear Moments,True,AIR,7.17,23955,,2811,267,32400,111,587,18318,5988,8325,0,0,4005
+12,2024-09-22T22:01:00Z,53626,"Bye Bye, Earth",True,FIN,6.17,24084,,4373,97,18973,56,350,11676,6021,4200,0,0,1455
+12,2024-09-22T22:01:00Z,53802,2.5-jigen no Ririsa,True,AIR,7.10,48027,,3782,488,42762,97,689,26601,12006,7275,0,0,7320
+12,2024-09-22T22:01:00Z,54284,VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta,True,FIN,7.16,27685,,4281,147,19688,68,550,14226,6921,5100,0,0,2205
+12,2024-09-22T22:01:00Z,54724,Nige Jouzu no Wakagimi,True,AIR,7.91,70421,,3117,445,44167,95,769,31405,17605,7125,0,0,6675
+12,2024-09-22T22:01:00Z,54730,Kinnikuman: Kanpeki Chоujin Shiso-hen,True,FIN,6.89,1882,,380,24,4290,19,67,2255,470,1425,0,0,360
+12,2024-09-22T22:01:00Z,54744,Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san,False,FIN,7.75,207263,,5851,3970,91146,386,2327,140315,51815,28950,0,0,59550
+12,2024-09-22T22:01:00Z,54835,Kono Sekai wa Fukanzen Sugiru,True,AIR,6.23,18824,,3680,43,12922,54,331,9401,4706,4050,0,0,645
+12,2024-09-22T22:01:00Z,54855,Senpai wa Otokonoko,True,AIR,6.99,28711,,4164,284,27675,64,664,16237,7177,4800,0,0,4260
+12,2024-09-22T22:01:00Z,54913,"Shinmai Ossan Boukensha, Saikyou Party ni Shinu hodo Kitaerarete Muteki ni Naru.",True,AIR,7.04,68904,,2895,254,21642,112,580,29436,17226,8400,0,0,3810
+12,2024-09-22T22:01:00Z,54968,Giji Harem,True,FIN,7.88,74019,,5943,806,47769,164,941,42894,18504,12300,0,0,12090
+12,2024-09-22T22:01:00Z,55749,Megami no Café Terrace 2nd Season,True,FIN,7.36,29928,,824,308,25617,115,503,20727,7482,8625,0,0,4620
+12,2024-09-22T22:01:00Z,55844,Tasogare Out Focus,True,FIN,7.54,18701,,1722,327,18062,35,322,12205,4675,2625,0,0,4905
+12,2024-09-22T22:01:00Z,55848,Isekai Suicide Squad,True,FIN,6.56,59600,,9290,547,67619,7,725,23630,14900,525,0,0,8205
+12,2024-09-22T22:01:00Z,55996,Koi wa Futago de Warikirenai,True,AIR,6.51,23499,,2890,183,21915,53,416,12594,5874,3975,0,0,2745
+12,2024-09-22T22:01:00Z,56062,Naze Boku no Sekai wo Daremo Oboeteinai no ka?,True,AIR,6.46,47850,,4854,279,31383,32,366,18547,11962,2400,0,0,4185
+12,2024-09-22T22:01:00Z,56063,NieR:Automata Ver1.1a Part 2,True,AIR,7.96,29975,,650,234,43336,106,562,18953,7493,7950,0,0,3510
+12,2024-09-22T22:01:00Z,56189,Grendizer U,True,AIR,5.93,2246,,663,31,3701,23,123,2751,561,1725,0,0,465
+12,2024-09-22T22:01:00Z,56348,Dungeon no Naka no Hito,True,AIR,6.72,16191,,1961,60,12510,43,268,8172,4047,3225,0,0,900
+12,2024-09-22T22:01:00Z,56449,Madougushi Dahliya wa Utsumukanai,True,FIN,6.84,29507,,2745,132,19453,58,377,13706,7376,4350,0,0,1980
+12,2024-09-22T22:01:00Z,57058,"Ore wa Subete wo ""Parry"" suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Naritai",True,FIN,6.92,84890,,4707,390,28798,130,728,36822,21222,9750,0,0,5850
+12,2024-09-22T22:01:00Z,57099,Na Nare Hana Nare,True,FIN,6.51,11020,,2794,64,12365,54,357,7765,2755,4050,0,0,960
+12,2024-09-22T22:01:00Z,57217,Katsute Mahou Shoujo to Aku wa Tekitai shiteita.,True,AIR,7.52,33684,,2159,260,28735,68,517,17421,8421,5100,0,0,3900
+12,2024-09-22T22:01:00Z,57325,Ramen Akaneko,True,FIN,7.30,5928,,933,50,4326,47,244,5757,1482,3525,0,0,750
+12,2024-09-22T22:01:00Z,57380,Isekai Yururi Kikou: Kosodateshinagara Boukensha Shimasu,True,FIN,6.68,38678,,3573,219,15753,51,303,16779,9669,3825,0,0,3285
+12,2024-09-22T22:01:00Z,57524,Make Heroine ga Oosugiru!,True,AIR,8.34,100170,,1728,1264,53667,254,1390,63052,25042,19050,0,0,18960
+12,2024-09-22T22:01:00Z,57567,Shy 2nd Season,True,AIR,6.91,10639,,659,58,11358,41,264,6604,2659,3075,0,0,870
+12,2024-09-22T22:01:00Z,57646,Mob kara Hajimaru Tansaku Eiyuutan,True,FIN,5.85,35444,,4429,121,15520,64,371,15476,8861,4800,0,0,1815
+12,2024-09-22T22:01:00Z,57810,Shoushimin Series,True,FIN,7.32,45098,,4497,366,37439,140,896,27264,11274,10500,0,0,5490
+12,2024-09-22T22:01:00Z,57845,Elf-san wa Yaserarenai.,True,FIN,5.66,17998,,3666,145,14972,53,352,10649,4499,3975,0,0,2175
+12,2024-09-22T22:01:00Z,57876,Maougun Saikyou no Majutsushi wa Ningen datta,True,FIN,6.42,65116,,6855,334,27374,72,456,26689,16279,5400,0,0,5010
+12,2024-09-22T22:01:00Z,57892,"Hazurewaku no ""Joutai Ijou Skill"" de Saikyou ni Natta Ore ga Subete wo Juurin suru made",True,AIR,6.26,82382,,5025,467,32450,114,800,36150,20595,8550,0,0,7005
+12,2024-09-22T22:01:00Z,57945,Tasuuketsu,True,AIR,4.81,8368,,3653,30,5976,18,256,3892,2092,1350,0,0,450
+12,2024-09-22T22:01:00Z,57947,Mayonaka Punch,True,AIR,7.07,18534,,2059,110,17116,78,450,12133,4633,5850,0,0,1650
+12,2024-09-22T22:01:00Z,58059,Tsue to Tsurugi no Wistoria,True,AIR,7.84,124130,,3546,819,48732,199,1207,58242,31032,14925,0,0,12285
+12,2024-09-22T22:01:00Z,58272,Boku no Tsuma wa Kanjou ga Nai,True,FIN,6.83,25157,,4381,187,17335,73,659,14569,6289,5475,0,0,2805
+12,2024-09-22T22:01:00Z,58357,Tensui no Sakuna-hime,True,AIR,6.49,7367,,1611,24,5772,37,248,4976,1841,2775,0,0,360
+12,2024-09-22T22:01:00Z,58426,Shikanoko Nokonoko Koshitantan,True,FIN,7.19,122708,,15341,1310,59621,232,1521,67727,30677,17400,0,0,19650
+12,2024-09-22T22:01:00Z,58488,Sengoku Youko: Senma Konton-hen,True,AIR,7.19,7673,,351,42,9087,30,220,4798,1918,2250,0,0,630
+13,2024-09-29T22:01:00Z,49785,Fairy Tail: 100-nen Quest,False,AIR,7.91,49656,,1348,1522,83809,42,644,132854,24828,6300,66850,-10784,45660
+13,2024-09-29T22:01:00Z,49981,"Kimi to Boku no Saigo no Senjou, Aruiwa Sekai ga Hajimaru Seisen Season II",True,AIR,6.77,22528,,1913,470,54661,0,131,37010,11264,0,26950,-15304,14100
+13,2024-09-29T22:01:00Z,52367,Isekai Shikkaku,True,FIN,7.33,89696,,6665,577,50899,107,854,71438,44848,16050,46550,-53320,17310
+13,2024-09-29T22:01:00Z,52481,Gimai Seikatsu,True,FIN,7.41,84320,,5521,1089,55831,20,1113,83012,42160,3000,49350,-44168,32670
+13,2024-09-29T22:01:00Z,52635,Kami no Tou: Ouji no Kikan,False,FIN,6.86,115143,,7122,1116,88981,80,1004,76175,57571,12000,30100,-56976,33480
+13,2024-09-29T22:01:00Z,53128,Atri: My Dear Moments,True,AIR,7.16,24486,,3062,281,32928,52,639,44577,12243,7800,40600,-24496,8430
+13,2024-09-29T22:01:00Z,53626,"Bye Bye, Earth",True,FIN,6.14,24806,,4853,104,18936,4,354,-17801,12403,600,4900,-38824,3120
+13,2024-09-29T22:01:00Z,53802,2.5-jigen no Ririsa,True,AIR,7.10,49093,,4224,513,43261,58,747,53344,24546,8700,38500,-33792,15390
+13,2024-09-29T22:01:00Z,54284,VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta,True,FIN,7.14,29365,,4686,162,19776,18,568,24654,14682,2700,39900,-37488,4860
+13,2024-09-29T22:01:00Z,54724,Nige Jouzu no Wakagimi,True,FIN,7.90,75701,,3521,479,45251,76,845,101952,37850,11400,66500,-28168,14370
+13,2024-09-29T22:01:00Z,54730,Kinnikuman: Kanpeki Chоujin Shiso-hen,True,FIN,6.86,2028,,407,26,4290,8,75,29838,1014,1200,30100,-3256,780
+13,2024-09-29T22:01:00Z,54744,Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san,False,FIN,7.71,219604,,6504,4115,89323,52,2379,248870,109802,7800,59850,-52032,123450
+13,2024-09-29T22:01:00Z,54835,Kono Sekai wa Fukanzen Sugiru,True,FIN,6.53,20449,,4066,49,12849,34,365,2816,10224,5100,18550,-32528,1470
+13,2024-09-29T22:01:00Z,54855,Senpai wa Otokonoko,True,FIN,7.34,30493,,4510,315,27764,60,724,44516,15246,9000,46900,-36080,9450
+13,2024-09-29T22:01:00Z,54913,"Shinmai Ossan Boukensha, Saikyou Party ni Shinu hodo Kitaerarete Muteki ni Naru.",True,FIN,7.37,85746,,3145,332,20650,100,680,90623,42873,15000,47950,-25160,9960
+13,2024-09-29T22:01:00Z,54968,Giji Harem,True,FIN,7.89,78335,,6491,909,48027,43,984,87109,39167,6450,66150,-51928,27270
+13,2024-09-29T22:01:00Z,55749,Megami no Café Terrace 2nd Season,True,FIN,7.36,32036,,912,318,25192,19,522,68712,16018,2850,47600,-7296,9540
+13,2024-09-29T22:01:00Z,55844,Tasogare Out Focus,True,FIN,7.53,19434,,1849,332,18028,8,330,59635,9717,1200,53550,-14792,9960
+13,2024-09-29T22:01:00Z,55848,Isekai Suicide Squad,True,FIN,6.55,60050,,10033,551,67382,4,729,-13859,30025,600,19250,-80264,16530
+13,2024-09-29T22:01:00Z,55996,Koi wa Futago de Warikirenai,True,FIN,6.35,26146,,3236,192,21918,73,489,16145,13073,10950,12250,-25888,5760
+13,2024-09-29T22:01:00Z,56062,Naze Boku no Sekai wo Daremo Oboeteinai no ka?,True,FIN,6.35,52056,,5635,300,30987,43,409,8648,26028,6450,12250,-45080,9000
+13,2024-09-29T22:01:00Z,56063,NieR:Automata Ver1.1a Part 2,True,FIN,8.02,32382,,703,291,43333,103,665,105447,16191,15450,70700,-5624,8730
+13,2024-09-29T22:01:00Z,56189,Grendizer U,True,FIN,6.03,2346,,693,31,3717,17,140,159,1173,2550,1050,-5544,930
+13,2024-09-29T22:01:00Z,56348,Dungeon no Naka no Hito,True,FIN,7.05,18156,,2123,61,12557,32,300,35474,9078,4800,36750,-16984,1830
+13,2024-09-29T22:01:00Z,56449,Madougushi Dahliya wa Utsumukanai,True,FIN,6.82,32321,,3029,136,19278,18,395,27408,16160,2700,28700,-24232,4080
+13,2024-09-29T22:01:00Z,57058,"Ore wa Subete wo ""Parry"" suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Naritai",True,FIN,6.92,93283,,5196,426,28331,28,756,54253,46641,4200,32200,-41568,12780
+13,2024-09-29T22:01:00Z,57099,Na Nare Hana Nare,True,FIN,6.43,11588,,2957,64,12435,22,379,2408,5794,3300,15050,-23656,1920
+13,2024-09-29T22:01:00Z,57217,Katsute Mahou Shoujo to Aku wa Tekitai shiteita.,True,FIN,7.62,38024,,2338,301,28782,60,577,75038,19012,9000,56700,-18704,9030
+13,2024-09-29T22:01:00Z,57325,Ramen Akaneko,True,FIN,7.34,6203,,972,52,4391,2,246,44085,3101,300,46900,-7776,1560
+13,2024-09-29T22:01:00Z,57380,Isekai Yururi Kikou: Kosodateshinagara Boukensha Shimasu,True,FIN,6.68,41106,,3916,228,15486,14,317,21965,20553,2100,23800,-31328,6840
+13,2024-09-29T22:01:00Z,57524,Make Heroine ga Oosugiru!,True,FIN,8.37,112709,,1966,1626,54801,223,1613,205806,56354,33450,82950,-15728,48780
+13,2024-09-29T22:01:00Z,57567,Shy 2nd Season,True,FIN,6.91,11648,,709,61,11357,27,291,37882,5824,4050,31850,-5672,1830
+13,2024-09-29T22:01:00Z,57646,Mob kara Hajimaru Tansaku Eiyuutan,True,FIN,5.84,37344,,4862,127,15381,5,376,-21264,18672,750,-5600,-38896,3810
+13,2024-09-29T22:01:00Z,57810,Shoushimin Series,True,FIN,7.32,46282,,4889,385,37793,21,917,44929,23141,3150,46200,-39112,11550
+13,2024-09-29T22:01:00Z,57845,Elf-san wa Yaserarenai.,True,FIN,5.61,18910,,3933,150,14891,8,360,-29959,9455,1200,-13650,-31464,4500
+13,2024-09-29T22:01:00Z,57876,Maougun Saikyou no Majutsushi wa Ningen datta,True,FIN,6.42,68487,,7451,340,27055,7,463,585,34243,1050,14700,-59608,10200
+13,2024-09-29T22:01:00Z,57892,"Hazurewaku no ""Joutai Ijou Skill"" de Saikyou ni Natta Ore ga Subete wo Juurin suru made",True,FIN,6.47,97345,,5458,518,30811,111,911,53648,48672,16650,16450,-43664,15540
+13,2024-09-29T22:01:00Z,57945,Tasuuketsu,True,AIR,4.76,8370,,3935,31,6057,12,268,-67965,4185,1800,-43400,-31480,930
+13,2024-09-29T22:01:00Z,57947,Mayonaka Punch,True,FIN,7.37,20735,,2246,152,17400,73,523,55859,10367,10950,47950,-17968,4560
+13,2024-09-29T22:01:00Z,58059,Tsue to Tsurugi no Wistoria,True,FIN,7.92,137332,,3901,962,48936,202,1409,163818,68666,30300,67200,-31208,28860
+13,2024-09-29T22:01:00Z,58272,Boku no Tsuma wa Kanjou ga Nai,True,FIN,6.82,25949,,4700,188,17351,15,674,11964,12974,2250,28700,-37600,5640
+13,2024-09-29T22:01:00Z,58357,Tensui no Sakuna-hime,True,FIN,6.71,7853,,1734,26,5828,25,273,19434,3926,3750,24850,-13872,780
+13,2024-09-29T22:01:00Z,58426,Shikanoko Nokonoko Koshitantan,True,FIN,7.13,125485,,17132,1346,59305,35,1556,10866,62742,5250,39550,-137056,40380
+13,2024-09-29T22:01:00Z,58488,Sengoku Youko: Senma Konton-hen,True,AIR,7.20,7900,,386,43,9160,1,221,44302,3950,150,42000,-3088,1290
