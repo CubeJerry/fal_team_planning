@@ -14,8 +14,7 @@ Twice daily via GitHub Actions, this repository collects seasonal MAL statistics
 
 ### Evergreen Multi-Season Endpoints
 - **Master Multi-Season Database Index:** [`data/index.json`](https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/index.json)
-- **FAL Strategy Guide (Moozooh Distilled):** [`docs/fal_strategy_guide.md`](https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/docs/fal_strategy_guide.md)
-- **Daily Gemini Scheduled Action Prompt:** [`docs/gemini_scheduled_prompt.md`](https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/docs/gemini_scheduled_prompt.md)
+
 
 ### Currently Tracked Season: Winter 2027 (`winter_2027`)
 - **Latest Summary (Markdown):** [`data/winter_2027/latest_summary.md`](https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/winter_2027/latest_summary.md)
