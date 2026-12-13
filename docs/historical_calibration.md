@@ -67,17 +67,19 @@ MyAnimeList seasonal `Watching + Completed` (`W+C`) volume on FAL-eligible anime
 
 Fitted on eligible shows with complete pre-season velocity (`W−2` and `W0`):
 
-$$\ln(\widehat{W}_{13}) \;=\; \beta_0 \;+\; \beta_1 \ln(\text{PTW}_0) \;+\; \beta_2\,\mathbb{I}(\text{Sequel}) \;+\; \beta_3\,\text{Vel}_{2\text{w}} \;+\; \beta_4 \ln\!\left(\frac{\text{Fav}_0}{\text{PTW}_0}\right) \;+\; \beta_5\,\mathbb{I}(\text{PremWk} \ge 2)$$
+```math
+\ln(\widehat{W}_{13}) = \beta_0 + \beta_1 \ln(\mathrm{PTW}_0) + \beta_2\,\mathbb{I}(\text{Sequel}) + \beta_3\,\mathrm{Vel}_{2\mathrm{w}} + \beta_4 \ln\left(\frac{\mathrm{Fav}_0}{\mathrm{PTW}_0}\right) + \beta_5\,\mathbb{I}(\text{PremWk} \ge 2)
+```
 
-where $\text{Vel}_{2\text{w}} = \frac{\text{PTW}_0 - \text{PTW}_{-2}}{\text{PTW}_{-2}}$ is the fractional PTW growth over the final 14 days before Week 0.
+where `Vel_2w = (PTW_0 − PTW_-2) / PTW_-2` is the fractional PTW growth over the final 14 days before Week 0.
 
-| Model Fit | `n` | $R^2$ | MedAPE | $\beta_0$ | $\beta_1$ ($\ln\text{PTW}_0$) | $\beta_2$ (Sequel) | $\beta_3$ ($\text{Vel}_{2\text{w}}$) | $\beta_4$ ($\ln\frac{\text{Fav}}{\text{PTW}}$) | $\beta_5$ (W2+ Prem) |
+| Model Fit | `n` | `R²` | MedAPE | `β₀` | `β₁` (`ln PTW₀`) | `β₂` (Sequel) | `β₃` (`Vel₂w`) | `β₄` (`ln Fav/PTW`) | `β₅` (W2+ Prem) |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | **All Seasons (2023–2026)** | 259 | 0.595 | 28.3% | +0.791 | +0.939 | −0.387 | **+1.416** | +0.031 | −0.086 |
 | **Modern Era (2025–2026)** | 65 | **0.645** | **25.3%** | +0.340 | +0.922 | −0.310 | **+2.458** | +0.042 | −0.075 |
 
 **Key quantitative takeaways:**
-- **Final 2-week velocity ($\text{Vel}_{2\text{w}}$) is the single strongest pre-season breakout signal**, and its predictive slope nearly doubled in 2025–2026 (`+1.416 → +2.458`).
+- **Final 2-week velocity (`Vel_2w`) is the single strongest pre-season breakout signal**, and its predictive slope nearly doubled in 2025–2026 (`+1.416 → +2.458`).
 - **`Fav/PTW` is a weak standalone conversion predictor (`+0.031` once velocity is controlled for).** High `Fav/PTW` confirms a loyal source fanbase (higher W0 floor, slight engagement bump), *not* a Score shield—bad adaptations still tank even with high pre-season favorites.
 
 ### C. Final-Two-Week Velocity Lookup Table (Non-Sequels, `n = 220`)
@@ -120,7 +122,9 @@ Episode Discussions are the **hardest FAL category to forecast** because they do
 
 Cumulative 13-week unique episode-discussion posts (`All_Disc`) follow a tight **sub-linear power law** with `Watching + Completed`:
 
-$$\widehat{\text{All\_Disc}}_{\text{baseline}} \;=\; 0.870 \times W_{13}^{\,0.621}$$
+```math
+\widehat{\mathrm{AllDisc}}_{\text{baseline}} = 0.870 \times W_{13}^{0.621}
+```
 
 Because the exponent is `0.621` (well below `1.0`), **small/mid-audience shows generate far more discussion per watcher (`DPK` = Discussion per 1,000 watchers) than mega-popular shows**:
 
@@ -138,13 +142,15 @@ Because the exponent is `0.621` (well below `1.0`), **small/mid-audience shows g
 
 Adding `Score`, `Drop Rate`, `Sequel`, and `Year` raises explanatory power from `R² = 0.651` to **`R² = 0.752`**:
 
-$$\ln(\text{All\_Disc}) \;=\; -0.652 \;+\; 0.638\ln(W_{13}) \;+\; \mathbf{0.333}(\text{Score} - 7.0) \;+\; \mathbf{0.0305}\cdot\text{DropRate(\%)} \;-\; 0.113\,\mathbb{I}(\text{Sequel}) \;+\; 0.061(\text{Year} - 2024)$$
+```math
+\ln(\mathrm{AllDisc}) = -0.652 + 0.638\ln(W_{13}) + \mathbf{0.333}(\text{Score} - 7.0) + \mathbf{0.0305}\cdot\text{DropRate (\%)} - 0.113\,\mathbb{I}(\text{Sequel}) + 0.061(\text{Year} - 2024)
+```
 
 **Look closely at the two bolded signs—BOTH are strongly positive:**
 1. **`+0.333` per +1.0 MAL Score:** Masterpieces (`8.5` vs `7.0`) generate **~`1.65×` more discussion** at the same audience size.
 2. **`+0.0305` per +1 percentage point of Drop Rate:** Trainwrecks with `18%` drop rates generate **~`1.58×` more discussion** than placid `3%` drop shows at the same score!
 3. **`−0.113` Sequel Penalty (`~−11%`):** Returning sequels generate slightly *less* discussion per watcher than fresh non-sequels/originals unless a marquee plot climax or major production controversy hits.
-4. **Why Pre-Season Numbers Alone Fail:** Pure pre-season metrics have **near-zero correlation** with the audience-adjusted Discussion Multiplier (`W0 Fav/PTW`: $r = +0.119$; `2-week PTW Velocity`: $r = -0.028$; `is_sequel`: $r = -0.048$). **You CANNOT predict the Discussion Multiplier from MAL stats alone—you MUST evaluate the anime's plot structure, source format, production profile, and narrative hooks.**
+4. **Why Pre-Season Numbers Alone Fail:** Pure pre-season metrics have **near-zero correlation** with the audience-adjusted Discussion Multiplier (`W0 Fav/PTW`: `r = +0.119`; `2-week PTW Velocity`: `r = −0.028`; `is_sequel`: `r = −0.048`). **You CANNOT predict the Discussion Multiplier from MAL stats alone—you MUST evaluate the anime's plot structure, source format, production profile, and narrative hooks.**
 
 ### C. Trainwreck Economics — Why the Two Ends of the Horseshoe Are Opposites in FAL Points
 
@@ -174,13 +180,14 @@ Assign every pre-season contender a **Discussion Multiplier (`M_disc`)** by scor
 | :---: | :--- | :--- | :--- |
 | **Tier S**<br>**`1.55× – 2.00×`**<br>*(Discussion Monsters)* | 1. **Unspoiled Anime Originals** with weekly twists, sci-fi/mystery hooks, or auteur directors.<br>2. **Prestige / Character-Study Dramas & Music** with heavy thematic/subtext dissection.<br>3. **High-Stakes Mind Games / Death Games / Horror-Mystery** where each episode ends on a puzzle or cliffhanger.<br>4. **Controversial / Boundary-Pushing Cult Hits** (unusual premises, polarizing morality, meta-commentary). | *Dark Gathering* (`1.97×`), *Mushoku Tensei III* (`1.95×`), *Gundam: GQuuuuuuX* (`1.94×`, DPK 34.8), *Oniichan wa Oshimai!* (`1.93×`), *Toumei na Yoru* (`1.90×`), *Sousou no Frieren* (`1.85×`), *16bit Sensation* (`1.85×`), *Helck* (`1.75×`), *Bleach TYBW* (`1.74×`), *Yoru no Kurage* (`1.72×`), *BokuYaba S2* (`1.69×`), *Shibou Yuugi* (`1.66×`), *Mahou Shoujo ni Akogarete* (`1.66×`), *Ikoku Nikki* (`1.64×`), *Hibike! Euphonium 3* (DPK **45.5**), *Liar Game* (DPK **34.5**), *Needy Girl Overdose* (DPK **33.1**), *Shuumatsu Train* (DPK **32.6**), *Akiba Meido Sensou* (DPK **31.6**), *Girls Band Cry* (DPK **29.0**). | **No source-reader spoilers** (for originals), active weekly theorycrafting, intense character/moral debates, sakuga/direction breakdown essays, or obsessive niche fandoms where a huge fraction of viewers are active MAL forum regulars. |
 | **Tier A**<br>**`1.15× – 1.50×`**<br>*(Strong Weekly Discourse)* | 1. **High-Tension Romcoms / Love Polygons / Relationship Progression** (especially shows with polarizing heroines or fast confession arcs).<br>2. **Sakuga-Driven Prestige Action** with famous directors/animators or major manga climax arcs.<br>3. **Genre-Subverting Fantasy / Dark Twists** (looks standard, turns dark/weird). | *Danjo no Yuujou* (`1.44×`), *Keikenzumi* (`1.41×`), *Atri* (`1.38×`), *Ookami to Koushinryou* (`1.19×`), *Dr. Stone: Science Future* (late-season `W12: 324`), *Re:Zero*, *Dandadan*. | Shipping wars, "best girl" debates, hype fight choreography breakdowns, and source-vs-anime adaptation comparisons. |
-| **Tier B**<br>**`0.85× – 1.15×`**<br>*(Baseline)* | Standard well-executed shonen/seinen adaptations, episodic comedies, competent fantasy/adventure, typical sequels with steady fans. | Median seasonal show (`1.00×` of $0.870 \cdot W^{0.621}$). | Normal episode reactions without strong theorycrafting hooks or debate catalysts. |
+| **Tier B**<br>**`0.85× – 1.15×`**<br>*(Baseline)* | Standard well-executed shonen/seinen adaptations, episodic comedies, competent fantasy/adventure, typical sequels with steady fans. | Median seasonal show (`1.00×` of `0.870 × W^0.621`). | Normal episode reactions without strong theorycrafting hooks or debate catalysts. |
 | **Tier C**<br>**`0.50× – 0.70×`**<br>*(Discussion Dead Zones)* | 1. **Generic Power-Fantasy / Cheat-Skill / Reincarnation Isekai** (predictable OP protagonist, zero narrative stakes).<br>2. **Casual / Mainstream "Netflix-Style" Action** dominated by passive/non-forum viewers.<br>3. **Zero-Friction Comfort SoL / CGDCT** without plot turns or shipping tension. | *Kikansha no Mahou* (`0.48×`), *Arifureta* (`0.51×`), *Seiken Gakuin* (`0.52×`), *Maougun Saikyou* (`0.53×`), *Kantei Skill* (`0.53×`), *Level 1 Unique Skill* (`0.54×`), *Hitoribocchi Isekai* (`0.56×`), *Jitsu wa Ore Saikyou* (`0.57×`), *Boushoku no Berserk* (`0.59×`), *Saikyou Onmyouji* (`0.61×`), *Lv2 Cheat* (`0.65×`), *Kimetsu Hashira Geiko* (`0.66×`), *Sakamoto Days* (DPK **6.5**), *Kaijuu 8-gou S2* (DPK **6.5**). | Everyone already knows the OP hero wins effortlessly; passive casual viewers watch on streaming and never open MAL forum threads. **Dock `0.55×–0.65×` automatically on generic isekai!** |
 
 ### E. Predicting Weekly Discussion Curves: 1-Episode Spikes vs. Sustained Engines
 
 Across all 17 seasons, the median discussion decay curve relative to Week 2 (`100%`) is:
-$$\text{W2: } 100\% \;\rightarrow\; \text{W4: } 73.4\% \;\rightarrow\; \text{W6: } 63.1\% \;\rightarrow\; \text{W8: } 59.9\% \;\rightarrow\; \text{W10: } 58.3\% \;\rightarrow\; \text{W12: } 71.1\% \;\rightarrow\; \text{W13: } 18.7\% \text{ (1-wk window; } \mathbf{55\%+} \text{ if W13 finale!)}$$
+
+> **W2:** `100%` → **W4:** `73.4%` → **W6:** `63.1%` → **W8:** `59.9%` → **W10:** `58.3%` → **W12:** `71.1%` → **W13:** `18.7%` *(1-week window; **`55%+`** if Week 13 finale!)*
 
 Every high-discussion show falls into one of **three temporal shapes**—recognizing the shape tells you *when* to hold it Active vs. swap it out:
 
@@ -263,10 +270,10 @@ Japanese broadcast calendars vary systematically by quarter—adjust your **Acti
 
 | Calendar Season | Top-8 Starting in **Week 1** | Top-8 Starting in **Week 2** | Top-8 Starting in **Week 3+** | Structural Cause & Roster Blueprint |
 | :--- | :---: | :---: | :---: | :--- |
-| **Winter** *(Jan)* | 58.3% *(4.7/s)* | **41.7% *(3.3/s)*** | 0.0% *(0.0/s)* | Japanese New Year specials push ~40% of headline premieres to **Week 2** (Jan 8–17). **Stash 2–3 W2 anchors on Bench**, run early-Jan W1 carries Active in Week 1, and plan immediate W2 swaps! *(Bonus: 12-ep W2 premieres get W13 finales!)* |
-| **Spring** *(Apr)* | 65.6% *(5.2/s)* | 9.4% *(0.8/s)* | **25.0% *(2.0/s)*** | Major franchise premieres routinely stagger into mid/late April (**Week 3+**). Never burn Active slots on W3+ shows in W1–W2; stash on Bench and swap in once airing. |
-| **Summer** *(Jul)* | **71.9% *(5.8/s)*** | 25.0% *(2.0/s)* | 3.1% *(0.2/s)* | Front-loaded early-July launch; Active 5 should almost always be 5 Week-1 starters. |
-| **Fall** *(Oct)* | **70.8% *(5.7/s)*** | 20.8% *(1.7/s)* | 8.3% *(0.7/s)* | Heavily Week-1 front-loaded (early Oct); prioritize W1 starters Active and reserve Bench for 1–2 W2 heavyweights + high-upside sleepers. |
+| **Winter** *(Jan)* | 58.3% *(4.7/s)* | **41.7%** *(3.3/s)* | 0.0% *(0.0/s)* | Japanese New Year specials push ~40% of headline premieres to **Week 2** (Jan 8–17). **Stash 2–3 W2 anchors on Bench**, run early-Jan W1 carries Active in Week 1, and plan immediate W2 swaps! *(Bonus: 12-ep W2 premieres get W13 finales!)* |
+| **Spring** *(Apr)* | 65.6% *(5.2/s)* | 9.4% *(0.8/s)* | **25.0%** *(2.0/s)* | Major franchise premieres routinely stagger into mid/late April (**Week 3+**). Never burn Active slots on W3+ shows in W1–W2; stash on Bench and swap in once airing. |
+| **Summer** *(Jul)* | **71.9%** *(5.8/s)* | 25.0% *(2.0/s)* | 3.1% *(0.2/s)* | Front-loaded early-July launch; Active 5 should almost always be 5 Week-1 starters. |
+| **Fall** *(Oct)* | **70.8%** *(5.7/s)* | 20.8% *(1.7/s)* | 8.3% *(0.7/s)* | Heavily Week-1 front-loaded (early Oct); prioritize W1 starters Active and reserve Bench for 1–2 W2 heavyweights + high-upside sleepers. |
 
 ---
 
@@ -276,19 +283,21 @@ Japanese broadcast calendars vary systematically by quarter—adjust your **Acti
 
 For any eligible anime held **Active all 13 weeks** under modern FAL scoring weights (`Watching 0.50/0.25`, `Score 17.5k/35k`, `Discussion 75/150`, `Favorites 15/30`, `Dropped −4/−8`):
 
-$$\text{EV}_{\text{13w}} \;=\; \underbrace{k_W \cdot \widehat{W}_{13}}_{\text{Watching}} \;+\; \underbrace{87{,}500 \cdot \max(0, \widehat{S} - 6.0)}_{\text{Score}} \;+\; \underbrace{k_D \cdot \left(0.870 \cdot \widehat{W}_{13}^{\,0.621} \cdot M_{\text{disc}}\right)}_{\text{Discussion}} \;+\; \underbrace{65.4 \cdot \widehat{F}_{13}}_{\text{Favorites}} \;-\; \underbrace{15.1 \cdot \left(\widehat{W}_{13} \cdot d(\widehat{S})\right)}_{\text{Dropped}}$$
+```math
+\mathrm{EV}_{13\mathrm{w}} = \underbrace{k_W \cdot \widehat{W}_{13}}_{\text{Watching}} + \underbrace{87{,}500 \cdot \max(0, \widehat{S} - 6.0)}_{\text{Score}} + \underbrace{k_D \cdot \left(0.870 \cdot \widehat{W}_{13}^{0.621} \cdot M_{\text{disc}}\right)}_{\text{Discussion}} + \underbrace{65.4 \cdot \widehat{F}_{13}}_{\text{Favorites}} - \underbrace{15.1 \cdot \left(\widehat{W}_{13} \cdot d(\widehat{S})\right)}_{\text{Dropped}}
+```
 
 ### Empirically Calibrated Parameters (`2024–2026` Full-W13 Dataset)
 
 | Parameter | Empirical Value | How to Set Pre-Season |
 | :--- | :--- | :--- |
-| **$\widehat{W}_{13}$** *(Projected W13 W+C)* | From **Model 1** | `W0_PTW × conv` (Sequels: `0.85×–1.00×`, adjust down for multi-year gap; Non-Sequels: use **Vel_2w** tier from `0.83×` stalled → `2.72×` surging) or the log-linear regression. |
-| **$k_W$** *(Watching yield)* | **W1 prem:** `3.52` (IQR `3.27–3.71`)<br>**W2 prem:** `3.34` (IQR `3.10–3.58`)<br>**W3+ prem:** `3.06` (IQR `3.06–3.33`) | Adjusts automatically for missed early odd/even weeks. *(If stashing a W2/W3 show on Bench and swapping in when it premieres, evaluate its **Active-weeks EV** + the W1 rental's points!)* |
-| **$\widehat{S}$** *(Projected W13 Score)* | Qualitative + Prequel/Studio prior | Anchor to prequel MAL score (if sequel), studio/director track record, source rating (manga/LN score), and PV reception. Round to nearest `0.25–0.50` tier. |
-| **$d(\widehat{S})$** *(Drop Rate)* | `8.0+`: **1.6%** \| `7.5–7.99`: **4.1%** \| `7.0–7.49`: **7.5%** \| `6.5–6.99`: **9.8%** \| `<6.5`: **13.7%** | Add `+3% to +5%` penalty if trailer/leaks indicate CGI/production issues, niche fetish/ecchi filters, or polarizing Ep 1 pacing. |
-| **$M_{\text{disc}}$** *(Discussion Mult)* | **Tier S:** `1.65×` \| **Tier A:** `1.30×` \| **Tier B:** `1.00×` \| **Tier C:** `0.60×` | Assign from **Model 2 Rubric** (plot hooks, original vs. adaptation, mystery/drama vs. generic isekai). |
-| **$k_D$** *(Discussion yield)* | **W12/earlier finale:** `78.7` pts/post<br>**W13 finale / 2-cour:** **`83.1`** pts/post | Reflects the `2×` (`150/post`) Week 13 finale bonus. |
-| **$\widehat{F}_{13}$** *(Projected W13 Favs)* | Blend of quality rate & `W0_Fav`:<br>`8.5+`: `2.25%` of $\widehat{W}$ \| `8.0–8.5`: `1.04%` \| `7.5–8.0`: `0.80%` \| `7.0–7.5`: `0.70%` \| `6.5–7.0`: `0.55%` \| `<6.5`: `0.37%` | Cross-check against pre-season `W0_Fav` growth (`Seq: ~2.16×`, `Non-Seq: ~3.27×` for `W0_Fav ≥ 50`). Use the quality-rate model as primary to avoid overvaluing legacy sequel `W0_Fav`. |
+| **`Ŵ₁₃`** *(Projected W13 W+C)* | From **Model 1** | `W0_PTW × conv` (Sequels: `0.85×–1.00×`, adjust down for multi-year gap; Non-Sequels: use `Vel_2w` tier from `0.83×` stalled → `2.72×` surging) or the log-linear regression. |
+| **`k_W`** *(Watching yield)* | **W1 prem:** `3.52` (IQR `3.27–3.71`)<br>**W2 prem:** `3.34` (IQR `3.10–3.58`)<br>**W3+ prem:** `3.06` (IQR `3.06–3.33`) | Adjusts automatically for missed early odd/even weeks. *(If stashing a W2/W3 show on Bench and swapping in when it premieres, evaluate its **Active-weeks EV** + the W1 rental's points!)* |
+| **`Ŝ`** *(Projected W13 Score)* | Qualitative + Prequel/Studio prior | Anchor to prequel MAL score (if sequel), studio/director track record, source rating (manga/LN score), and PV reception. Round to nearest `0.25–0.50` tier. |
+| **`d(Ŝ)`** *(Drop Rate)* | `8.0+`: **1.6%** · `7.5–7.99`: **4.1%** · `7.0–7.49`: **7.5%** · `6.5–6.99`: **9.8%** · `<6.5`: **13.7%** | Add `+3% to +5%` penalty if trailer/leaks indicate CGI/production issues, niche fetish/ecchi filters, or polarizing Ep 1 pacing. |
+| **`M_disc`** *(Discussion Mult)* | **Tier S:** `1.65×` · **Tier A:** `1.30×` · **Tier B:** `1.00×` · **Tier C:** `0.60×` | Assign from **Model 2 Rubric** (plot hooks, original vs. adaptation, mystery/drama vs. generic isekai). |
+| **`k_D`** *(Discussion yield)* | **W12/earlier finale:** `78.7` pts/post<br>**W13 finale / 2-cour:** **`83.1`** pts/post | Reflects the `2×` (`150/post`) Week 13 finale bonus. |
+| **`F̂₁₃`** *(Projected W13 Favs)* | Blend of quality rate & `W0_Fav`:<br>`8.5+`: `2.25%` of `Ŵ₁₃` · `8.0–8.5`: `1.04%` · `7.5–8.0`: `0.80%` · `7.0–7.5`: `0.70%` · `6.5–7.0`: `0.55%` · `<6.5`: `0.37%` | Cross-check against pre-season `W0_Fav` growth (`Seq: ~2.16×`, `Non-Seq: ~3.27×` for `W0_Fav ≥ 50`). Use the quality-rate model as primary to avoid overvaluing legacy sequel `W0_Fav`. |
 
 ### B. Out-of-Sample Ablation Proof (`10` Modern Full-W13 Seasons, 2024–2026)
 
