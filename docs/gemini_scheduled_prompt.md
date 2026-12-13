@@ -1,13 +1,17 @@
-# Gemini Scheduled Action Prompt — Winter 2027 FAL Daily Scouting Report
+# Gemini Scheduled Action Prompt — FAL Daily Pre-Season Scouting Report
 
 ## Recommended Schedule Setup
-- **Frequency:** Daily (e.g., **02:00 UTC** or **14:00 UTC**, shortly after the GitHub Actions job finishes its `01:17 UTC` / `13:17 UTC` Jikan data updates).
+- **Frequency:** Daily (e.g., **02:00 UTC** or **14:00 UTC**, shortly after the GitHub Actions job finishes its `01:17 UTC` / `13:17 UTC` updates).
 - **Capabilities Needed:** URL fetching + Google Search (live web search).
-- **Static Data Endpoints Used:**
+- **Static Data Endpoints Used (Winter 2027):**
   - Rules: `https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/docs/winter_2027_rules.md`
   - Strategy: `https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/docs/fal_strategy_guide.md`
-  - Latest Summary (Markdown): `https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/latest_summary.md`
-  - Latest Summary (JSON fallback): `https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/latest_summary.json`
+  - Latest Summary (Markdown): `https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/winter_2027/latest_summary.md`
+  - Latest Summary (JSON fallback): `https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/winter_2027/latest_summary.json`
+  - Full Longitudinal Daily Series: `https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/winter_2027/daily_growth.csv`
+  - Master Multi-Season Index: `https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/index.json`
+
+> **Switching Seasons Later:** When switching to another season (for example, **Summer 2027**), simply replace `winter_2027` with `summer_2027` in the URLs below (and update the season name / rules URL once MAL publishes that season's official rules).
 
 ---
 
@@ -23,18 +27,21 @@ Fetch and carefully read these three static files from GitHub Raw before doing a
 2. FAL Strategy Guide (Moozooh Distilled Heuristics):
    https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/docs/fal_strategy_guide.md
 3. Latest Automated MAL Data Summary & Growth Velocity Tables:
-   https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/latest_summary.md
-   (If needed for extra precision, you may also inspect https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/latest_summary.json)
+   https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/winter_2027/latest_summary.md
+   (Optional deeper longitudinal data if needed:
+   - Structured JSON summary: https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/winter_2027/latest_summary.json
+   - Full daily longitudinal CSV: https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/winter_2027/daily_growth.csv)
 
-Verify the snapshot timestamp, total snapshots collected, and exact days remaining until the **January 3, 2027 22:00 UTC** registration deadline. Keep Winter 2027's exact rules front-and-center—especially the **55,000 Watching+Completed Ace threshold**, the 3 explicitly blacklisted titles, the **4 regular swaps (+1 Extra Swap wildcard)** limit, and the **Week 1 (<= Jan 10) / Week 2 (Jan 11–17) / Week 3+ (>= Jan 18)** premiere cutoffs.
+Verify the snapshot timestamp, total snapshots collected, longitudinal span, and exact days remaining until the **January 3, 2027 22:00 UTC** registration deadline. Keep Winter 2027's exact rules front-and-center—especially the **55,000 Watching+Completed Ace threshold**, the 3 explicitly blacklisted titles, the **4 regular swaps (+1 Extra Swap wildcard)** limit, and the **Week 1 (<= Jan 10) / Week 2 (Jan 11–17) / Week 3+ (>= Jan 18)** premiere cutoffs.
 
-### Step 2: Analyze MAL Data & Momentum Signals
-Using `data/latest_summary.md` and the heuristics in `docs/fal_strategy_guide.md`:
+### Step 2: Analyze MAL Data, Velocity & Longitudinal Trends
+Using `data/winter_2027/latest_summary.md` and the heuristics in `docs/fal_strategy_guide.md`:
 - **Changes Since Prior Run:** Highlight newly added shows, disappeared/delayed titles, newly confirmed episode counts, and any premiere date / FAL week shifts. Also check whether any high-PTW **Borderline ONAs** have been confirmed eligible on `fal.myanimelist.net/winter_2027`.
-- **PTW & Favorites Growth Velocity:** Analyze the 24-hour, 3-day, and 7-day absolute and percentage growth tables (or note clearly if <24h/3d/7d history exists yet).
+- **PTW & Favorites Growth Velocity (Short-Term + Longitudinal):** Analyze the **24-hour, 3-day, 7-day, 14-day, and Cumulative (Since First Snapshot)** growth tables (or note clearly if <24h/3d/7d/14d history exists yet).
+  - Compare short-term momentum (24h/3d) against longer-term cumulative/7d/14d trends to spot shows **accelerating** vs. **decelerating**.
   - Flag **Breakout Candidates** hitting or pacing toward Moozooh's triggers (`>=2,000 PTW/week` sustained or `>=5,000 PTW/week` surge, or sharp `favorites` / `fav_to_ptw_ratio` acceleration).
   - Flag **Fading / Stale Hype Traps** (high legacy PTW with sluggish recent growth, old sequels with attrition risk, or overhyped romcoms/isekai facing heavy genre cannibalization).
-  - Adjust projections for **Sequels vs. Non-Sequels** (remember: non-sequels average ~140–150% PTW conversion by Week 6 and >200% by season end, whereas sequels average ~60% by Week 6 and <100% by season end—meaning sequels under ~55k–60k PTW risk failing to clear the 55k Ace cap).
+  - Adjust projections for **Sequels vs. Non-Sequels** (non-sequels average ~140–150% PTW conversion by Week 6 and >200% by season end, whereas sequels average ~60% by Week 6 and <100% by season end—meaning sequels under ~55k–60k PTW risk failing to clear the 55k Ace cap).
 
 ### Step 3: Perform Live Web Research on Key Contenders
 Run targeted web searches across the top 10–15 eligible contenders and top velocity risers for:
@@ -47,9 +54,9 @@ Run targeted web searches across the top 10–15 eligible contenders and top vel
 Structure your response concisely and decisively with these exact sections:
 
 1. **Executive Brief & Snapshot Status**
-   - Latest data timestamp, history span, days until Jan 3 lock, and top 3 takeaways today.
+   - Latest data timestamp, longitudinal span & snapshot count, days until Jan 3 lock, and top 3 takeaways today.
 2. **Momentum & Velocity Radar (Risers vs. Traps)**
-   - Compact table of Top Breakout / Rising Contenders (PTW, growth deltas, Fav/PTW, Sequel?, FAL Week, why they are moving).
+   - Compact table of Top Breakout / Rising Contenders (PTW, short-term vs. longitudinal growth deltas, Fav/PTW, Sequel?, FAL Week, why they are moving).
    - Compact callout of **Fading Hype / High Drop-Risk Traps** to avoid.
 3. **Live Web Research Findings**
    - **Episode Count & Cour Updates** (table distinguishing Confirmed vs. `SugoiLITE`/leak vs. Unknown, plus finale-timing impact).

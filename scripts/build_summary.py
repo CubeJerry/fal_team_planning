@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
-"""Generate compact, AI-readable Winter 2027 FAL summary files from MAL history CSV.
+"""Generate per-season AI-readable summaries, longitudinal daily CSVs, and master data/index.json.
 
-Reads data/winter_2027_history.csv and writes:
-  - data/latest_summary.md
-  - data/latest_summary.json
+For each target season under data/<season_slug>/, reads append-only history.csv and writes:
+  - data/<season_slug>/daily_growth.csv    (longitudinal daily time-series with DoD & cumulative deltas)
+  - data/<season_slug>/latest_summary.md   (compact AI-readable report)
+  - data/<season_slug>/latest_summary.json (structured JSON with full snapshot timeline & multi-horizon growth)
+And regenerates:
+  - data/index.json                        (master cross-season database catalog)
 """
 
 from __future__ import annotations
@@ -17,23 +20,27 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-REPO_ROOT = Path(__file__).resolve().parent.parent
-DATA_DIR = REPO_ROOT / "data"
-HISTORY_CSV_PATH = DATA_DIR / "winter_2027_history.csv"
-SUMMARY_MD_PATH = DATA_DIR / "latest_summary.md"
-SUMMARY_JSON_PATH = DATA_DIR / "latest_summary.json"
+SCRIPT_DIR = Path(__file__).resolve().parent
+if str(SCRIPT_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_DIR))
 
-# Key Winter 2027 FAL milestones (from docs/winter_2027_rules.md)
-FAL_REG_OPEN_UTC = datetime(2026, 12, 14, 1, 0, tzinfo=timezone.utc)
-FAL_REG_CLOSE_UTC = datetime(2027, 1, 3, 22, 0, tzinfo=timezone.utc)
-FAL_WEEK1_CUTOFF_UTC = datetime(2027, 1, 10, 22, 0, tzinfo=timezone.utc)
-FAL_ACE_THRESHOLD = 55_000
+from season_config import (  # noqa: E402
+    CONFIG_PATH,
+    DATA_ROOT,
+    SeasonConfig,
+    get_enabled_seasons,
+    parse_utc,
+    resolve_season_config,
+)
 
-# Growth windows: (key, label, target_hours, min_hours, max_hours)
+RAW_REPO_BASE = "https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main"
+
+# Rolling growth windows: (key, label, target_hours, min_hours, max_hours)
 GROWTH_WINDOWS = [
     ("24h", "24-Hour Growth", 24.0, 12.0, 42.0),
     ("3d", "3-Day Growth", 72.0, 48.0, 108.0),
     ("7d", "7-Day Growth", 168.0, 120.0, 228.0),
+    ("14d", "14-Day Growth", 336.0, 264.0, 408.0),
 ]
 
 MIN_BASE_PTW_FOR_PCT = 500
@@ -41,6 +48,38 @@ MIN_BASE_FAVS_FOR_PCT = 20
 TOP_GROWTH_ROWS = 15
 TOP_UNKNOWN_EPISODES_ROWS = 30
 PREMIERE_BUCKETS = ["Week 1", "Week 2", "Week 3+", "TBA"]
+
+DAILY_GROWTH_COLUMNS = [
+    "date_utc",
+    "snapshot_timestamp_utc",
+    "mal_id",
+    "title",
+    "type",
+    "fal_eligible",
+    "is_sequel",
+    "episodes",
+    "aired_from",
+    "fal_premiere_week",
+    "plan_to_watch",
+    "favorites",
+    "fav_to_ptw_ratio",
+    "members",
+    "watching",
+    "completed",
+    "on_hold",
+    "dropped",
+    "score",
+    "scored_by",
+    "ptw_delta_prev_day",
+    "ptw_pct_prev_day",
+    "fav_delta_prev_day",
+    "fav_pct_prev_day",
+    "ptw_delta_since_first",
+    "ptw_pct_since_first",
+    "fav_delta_since_first",
+    "fav_pct_since_first",
+    "days_since_first_seen",
+]
 
 
 def parse_iso_utc(ts: str) -> datetime:
@@ -112,7 +151,7 @@ def normalize_row(raw: dict[str, str]) -> dict[str, Any]:
 
 
 def load_snapshots(csv_path: Path) -> list[tuple[str, datetime, dict[int, dict[str, Any]]]]:
-    """Load CSV grouped into chronologically ordered snapshots."""
+    """Load append-only history CSV grouped into chronologically ordered snapshots."""
     if not csv_path.exists():
         raise FileNotFoundError(f"History CSV not found: {csv_path}")
 
@@ -181,7 +220,6 @@ def compute_growth_for_snapshot(
         if cur_ptw is not None and prev_ptw is not None:
             abs_diff = cur_ptw - prev_ptw
             pct_diff = (abs_diff / prev_ptw * 100.0) if prev_ptw > 0 else None
-            # Weeklyized velocity estimate for Moozooh breakout heuristics
             weekly_rate = (abs_diff / elapsed_hours * 168.0) if elapsed_hours > 0 else None
             ptw_deltas.append(
                 {
@@ -345,26 +383,142 @@ def compute_changes_since_previous(
     }
 
 
-def build_summary_data(snapshots: list[tuple[str, datetime, dict[int, dict[str, Any]]]]) -> dict[str, Any]:
+def write_daily_growth_csv(
+    snapshots: list[tuple[str, datetime, dict[int, dict[str, Any]]]],
+    output_path: Path,
+) -> int:
+    """Build longitudinal daily time-series CSV (latest snapshot per UTC date per anime)."""
+    # Group snapshots by UTC date (keep the latest snapshot on each UTC day)
+    latest_per_day: dict[str, tuple[str, datetime, dict[int, dict[str, Any]]]] = {}
+    for ts, dt, rows in snapshots:
+        day_str = dt.strftime("%Y-%m-%d")
+        latest_per_day[day_str] = (ts, dt, rows)
+
+    ordered_days = sorted(latest_per_day.keys())
+
+    first_seen: dict[int, tuple[datetime, dict[str, Any]]] = {}
+    prev_seen: dict[int, dict[str, Any]] = {}
+    out_rows: list[dict[str, Any]] = []
+
+    for day_str in ordered_days:
+        ts, dt, rows = latest_per_day[day_str]
+        for mal_id in sorted(rows.keys()):
+            r = rows[mal_id]
+            if mal_id not in first_seen:
+                first_seen[mal_id] = (dt, r)
+
+            first_dt, first_row = first_seen[mal_id]
+            prev_row = prev_seen.get(mal_id)
+
+            cur_ptw = r["plan_to_watch"]
+            cur_fav = r["favorites"]
+
+            ptw_delta_prev: int | str = ""
+            ptw_pct_prev: str = ""
+            fav_delta_prev: int | str = ""
+            fav_pct_prev: str = ""
+
+            if prev_row is not None:
+                p_ptw = prev_row["plan_to_watch"]
+                if cur_ptw is not None and p_ptw is not None:
+                    d = cur_ptw - p_ptw
+                    ptw_delta_prev = d
+                    if p_ptw > 0:
+                        ptw_pct_prev = f"{(d / p_ptw) * 100.0:.2f}"
+                p_fav = prev_row["favorites"]
+                if cur_fav is not None and p_fav is not None:
+                    d = cur_fav - p_fav
+                    fav_delta_prev = d
+                    if p_fav > 0:
+                        fav_pct_prev = f"{(d / p_fav) * 100.0:.2f}"
+
+            ptw_delta_first: int | str = ""
+            ptw_pct_first: str = ""
+            fav_delta_first: int | str = ""
+            fav_pct_first: str = ""
+
+            f_ptw = first_row["plan_to_watch"]
+            if cur_ptw is not None and f_ptw is not None:
+                d = cur_ptw - f_ptw
+                ptw_delta_first = d
+                if f_ptw > 0:
+                    ptw_pct_first = f"{(d / f_ptw) * 100.0:.2f}"
+            f_fav = first_row["favorites"]
+            if cur_fav is not None and f_fav is not None:
+                d = cur_fav - f_fav
+                fav_delta_first = d
+                if f_fav > 0:
+                    fav_pct_first = f"{(d / f_fav) * 100.0:.2f}"
+
+            days_since_first = round((dt - first_dt).total_seconds() / 86400.0, 2)
+
+            out_rows.append(
+                {
+                    "date_utc": day_str,
+                    "snapshot_timestamp_utc": ts,
+                    "mal_id": mal_id,
+                    "title": r["title"],
+                    "type": r["type"],
+                    "fal_eligible": str(r["fal_eligible"]),
+                    "is_sequel": str(r["is_sequel"]),
+                    "episodes": r["episodes"] if r["episodes"] is not None else "",
+                    "aired_from": r["aired_from"],
+                    "fal_premiere_week": r["fal_premiere_week"],
+                    "plan_to_watch": cur_ptw if cur_ptw is not None else "",
+                    "favorites": cur_fav if cur_fav is not None else "",
+                    "fav_to_ptw_ratio": f"{r['fav_to_ptw_ratio']:.6f}" if r["fav_to_ptw_ratio"] is not None else "",
+                    "members": r["members"] if r["members"] is not None else "",
+                    "watching": r["watching"] if r["watching"] is not None else "",
+                    "completed": r["completed"] if r["completed"] is not None else "",
+                    "on_hold": r["on_hold"] if r["on_hold"] is not None else "",
+                    "dropped": r["dropped"] if r["dropped"] is not None else "",
+                    "score": f"{r['score']:.2f}" if r["score"] is not None else "",
+                    "scored_by": r["scored_by"] if r["scored_by"] is not None else "",
+                    "ptw_delta_prev_day": ptw_delta_prev,
+                    "ptw_pct_prev_day": ptw_pct_prev,
+                    "fav_delta_prev_day": fav_delta_prev,
+                    "fav_pct_prev_day": fav_pct_prev,
+                    "ptw_delta_since_first": ptw_delta_first,
+                    "ptw_pct_since_first": ptw_pct_first,
+                    "fav_delta_since_first": fav_delta_first,
+                    "fav_pct_since_first": fav_pct_first,
+                    "days_since_first_seen": days_since_first,
+                }
+            )
+            prev_seen[mal_id] = r
+
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    with output_path.open("w", encoding="utf-8", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=DAILY_GROWTH_COLUMNS)
+        writer.writeheader()
+        writer.writerows(out_rows)
+    return len(out_rows)
+
+
+def build_summary_data(
+    snapshots: list[tuple[str, datetime, dict[int, dict[str, Any]]]],
+    season_cfg: SeasonConfig,
+) -> dict[str, Any]:
     if not snapshots:
         raise ValueError("No snapshots available in history CSV.")
 
-    earliest_ts, earliest_dt, _ = snapshots[0]
+    earliest_ts, earliest_dt, earliest_rows = snapshots[0]
     latest_ts, latest_dt, latest_rows = snapshots[-1]
     prev_snapshot = snapshots[-2] if len(snapshots) >= 2 else None
     span_hours = (latest_dt - earliest_dt).total_seconds() / 3600.0
+    reg_close_dt = parse_utc(season_cfg.registration_closes_utc)
 
     all_latest_sorted = sorted(latest_rows.values(), key=sort_key_popularity, reverse=True)
     eligible_shows = [r for r in all_latest_sorted if r["fal_eligible"]]
     borderline_shows = [
         r for r in all_latest_sorted if (not r["fal_eligible"]) and r["eligibility_note"].startswith("Borderline")
     ]
-    blacklisted_shows = [
-        r for r in all_latest_sorted if "Explicitly blacklisted" in r["eligibility_note"]
-    ]
-    ineligible_other_count = len(all_latest_sorted) - len(eligible_shows) - len(borderline_shows) - len(blacklisted_shows)
+    blacklisted_shows = [r for r in all_latest_sorted if "Explicitly blacklisted" in r["eligibility_note"]]
+    ineligible_other_count = (
+        len(all_latest_sorted) - len(eligible_shows) - len(borderline_shows) - len(blacklisted_shows)
+    )
 
-    # Growth windows
+    # Rolling growth windows (24h, 3d, 7d, 14d)
     growth_windows: dict[str, Any] = {}
     for key, label, target_h, min_h, max_h in GROWTH_WINDOWS:
         matched = find_snapshot_for_window(snapshots, latest_dt, target_h, min_h, max_h)
@@ -379,11 +533,25 @@ def build_summary_data(snapshots: list[tuple[str, datetime, dict[int, dict[str, 
             }
         else:
             b_ts, _, b_rows, elapsed_h = matched
-            growth_windows[key] = compute_growth_for_snapshot(
-                latest_rows, b_rows, elapsed_h, b_ts, label
-            )
+            growth_windows[key] = compute_growth_for_snapshot(latest_rows, b_rows, elapsed_h, b_ts, label)
 
-    # Also compute immediate delta since prior snapshot if >=2 snapshots exist and 24h isn't yet available
+    # Cumulative longitudinal growth since very first snapshot (always preserved!)
+    if len(snapshots) >= 2:
+        cumulative_growth = compute_growth_for_snapshot(
+            latest_rows,
+            earliest_rows,
+            span_hours,
+            earliest_ts,
+            f"Cumulative Growth Since First Snapshot ({span_hours / 24.0:.1f} days)",
+        )
+    else:
+        cumulative_growth = {
+            "available": False,
+            "label": "Cumulative Growth Since First Snapshot",
+            "reason": "Only 1 baseline snapshot collected so far; cumulative growth starts on the next run.",
+        }
+
+    # Immediate delta since prior snapshot
     since_previous_growth: dict[str, Any] | None = None
     if prev_snapshot is not None:
         p_ts, p_dt, p_rows = prev_snapshot
@@ -392,13 +560,12 @@ def build_summary_data(snapshots: list[tuple[str, datetime, dict[int, dict[str, 
             latest_rows, p_rows, p_elapsed, p_ts, f"Since Prior Snapshot ({p_elapsed:.1f}h)"
         )
 
-    # Changes since prior snapshot
     changes = compute_changes_since_previous(
         latest_rows, prev_snapshot[2] if prev_snapshot is not None else None
     )
     changed_premiere_ids = {c["mal_id"] for c in changes["premiere_changes"]}
 
-    # Premiere week breakdown (eligible shows)
+    # Premiere week breakdown
     premiere_breakdown: dict[str, list[dict[str, Any]]] = {bucket: [] for bucket in PREMIERE_BUCKETS}
     for row in eligible_shows:
         bucket = row["fal_premiere_week"] if row["fal_premiere_week"] in premiere_breakdown else "TBA"
@@ -416,7 +583,7 @@ def build_summary_data(snapshots: list[tuple[str, datetime, dict[int, dict[str, 
             }
         )
 
-    # Unknown episode count watchlist (eligible shows with null episodes)
+    # Unknown episode count watchlist
     unknown_episodes_all = [r for r in eligible_shows if r["episodes"] is None]
     unknown_episodes_watchlist = [
         {
@@ -436,12 +603,20 @@ def build_summary_data(snapshots: list[tuple[str, datetime, dict[int, dict[str, 
         for r in unknown_episodes_all[:TOP_UNKNOWN_EPISODES_ROWS]
     ]
 
+    snapshot_timestamps = [ts for ts, _, _ in snapshots]
+    unique_utc_dates = sorted({dt.strftime("%Y-%m-%d") for _, dt, _ in snapshots})
+
     return {
         "metadata": {
-            "season": "Winter 2027",
+            "season_slug": season_cfg.slug,
+            "season": season_cfg.display_name,
+            "year": season_cfg.year,
+            "season_name": season_cfg.season,
+            "dates_estimated": season_cfg.dates_estimated,
             "latest_timestamp_utc": latest_ts,
             "earliest_timestamp_utc": earliest_ts,
             "total_snapshots": len(snapshots),
+            "unique_utc_dates_count": len(unique_utc_dates),
             "history_span_hours": round(span_hours, 2),
             "history_span_days": round(span_hours / 24.0, 2),
             "total_tracked_entries": len(all_latest_sorted),
@@ -451,17 +626,28 @@ def build_summary_data(snapshots: list[tuple[str, datetime, dict[int, dict[str, 
             "other_ineligible_count": ineligible_other_count,
             "unknown_episodes_eligible_count": len(unknown_episodes_all),
             "fal_milestones_utc": {
-                "registration_opens": FAL_REG_OPEN_UTC.strftime("%Y-%m-%dT%H:%M:%SZ"),
-                "registration_closes": FAL_REG_CLOSE_UTC.strftime("%Y-%m-%dT%H:%M:%SZ"),
-                "week_1_cutoff": FAL_WEEK1_CUTOFF_UTC.strftime("%Y-%m-%dT%H:%M:%SZ"),
-                "ace_threshold": FAL_ACE_THRESHOLD,
+                "registration_opens": season_cfg.registration_opens_utc,
+                "registration_closes": season_cfg.registration_closes_utc,
+                "week_1_cutoff_date": season_cfg.week_1_cutoff_date,
+                "week_2_cutoff_date": season_cfg.week_2_cutoff_date,
+                "week_5_dq_cutoff_date": season_cfg.week_5_dq_cutoff_date,
+                "game_ends": season_cfg.game_ends_utc,
+                "ace_threshold": season_cfg.ace_threshold,
             },
-            "days_until_registration_close": round((FAL_REG_CLOSE_UTC - latest_dt).total_seconds() / 86400.0, 2),
+            "days_until_registration_close": round((reg_close_dt - latest_dt).total_seconds() / 86400.0, 2),
+            "longitudinal_files": {
+                "history_csv": f"data/{season_cfg.slug}/history.csv",
+                "daily_growth_csv": f"data/{season_cfg.slug}/daily_growth.csv",
+                "raw_history_url": f"{RAW_REPO_BASE}/data/{season_cfg.slug}/history.csv",
+                "raw_daily_growth_url": f"{RAW_REPO_BASE}/data/{season_cfg.slug}/daily_growth.csv",
+            },
+            "snapshot_timestamps_utc": snapshot_timestamps,
         },
         "leaderboard_eligible": eligible_shows,
         "borderline_shows": borderline_shows,
         "blacklisted_shows": blacklisted_shows,
         "growth_windows": growth_windows,
+        "cumulative_growth": cumulative_growth,
         "since_previous_growth": since_previous_growth,
         "premiere_week_breakdown": premiere_breakdown,
         "unknown_episodes_watchlist": unknown_episodes_watchlist,
@@ -495,7 +681,7 @@ def fmt_ratio_pct(val: float | None) -> str:
     return f"{val * 100.0:.2f}%"
 
 
-def render_growth_section(lines: list[str], key: str, block: dict[str, Any]) -> None:
+def render_growth_section(lines: list[str], block: dict[str, Any]) -> None:
     label = block["label"]
     if not block.get("available"):
         lines.append(f"### {label}")
@@ -508,7 +694,6 @@ def render_growth_section(lines: list[str], key: str, block: dict[str, Any]) -> 
     lines.append(f"### {label} (vs. `{base_ts}`, Δ `{elapsed_h:.1f}h`)")
     lines.append("")
 
-    # PTW Absolute
     lines.append("#### Top PTW Risers — Absolute")
     if block["ptw_top_abs"]:
         lines.append("| # | Title | PTW | Δ PTW | Δ % | Est/Wk | Seq? | FAL Week |")
@@ -525,7 +710,6 @@ def render_growth_section(lines: list[str], key: str, block: dict[str, Any]) -> 
         lines.append("_No overlapping PTW records in this window._")
     lines.append("")
 
-    # PTW Percentage
     lines.append(f"#### Top PTW Risers — Percentage (Baseline PTW >= {MIN_BASE_PTW_FOR_PCT:,})")
     if block["ptw_top_pct"]:
         lines.append("| # | Title | Prev PTW | Curr PTW | Δ PTW | Δ % | Seq? | FAL Week |")
@@ -540,7 +724,6 @@ def render_growth_section(lines: list[str], key: str, block: dict[str, Any]) -> 
         lines.append("_No shows met the minimum PTW baseline in this window._")
     lines.append("")
 
-    # Favorites Absolute
     lines.append("#### Top Favorites Risers — Absolute")
     if block["favorites_top_abs"]:
         lines.append("| # | Title | Favs | Δ Favs | Δ % | PTW | Seq? | FAL Week |")
@@ -555,7 +738,6 @@ def render_growth_section(lines: list[str], key: str, block: dict[str, Any]) -> 
         lines.append("_No overlapping favorites records in this window._")
     lines.append("")
 
-    # Favorites Percentage
     lines.append(f"#### Top Favorites Risers — Percentage (Baseline Favs >= {MIN_BASE_FAVS_FOR_PCT:,})")
     if block["favorites_top_pct"]:
         lines.append("| # | Title | Prev Favs | Curr Favs | Δ Favs | Δ % | Seq? | FAL Week |")
@@ -573,32 +755,40 @@ def render_growth_section(lines: list[str], key: str, block: dict[str, Any]) -> 
 
 def render_markdown(summary: dict[str, Any]) -> str:
     meta = summary["metadata"]
+    milestones = meta["fal_milestones_utc"]
+    est_badge = " _(auto-estimated until official MAL rules publish)_" if meta["dates_estimated"] else ""
     lines: list[str] = []
 
-    lines.append("# Winter 2027 FAL — Latest MAL Pre-Season Summary")
+    lines.append(f"# {meta['season']} FAL — Latest MAL Pre-Season Summary")
     lines.append("")
     lines.append("## Snapshot Overview")
+    lines.append(f"- **Season Folder:** `data/{meta['season_slug']}/`")
     lines.append(f"- **Latest Snapshot (UTC):** `{meta['latest_timestamp_utc']}`")
-    lines.append(f"- **Total Snapshots Collected:** `{meta['total_snapshots']}`")
     lines.append(
-        f"- **Date Range Covered:** `{meta['earliest_timestamp_utc']}` → `{meta['latest_timestamp_utc']}` "
-        f"(`{meta['history_span_days']:.2f}` days / `{meta['history_span_hours']:.1f}` hours)"
+        f"- **Longitudinal History Preserved:** `{meta['total_snapshots']}` total snapshots across "
+        f"`{meta['unique_utc_dates_count']}` UTC day(s) (`{meta['earliest_timestamp_utc']}` → `{meta['latest_timestamp_utc']}`, "
+        f"span `{meta['history_span_days']:.2f}` days / `{meta['history_span_hours']:.1f}` hours)"
     )
     lines.append(
-        f"- **Tracked Winter 2027 Entries:** `{meta['total_tracked_entries']}` total "
+        f"- **Tracked {meta['season']} Entries:** `{meta['total_tracked_entries']}` total "
         f"(`{meta['eligible_count']}` eligible, `{meta['borderline_count']}` borderline/verify, "
         f"`{meta['blacklisted_count']}` explicitly blacklisted, `{meta['other_ineligible_count']}` other ineligible)"
     )
     lines.append(
-        f"- **Key Winter 2027 FAL Milestones:** Registration opens `{meta['fal_milestones_utc']['registration_opens']}`, "
-        f"closes **`{meta['fal_milestones_utc']['registration_closes']}`** "
+        f"- **Key {meta['season']} FAL Milestones{est_badge}:** Registration opens `{milestones['registration_opens']}`, "
+        f"closes **`{milestones['registration_closes']}`** "
         f"(`{meta['days_until_registration_close']:.1f}` days left), "
-        f"Week 1 cutoff `{meta['fal_milestones_utc']['week_1_cutoff']}`, "
-        f"Ace Cap = **`{meta['fal_milestones_utc']['ace_threshold']:,}`** Watching+Completed."
+        f"Week 1 cutoff `{milestones['week_1_cutoff_date']}`, "
+        f"Ace Cap = **`{milestones['ace_threshold']:,}`** Watching+Completed."
+    )
+    lines.append(
+        f"- **Full Longitudinal Datasets:** [`history.csv`]({meta['longitudinal_files']['raw_history_url']}) "
+        f"(every timestamped snapshot) | [`daily_growth.csv`]({meta['longitudinal_files']['raw_daily_growth_url']}) "
+        f"(daily time-series with DoD & cumulative deltas). Query arbitrary dates via `python scripts/query_history.py --season {meta['season_slug']} --days-ago 5`."
     )
     lines.append("")
 
-    # 1. Leaderboard (Eligible Shows)
+    # 1. Leaderboard
     lines.append("## 1. Leaderboard — FAL Eligible Shows (Ranked by Plan-to-Watch)")
     lines.append("")
     lines.append(
@@ -610,7 +800,11 @@ def render_markdown(summary: dict[str, Any]) -> str:
     for idx, r in enumerate(summary["leaderboard_eligible"], start=1):
         eps_str = str(r["episodes"]) if r["episodes"] is not None else "?"
         aired_str = r["aired_from"] if r["aired_from"] else "TBA"
-        title_cell = f"[{esc(r['title'])}]({r['mal_url']}) (`{r['mal_id']}`)" if r["mal_url"] else f"{esc(r['title'])} (`{r['mal_id']}`)"
+        title_cell = (
+            f"[{esc(r['title'])}]({r['mal_url']}) (`{r['mal_id']}`)"
+            if r["mal_url"]
+            else f"{esc(r['title'])} (`{r['mal_id']}`)"
+        )
         if r["eligibility_note"] != "Eligible":
             title_cell += f" _[{esc(r['eligibility_note'])}]_"
         lines.append(
@@ -621,10 +815,9 @@ def render_markdown(summary: dict[str, Any]) -> str:
         )
     lines.append("")
 
-    # Borderline & Blacklisted reference tables
     if summary["borderline_shows"]:
         lines.append("### Borderline Shows — Verify on Official FAL Registration Page")
-        lines.append("_Winter 2027 rules allow select ONAs; verify whether any high-PTW entries below appear on the Dec 14 registration page._")
+        lines.append("_Only select ONAs (and full-length TV series) are eligible — verify high-PTW entries below once registration opens._")
         lines.append("")
         lines.append("| Title (MAL ID) | Type | PTW | Members | Favs | Eps | Aired From | FAL Week | Note |")
         lines.append("| :--- | :---: | ---: | ---: | ---: | :---: | :---: | :---: | :--- |")
@@ -639,7 +832,7 @@ def render_markdown(summary: dict[str, Any]) -> str:
         lines.append("")
 
     if summary["blacklisted_shows"]:
-        lines.append("### Explicitly Blacklisted Winter 2027 Shows (Ineligible per FAL Rules)")
+        lines.append(f"### Explicitly Blacklisted {meta['season']} Shows (Ineligible per FAL Rules)")
         for r in summary["blacklisted_shows"]:
             lines.append(
                 f"- **{esc(r['title'])}** (`{r['mal_id']}`) — Members: `{fmt_int(r['members'])}`, "
@@ -652,19 +845,20 @@ def render_markdown(summary: dict[str, Any]) -> str:
     lines.append("_Legend: 🔥 = annualized weekly pace >= 5,000 PTW/wk (breakout trigger); ⭐ = >= 2,000 PTW/wk (watchlist trigger)._")
     lines.append("")
     for key, _, _, _, _ in GROWTH_WINDOWS:
-        render_growth_section(lines, key, summary["growth_windows"][key])
+        render_growth_section(lines, summary["growth_windows"][key])
 
-    if (
-        not summary["growth_windows"]["24h"]["available"]
-        and summary["since_previous_growth"] is not None
-    ):
-        render_growth_section(lines, "previous", summary["since_previous_growth"])
+    render_growth_section(lines, summary["cumulative_growth"])
+
+    if not summary["growth_windows"]["24h"]["available"] and summary["since_previous_growth"] is not None:
+        render_growth_section(lines, summary["since_previous_growth"])
 
     # 3. Premiere Week Breakdown
     lines.append("## 3. Premiere Week Breakdown (Eligible Shows)")
     lines.append(
-        "_Boundaries from `docs/winter_2027_rules.md`: **Week 1** `<= 2027-01-10`, **Week 2** `2027-01-11` to `2027-01-17`, "
-        "**Week 3+** `>= 2027-01-18` (after `2027-02-07` = Week 5 DQ risk), **TBA** = exact day unconfirmed._"
+        f"_Boundaries: **Week 1** `<= {milestones['week_1_cutoff_date']}`, "
+        f"**Week 2** `<= {milestones['week_2_cutoff_date']}`, "
+        f"**Week 3+** `> {milestones['week_2_cutoff_date']}` "
+        f"(after `{milestones['week_5_dq_cutoff_date']}` = Week 5 DQ risk), **TBA** = exact day unconfirmed._"
     )
     lines.append("")
     premiere_changes = summary["changes_since_previous"]["premiere_changes"]
@@ -746,7 +940,7 @@ def render_markdown(summary: dict[str, Any]) -> str:
                 lines.append("")
 
             if changes["removed_entries"]:
-                lines.append(f"### Removed from Winter 2027 Listing ({len(changes['removed_entries'])})")
+                lines.append(f"### Removed from {meta['season']} Listing ({len(changes['removed_entries'])})")
                 for r in changes["removed_entries"]:
                     lines.append(
                         f"- **{esc(r['title'])}** (`{r['mal_id']}`, {esc(r['type'])}) — "
@@ -786,46 +980,155 @@ def render_markdown(summary: dict[str, Any]) -> str:
     return "\n".join(lines).rstrip() + "\n"
 
 
+def update_master_index(data_root: Path = DATA_ROOT, config_path: Path = CONFIG_PATH) -> Path:
+    """Scan all data/<season>/ subdirectories and regenerate data/index.json."""
+    global_enabled, enabled_seasons = get_enabled_seasons(config_path)
+    enabled_slugs = {s.slug for s in enabled_seasons}
+
+    seasons_index: list[dict[str, Any]] = []
+    if data_root.exists():
+        for subdir in sorted(p for p in data_root.iterdir() if p.is_dir()):
+            summary_json = subdir / "latest_summary.json"
+            history_csv = subdir / "history.csv"
+            if not summary_json.exists() and not history_csv.exists():
+                continue
+            slug = subdir.name
+            meta: dict[str, Any] = {}
+            if summary_json.exists():
+                try:
+                    meta = json.loads(summary_json.read_text(encoding="utf-8")).get("metadata") or {}
+                except Exception:  # noqa: BLE001
+                    meta = {}
+
+            seasons_index.append(
+                {
+                    "season_slug": slug,
+                    "display_name": meta.get("season", slug),
+                    "enabled_in_config": slug in enabled_slugs,
+                    "total_snapshots": meta.get("total_snapshots", 0),
+                    "unique_utc_dates_count": meta.get("unique_utc_dates_count", 0),
+                    "earliest_timestamp_utc": meta.get("earliest_timestamp_utc"),
+                    "latest_timestamp_utc": meta.get("latest_timestamp_utc"),
+                    "history_span_days": meta.get("history_span_days", 0.0),
+                    "eligible_count": meta.get("eligible_count", 0),
+                    "files": {
+                        "history_csv": f"data/{slug}/history.csv",
+                        "daily_growth_csv": f"data/{slug}/daily_growth.csv",
+                        "latest_summary_md": f"data/{slug}/latest_summary.md",
+                        "latest_summary_json": f"data/{slug}/latest_summary.json",
+                    },
+                    "raw_urls": {
+                        "history_csv": f"{RAW_REPO_BASE}/data/{slug}/history.csv",
+                        "daily_growth_csv": f"{RAW_REPO_BASE}/data/{slug}/daily_growth.csv",
+                        "latest_summary_md": f"{RAW_REPO_BASE}/data/{slug}/latest_summary.md",
+                        "latest_summary_json": f"{RAW_REPO_BASE}/data/{slug}/latest_summary.json",
+                    },
+                }
+            )
+
+    payload = {
+        "updated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "tracking_enabled": global_enabled,
+        "enabled_seasons": sorted(enabled_slugs),
+        "seasons": seasons_index,
+    }
+    index_path = data_root / "index.json"
+    data_root.mkdir(parents=True, exist_ok=True)
+    index_path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+    return index_path
+
+
+def run_for_season(
+    season_cfg: SeasonConfig,
+    input_override: Path | None = None,
+    output_md_override: Path | None = None,
+    output_json_override: Path | None = None,
+    output_daily_override: Path | None = None,
+) -> int:
+    csv_path = input_override or season_cfg.history_csv
+    md_path = output_md_override or season_cfg.latest_summary_md
+    json_path = output_json_override or season_cfg.latest_summary_json
+    daily_path = output_daily_override or season_cfg.daily_growth_csv
+
+    snapshots = load_snapshots(csv_path)
+    summary = build_summary_data(snapshots, season_cfg)
+
+    json_path.parent.mkdir(parents=True, exist_ok=True)
+    md_path.parent.mkdir(parents=True, exist_ok=True)
+
+    daily_rows = write_daily_growth_csv(snapshots, daily_path)
+    json_path.write_text(json.dumps(summary, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    md_path.write_text(render_markdown(summary), encoding="utf-8")
+
+    print(
+        f"[{season_cfg.slug}] Generated {md_path}, {json_path}, and {daily_path} "
+        f"(snapshots={summary['metadata']['total_snapshots']}, "
+        f"eligible={summary['metadata']['eligible_count']}, daily_rows={daily_rows})."
+    )
+    return 0
+
+
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Build Winter 2027 FAL summary Markdown and JSON.")
+    parser = argparse.ArgumentParser(description="Build FAL summary Markdown, JSON, and daily longitudinal CSV.")
     parser.add_argument(
-        "--input",
-        type=Path,
-        default=HISTORY_CSV_PATH,
-        help="Path to history CSV file (default: data/winter_2027_history.csv)",
+        "--season",
+        type=str,
+        default=None,
+        help="Season slug to summarize, e.g. 'winter_2027' or 'summer_2027'",
     )
     parser.add_argument(
-        "--output-md",
-        type=Path,
-        default=SUMMARY_MD_PATH,
-        help="Path to output Markdown summary (default: data/latest_summary.md)",
+        "--all-enabled",
+        action="store_true",
+        help="Summarize all enabled seasons in config/seasons.json that have history.csv",
     )
     parser.add_argument(
-        "--output-json",
-        type=Path,
-        default=SUMMARY_JSON_PATH,
-        help="Path to output JSON summary (default: data/latest_summary.json)",
+        "--all-existing",
+        action="store_true",
+        help="Rebuild summaries for every season subfolder in data/ that has history.csv",
     )
+    parser.add_argument("--input", type=Path, default=None, help="Optional custom history CSV path")
+    parser.add_argument("--output-md", type=Path, default=None, help="Optional custom summary Markdown path")
+    parser.add_argument("--output-json", type=Path, default=None, help="Optional custom summary JSON path")
+    parser.add_argument("--output-daily", type=Path, default=None, help="Optional custom daily growth CSV path")
+    parser.add_argument("--skip-index", action="store_true", help="Do not rewrite data/index.json")
     return parser.parse_args(argv)
 
 
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
-    snapshots = load_snapshots(args.input)
-    summary = build_summary_data(snapshots)
 
-    args.output_json.parent.mkdir(parents=True, exist_ok=True)
-    args.output_md.parent.mkdir(parents=True, exist_ok=True)
+    if args.all_existing:
+        if DATA_ROOT.exists():
+            for subdir in sorted(p for p in DATA_ROOT.iterdir() if p.is_dir()):
+                if (subdir / "history.csv").exists():
+                    scfg = resolve_season_config(subdir.name, config_path=CONFIG_PATH)
+                    run_for_season(scfg)
+        if not args.skip_index:
+            update_master_index(DATA_ROOT, CONFIG_PATH)
+        return 0
 
-    args.output_json.write_text(json.dumps(summary, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    args.output_md.write_text(render_markdown(summary), encoding="utf-8")
+    if args.all_enabled:
+        _, enabled_seasons = get_enabled_seasons(CONFIG_PATH)
+        for scfg in enabled_seasons:
+            if scfg.history_csv.exists():
+                run_for_season(scfg)
+            else:
+                print(f"[{scfg.slug}] Skipping summary: {scfg.history_csv} does not exist yet.")
+        if not args.skip_index:
+            update_master_index(DATA_ROOT, CONFIG_PATH)
+        return 0
 
-    print(
-        f"Generated {args.output_md} and {args.output_json} "
-        f"(snapshots={summary['metadata']['total_snapshots']}, "
-        f"eligible={summary['metadata']['eligible_count']})."
+    season_cfg = resolve_season_config(args.season, config_path=CONFIG_PATH)
+    rc = run_for_season(
+        season_cfg,
+        input_override=args.input,
+        output_md_override=args.output_md,
+        output_json_override=args.output_json,
+        output_daily_override=args.output_daily,
     )
-    return 0
+    if rc == 0 and not args.skip_index and args.input is None:
+        update_master_index(DATA_ROOT, CONFIG_PATH)
+    return rc
 
 
 if __name__ == "__main__":

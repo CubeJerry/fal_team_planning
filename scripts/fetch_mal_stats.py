@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Fetch MyAnimeList Winter 2027 anime stats via Jikan API v4 for FAL tracking.
+"""Fetch MyAnimeList seasonal anime stats via Jikan-v4-compatible REST API for FAL tracking.
 
-Collects all pages of GET /v4/seasons/2027/winter, evaluates each title against
-the Winter 2027 Fantasy Anime League (FAL) eligibility rules documented in
-docs/winter_2027_rules.md, fetches detailed list statistics via
-GET /v4/anime/{mal_id}/statistics (and caches prequel relations via
-GET /v4/anime/{mal_id}/relations), and appends a timestamped snapshot to
-data/winter_2027_history.csv.
+Note on API endpoint:
+  The public Jikan v4 host (https://api.jikan.moe/v4) was discontinued on October 1, 2026.
+  By default this script targets its free, authless, Jikan-v4-schema-compatible successor
+  Tenrai API (https://api.tenrai.org/v1), and remains 100% compatible with any self-hosted
+  Jikan v4 instance via --base-url or MAL_API_BASE_URL.
+
+Supports multi-season tracking under data/<season_slug>/ (e.g. data/winter_2027/,
+data/summer_2027/) with append-only longitudinal history (history.csv).
 """
 
 from __future__ import annotations
@@ -15,6 +17,7 @@ import argparse
 import csv
 import json
 import logging
+import os
 import re
 import sys
 import time
@@ -30,54 +33,18 @@ try:
 except ImportError:  # Allows running unit tests in minimal offline environments
     requests = None  # type: ignore[assignment]
 
-REPO_ROOT = Path(__file__).resolve().parent.parent
-DATA_DIR = REPO_ROOT / "data"
-HISTORY_CSV_PATH = DATA_DIR / "winter_2027_history.csv"
-RELATIONS_CACHE_PATH = DATA_DIR / "relations_cache.json"
-OVERRIDES_PATH = DATA_DIR / "fal_official_overrides.json"
+SCRIPT_DIR = Path(__file__).resolve().parent
+if str(SCRIPT_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_DIR))
 
-JIKAN_BASE_URL = "https://api.jikan.moe/v4"
-SEASON_YEAR = 2027
-SEASON_NAME = "winter"
-
-# Winter 2027 FAL calendar boundaries (from docs/winter_2027_rules.md; Sunday 22:00 GMT cutoffs)
-SEASON_EARLIEST_NEW_AIR_DATE = "2026-12-01"  # Earlier dates indicate carryover/continuing anime
-FAL_WEEK_1_CUTOFF_DATE = "2027-01-10"        # Week 1 points awarded: 2027-01-10 22:00 GMT
-FAL_WEEK_2_CUTOFF_DATE = "2027-01-17"        # Week 2 points awarded: 2027-01-17 22:00 GMT
-FAL_WEEK_5_DQ_CUTOFF_DATE = "2027-02-07"     # Unaired by Week 5 => disqualified
-
-# Explicitly ineligible titles listed on https://fal.myanimelist.net/winter_2027/rules
-# Stored as normalized lowercase substrings/patterns so slight MAL punctuation updates still match.
-EXPLICIT_BLACKLIST_RULES: list[tuple[str, tuple[str, ...]]] = [
-    (
-        "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru Season 2",
-        ("sekai saikou no ansatsusha", "2"),
-    ),
-    (
-        "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",
-        ("finest assassin", "season 2"),
-    ),
-    (
-        "Mashle: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
-        ("mashle", "shinkakusha"),
-    ),
-    (
-        "Mashle: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
-        ("mashle", "saishuu shiken"),
-    ),
-    (
-        "Mashle Season 3",
-        ("mashle", "3rd season"),
-    ),
-    (
-        "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
-        ("shangri-la frontier", "3rd season"),
-    ),
-    (
-        "Shangri-La Frontier Season 3",
-        ("shangri-la frontier", "season 3"),
-    ),
-]
+from season_config import (  # noqa: E402
+    CONFIG_PATH,
+    SeasonConfig,
+    ensure_season_overrides_template,
+    get_default_api_base_url,
+    get_enabled_seasons,
+    resolve_season_config,
+)
 
 INELIGIBLE_TYPES = {"OVA", "Movie", "Special", "TV Special", "Music", "CM", "PV"}
 
@@ -134,22 +101,27 @@ logging.basicConfig(
 logger = logging.getLogger("fetch_mal_stats")
 
 
-class JikanAPIError(RuntimeError):
-    """Raised when Jikan API fails after exhausting retries."""
+class MalAPIError(RuntimeError):
+    """Raised when the MAL/Jikan/Tenrai REST API fails after exhausting retries."""
+
+
+# Backwards-compatible alias
+JikanAPIError = MalAPIError
 
 
 class JikanClient:
-    """Rate-limited Jikan API v4 HTTP client with exponential backoff."""
+    """Rate-limited Jikan v4 / Tenrai v1 HTTP client with exponential backoff."""
 
     def __init__(
         self,
-        base_url: str = JIKAN_BASE_URL,
+        base_url: str | None = None,
         min_delay: float = 1.1,
         max_retries: int = 5,
         timeout: float = 25.0,
         http_get: Callable[[str, dict[str, Any] | None, float], tuple[int, dict[str, str], str]] | None = None,
     ) -> None:
-        self.base_url = base_url.rstrip("/")
+        resolved_base = base_url or os.environ.get("MAL_API_BASE_URL") or get_default_api_base_url()
+        self.base_url = resolved_base.rstrip("/")
         self.min_delay = min_delay
         self.max_retries = max_retries
         self.timeout = timeout
@@ -160,7 +132,7 @@ class JikanClient:
             self._session.headers.update(
                 {
                     "Accept": "application/json",
-                    "User-Agent": "CubeJerry-FAL-Winter2027-Tracker/1.0 (+https://github.com/CubeJerry/fal_team_planning)",
+                    "User-Agent": "CubeJerry-FAL-Tracker/2.0 (+https://github.com/CubeJerry/fal_team_planning)",
                 }
             )
 
@@ -180,7 +152,6 @@ class JikanClient:
             resp = self._session.get(url, params=params, timeout=self.timeout)
             return resp.status_code, dict(resp.headers), resp.text
 
-        # Minimal stdlib fallback when requests is not installed
         full_url = url
         if params:
             query = urllib.parse.urlencode({k: v for k, v in params.items() if v is not None})
@@ -189,7 +160,7 @@ class JikanClient:
             full_url,
             headers={
                 "Accept": "application/json",
-                "User-Agent": "CubeJerry-FAL-Winter2027-Tracker/1.0",
+                "User-Agent": "CubeJerry-FAL-Tracker/2.0",
             },
         )
         try:
@@ -212,10 +183,17 @@ class JikanClient:
                 last_error = f"Request error ({type(exc).__name__}): {exc}"
                 if attempt < self.max_retries:
                     backoff = min(32.0, 2.0 ** (attempt + 1))
-                    logger.warning("%s on %s; retrying in %.1fs (%d/%d)", last_error, path, backoff, attempt + 1, self.max_retries)
+                    logger.warning(
+                        "%s on %s; retrying in %.1fs (%d/%d)",
+                        last_error,
+                        path,
+                        backoff,
+                        attempt + 1,
+                        self.max_retries,
+                    )
                     time.sleep(backoff)
                     continue
-                raise JikanAPIError(f"Failed GET {path}: {last_error}") from exc
+                raise MalAPIError(f"Failed GET {path}: {last_error}") from exc
 
             if status == 200:
                 try:
@@ -227,7 +205,7 @@ class JikanClient:
                         logger.warning("%s on %s; retrying in %.1fs", last_error, path, backoff)
                         time.sleep(backoff)
                         continue
-                    raise JikanAPIError(f"Invalid JSON on {path}: {exc}") from exc
+                    raise MalAPIError(f"Invalid JSON on {path}: {exc}") from exc
 
             if status == 429 or 500 <= status < 600:
                 retry_after_raw = headers.get("Retry-After") or headers.get("retry-after")
@@ -249,14 +227,14 @@ class JikanClient:
                     )
                     time.sleep(backoff)
                     continue
-                raise JikanAPIError(f"Exhausted retries on {path}: {last_error}")
+                raise MalAPIError(f"Exhausted retries on {path}: {last_error}")
 
-            raise JikanAPIError(f"Non-retryable HTTP {status} on {path}: {body[:300]}")
+            raise MalAPIError(f"Non-retryable HTTP {status} on {path}: {body[:300]}")
 
-        raise JikanAPIError(f"Failed GET {path}: {last_error}")
+        raise MalAPIError(f"Failed GET {path}: {last_error}")
 
 
-def load_overrides(path: Path = OVERRIDES_PATH) -> dict[str, Any]:
+def load_overrides(path: Path) -> dict[str, Any]:
     """Load optional manual FAL registration overrides if present."""
     default = {
         "official_eligible_mal_ids": [],
@@ -276,7 +254,7 @@ def load_overrides(path: Path = OVERRIDES_PATH) -> dict[str, Any]:
         return default
 
 
-def load_relations_cache(path: Path = RELATIONS_CACHE_PATH) -> dict[str, Any]:
+def load_relations_cache(path: Path) -> dict[str, Any]:
     if not path.exists():
         return {}
     try:
@@ -286,13 +264,13 @@ def load_relations_cache(path: Path = RELATIONS_CACHE_PATH) -> dict[str, Any]:
         return {}
 
 
-def save_relations_cache(cache: dict[str, Any], path: Path = RELATIONS_CACHE_PATH) -> None:
+def save_relations_cache(cache: dict[str, Any], path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(cache, indent=2, sort_keys=True) + "\n", encoding="utf-8")
 
 
 def parse_duration_minutes(duration: str | None) -> int | None:
-    """Parse Jikan duration strings like '24 min per ep' or '1 hr 10 min' into minutes."""
+    """Parse duration strings like '24 min per ep' or '1 hr 10 min' into minutes."""
     if not duration or "unknown" in duration.lower():
         return None
     hours = 0
@@ -327,8 +305,6 @@ def extract_aired_from_iso(anime: dict[str, Any]) -> str:
         except ValueError:
             return ""
 
-    # Fallback: only trust aired.from if aired.string includes an explicit day number
-    # (e.g., "Jan 8, 2027 to ?"), avoiding month-only placeholders like "Jan 2027 to ?".
     aired_str = str(aired.get("string") or "")
     aired_from_raw = aired.get("from")
     if aired_from_raw and re.search(r"[A-Za-z]{3}\s+\d{1,2},\s+\d{4}", aired_str):
@@ -337,13 +313,13 @@ def extract_aired_from_iso(anime: dict[str, Any]) -> str:
     return ""
 
 
-def compute_fal_premiere_week(aired_from: str) -> str:
-    """Map ISO broadcast premiere date to Winter 2027 FAL week bucket."""
+def compute_fal_premiere_week(aired_from: str, season_cfg: SeasonConfig) -> str:
+    """Map ISO broadcast premiere date to the target season's FAL week bucket."""
     if not aired_from:
         return "TBA"
-    if aired_from <= FAL_WEEK_1_CUTOFF_DATE:
+    if aired_from <= season_cfg.week_1_cutoff_date:
         return "Week 1"
-    if aired_from <= FAL_WEEK_2_CUTOFF_DATE:
+    if aired_from <= season_cfg.week_2_cutoff_date:
         return "Week 2"
     return "Week 3+"
 
@@ -364,13 +340,20 @@ def _collect_all_titles(anime: dict[str, Any]) -> list[str]:
     return titles
 
 
-def match_explicit_blacklist(anime: dict[str, Any]) -> str | None:
-    """Return canonical blacklisted label if anime matches Winter 2027 rules blacklist."""
+def match_explicit_blacklist(anime: dict[str, Any], season_cfg: SeasonConfig) -> str | None:
+    """Return canonical blacklisted label if anime matches the season's FAL blacklist."""
+    mal_id = int(anime["mal_id"])
     combined_titles = [t.lower() for t in _collect_all_titles(anime)]
-    for label, required_substrings in EXPLICIT_BLACKLIST_RULES:
-        for t in combined_titles:
-            if all(sub in t for sub in required_substrings):
-                return label
+    for rule in season_cfg.explicit_blacklist:
+        label = str(rule.get("label") or "Blacklisted")
+        rule_id = rule.get("mal_id")
+        if rule_id is not None and int(rule_id) == mal_id:
+            return label
+        required_substrings = [str(s).lower() for s in (rule.get("match_all") or [])]
+        if required_substrings:
+            for t in combined_titles:
+                if all(sub in t for sub in required_substrings):
+                    return label
     return None
 
 
@@ -387,9 +370,10 @@ def infer_is_sequel_from_titles(anime: dict[str, Any]) -> bool:
 def evaluate_fal_eligibility(
     anime: dict[str, Any],
     aired_from: str,
+    season_cfg: SeasonConfig,
     overrides: dict[str, Any],
 ) -> tuple[bool, bool, str]:
-    """Evaluate Winter 2027 FAL eligibility.
+    """Evaluate FAL eligibility for the given season.
 
     Returns:
         (fal_eligible, should_fetch_stats, eligibility_note)
@@ -407,7 +391,7 @@ def evaluate_fal_eligibility(
     custom_note = overrides.get("notes_by_mal_id", {}).get(str(mal_id), "")
 
     if mal_id in ineligible_override_ids:
-        note = custom_note or "Ineligible: Excluded on official Winter 2027 FAL registration list"
+        note = custom_note or f"Ineligible: Excluded on official {season_cfg.display_name} FAL registration list"
         return False, False, note
 
     if mal_id in eligible_override_ids:
@@ -418,10 +402,14 @@ def evaluate_fal_eligibility(
             parts.append(custom_note)
         return True, True, "; ".join(parts)
 
-    # 1. Explicit Winter 2027 FAL blacklist
-    blacklisted = match_explicit_blacklist(anime)
+    # 1. Explicit season FAL blacklist
+    blacklisted = match_explicit_blacklist(anime, season_cfg)
     if blacklisted:
-        return False, False, f"Ineligible: Explicitly blacklisted on Winter 2027 FAL rules ({blacklisted})"
+        return (
+            False,
+            False,
+            f"Ineligible: Explicitly blacklisted on {season_cfg.display_name} FAL rules ({blacklisted})",
+        )
 
     # 2. Adult/Hentai filter
     genres = {str(g.get("name", "")).lower() for g in (anime.get("genres") or [])}
@@ -433,18 +421,22 @@ def evaluate_fal_eligibility(
         return False, False, f"Ineligible: Format '{anime_type}' excluded by FAL rules"
 
     # 4. Carryover / continuing anime filter
-    if aired_from and aired_from < SEASON_EARLIEST_NEW_AIR_DATE:
-        return False, False, f"Ineligible: Continuing series started prior to Winter 2027 ({aired_from})"
+    if aired_from and aired_from < season_cfg.earliest_new_air_date:
+        return (
+            False,
+            False,
+            f"Ineligible: Continuing series started prior to {season_cfg.display_name} ({aired_from})",
+        )
 
-    # 5. Week 5 disqualification cutoff (must start airing by Feb 7, 2027)
-    if aired_from and aired_from > FAL_WEEK_5_DQ_CUTOFF_DATE:
+    # 5. Week 5 disqualification cutoff
+    if aired_from and aired_from > season_cfg.week_5_dq_cutoff_date:
         return (
             False,
             True,
-            f"Borderline/DQ Risk: Premieres after Week 5 cutoff {FAL_WEEK_5_DQ_CUTOFF_DATE} ({aired_from})",
+            f"Borderline/DQ Risk: Premieres after Week 5 cutoff {season_cfg.week_5_dq_cutoff_date} ({aired_from})",
         )
 
-    # 6. ONAs: Winter 2027 rules explicitly state "only some ONAs are eligible"
+    # 6. ONAs: only some ONAs are eligible — track full-length ONAs as borderline
     if anime_type == "ONA":
         if duration_min is not None and duration_min < 15:
             return False, False, f"Ineligible (Short ONA): {duration_str}"
@@ -453,10 +445,10 @@ def evaluate_fal_eligibility(
         return (
             False,
             True,
-            "Borderline (ONA): Only some ONAs are eligible in Winter 2027 — verify on FAL registration page",
+            f"Borderline (ONA): Only some ONAs are eligible in {season_cfg.display_name} — verify on FAL registration page",
         )
 
-    # 7. TV series checks (handle short-form / low-episode caveats without silently dropping)
+    # 7. TV series checks
     if anime_type == "TV":
         if duration_min is not None and duration_min < 15:
             return (
@@ -478,18 +470,17 @@ def evaluate_fal_eligibility(
             return True, True, f"Eligible (Borderline: {'; '.join(caveats)})"
         return True, True, "Eligible"
 
-    # 8. Unknown / other format
     return False, True, f"Borderline (Unrecognized format '{anime_type}'): verify on FAL registration page"
 
 
-def fetch_season_anime(client: JikanClient, year: int = SEASON_YEAR, season: str = SEASON_NAME) -> list[dict[str, Any]]:
-    """Fetch all paginated entries from GET /v4/seasons/{year}/{season}."""
+def fetch_season_anime(client: JikanClient, year: int, season: str) -> list[dict[str, Any]]:
+    """Fetch all paginated entries from GET /seasons/{year}/{season}."""
     all_entries: list[dict[str, Any]] = []
     seen_ids: set[int] = set()
     page = 1
 
     while True:
-        logger.info("Fetching /seasons/%d/%s page %d ...", year, season, page)
+        logger.info("Fetching %s/seasons/%d/%s page %d ...", client.base_url, year, season, page)
         payload = client.get_json(f"/seasons/{year}/{season}", params={"page": page})
         entries = payload.get("data") or []
         pagination = payload.get("pagination") or {}
@@ -514,7 +505,7 @@ def fetch_season_anime(client: JikanClient, year: int = SEASON_YEAR, season: str
         if not pagination.get("has_next_page", False) or not entries:
             break
         page += 1
-        if page > 50:  # Safety guard against broken pagination
+        if page > 50:
             logger.warning("Stopping pagination after 50 pages safety cap.")
             break
 
@@ -546,8 +537,7 @@ def resolve_is_sequel(
             use_cached = False
 
     if use_cached:
-        has_prequel = bool(cached.get("has_prequel", False))
-        return has_prequel or title_flag
+        return bool(cached.get("has_prequel", False)) or title_flag
 
     try:
         rel_payload = client.get_json(f"/anime/{mal_id_str}/relations")
@@ -570,7 +560,7 @@ def resolve_is_sequel(
             "checked_at": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
         }
         return has_prequel or title_flag
-    except JikanAPIError as exc:
+    except MalAPIError as exc:
         logger.warning("Relations fetch failed for mal_id=%s (%s); using title heuristic.", mal_id_str, exc)
         return title_flag
 
@@ -578,6 +568,7 @@ def resolve_is_sequel(
 def build_snapshot_rows(
     client: JikanClient,
     season_entries: list[dict[str, Any]],
+    season_cfg: SeasonConfig,
     timestamp_utc: str,
     now_utc: datetime,
     overrides: dict[str, Any],
@@ -587,7 +578,6 @@ def build_snapshot_rows(
     """Build CSV rows for all season entries, fetching /statistics for eligible & borderline shows."""
     rows: list[dict[str, Any]] = []
 
-    # Sort by members descending so highest-priority shows are logged/fetched first
     sorted_entries = sorted(
         season_entries,
         key=lambda x: int(x.get("members") or 0),
@@ -615,9 +605,9 @@ def build_snapshot_rows(
         episodes_val: int | str = int(episodes) if (episodes is not None and int(episodes) > 0) else ""
 
         aired_from = extract_aired_from_iso(anime)
-        fal_premiere_week = compute_fal_premiere_week(aired_from)
+        fal_premiere_week = compute_fal_premiere_week(aired_from, season_cfg)
         fal_eligible, should_fetch_stats, eligibility_note = evaluate_fal_eligibility(
-            anime, aired_from, overrides
+            anime, aired_from, season_cfg, overrides
         )
 
         members = anime.get("members")
@@ -634,7 +624,8 @@ def build_snapshot_rows(
         if should_fetch_stats:
             stats_targets += 1
             logger.info(
-                "[%d/%d] Fetching stats for mal_id=%d (%s) [%s]",
+                "[%s %d/%d] Fetching stats for mal_id=%d (%s) [%s]",
+                season_cfg.slug,
                 idx,
                 len(sorted_entries),
                 mal_id,
@@ -650,7 +641,7 @@ def build_snapshot_rows(
                 on_hold = int(stats_data.get("on_hold", 0))
                 dropped = int(stats_data.get("dropped", 0))
                 stats_fetched += 1
-            except JikanAPIError as exc:
+            except MalAPIError as exc:
                 stats_failed += 1
                 logger.warning("Statistics fetch failed for mal_id=%d (%s): %s", mal_id, title, exc)
 
@@ -707,7 +698,8 @@ def build_snapshot_rows(
         )
 
     logger.info(
-        "Built %d rows (stats fetched=%d/%d, stats failed=%d).",
+        "[%s] Built %d rows (stats fetched=%d/%d, stats failed=%d).",
+        season_cfg.slug,
         len(rows),
         stats_fetched,
         stats_targets,
@@ -716,13 +708,12 @@ def build_snapshot_rows(
     return rows
 
 
-def append_rows_to_csv(rows: list[dict[str, Any]], csv_path: Path = HISTORY_CSV_PATH) -> None:
-    """Append rows to history CSV, creating header if the file is new or empty."""
+def append_rows_to_csv(rows: list[dict[str, Any]], csv_path: Path) -> None:
+    """Append snapshot rows to append-only history.csv (never overwrites or prunes old data)."""
     csv_path.parent.mkdir(parents=True, exist_ok=True)
     file_exists = csv_path.exists() and csv_path.stat().st_size > 0
 
     if file_exists:
-        # Ensure schema compatibility if columns are ever inspected
         with csv_path.open("r", encoding="utf-8", newline="") as f:
             reader = csv.reader(f)
             existing_header = next(reader, None)
@@ -738,19 +729,97 @@ def append_rows_to_csv(rows: list[dict[str, Any]], csv_path: Path = HISTORY_CSV_
         writer.writerows(rows)
 
 
+def run_for_season(
+    season_cfg: SeasonConfig,
+    client: JikanClient,
+    output_override: Path | None = None,
+    fetch_relations: bool = True,
+) -> int:
+    now_utc = datetime.now(timezone.utc)
+    timestamp_utc = now_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    ensure_season_overrides_template(season_cfg)
+    overrides = load_overrides(season_cfg.overrides_json)
+    relations_cache = load_relations_cache(season_cfg.relations_cache_json)
+
+    try:
+        season_entries = fetch_season_anime(client, year=season_cfg.year, season=season_cfg.season)
+    except MalAPIError as exc:
+        logger.error("[%s] Fatal error fetching season list: %s", season_cfg.slug, exc)
+        return 1
+
+    if not season_entries:
+        logger.error(
+            "[%s] API returned 0 entries for %d %s; aborting without writing CSV.",
+            season_cfg.slug,
+            season_cfg.year,
+            season_cfg.season,
+        )
+        return 1
+
+    rows = build_snapshot_rows(
+        client=client,
+        season_entries=season_entries,
+        season_cfg=season_cfg,
+        timestamp_utc=timestamp_utc,
+        now_utc=now_utc,
+        overrides=overrides,
+        relations_cache=relations_cache,
+        fetch_relations=fetch_relations,
+    )
+
+    csv_path = output_override or season_cfg.history_csv
+    append_rows_to_csv(rows, csv_path=csv_path)
+    if fetch_relations:
+        save_relations_cache(relations_cache, season_cfg.relations_cache_json)
+
+    logger.info(
+        "[%s] Appended %d rows at %s to %s",
+        season_cfg.slug,
+        len(rows),
+        timestamp_utc,
+        csv_path,
+    )
+    return 0
+
+
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Fetch Winter 2027 MAL stats via Jikan API v4.")
+    parser = argparse.ArgumentParser(
+        description="Fetch seasonal MAL stats via Jikan-v4-compatible API (Tenrai v1 default)."
+    )
+    parser.add_argument(
+        "--season",
+        type=str,
+        default=None,
+        help="Season slug to fetch, e.g. 'winter_2027' or 'summer_2027' (defaults to config/seasons.json default_season)",
+    )
+    parser.add_argument(
+        "--all-enabled",
+        action="store_true",
+        help="Fetch all enabled seasons from config/seasons.json (respects global tracking_enabled switch)",
+    )
+    parser.add_argument(
+        "--force",
+        action="store_true",
+        help="Run even if tracking_enabled=false in config/seasons.json",
+    )
     parser.add_argument(
         "--output",
         type=Path,
-        default=HISTORY_CSV_PATH,
-        help="Path to history CSV file (default: data/winter_2027_history.csv)",
+        default=None,
+        help="Optional custom path to history CSV (single-season mode only)",
+    )
+    parser.add_argument(
+        "--base-url",
+        type=str,
+        default=None,
+        help="Override API base URL (default: MAL_API_BASE_URL or config/seasons.json api_base_url)",
     )
     parser.add_argument(
         "--delay",
         type=float,
         default=1.1,
-        help="Minimum delay in seconds between Jikan API requests (default: 1.1)",
+        help="Minimum delay in seconds between API requests (default: 1.1)",
     )
     parser.add_argument(
         "--skip-relations",
@@ -762,39 +831,31 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
 
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
-    now_utc = datetime.now(timezone.utc)
-    timestamp_utc = now_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
+    client = JikanClient(base_url=args.base_url, min_delay=args.delay)
 
-    overrides = load_overrides(OVERRIDES_PATH)
-    relations_cache = load_relations_cache(RELATIONS_CACHE_PATH)
-    client = JikanClient(min_delay=args.delay)
+    if args.all_enabled:
+        global_enabled, enabled_seasons = get_enabled_seasons(CONFIG_PATH)
+        if not global_enabled and not args.force:
+            logger.info("Global tracking_enabled=false in %s; skipping fetch cleanly.", CONFIG_PATH)
+            return 0
+        if not enabled_seasons:
+            logger.info("No seasons have enabled=true in %s; nothing to fetch.", CONFIG_PATH)
+            return 0
 
-    try:
-        season_entries = fetch_season_anime(client, year=SEASON_YEAR, season=SEASON_NAME)
-    except JikanAPIError as exc:
-        logger.error("Fatal error fetching Winter 2027 season list: %s", exc)
-        return 1
+        exit_code = 0
+        for scfg in enabled_seasons:
+            rc = run_for_season(scfg, client, fetch_relations=not args.skip_relations)
+            if rc != 0:
+                exit_code = rc
+        return exit_code
 
-    if not season_entries:
-        logger.error("Jikan returned 0 entries for %d %s; aborting without writing CSV.", SEASON_YEAR, SEASON_NAME)
-        return 1
-
-    rows = build_snapshot_rows(
-        client=client,
-        season_entries=season_entries,
-        timestamp_utc=timestamp_utc,
-        now_utc=now_utc,
-        overrides=overrides,
-        relations_cache=relations_cache,
+    season_cfg = resolve_season_config(args.season, config_path=CONFIG_PATH)
+    return run_for_season(
+        season_cfg,
+        client,
+        output_override=args.output,
         fetch_relations=not args.skip_relations,
     )
-
-    append_rows_to_csv(rows, csv_path=args.output)
-    if not args.skip_relations:
-        save_relations_cache(relations_cache, RELATIONS_CACHE_PATH)
-
-    logger.info("Successfully appended %d rows at %s to %s", len(rows), timestamp_utc, args.output)
-    return 0
 
 
 if __name__ == "__main__":

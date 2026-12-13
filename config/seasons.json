@@ -1,0 +1,79 @@
+{
+  "_comment": "Master controller for automated FAL pre-season & longitudinal tracking. Set tracking_enabled=false to pause all scheduled CI runs globally, or toggle individual seasons via seasons.<slug>.enabled.",
+  "tracking_enabled": true,
+  "default_season": "winter_2027",
+  "api_base_url": "https://api.tenrai.org/v1",
+  "seasons": {
+    "winter_2027": {
+      "enabled": true,
+      "year": 2027,
+      "season": "winter",
+      "display_name": "Winter 2027",
+      "registration_opens_utc": "2026-12-14T01:00:00Z",
+      "registration_closes_utc": "2027-01-03T22:00:00Z",
+      "week_1_cutoff_date": "2027-01-10",
+      "week_2_cutoff_date": "2027-01-17",
+      "week_5_dq_cutoff_date": "2027-02-07",
+      "game_ends_utc": "2027-04-04T22:00:00Z",
+      "earliest_new_air_date": "2026-12-01",
+      "ace_threshold": 55000,
+      "rules_doc": "docs/winter_2027_rules.md",
+      "explicit_blacklist": [
+        {
+          "label": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru Season 2",
+          "mal_id": 56732,
+          "match_all": ["sekai saikou no ansatsusha", "2"]
+        },
+        {
+          "label": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",
+          "mal_id": 56732,
+          "match_all": ["finest assassin", "season 2"]
+        },
+        {
+          "label": "Mashle: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
+          "mal_id": 58934,
+          "match_all": ["mashle", "shinkakusha"]
+        },
+        {
+          "label": "Mashle: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
+          "mal_id": 58934,
+          "match_all": ["mashle", "saishuu shiken"]
+        },
+        {
+          "label": "Mashle Season 3",
+          "mal_id": 58934,
+          "match_all": ["mashle", "3rd season"]
+        },
+        {
+          "label": "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
+          "match_all": ["shangri-la frontier", "3rd season"]
+        },
+        {
+          "label": "Shangri-La Frontier Season 3",
+          "match_all": ["shangri-la frontier", "season 3"]
+        }
+      ]
+    },
+    "spring_2027": {
+      "enabled": false,
+      "year": 2027,
+      "season": "spring",
+      "display_name": "Spring 2027",
+      "notes": "Set enabled=true to start tracking Spring 2027 into data/spring_2027/ (dates auto-estimated until official MAL rules are added)."
+    },
+    "summer_2027": {
+      "enabled": false,
+      "year": 2027,
+      "season": "summer",
+      "display_name": "Summer 2027",
+      "notes": "Set enabled=true (or run workflow_dispatch with season=summer_2027) to track Summer 2027 into data/summer_2027/."
+    },
+    "fall_2027": {
+      "enabled": false,
+      "year": 2027,
+      "season": "fall",
+      "display_name": "Fall 2027",
+      "notes": "Set enabled=true to start tracking Fall 2027 into data/fall_2027/."
+    }
+  }
+}
