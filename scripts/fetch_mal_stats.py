@@ -7,8 +7,9 @@ Note on API endpoint:
   Tenrai API (https://api.tenrai.org/v1), and remains 100% compatible with any self-hosted
   Jikan v4 instance via --base-url or MAL_API_BASE_URL.
 
-Supports multi-season tracking under data/<season_slug>/ (e.g. data/winter_2027/,
-data/summer_2027/) with append-only longitudinal history (history.csv).
+Normalized multi-season storage under data/<season_slug>/:
+  - shows.csv   : 1 row per mal_id with static/latest metadata (upserted in place)
+  - history.csv : slim append-only longitudinal stats log (~75% smaller than denormalized CSV)
 """
 
 from __future__ import annotations
@@ -48,8 +49,7 @@ from season_config import (  # noqa: E402
 
 INELIGIBLE_TYPES = {"OVA", "Movie", "Special", "TV Special", "Music", "CM", "PV"}
 
-CSV_COLUMNS = [
-    "timestamp_utc",
+SHOWS_COLUMNS = [
     "mal_id",
     "title",
     "title_english",
@@ -59,11 +59,22 @@ CSV_COLUMNS = [
     "studios",
     "duration",
     "is_sequel",
+    "latest_episodes",
+    "latest_aired_from",
+    "latest_fal_premiere_week",
+    "fal_eligible",
+    "eligibility_note",
+    "first_seen_utc",
+    "last_seen_utc",
+]
+
+HISTORY_COLUMNS = [
+    "timestamp_utc",
+    "mal_id",
     "episodes",
     "aired_from",
     "fal_premiere_week",
     "fal_eligible",
-    "eligibility_note",
     "members",
     "plan_to_watch",
     "watching",
@@ -75,6 +86,9 @@ CSV_COLUMNS = [
     "score",
     "scored_by",
 ]
+
+# Alias preserved for clarity
+CSV_COLUMNS = HISTORY_COLUMNS
 
 SEQUEL_TITLE_PATTERNS = [
     re.compile(r"\bseason\s+[2-9]\d*\b", re.IGNORECASE),
@@ -105,7 +119,6 @@ class MalAPIError(RuntimeError):
     """Raised when the MAL/Jikan/Tenrai REST API fails after exhausting retries."""
 
 
-# Backwards-compatible alias
 JikanAPIError = MalAPIError
 
 
@@ -132,7 +145,7 @@ class JikanClient:
             self._session.headers.update(
                 {
                     "Accept": "application/json",
-                    "User-Agent": "CubeJerry-FAL-Tracker/2.0 (+https://github.com/CubeJerry/fal_team_planning)",
+                    "User-Agent": "CubeJerry-FAL-Tracker/2.1 (+https://github.com/CubeJerry/fal_team_planning)",
                 }
             )
 
@@ -160,7 +173,7 @@ class JikanClient:
             full_url,
             headers={
                 "Accept": "application/json",
-                "User-Agent": "CubeJerry-FAL-Tracker/2.0",
+                "User-Agent": "CubeJerry-FAL-Tracker/2.1",
             },
         )
         try:
@@ -179,7 +192,7 @@ class JikanClient:
             self._last_request_monotonic = time.monotonic()
             try:
                 status, headers, body = self._raw_get(url, params=params)
-            except Exception as exc:  # noqa: BLE001 - network errors should retry
+            except Exception as exc:  # noqa: BLE001
                 last_error = f"Request error ({type(exc).__name__}): {exc}"
                 if attempt < self.max_retries:
                     backoff = min(32.0, 2.0 ** (attempt + 1))
@@ -402,7 +415,6 @@ def evaluate_fal_eligibility(
             parts.append(custom_note)
         return True, True, "; ".join(parts)
 
-    # 1. Explicit season FAL blacklist
     blacklisted = match_explicit_blacklist(anime, season_cfg)
     if blacklisted:
         return (
@@ -411,16 +423,13 @@ def evaluate_fal_eligibility(
             f"Ineligible: Explicitly blacklisted on {season_cfg.display_name} FAL rules ({blacklisted})",
         )
 
-    # 2. Adult/Hentai filter
     genres = {str(g.get("name", "")).lower() for g in (anime.get("genres") or [])}
     if "rx - hentai" in rating.lower() or "hentai" in genres:
         return False, False, "Ineligible: Rx/Hentai rating"
 
-    # 3. Format exclusions (OVA, Movie, Special, etc.)
     if anime_type in INELIGIBLE_TYPES:
         return False, False, f"Ineligible: Format '{anime_type}' excluded by FAL rules"
 
-    # 4. Carryover / continuing anime filter
     if aired_from and aired_from < season_cfg.earliest_new_air_date:
         return (
             False,
@@ -428,7 +437,6 @@ def evaluate_fal_eligibility(
             f"Ineligible: Continuing series started prior to {season_cfg.display_name} ({aired_from})",
         )
 
-    # 5. Week 5 disqualification cutoff
     if aired_from and aired_from > season_cfg.week_5_dq_cutoff_date:
         return (
             False,
@@ -436,7 +444,6 @@ def evaluate_fal_eligibility(
             f"Borderline/DQ Risk: Premieres after Week 5 cutoff {season_cfg.week_5_dq_cutoff_date} ({aired_from})",
         )
 
-    # 6. ONAs: only some ONAs are eligible — track full-length ONAs as borderline
     if anime_type == "ONA":
         if duration_min is not None and duration_min < 15:
             return False, False, f"Ineligible (Short ONA): {duration_str}"
@@ -448,7 +455,6 @@ def evaluate_fal_eligibility(
             f"Borderline (ONA): Only some ONAs are eligible in {season_cfg.display_name} — verify on FAL registration page",
         )
 
-    # 7. TV series checks
     if anime_type == "TV":
         if duration_min is not None and duration_min < 15:
             return (
@@ -565,7 +571,7 @@ def resolve_is_sequel(
         return title_flag
 
 
-def build_snapshot_rows(
+def build_snapshot_records(
     client: JikanClient,
     season_entries: list[dict[str, Any]],
     season_cfg: SeasonConfig,
@@ -574,9 +580,10 @@ def build_snapshot_rows(
     overrides: dict[str, Any],
     relations_cache: dict[str, Any],
     fetch_relations: bool = True,
-) -> list[dict[str, Any]]:
-    """Build CSV rows for all season entries, fetching /statistics for eligible & borderline shows."""
-    rows: list[dict[str, Any]] = []
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """Build normalized (show_rows, history_rows) for all season entries."""
+    show_rows: list[dict[str, Any]] = []
+    history_rows: list[dict[str, Any]] = []
 
     sorted_entries = sorted(
         season_entries,
@@ -667,9 +674,8 @@ def build_snapshot_rows(
         if scored_by is not None and int(scored_by) > 0:
             scored_by_val = int(scored_by)
 
-        rows.append(
+        show_rows.append(
             {
-                "timestamp_utc": timestamp_utc,
                 "mal_id": mal_id,
                 "title": title,
                 "title_english": title_english,
@@ -679,11 +685,24 @@ def build_snapshot_rows(
                 "studios": studios,
                 "duration": duration,
                 "is_sequel": str(bool(is_sequel)),
+                "latest_episodes": episodes_val,
+                "latest_aired_from": aired_from,
+                "latest_fal_premiere_week": fal_premiere_week,
+                "fal_eligible": str(bool(fal_eligible)),
+                "eligibility_note": eligibility_note,
+                "first_seen_utc": timestamp_utc,
+                "last_seen_utc": timestamp_utc,
+            }
+        )
+
+        history_rows.append(
+            {
+                "timestamp_utc": timestamp_utc,
+                "mal_id": mal_id,
                 "episodes": episodes_val,
                 "aired_from": aired_from,
                 "fal_premiere_week": fal_premiere_week,
                 "fal_eligible": str(bool(fal_eligible)),
-                "eligibility_note": eligibility_note,
                 "members": int(members) if members is not None else "",
                 "plan_to_watch": plan_to_watch,
                 "watching": watching,
@@ -698,18 +717,46 @@ def build_snapshot_rows(
         )
 
     logger.info(
-        "[%s] Built %d rows (stats fetched=%d/%d, stats failed=%d).",
+        "[%s] Built %d normalized records (stats fetched=%d/%d, stats failed=%d).",
         season_cfg.slug,
-        len(rows),
+        len(history_rows),
         stats_fetched,
         stats_targets,
         stats_failed,
     )
-    return rows
+    return show_rows, history_rows
 
 
-def append_rows_to_csv(rows: list[dict[str, Any]], csv_path: Path) -> None:
-    """Append snapshot rows to append-only history.csv (never overwrites or prunes old data)."""
+def upsert_shows_csv(show_rows: list[dict[str, Any]], shows_path: Path) -> None:
+    """Upsert metadata rows into shows.csv (preserving first_seen_utc and shows previously seen)."""
+    shows_path.parent.mkdir(parents=True, exist_ok=True)
+    existing: dict[int, dict[str, Any]] = {}
+
+    if shows_path.exists() and shows_path.stat().st_size > 0:
+        with shows_path.open("r", encoding="utf-8", newline="") as f:
+            reader = csv.DictReader(f)
+            for row in reader:
+                mid = row.get("mal_id")
+                if mid:
+                    existing[int(mid)] = dict(row)
+
+    for row in show_rows:
+        mid = int(row["mal_id"])
+        prev = existing.get(mid)
+        merged = dict(row)
+        if prev and prev.get("first_seen_utc"):
+            merged["first_seen_utc"] = prev["first_seen_utc"]
+        existing[mid] = merged
+
+    ordered = [existing[mid] for mid in sorted(existing.keys())]
+    with shows_path.open("w", encoding="utf-8", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=SHOWS_COLUMNS)
+        writer.writeheader()
+        writer.writerows(ordered)
+
+
+def append_history_csv(history_rows: list[dict[str, Any]], csv_path: Path) -> None:
+    """Append slim snapshot rows to append-only history.csv (never overwrites or prunes old data)."""
     csv_path.parent.mkdir(parents=True, exist_ok=True)
     file_exists = csv_path.exists() and csv_path.stat().st_size > 0
 
@@ -717,22 +764,27 @@ def append_rows_to_csv(rows: list[dict[str, Any]], csv_path: Path) -> None:
         with csv_path.open("r", encoding="utf-8", newline="") as f:
             reader = csv.reader(f)
             existing_header = next(reader, None)
-        if existing_header and existing_header != CSV_COLUMNS:
+        if existing_header and existing_header != HISTORY_COLUMNS:
             raise RuntimeError(
-                f"Existing CSV header mismatch in {csv_path}: expected {CSV_COLUMNS}, found {existing_header}"
+                f"Existing CSV header mismatch in {csv_path}: expected {HISTORY_COLUMNS}, found {existing_header}"
             )
 
     with csv_path.open("a", encoding="utf-8", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=CSV_COLUMNS)
+        writer = csv.DictWriter(f, fieldnames=HISTORY_COLUMNS)
         if not file_exists:
             writer.writeheader()
-        writer.writerows(rows)
+        writer.writerows(history_rows)
+
+
+# Backwards-compatible alias
+append_rows_to_csv = append_history_csv
 
 
 def run_for_season(
     season_cfg: SeasonConfig,
     client: JikanClient,
     output_override: Path | None = None,
+    shows_override: Path | None = None,
     fetch_relations: bool = True,
 ) -> int:
     now_utc = datetime.now(timezone.utc)
@@ -757,7 +809,7 @@ def run_for_season(
         )
         return 1
 
-    rows = build_snapshot_rows(
+    show_rows, history_rows = build_snapshot_records(
         client=client,
         season_entries=season_entries,
         season_cfg=season_cfg,
@@ -769,14 +821,19 @@ def run_for_season(
     )
 
     csv_path = output_override or season_cfg.history_csv
-    append_rows_to_csv(rows, csv_path=csv_path)
+    shows_path = shows_override or (csv_path.parent / "shows.csv" if output_override else season_cfg.shows_csv)
+
+    upsert_shows_csv(show_rows, shows_path=shows_path)
+    append_history_csv(history_rows, csv_path=csv_path)
     if fetch_relations:
         save_relations_cache(relations_cache, season_cfg.relations_cache_json)
 
     logger.info(
-        "[%s] Appended %d rows at %s to %s",
+        "[%s] Upserted %d shows in %s and appended %d rows at %s to %s",
         season_cfg.slug,
-        len(rows),
+        len(show_rows),
+        shows_path,
+        len(history_rows),
         timestamp_utc,
         csv_path,
     )
@@ -791,12 +848,12 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         "--season",
         type=str,
         default=None,
-        help="Season slug to fetch, e.g. 'winter_2027' or 'summer_2027' (defaults to config/seasons.json default_season)",
+        help="Season slug to fetch, e.g. 'winter_2027' or 'summer_2027'",
     )
     parser.add_argument(
         "--all-enabled",
         action="store_true",
-        help="Fetch all enabled seasons from config/seasons.json (respects global tracking_enabled switch)",
+        help="Fetch all active seasons from config/seasons.json (explicit enabled=true + auto-rollover seasons)",
     )
     parser.add_argument(
         "--force",
@@ -807,7 +864,13 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         "--output",
         type=Path,
         default=None,
-        help="Optional custom path to history CSV (single-season mode only)",
+        help="Optional custom path to history.csv (single-season mode only)",
+    )
+    parser.add_argument(
+        "--shows-output",
+        type=Path,
+        default=None,
+        help="Optional custom path to shows.csv (single-season mode only)",
     )
     parser.add_argument(
         "--base-url",
@@ -839,7 +902,7 @@ def main(argv: list[str] | None = None) -> int:
             logger.info("Global tracking_enabled=false in %s; skipping fetch cleanly.", CONFIG_PATH)
             return 0
         if not enabled_seasons:
-            logger.info("No seasons have enabled=true in %s; nothing to fetch.", CONFIG_PATH)
+            logger.info("No active seasons in %s; nothing to fetch.", CONFIG_PATH)
             return 0
 
         exit_code = 0
@@ -854,6 +917,7 @@ def main(argv: list[str] | None = None) -> int:
         season_cfg,
         client,
         output_override=args.output,
+        shows_override=args.shows_output,
         fetch_relations=not args.skip_relations,
     )
 

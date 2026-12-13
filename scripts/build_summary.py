@@ -114,29 +114,53 @@ def parse_bool(val: Any) -> bool:
     return str(val).strip().lower() in {"true", "1", "yes"}
 
 
-def normalize_row(raw: dict[str, str]) -> dict[str, Any]:
+def load_shows_catalog(shows_path: Path | None) -> dict[int, dict[str, str]]:
+    """Load static/latest show metadata keyed by mal_id from shows.csv if present."""
+    catalog: dict[int, dict[str, str]] = {}
+    if shows_path is None or not shows_path.exists():
+        return catalog
+    with shows_path.open("r", encoding="utf-8", newline="") as f:
+        reader = csv.DictReader(f)
+        for raw in reader:
+            mid = parse_int(raw.get("mal_id"))
+            if mid is not None:
+                catalog[mid] = dict(raw)
+    return catalog
+
+
+def normalize_row(raw: dict[str, str], show_meta: dict[str, str] | None = None) -> dict[str, Any]:
+    meta = show_meta or {}
     ptw = parse_int(raw.get("plan_to_watch"))
     favs = parse_int(raw.get("favorites"))
     ratio = parse_float(raw.get("fav_to_ptw_ratio"))
     if ratio is None and ptw and ptw > 0 and favs is not None:
         ratio = round(favs / ptw, 6)
 
+    def _pick(field: str, fallback: str = "") -> str:
+        val = raw.get(field)
+        if val is not None and str(val).strip() != "":
+            return str(val).strip()
+        mval = meta.get(field)
+        if mval is not None and str(mval).strip() != "":
+            return str(mval).strip()
+        return fallback
+
     return {
         "timestamp_utc": (raw.get("timestamp_utc") or "").strip(),
         "mal_id": parse_int(raw.get("mal_id")),
-        "title": (raw.get("title") or "").strip(),
-        "title_english": (raw.get("title_english") or "").strip(),
-        "mal_url": (raw.get("mal_url") or "").strip(),
-        "type": (raw.get("type") or "").strip(),
-        "source": (raw.get("source") or "").strip(),
-        "studios": (raw.get("studios") or "").strip(),
-        "duration": (raw.get("duration") or "").strip(),
-        "is_sequel": parse_bool(raw.get("is_sequel")),
+        "title": _pick("title"),
+        "title_english": _pick("title_english"),
+        "mal_url": _pick("mal_url"),
+        "type": _pick("type"),
+        "source": _pick("source"),
+        "studios": _pick("studios"),
+        "duration": _pick("duration"),
+        "is_sequel": parse_bool(_pick("is_sequel", "False")),
         "episodes": parse_int(raw.get("episodes")),
         "aired_from": (raw.get("aired_from") or "").strip(),
         "fal_premiere_week": (raw.get("fal_premiere_week") or "TBA").strip() or "TBA",
-        "fal_eligible": parse_bool(raw.get("fal_eligible")),
-        "eligibility_note": (raw.get("eligibility_note") or "").strip(),
+        "fal_eligible": parse_bool(raw.get("fal_eligible") if raw.get("fal_eligible") is not None else meta.get("fal_eligible", "False")),
+        "eligibility_note": _pick("eligibility_note"),
         "members": parse_int(raw.get("members")),
         "plan_to_watch": ptw,
         "watching": parse_int(raw.get("watching")),
@@ -150,19 +174,27 @@ def normalize_row(raw: dict[str, str]) -> dict[str, Any]:
     }
 
 
-def load_snapshots(csv_path: Path) -> list[tuple[str, datetime, dict[int, dict[str, Any]]]]:
-    """Load append-only history CSV grouped into chronologically ordered snapshots."""
+def load_snapshots(
+    csv_path: Path,
+    shows_path: Path | None = None,
+) -> list[tuple[str, datetime, dict[int, dict[str, Any]]]]:
+    """Load append-only history.csv joined with shows.csv into chronological snapshots."""
     if not csv_path.exists():
         raise FileNotFoundError(f"History CSV not found: {csv_path}")
+
+    resolved_shows_path = shows_path if shows_path is not None else (csv_path.parent / "shows.csv")
+    catalog = load_shows_catalog(resolved_shows_path)
 
     by_ts: dict[str, dict[int, dict[str, Any]]] = defaultdict(dict)
     with csv_path.open("r", encoding="utf-8", newline="") as f:
         reader = csv.DictReader(f)
         for raw in reader:
-            row = normalize_row(raw)
+            mal_id = parse_int(raw.get("mal_id"))
+            if mal_id is None:
+                continue
+            row = normalize_row(raw, catalog.get(mal_id))
             ts = row["timestamp_utc"]
-            mal_id = row["mal_id"]
-            if not ts or mal_id is None:
+            if not ts:
                 continue
             by_ts[ts][mal_id] = row
 
@@ -636,8 +668,10 @@ def build_summary_data(
             },
             "days_until_registration_close": round((reg_close_dt - latest_dt).total_seconds() / 86400.0, 2),
             "longitudinal_files": {
+                "shows_csv": f"data/{season_cfg.slug}/shows.csv",
                 "history_csv": f"data/{season_cfg.slug}/history.csv",
                 "daily_growth_csv": f"data/{season_cfg.slug}/daily_growth.csv",
+                "raw_shows_url": f"{RAW_REPO_BASE}/data/{season_cfg.slug}/shows.csv",
                 "raw_history_url": f"{RAW_REPO_BASE}/data/{season_cfg.slug}/history.csv",
                 "raw_daily_growth_url": f"{RAW_REPO_BASE}/data/{season_cfg.slug}/daily_growth.csv",
             },
@@ -782,8 +816,9 @@ def render_markdown(summary: dict[str, Any]) -> str:
         f"Ace Cap = **`{milestones['ace_threshold']:,}`** Watching+Completed."
     )
     lines.append(
-        f"- **Full Longitudinal Datasets:** [`history.csv`]({meta['longitudinal_files']['raw_history_url']}) "
-        f"(every timestamped snapshot) | [`daily_growth.csv`]({meta['longitudinal_files']['raw_daily_growth_url']}) "
+        f"- **Full Longitudinal Datasets:** [`shows.csv`]({meta['longitudinal_files']['raw_shows_url']}) (metadata) | "
+        f"[`history.csv`]({meta['longitudinal_files']['raw_history_url']}) (slim append-only snapshots) | "
+        f"[`daily_growth.csv`]({meta['longitudinal_files']['raw_daily_growth_url']}) "
         f"(daily time-series with DoD & cumulative deltas). Query arbitrary dates via `python scripts/query_history.py --season {meta['season_slug']} --days-ago 5`."
     )
     lines.append("")
@@ -1012,12 +1047,14 @@ def update_master_index(data_root: Path = DATA_ROOT, config_path: Path = CONFIG_
                     "history_span_days": meta.get("history_span_days", 0.0),
                     "eligible_count": meta.get("eligible_count", 0),
                     "files": {
+                        "shows_csv": f"data/{slug}/shows.csv",
                         "history_csv": f"data/{slug}/history.csv",
                         "daily_growth_csv": f"data/{slug}/daily_growth.csv",
                         "latest_summary_md": f"data/{slug}/latest_summary.md",
                         "latest_summary_json": f"data/{slug}/latest_summary.json",
                     },
                     "raw_urls": {
+                        "shows_csv": f"{RAW_REPO_BASE}/data/{slug}/shows.csv",
                         "history_csv": f"{RAW_REPO_BASE}/data/{slug}/history.csv",
                         "daily_growth_csv": f"{RAW_REPO_BASE}/data/{slug}/daily_growth.csv",
                         "latest_summary_md": f"{RAW_REPO_BASE}/data/{slug}/latest_summary.md",
@@ -1041,16 +1078,18 @@ def update_master_index(data_root: Path = DATA_ROOT, config_path: Path = CONFIG_
 def run_for_season(
     season_cfg: SeasonConfig,
     input_override: Path | None = None,
+    shows_override: Path | None = None,
     output_md_override: Path | None = None,
     output_json_override: Path | None = None,
     output_daily_override: Path | None = None,
 ) -> int:
     csv_path = input_override or season_cfg.history_csv
+    shows_path = shows_override or (csv_path.parent / "shows.csv" if input_override else season_cfg.shows_csv)
     md_path = output_md_override or season_cfg.latest_summary_md
     json_path = output_json_override or season_cfg.latest_summary_json
     daily_path = output_daily_override or season_cfg.daily_growth_csv
 
-    snapshots = load_snapshots(csv_path)
+    snapshots = load_snapshots(csv_path, shows_path=shows_path)
     summary = build_summary_data(snapshots, season_cfg)
 
     json_path.parent.mkdir(parents=True, exist_ok=True)
@@ -1079,14 +1118,15 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--all-enabled",
         action="store_true",
-        help="Summarize all enabled seasons in config/seasons.json that have history.csv",
+        help="Summarize all active seasons in config/seasons.json that have history.csv",
     )
     parser.add_argument(
         "--all-existing",
         action="store_true",
         help="Rebuild summaries for every season subfolder in data/ that has history.csv",
     )
-    parser.add_argument("--input", type=Path, default=None, help="Optional custom history CSV path")
+    parser.add_argument("--input", type=Path, default=None, help="Optional custom history.csv path")
+    parser.add_argument("--shows-input", type=Path, default=None, help="Optional custom shows.csv path")
     parser.add_argument("--output-md", type=Path, default=None, help="Optional custom summary Markdown path")
     parser.add_argument("--output-json", type=Path, default=None, help="Optional custom summary JSON path")
     parser.add_argument("--output-daily", type=Path, default=None, help="Optional custom daily growth CSV path")
@@ -1122,6 +1162,7 @@ def main(argv: list[str] | None = None) -> int:
     rc = run_for_season(
         season_cfg,
         input_override=args.input,
+        shows_override=args.shows_input,
         output_md_override=args.output_md,
         output_json_override=args.output_json,
         output_daily_override=args.output_daily,

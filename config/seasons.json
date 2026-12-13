@@ -1,11 +1,17 @@
 {
-  "_comment": "Master controller for automated FAL pre-season & longitudinal tracking. Set tracking_enabled=false to pause all scheduled CI runs globally, or toggle individual seasons via seasons.<slug>.enabled.",
+  "_comment": "Master controller for automated FAL longitudinal tracking. Set tracking_enabled=false to pause all scheduled CI runs globally. Per-season 'enabled' supports true (always track), false (never track), or 'auto' (automatically start tracking start_days_before_season before the season begins and stop stop_days_after_game_end after FAL ends).",
   "tracking_enabled": true,
   "default_season": "winter_2027",
   "api_base_url": "https://api.tenrai.org/v1",
+  "auto_rollover": {
+    "enabled": true,
+    "earliest_season": "winter_2027",
+    "start_days_before_season": 60,
+    "stop_days_after_game_end": 7
+  },
   "seasons": {
     "winter_2027": {
-      "enabled": true,
+      "enabled": "auto",
       "year": 2027,
       "season": "winter",
       "display_name": "Winter 2027",
@@ -46,34 +52,36 @@
         },
         {
           "label": "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
+          "mal_id": 61338,
           "match_all": ["shangri-la frontier", "3rd season"]
         },
         {
           "label": "Shangri-La Frontier Season 3",
+          "mal_id": 61338,
           "match_all": ["shangri-la frontier", "season 3"]
         }
       ]
     },
     "spring_2027": {
-      "enabled": false,
+      "enabled": "auto",
       "year": 2027,
       "season": "spring",
       "display_name": "Spring 2027",
-      "notes": "Set enabled=true to start tracking Spring 2027 into data/spring_2027/ (dates auto-estimated until official MAL rules are added)."
+      "notes": "Auto-starts tracking into data/spring_2027/ 60 days before Apr 1, 2027 (~Jan 31, 2027). Set enabled=true to start earlier or enabled=false to skip."
     },
     "summer_2027": {
-      "enabled": false,
+      "enabled": "auto",
       "year": 2027,
       "season": "summer",
       "display_name": "Summer 2027",
-      "notes": "Set enabled=true (or run workflow_dispatch with season=summer_2027) to track Summer 2027 into data/summer_2027/."
+      "notes": "Auto-starts tracking into data/summer_2027/ 60 days before Jul 1, 2027 (~May 2, 2027). Set enabled=true (or run workflow_dispatch with season=summer_2027) to start earlier."
     },
     "fall_2027": {
-      "enabled": false,
+      "enabled": "auto",
       "year": 2027,
       "season": "fall",
       "display_name": "Fall 2027",
-      "notes": "Set enabled=true to start tracking Fall 2027 into data/fall_2027/."
+      "notes": "Auto-starts tracking into data/fall_2027/ 60 days before Oct 1, 2027 (~Aug 2, 2027)."
     }
   }
 }

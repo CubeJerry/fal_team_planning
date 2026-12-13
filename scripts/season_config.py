@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Shared multi-season configuration, path layout, and FAL calendar helpers."""
+"""Shared multi-season configuration, path layout, auto-rollover, and FAL calendar helpers."""
 
 from __future__ import annotations
 
@@ -16,6 +16,7 @@ DATA_ROOT = REPO_ROOT / "data"
 
 DEFAULT_API_BASE_URL = "https://api.tenrai.org/v1"
 VALID_SEASONS = ("winter", "spring", "summer", "fall")
+SEASON_ORDER = {name: idx for idx, name in enumerate(VALID_SEASONS)}
 SEASON_START_MONTH = {"winter": 1, "spring": 4, "summer": 7, "fall": 10}
 SEASON_SLUG_RE = re.compile(r"^(winter|spring|summer|fall)_(\d{4})$", re.IGNORECASE)
 
@@ -26,7 +27,7 @@ class SeasonConfig:
     year: int
     season: str
     display_name: str
-    enabled: bool
+    enabled_mode: str  # "true", "false", or "auto"
     registration_opens_utc: str
     registration_closes_utc: str
     week_1_cutoff_date: str
@@ -40,8 +41,20 @@ class SeasonConfig:
     explicit_blacklist: list[dict[str, Any]] = field(default_factory=list)
 
     @property
+    def enabled(self) -> bool:
+        return self.enabled_mode == "true"
+
+    @property
+    def season_start_date(self) -> date:
+        return date(self.year, SEASON_START_MONTH[self.season], 1)
+
+    @property
     def data_dir(self) -> Path:
         return DATA_ROOT / self.slug
+
+    @property
+    def shows_csv(self) -> Path:
+        return self.data_dir / "shows.csv"
 
     @property
     def history_csv(self) -> Path:
@@ -74,6 +87,12 @@ def load_raw_config(path: Path = CONFIG_PATH) -> dict[str, Any]:
             "tracking_enabled": True,
             "default_season": "winter_2027",
             "api_base_url": DEFAULT_API_BASE_URL,
+            "auto_rollover": {
+                "enabled": True,
+                "earliest_season": "winter_2027",
+                "start_days_before_season": 60,
+                "stop_days_after_game_end": 7,
+            },
             "seasons": {},
         }
     return json.loads(path.read_text(encoding="utf-8"))
@@ -89,9 +108,29 @@ def parse_season_slug(slug: str) -> tuple[str, int]:
     return match.group(1), int(match.group(2))
 
 
+def season_sort_key(slug: str) -> tuple[int, int]:
+    season_name, year = parse_season_slug(slug)
+    return (year, SEASON_ORDER[season_name])
+
+
+def _normalize_enabled_mode(raw_val: Any) -> str:
+    if raw_val is True:
+        return "true"
+    if raw_val is False:
+        return "false"
+    if isinstance(raw_val, str):
+        v = raw_val.strip().lower()
+        if v in {"true", "on", "yes", "1"}:
+            return "true"
+        if v in {"false", "off", "no", "0"}:
+            return "false"
+        if v == "auto":
+            return "auto"
+    return "auto"
+
+
 def _first_sunday_of_month(year: int, month: int) -> date:
     first = date(year, month, 1)
-    # Python weekday(): Monday=0 ... Sunday=6
     offset = (6 - first.weekday()) % 7
     return first + timedelta(days=offset)
 
@@ -104,7 +143,7 @@ def _estimate_fal_dates(season: str, year: int) -> dict[str, Any]:
     week_1_day = reg_close_day + timedelta(days=7)
     week_2_day = reg_close_day + timedelta(days=14)
     week_5_day = reg_close_day + timedelta(days=35)
-    game_end_day = reg_close_day + timedelta(days=91)  # 13 weeks
+    game_end_day = reg_close_day + timedelta(days=91)
 
     prev_month_year = year - 1 if start_month == 1 else year
     prev_month = 12 if start_month == 1 else start_month - 1
@@ -134,13 +173,14 @@ def resolve_season_config(slug: str | None = None, config_path: Path = CONFIG_PA
     has_official_dates = all(
         k in entry for k in ("registration_closes_utc", "week_1_cutoff_date", "week_2_cutoff_date")
     )
+    enabled_mode = _normalize_enabled_mode(entry.get("enabled", "auto"))
 
     return SeasonConfig(
         slug=canonical_slug,
         year=int(entry.get("year", year)),
         season=str(entry.get("season", season_name)).lower(),
         display_name=str(entry.get("display_name") or f"{season_name.capitalize()} {year}"),
-        enabled=bool(entry.get("enabled", False)),
+        enabled_mode=enabled_mode,
         registration_opens_utc=str(entry.get("registration_opens_utc") or estimated["registration_opens_utc"]),
         registration_closes_utc=str(entry.get("registration_closes_utc") or estimated["registration_closes_utc"]),
         week_1_cutoff_date=str(entry.get("week_1_cutoff_date") or estimated["week_1_cutoff_date"]),
@@ -155,15 +195,73 @@ def resolve_season_config(slug: str | None = None, config_path: Path = CONFIG_PA
     )
 
 
-def get_enabled_seasons(config_path: Path = CONFIG_PATH) -> tuple[bool, list[SeasonConfig]]:
-    """Return (global_tracking_enabled, list_of_enabled_season_configs)."""
+def parse_utc(ts: str) -> datetime:
+    return datetime.fromisoformat(ts.replace("Z", "+00:00")).astimezone(timezone.utc)
+
+
+def is_in_auto_tracking_window(
+    season_cfg: SeasonConfig,
+    now_utc: datetime,
+    start_days_before: int = 60,
+    stop_days_after_end: int = 7,
+) -> bool:
+    """Return True if now_utc falls between (season_start - start_days_before) and (game_end + stop_days_after_end)."""
+    start_dt = datetime(
+        season_cfg.season_start_date.year,
+        season_cfg.season_start_date.month,
+        season_cfg.season_start_date.day,
+        tzinfo=timezone.utc,
+    ) - timedelta(days=start_days_before)
+    end_dt = parse_utc(season_cfg.game_ends_utc) + timedelta(days=stop_days_after_end)
+    return start_dt <= now_utc <= end_dt
+
+
+def get_enabled_seasons(
+    config_path: Path = CONFIG_PATH,
+    now_utc: datetime | None = None,
+) -> tuple[bool, list[SeasonConfig]]:
+    """Return (global_tracking_enabled, active_season_configs).
+
+    Includes:
+      1. Any season explicitly marked enabled=true in config/seasons.json.
+      2. When auto_rollover.enabled is true, any season (>= earliest_season) whose mode is
+         'auto' (or unlisted future seasons in year-1..year+1) that falls within
+         [season_start - start_days_before_season, game_ends + stop_days_after_game_end].
+      Seasons explicitly marked enabled=false are always excluded.
+    """
+    now = now_utc or datetime.now(timezone.utc)
     raw = load_raw_config(config_path)
     global_enabled = bool(raw.get("tracking_enabled", True))
-    seasons: list[SeasonConfig] = []
-    for slug, entry in (raw.get("seasons") or {}).items():
-        if isinstance(entry, dict) and entry.get("enabled"):
-            seasons.append(resolve_season_config(slug, config_path=config_path))
-    return global_enabled, seasons
+    rollover = raw.get("auto_rollover") or {}
+    auto_enabled = bool(rollover.get("enabled", False))
+    start_days_before = int(rollover.get("start_days_before_season", 60))
+    stop_days_after = int(rollover.get("stop_days_after_game_end", 7))
+    earliest_slug = rollover.get("earliest_season")
+    earliest_key = season_sort_key(earliest_slug) if earliest_slug else None
+
+    candidate_slugs: set[str] = set((raw.get("seasons") or {}).keys())
+    if auto_enabled:
+        for yr in (now.year - 1, now.year, now.year + 1):
+            for sname in VALID_SEASONS:
+                candidate_slugs.add(f"{sname}_{yr}")
+
+    active: list[SeasonConfig] = []
+    for slug in sorted(candidate_slugs, key=season_sort_key):
+        cfg = resolve_season_config(slug, config_path=config_path)
+        if cfg.enabled_mode == "true":
+            active.append(cfg)
+            continue
+        if cfg.enabled_mode == "false":
+            continue
+        # enabled_mode == "auto"
+        if not auto_enabled:
+            continue
+        if earliest_key is not None and season_sort_key(cfg.slug) < earliest_key:
+            continue
+        if is_in_auto_tracking_window(cfg, now, start_days_before, stop_days_after):
+            active.append(cfg)
+
+    return global_enabled, active
 
 
 def get_default_api_base_url(config_path: Path = CONFIG_PATH) -> str:
@@ -190,25 +288,29 @@ def ensure_season_overrides_template(season_cfg: SeasonConfig) -> Path:
     return path
 
 
-def parse_utc(ts: str) -> datetime:
-    return datetime.fromisoformat(ts.replace("Z", "+00:00")).astimezone(timezone.utc)
-
-
 if __name__ == "__main__":
-    # Helper CLI for GitHub Actions to inspect enabled seasons cleanly
     import argparse
 
     parser = argparse.ArgumentParser(description="Inspect FAL season tracking config.")
-    parser.add_argument("--list-enabled", action="store_true", help="Print enabled season slugs (one per line)")
-    parser.add_argument("--check-enabled", action="store_true", help="Print 'true' or 'false' for global tracking switch")
+    parser.add_argument("--list-enabled", action="store_true", help="Print active season slugs (one per line)")
+    parser.add_argument("--check-enabled", action="store_true", help="Print 'true' or 'false' for active tracking")
     parser.add_argument("--season", type=str, default=None, help="Print resolved JSON config for a season slug")
+    parser.add_argument("--at", type=str, default=None, help="Simulate evaluation at an ISO UTC timestamp/date")
     args = parser.parse_args()
 
+    sim_now: datetime | None = None
+    if args.at:
+        cleaned = args.at.strip()
+        if len(cleaned) == 10:
+            sim_now = datetime.strptime(cleaned, "%Y-%m-%d").replace(tzinfo=timezone.utc)
+        else:
+            sim_now = parse_utc(cleaned)
+
     if args.check_enabled:
-        global_on, enabled_list = get_enabled_seasons()
+        global_on, enabled_list = get_enabled_seasons(now_utc=sim_now)
         print("true" if (global_on and len(enabled_list) > 0) else "false")
     elif args.list_enabled:
-        global_on, enabled_list = get_enabled_seasons()
+        global_on, enabled_list = get_enabled_seasons(now_utc=sim_now)
         if global_on:
             for s in enabled_list:
                 print(s.slug)

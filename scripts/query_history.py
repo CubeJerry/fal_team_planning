@@ -279,6 +279,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Query longitudinal MAL stats history across arbitrary dates.")
     parser.add_argument("--season", type=str, default=None, help="Season slug, e.g. 'winter_2027' or 'summer_2027'")
     parser.add_argument("--input", type=Path, default=None, help="Optional explicit path to history.csv")
+    parser.add_argument("--shows-input", type=Path, default=None, help="Optional explicit path to shows.csv")
     parser.add_argument("--list-snapshots", action="store_true", help="List all stored snapshot timestamps")
     parser.add_argument("--days-ago", type=float, default=None, help="Compare --as-of snapshot against N days earlier")
     parser.add_argument("--from", dest="from_date", type=str, default=None, help="Start date/timestamp (YYYY-MM-DD or ISO UTC)")
@@ -303,7 +304,8 @@ def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
     season_cfg = resolve_season_config(args.season, config_path=CONFIG_PATH)
     csv_path = args.input or season_cfg.history_csv
-    snapshots = load_snapshots(csv_path)
+    shows_path = args.shows_input or (csv_path.parent / "shows.csv" if args.input else season_cfg.shows_csv)
+    snapshots = load_snapshots(csv_path, shows_path=shows_path)
 
     if args.list_snapshots:
         items = [

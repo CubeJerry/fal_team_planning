@@ -28,8 +28,10 @@
     },
     "days_until_registration_close": 21.47,
     "longitudinal_files": {
+      "shows_csv": "data/winter_2027/shows.csv",
       "history_csv": "data/winter_2027/history.csv",
       "daily_growth_csv": "data/winter_2027/daily_growth.csv",
+      "raw_shows_url": "https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/winter_2027/shows.csv",
       "raw_history_url": "https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/winter_2027/history.csv",
       "raw_daily_growth_url": "https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/winter_2027/daily_growth.csv"
     },

@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-13T10:46:27Z",
+  "updated_utc": "2026-12-13T11:39:26Z",
   "tracking_enabled": true,
   "enabled_seasons": [
     "winter_2027"
@@ -16,12 +16,14 @@
       "history_span_days": 0.0,
       "eligible_count": 65,
       "files": {
+        "shows_csv": "data/winter_2027/shows.csv",
         "history_csv": "data/winter_2027/history.csv",
         "daily_growth_csv": "data/winter_2027/daily_growth.csv",
         "latest_summary_md": "data/winter_2027/latest_summary.md",
         "latest_summary_json": "data/winter_2027/latest_summary.json"
       },
       "raw_urls": {
+        "shows_csv": "https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/winter_2027/shows.csv",
         "history_csv": "https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/winter_2027/history.csv",
         "daily_growth_csv": "https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/winter_2027/daily_growth.csv",
         "latest_summary_md": "https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/winter_2027/latest_summary.md",
