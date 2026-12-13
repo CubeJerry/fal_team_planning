@@ -1,0 +1,7 @@
+{
+  "_comment": "Optional manual overrides once official Winter 2027 FAL registration opens on 2026-12-14 01:00 GMT. Leave empty lists to rely on rules-based classification.",
+  "official_eligible_mal_ids": [],
+  "official_ineligible_mal_ids": [],
+  "restricted_pool_mal_ids": [],
+  "notes_by_mal_id": {}
+}

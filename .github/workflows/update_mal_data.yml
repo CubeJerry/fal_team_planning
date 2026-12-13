@@ -1,0 +1,67 @@
+name: Update Winter 2027 MAL Data
+
+on:
+  schedule:
+    # Run twice daily off the top of the hour (01:17 and 13:17 UTC)
+    - cron: '17 1,13 * * *'
+  workflow_dispatch:
+    inputs:
+      skip_relations:
+        description: 'Skip /relations lookups (use title-only sequel heuristic)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-mal-data
+  cancel-in-progress: false
+
+jobs:
+  fetch-and-summarize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install minimal dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Fetch Winter 2027 MAL stats via Jikan API v4
+        env:
+          SKIP_RELATIONS: ${{ inputs.skip_relations || 'false' }}
+        run: |
+          if [ "$SKIP_RELATIONS" = "true" ]; then
+            python scripts/fetch_mal_stats.py --skip-relations
+          else
+            python scripts/fetch_mal_stats.py
+          fi
+
+      - name: Build latest summary Markdown and JSON
+        run: python scripts/build_summary.py
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No changes in data/ to commit."
+            exit 0
+          fi
+          TIMESTAMP="$(date -u +'%Y-%m-%d %H:%M UTC')"
+          git commit -m "data: update Winter 2027 MAL stats (${TIMESTAMP})"
+          git push origin HEAD:main
