@@ -2,7 +2,7 @@
 
 > **Source:** [MyAnimeList Fantasy Anime League — Winter 2027 Rules](https://fal.myanimelist.net/winter_2027/rules)
 > **Verified:** December 13, 2026 (UTC)
-> **Official Eligible Anime List Status:** **Not live yet** as of December 13, 2026. Registration officially opens **December 14, 2026 at 01:00 GMT** (`/winter_2027/myteam` currently shows a disabled "Make Your Team" button, and `/winter_2027/ranking` awaits Week 1 results). Re-check `https://fal.myanimelist.net/winter_2027` after registration opens for the finalized registration roster and any late restricted-pool updates.
+> **Official Eligible Anime List Status:** **LIVE / OPEN** (verified December 13, 2026 UTC on `https://fal.myanimelist.net/winter_2027`). **67 eligible titles**, **3 blacklisted titles**, **0 restricted titles** (no restricted pool!), and **55,000** Ace cap. Registration closes **January 3, 2027 at 22:00 GMT**. Official eligibility overrides are synced in `data/winter_2027/fal_official_overrides.json`.
 
 ---
 
@@ -131,14 +131,16 @@ Based on the average of the top 20 anime from the prior season, assuming 5 succe
 - **Format Eligibility:**
   - **TV** seasonal premieres are the core eligible pool.
   - **OVAs, Movies, and Specials** are **NOT eligible**.
-  - **ONAs:** Unlike several prior seasons that excluded all ONAs, Winter 2027 explicitly states **"only some ONAs are eligible"** (final inclusion is determined on the registration page once it opens on December 14, 2026).
+  - **ONAs (Verified Live on Registration Page):**
+    - **Officially ELIGIBLE ONAs (3):** *Guimi Zhi Zhu: Wu Mian Ren Pian* (`63632`, *Lord of Mysteries Season 2*), *Doukyo Shiteiru Kensei no Onna Shishou...* (`63350`), and *Hagure Idol: Jigoku-hen* (`65326`).
+    - **Officially EXCLUDED ONAs / Shorts / Extras:** *The One Piece* (`57557`), *Everyday Host (Zoku-hen)* (`63035`), *Atashin'chi Next 3rd Season* (`65451`), *Yami Shibai 18* (`65692`), and *Cardfight!! Vanguard: Veil Lift* (`65644`). *(Note: `Karada ni Ii Otoko` `65325`, which premiered Dec 11, 2026, is also included among the 67 official titles.)*
 - **Explicitly Ineligible (Blacklisted) Winter 2027 Titles:**
   The following titles are **not eligible** due to exceptionally high popularity or unique broadcast circumstances:
   1. ***Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru Season 2*** (*The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2*)
   2. ***Mashle: Sanma Taisou Shinkakusha Saishuu Shiken-hen*** (*Mashle: Magic and Muscles — Final Exam Arc / Season 3*)
   3. ***Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season*** (*Shangri-La Frontier Season 3*)
 - **Restricted Pool ("Max 2 from list"):**
-  - **None listed** on `https://fal.myanimelist.net/winter_2027/rules` as of December 13, 2026. *(Verify again after registration opens on December 14, 2026 in case MAL publishes a restricted subset alongside the registration list.)*
+  - **NONE (`0` restricted titles)** — verified live after registration opened on `https://fal.myanimelist.net/winter_2027` and `/winter_2027/myteam`. Teams have unrestricted roster construction across all 67 eligible titles.
 
 ### Practical / Historical MAL Eligibility Conventions (For Pre-Registration Filtering)
 The official `/winter_2027/rules` page does not print explicit numeric cutoffs for episode duration or continuing series, leaving the final pool to the registration page. Based on historical FAL administration and MAL database conventions, our automated tracker uses these flags (without silently deleting borderline shows):

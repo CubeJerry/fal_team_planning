@@ -1,7 +1,28 @@
 {
-  "_comment": "Optional manual overrides once official Winter 2027 FAL registration opens on 2026-12-14 01:00 GMT. Leave empty lists to rely on rules-based classification.",
-  "official_eligible_mal_ids": [],
-  "official_ineligible_mal_ids": [],
+  "_comment": "Official Winter 2027 FAL registration overrides verified live from https://fal.myanimelist.net/winter_2027 after registration opened on 2026-12-13/14 (67 official eligible titles, 3 blacklisted, 0 restricted, Ace cap 55,000).",
+  "official_eligible_mal_ids": [
+    63632,
+    63350,
+    65326,
+    65325
+  ],
+  "official_ineligible_mal_ids": [
+    57557,
+    63035,
+    65451,
+    65692,
+    65644
+  ],
   "restricted_pool_mal_ids": [],
-  "notes_by_mal_id": {}
+  "notes_by_mal_id": {
+    "63632": "Officially eligible ONA on Winter 2027 FAL (Guimi Zhi Zhu: Wu Mian Ren Pian / Lord of Mysteries S2; Jan 2027 Crunchyroll confirmed, exact day TBA)",
+    "63350": "Officially eligible ONA on Winter 2027 FAL (Doukyo Shiteiru Kensei no Onna Shishou...)",
+    "65326": "Officially eligible ONA on Winter 2027 FAL (Hagure Idol: Jigoku-hen)",
+    "65325": "Officially eligible on Winter 2027 FAL (Karada ni Ii Otoko; Dec 11, 2026 premiere)",
+    "57557": "Officially excluded ONA on Winter 2027 FAL (The One Piece)",
+    "63035": "Officially excluded on Winter 2027 FAL (Everyday Host Zoku-hen)",
+    "65451": "Officially excluded ONA on Winter 2027 FAL (Atashin'chi Next 3rd Season)",
+    "65692": "Officially excluded short on Winter 2027 FAL (Yami Shibai 18)",
+    "65644": "Officially excluded on Winter 2027 FAL (Cardfight!! Vanguard: Veil Lift)"
+  }
 }
