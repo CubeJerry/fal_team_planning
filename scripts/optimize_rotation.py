@@ -230,14 +230,25 @@ def build_projected_trajectory(spec: Dict[str, Any], rules: ScoringRules) -> Sho
     score_drift = float(spec.get("score_drift_total", 0.0))
     days_before_w1 = spec.get("days_before_w1_cutoff")
     hiatus_weeks = {int(w) for w in spec.get("hiatus_weeks", [])}
+    is_2cour = isinstance(finale_wk, str) and "2" in finale_wk.lower()
+    finale_wk_int: Optional[int] = None if is_2cour else (int(finale_wk) if finale_wk is not None else (12 if prem_wk == 1 else 13))
+
+    # Empirical MAL Finale Ending Boosts (calibrated from 17-season W12->W13 data):
+    # - Score rebound when MAL strips <20%-watched droppers upon completion
+    # - Completion Watching & Favorites surge on finale week
+    # - Post-finale flattening if a show ended early (e.g., W11 finale -> slow W12/W13 trickle)
+    default_rebound = 0.0 if is_2cour else (0.12 if proj_score >= 7.20 else 0.06)
+    finale_score_rebound = float(spec.get("finale_score_rebound", default_rebound))
+    finale_watch_boost = float(spec.get("finale_watch_boost", 1.06 if finale_wk_int == 13 else 1.00))
+    finale_fav_boost = float(spec.get("finale_fav_boost", 1.08 if not is_2cour else 1.00))
 
     disc_shape = spec.get("disc_shape")
     if not disc_shape:
-        if isinstance(finale_wk, str) and "2" in finale_wk.lower():
+        if is_2cour:
             disc_shape = "w13_finale"
-        elif isinstance(finale_wk, (int, float)) and finale_wk <= 11:
+        elif finale_wk_int is not None and finale_wk_int <= 11:
             disc_shape = "early_finale"
-        elif isinstance(finale_wk, (int, float)) and finale_wk >= 13:
+        elif finale_wk_int is not None and finale_wk_int >= 13:
             disc_shape = "w13_finale"
         else:
             disc_shape = "w12_finale"
@@ -255,6 +266,7 @@ def build_projected_trajectory(spec: Dict[str, Any], rules: ScoringRules) -> Sho
     anchor_score = proj_score
     anchor_drop_scale = 1.0
     anchor_fav_scale = 1.0
+    last_obs_w = 0
     if observed_raw:
         last_obs_w = max(observed_raw.keys())
         obs = observed_raw[last_obs_w]
@@ -306,21 +318,38 @@ def build_projected_trajectory(spec: Dict[str, Any], rules: ScoringRules) -> Sho
         if w < prem_wk:
             watch, disc, sc, dr, fav = 0.0, 0.0, 0.0, 0.0, 0.0
         else:
+            finished_earlier = (finale_wk_int is not None) and (w > finale_wk_int)
+            is_finale_now = (finale_wk_int is not None) and (w == finale_wk_int)
+            # Only apply finale rebound on forecasted finale/post-finale if finale wasn't already observed
+            apply_rebound = (
+                finale_wk_int is not None
+                and w >= finale_wk_int
+                and last_obs_w < finale_wk_int
+            )
+
             if w in hiatus_weeks:
-                # Hiatus freezes watching growth (tiny +1% trickle) and cuts discussion ~80%
                 watch = max(prev_watch, prev_watch * 1.01)
                 disc = all_disc_est * d_shares.get(w, 0.0) * 0.15
+            elif finished_earlier:
+                # Post-finale trickle (+2.5%/wk instead of active-airing ramp)
+                watch = max(prev_watch, prev_watch * 1.025)
+                disc = all_disc_est * d_shares.get(w, 0.0)
             else:
                 watch = max(prev_watch, eff_w13 * w_curve.get(w, 1.0))
+                if is_finale_now and finale_watch_boost != 1.0:
+                    watch *= finale_watch_boost
                 disc = all_disc_est * d_shares.get(w, 0.0)
-            # Linear score drift from W3 -> W13
+
+            # Linear score drift + MAL finale completion rebound
             drift_frac = max(0.0, (w - 3) / 10.0)
-            sc = max(1.0, min(10.0, anchor_score + score_drift * drift_frac))
-            # Interpolate drop & fav curves
+            sc = anchor_score + score_drift * drift_frac + (finale_score_rebound if apply_rebound else 0.0)
+            sc = max(1.0, min(10.0, sc))
+
+            # Interpolate drop & fav curves (+ finale completion fav surge)
             dr_frac = _interp_curve(DROP_CURVE, w)
             fv_frac = _interp_curve(FAV_CURVE, w)
             dr = eff_w13 * drop_rate * anchor_drop_scale * dr_frac
-            fav = eff_w13 * fav_rate * anchor_fav_scale * fv_frac
+            fav = eff_w13 * fav_rate * anchor_fav_scale * fv_frac * (finale_fav_boost if apply_rebound else 1.0)
 
         # Apply explicit week overrides if provided
         if w in overrides_raw:
@@ -376,6 +405,7 @@ def load_historical_season(
     season_slug: str,
     team_queries: Optional[List[str]] = None,
     override_cap: Optional[int] = None,
+    finale_overrides: Optional[Dict[str, Any]] = None,
 ) -> Tuple[List[ShowTrajectory], ScoringRules, int]:
     """Load real weekly trajectories for an archived season from data/<season>/."""
     sdir = DATA_DIR / season_slug
@@ -449,10 +479,18 @@ def load_historical_season(
         exp_d = 0.870 * (max(1.0, last_watch) ** 0.621)
         d_mult = max(0.5, min(2.2, all_d_obs / exp_d)) if (all_d_obs > 0 and exp_d > 0) else 1.0
 
+        finale_wk: Any = 12 if prem_wk == 1 else 13
+        if finale_overrides:
+            tl = title.lower()
+            for fk, fv in finale_overrides.items():
+                if fk.strip().lower() in tl:
+                    finale_wk = fv
+                    break
+
         spec = {
             "title": title,
             "premiere_week": prem_wk,
-            "finale_week": 12 if prem_wk == 1 else 13,
+            "finale_week": finale_wk,
             "projected_w13_watching": est_w13,
             "projected_score": last_sc,
             "drop_rate": (last_dr / last_watch) if last_watch > 0 else default_drop_rate(last_sc),
@@ -1006,11 +1044,20 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     parser.add_argument("--optimize-start", action="store_true", help="Freely optimize which 5 of 8 start Active on Week 1")
     parser.add_argument("--uncertainty", type=float, default=None, help="Relative weekly forecast std dev (e.g., 0.08; 0 for deterministic)")
     parser.add_argument("--min-ace-prob", type=float, default=0.65, help="Minimum P(Ace Win) required in risk-aware mode (default 0.65)")
+    parser.add_argument("--finale-weeks", help="Optional comma-separated finale overrides for ongoing seasons (e.g., 'Doumo=13,Seitokai=13,Tempal=11,Koori=2cour')")
     parser.add_argument("--format", choices=["markdown", "json"], default="markdown", help="Output format")
     args = parser.parse_args(argv)
 
     if not args.team_file and not args.season:
         parser.error("Provide either --team-file <config.json> or --season <season_slug>")
+
+    finale_overrides: Dict[str, Any] = {}
+    if args.finale_weeks:
+        for pair in args.finale_weeks.split(","):
+            if "=" in pair:
+                k, v = pair.split("=", 1)
+                v = v.strip()
+                finale_overrides[k.strip()] = int(v) if v.isdigit() else v
 
     cfg: Dict[str, Any] = {}
     if args.team_file:
@@ -1019,7 +1066,12 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         default_unc = float(cfg.get("uncertainty", 0.08))
     else:
         queries = [q.strip() for q in args.team.split(",") if q.strip()] if args.team else None
-        trajs, rules, max_obs = load_historical_season(args.season, team_queries=queries, override_cap=args.ace_cap)
+        trajs, rules, max_obs = load_historical_season(
+            args.season,
+            team_queries=queries,
+            override_cap=args.ace_cap,
+            finale_overrides=finale_overrides or None,
+        )
         label = f"{args.season} (observed through W{max_obs})"
         default_unc = 0.0
 
