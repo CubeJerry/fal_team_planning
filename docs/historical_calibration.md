@@ -331,3 +331,33 @@ Use this repeatable **6-Step Checklist** for every new FAL season (both human dr
 6. **Budget Your 4 (+1 Wildcard) Swaps Around Week 13:**
    - Spend at most 2–3 swaps in Weeks 1–9 (moving W2/W3 bench anchors Active and ditching any unexpected `<7.0` drop bomb before Week 4/8).
    - **Reserve 1–2 swaps for Weeks 10–13** to load your Week 13 Active 5 with **`≥ 8.0–8.3+` Score + W13 Finale / 2-Cour + Low-Drop** powerhouses (`~121k–158k` W13 EV vs. `~20k` for a sub-7.0 show).
+
+---
+
+## 8. Anti-Bias & Audit Guardrails (Preventing Scouting False Positives & Negatives)
+
+Empirical post-mortems across modern `50k–55k`-cap seasons (Spring 2026 – Winter 2027) exposed **six recurring analytical failure modes**. Audit every pre-season draft and rotation plan against these guardrails before locking a roster:
+
+1. **Never Over-Index on Prestige MAL Rating When Audience Volume Stalls (The *Medalist* / Non-Romance SoL Trap):**
+   - High-scoring (`8.1–8.4+`) non-romance dramas and adult Slice-of-Life shows—especially when gated on **Netflix, Disney+, or Prime**—reliably top out at **`25k–35k` Watching** (*Medalist* `28.2k` / `352k` pts, *City* `31.6k` / `354k` pts, *Ruri no Houseki* `29.4k` / `320k` pts, *Akane-banashi* `35.5k` / `420k` pts). Every `60k+` SoL breakout in our 17-season database (*Skip to Loafer*, *Kaoru Hana*, *Yubisaki*, *Insomnia*, *Koori*, *Kowloon*) had a **Romance hook**.
+   - Conversely, a mid-7s high-growth/high-discussion carry (*Mizu Zokusei* `7.11` = `447k`, *Cheat Fuyo* `7.35` beating `7.73` *Doumo* by `+22.4k` through W11) routinely outperforms low-volume prestige picks as a long-term Active Core. Treat low-volume prestige shows as **short-term Score-week (W3/W7/W10) or Bench Aces**, not 13-week Active Cores, unless pre-season PTW breaks out past `25k–30k+`.
+2. **Audit Sequel Efficiency (`Posts/1kW`, S1 Drop %, and S2 `Fav/PTW`)—Never Trust Raw S1 Total Alone:**
+   - Before drafting any sequel, verify **all three** of its engagement health signals:
+     1. **S1 Discussion per 1,000 Watchers (`DPK`):** Compare against same-season peers, not raw totals.
+     2. **S1 Drop Rate (`Drop / W+C`):** A `5%+` S1 drop rate (e.g., premise bait-and-switch or weak reception) predicts sharp S2 attrition.
+     3. **S2 Pre-Season `Fav/PTW`:** Bottom-quartile `Fav/PTW` (`≤ 0.12%` among top-15 PTW) signals passive list-clicking rather than active fans.
+   - *Case study:* *Marriagetoxin* S1 (`7.51`, `5.7%` drop, `12.8` posts/1kW, `#8` in Spring 2026) and S2 (`0.11%` Fav/PTW—2nd lowest in the top 15) is a textbook fade once raw totals are normalized.
+3. **Sanity-Check Source Data for Cumulative-vs-Weekly Column Artifacts:**
+   - Whenever a single week's `discussion` equals `all_discussion` (or exceeds `~350` posts in Week 13 while a prior week is missing), verify the raw weekly delta (`all_discussion[W] − all_discussion[W_prev]`) before citing totals or calibrating `M_disc`. *(Fixed across 66 rows in `data/spring_2026/fal_weekly.csv` and guarded in `scripts/import_retrospective_sheets.py`.)*
+4. **Never Trust Single-Point Deterministic DP (`σ = 0`) — Stress-Test Against `Koori` + `Ao no Hako` Gatekeeper Lockouts:**
+   - Deterministic DP assumes every `58k–64k` show cleanly caps on schedule, making fragile 4-swap **Booster (`+10,000`)** scripts look artificially optimal.
+   - In real `50k–55k` seasons, two strong shows often hover at **`48k–54k` uncapped for 8+ straight weeks** (e.g., *Koori S2* & *Ao no Hako S2* in Fall 2026), blocking every mid-tier Active Ace and invalidating weak `~34k` W13 Auto-Ace bench pieces.
+   - **Anti-Gatekeeper Rules:**
+     - **Stash your highest-score `48k–64k` gatekeeper risk on Bench in W1–W5** so early Aces clear before it enters Active.
+     - **Draft category specialists** (Discussion engines for W2/W4/W6/W8; pre-season Favorites anchors for W5/W9/W12) that can outscore a `50k` gatekeeper on non-Score weeks without burning 2 swaps.
+     - **Treat Extra Swap (`−5,000`) as a first-class plan (`~45%–85%` optimal across messy scenarios)**—never sacrifice a `+75,000` Ace just to protect a `+10,000` Booster.
+5. **Do Not Park `Week 3+` Premieres Active in W1–W2 Just to Save a Swap:**
+   - Eating `0` points for two straight weeks bleeds `24k–37k` pts vs. an early W1 carry. Stash `W3+` heavyweights (e.g., *Sakamoto Days*) on **Bench 3** and swap them in on W3/W4 right before their Ace window.
+6. **Verify Live Official Eligibility, Removals, and Pre-Lock Multi-Episode Drops:**
+   - Never rely solely on Jikan `type` (`TV` vs. `ONA`) or static rules. Always cross-check the live `fal.myanimelist.net/<season>` registration pool for **officially eligible ONAs**, **blacklisted titles**, and **late removals** (e.g., pre-lock multi-episode drops removed before registration closes), and record all overrides in `data/<season>/fal_official_overrides.json`.
+

@@ -1023,6 +1023,28 @@ def import_season(slug: str, xlsx_path: Path, data_root: Path = DATA_ROOT) -> di
             )
 
             pts = pts_map.get((f"id:{mid}", w)) or pts_map.get((f"t:{sm['title'].lower()}", w)) or {}
+            disc_val = rec["discussion"]
+            all_disc_val = rec["all_discussion"]
+            pts_disc_val = pts.get("pts_discussion")
+            pts_tot_val = pts.get("pts_total")
+
+            # Guardrail: if a sheet skipped W12 (e.g., Spring 2026), its W13 formula
+            # (=all_disc_13 - all_disc_12) can degenerate to cumulative all_disc_13.
+            # Recover the true delta from the latest prior week's all_discussion.
+            if w == 13 and disc_val is not None and all_disc_val is not None and disc_val == all_disc_val:
+                prior_alld = [
+                    r_prev["all_discussion"]
+                    for pw, r_prev in per_show_weeks.get(mid, [])
+                    if pw < 13 and r_prev.get("all_discussion") is not None and r_prev["all_discussion"] > 0
+                ]
+                if prior_alld:
+                    repaired_disc = max(0, all_disc_val - prior_alld[-1])
+                    if pts_disc_val is not None and pts_tot_val is not None:
+                        repaired_pts_disc = repaired_disc * 150
+                        pts_tot_val = pts_tot_val - pts_disc_val + repaired_pts_disc
+                        pts_disc_val = repaired_pts_disc
+                    disc_val = repaired_disc
+
             fal_weekly_rows.append(
                 {
                     "fal_week": w,
@@ -1037,11 +1059,11 @@ def import_season(slug: str, xlsx_path: Path, data_root: Path = DATA_ROOT) -> di
                     "dropped": dropped if dropped is not None else "",
                     "favorites": fav if fav is not None else "",
                     "plan_to_watch": ptw if ptw is not None else "",
-                    "discussion": rec["discussion"] if rec["discussion"] is not None else "",
-                    "all_discussion": rec["all_discussion"] if rec["all_discussion"] is not None else "",
-                    "pts_total": pts.get("pts_total") if pts.get("pts_total") is not None else "",
+                    "discussion": disc_val if disc_val is not None else "",
+                    "all_discussion": all_disc_val if all_disc_val is not None else "",
+                    "pts_total": pts_tot_val if pts_tot_val is not None else "",
                     "pts_watching": pts.get("pts_watching") if pts.get("pts_watching") is not None else "",
-                    "pts_discussion": pts.get("pts_discussion") if pts.get("pts_discussion") is not None else "",
+                    "pts_discussion": pts_disc_val if pts_disc_val is not None else "",
                     "pts_score": pts.get("pts_score") if pts.get("pts_score") is not None else "",
                     "pts_dropped": pts.get("pts_dropped") if pts.get("pts_dropped") is not None else "",
                     "pts_favorites": pts.get("pts_favorites") if pts.get("pts_favorites") is not None else "",
