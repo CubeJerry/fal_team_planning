@@ -76,7 +76,7 @@ date_utc,snapshot_timestamp_utc,mal_id,title,type,fal_eligible,is_sequel,episode
 2026-12-13,2026-12-13T11:41:51Z,65269,Mama Bokkui,OVA,False,False,,2027-01-29,Week 3+,,0,,249,,,,,,,,,,,,,0,,0.0
 2026-12-13,2026-12-13T11:41:51Z,65270,Kenja Time no Sukkiri Hitozuma Boukenki!,OVA,False,False,,2027-01-29,Week 3+,,0,,301,,,,,,,,,,,,,0,,0.0
 2026-12-13,2026-12-13T11:41:51Z,65281,Inaka no Hitozuma-tachi The Animation,OVA,False,False,2,2027-01-29,Week 3+,,0,,330,,,,,,,,,,,,,0,,0.0
-2026-12-13,2026-12-13T11:41:51Z,65323,Spirit Circle,TV,True,False,18,2026-12-27,Week 1,10720,28,0.002612,10731,4,0,3,0,,,,,,,0,0.00,0,0.00,0.0
+2026-12-13,2026-12-13T11:41:51Z,65323,Spirit Circle,TV,False,False,18,2026-12-27,Week 1,10720,28,0.002612,10731,4,0,3,0,,,,,,,0,0.00,0,0.00,0.0
 2026-12-13,2026-12-13T11:41:51Z,65326,Hagure Idol: Jigoku-hen,ONA,True,False,,2027-01-04,Week 1,1291,1,0.000775,1325,4,0,1,0,,1,,,,,0,0.00,0,0.00,0.0
 2026-12-13,2026-12-13T11:41:51Z,65423,Peropero★Sparkles,TV,True,False,,2027-01-10,Week 1,95,0,0.000000,117,0,0,0,0,,,,,,,0,0.00,0,,0.0
 2026-12-13,2026-12-13T11:41:51Z,65437,Isekai Douraku ni Akitara,TV,True,False,,2027-01-08,Week 1,1987,2,0.001007,1997,0,0,2,0,,,,,,,0,0.00,0,0.00,0.0

@@ -11,7 +11,8 @@
     63035,
     65451,
     65692,
-    65644
+    65644,
+    65323
   ],
   "restricted_pool_mal_ids": [],
   "notes_by_mal_id": {
@@ -23,6 +24,7 @@
     "63035": "Officially excluded on Winter 2027 FAL (Everyday Host Zoku-hen)",
     "65451": "Officially excluded ONA on Winter 2027 FAL (Atashin'chi Next 3rd Season)",
     "65692": "Officially excluded short on Winter 2027 FAL (Yami Shibai 18)",
-    "65644": "Officially excluded on Winter 2027 FAL (Cardfight!! Vanguard: Veil Lift)"
+    "65644": "Officially excluded on Winter 2027 FAL (Cardfight!! Vanguard: Veil Lift)",
+    "65323": "Removed from Winter 2027 FAL registration pool (Spirit Circle — Dec 27 7-episode drop)"
   }
 }
