@@ -1,5 +1,5 @@
 {
-  "label": "Winter 2027 Growth + Discussion Championship Roster (8-Ace Booster Blueprint)",
+  "label": "Winter 2027 Anti-Gatekeeper Core-5 + Flex-3 Roster (Post-Marriagetoxin Audit)",
   "uncertainty": 0.08,
   "rules": {
     "ace_cap": 55000,
@@ -14,9 +14,9 @@
     "active_5": [
       "Kininatteru Hito ga Otoko ja Nakatta",
       "Kakunaru Ue wa",
-      "Marriagetoxin 2nd Season",
-      "Ookami to Koushinryou S2",
-      "Hirayasumi"
+      "Zatsuyou Fuyo Jutsushi (Magical Buffs)",
+      "Futsutsuka na Akujo Part 2",
+      "Ookami to Koushinryou S2"
     ],
     "swaps_used": 0,
     "already_aced": [],
@@ -33,7 +33,7 @@
       "drop_rate": 0.014,
       "disc_mult": 1.55,
       "fav_rate": 0.022,
-      "notes": "MAL 61035 | CloverWorks A-team: Dir Masashi Ishihama (Horimiya), Script Rino Yamasaki (Kaoru Hana), CD Kanna Hirayama (Oshi no Ko), Nirvana 'Breed' OP, CR + NTV Fri, Jan 8 (+2d); W1 Ace, caps W2",
+      "notes": "MAL 61035 | CORE #1 | CloverWorks A-team (Ishihama / Yamasaki / Hirayama), Nirvana 'Breed' OP, CR + NTV Fri, Jan 8 (+2d); W1 Ace, caps W2",
       "hiatus_weeks": [],
       "observed": {},
       "overrides": {}
@@ -47,7 +47,7 @@
       "drop_rate": 0.020,
       "disc_mult": 1.35,
       "fav_rate": 0.018,
-      "notes": "MAL 63632 | Officially eligible ONA (Lord of Mysteries S2); B.CMAY PICTURES, Cour 1 = 15 eps (ongoing W13), Jan 2027 CR confirmed (day TBA); S1 8.61 score & 167.1 MAL forum replies/ep (#4 in Sum25); Bench start if W2, swap in W7 Score week (if W1 premiere confirmed, promote to Active 5)",
+      "notes": "MAL 63632 | CORE #2 | Officially eligible ONA (Lord of Mysteries S2); B.CMAY, Cour 1 = 15 eps (ongoing W13), CR Jan 2027 (day TBA); S1 8.61 & 167.1 forum replies/ep; Bench W1-W5 to prevent Koori/BlueBox gatekeeping unless W1 premiere confirmed",
       "hiatus_weeks": [],
       "observed": {},
       "overrides": {}
@@ -61,7 +61,7 @@
       "drop_rate": 0.015,
       "disc_mult": 0.85,
       "fav_rate": 0.010,
-      "notes": "MAL 63139 | TMS/Netflix, Jan 19 (W3); NEW main director Daisuke Nakajima + peak JCC Infiltration Arc; Bench W1-W3 to avoid 0-pt bleed (exact S1P2 playbook), swap in W4 for W4 Ace before W5 cap",
+      "notes": "MAL 63139 | CORE #3 | TMS/Netflix, Jan 19 (W3); NEW main dir Daisuke Nakajima + JCC Infiltration Arc; Bench W1-W3 (no 0-pt bleed), swap in W4 for W4 Ace before W5 cap",
       "hiatus_weeks": [],
       "observed": {},
       "overrides": {}
@@ -76,22 +76,7 @@
       "drop_rate": 0.030,
       "disc_mult": 1.35,
       "fav_rate": 0.013,
-      "notes": "MAL 62989 | ROLL2 character-acting showcase: Dir Shunsuke Ishikawa (Blue Lock Ep Nagi), Deko Akao (Komi), Hiromi Nakagawa, Infinite prod; 2.7k PV upvotes; Jan 9 (+1d); high-growth W1 carry, caps W6",
-      "hiatus_weeks": [],
-      "observed": {},
-      "overrides": {}
-    },
-    {
-      "title": "Marriagetoxin 2nd Season",
-      "premiere_week": 1,
-      "days_before_w1_cutoff": 5,
-      "finale_week": 12,
-      "projected_w13_watching": 58000,
-      "projected_score": 7.65,
-      "drop_rate": 0.032,
-      "disc_mult": 1.45,
-      "fav_rate": 0.009,
-      "notes": "MAL 64524 | Bones Film (#2 committee investor) + Gero Family Arc + CR + muque feat. Eve OP; Jan 5 (+5d); S1 hit 72k W & 507k total with massive discussion even starting W3! Co-watchlist vs Zatsuyou Fuyo Jutsushi (MAL 63763, Magical Buffs, Jan 4 2-ep drop, LiSA/TK OP, Mori Calliope ED) before lock",
+      "notes": "MAL 62989 | CORE #4 | ROLL2 character-acting showcase (Shunsuke Ishikawa / Deko Akao), 2.7k PV upvotes, Jan 9 (+1d); high-growth W1 romcom carry",
       "hiatus_weeks": [],
       "observed": {},
       "overrides": {}
@@ -105,23 +90,37 @@
       "drop_rate": 0.015,
       "disc_mult": 1.20,
       "fav_rate": 0.016,
-      "notes": "MAL 59928 | Passione + Kevin Penkin + CONFIRMED 2 consecutive cours; #2 pre-season Favorites (158); Jan 14 (W2); elite W12 Fav/Disc Ace & W13 ongoing anchor",
+      "notes": "MAL 59928 | CORE #5 | Passione + Kevin Penkin + CONFIRMED 2 consecutive cours; #2 pre-season Favs (158); Jan 14 (W2); W5/W12 Fav-week Ace & W13 ongoing anchor",
       "hiatus_weeks": [],
       "observed": {},
       "overrides": {}
     },
     {
-      "title": "Hirayasumi",
+      "title": "Zatsuyou Fuyo Jutsushi (Magical Buffs)",
       "premiere_week": 1,
-      "days_before_w1_cutoff": 1,
+      "days_before_w1_cutoff": 6,
       "finale_week": 12,
-      "projected_w13_watching": 48000,
-      "projected_score": 8.38,
-      "drop_rate": 0.015,
+      "projected_w13_watching": 65000,
+      "projected_score": 7.35,
+      "drop_rate": 0.055,
       "disc_mult": 1.35,
-      "score_drift_total": 0.10,
+      "fav_rate": 0.008,
+      "notes": "MAL 63763 | FLEX #6 (Cheat Fuyo upside slot) | 4.5M copies, Jan 4 (+6d) Ep 1-2 drop (CR + Netflix JP), LiSA/TK OP, Mori Calliope ED, Yuki Hayashi OST; verify PTW velocity before Jan 3 lock",
+      "hiatus_weeks": [],
+      "observed": {},
+      "overrides": {}
+    },
+    {
+      "title": "Futsutsuka na Akujo Part 2",
+      "premiere_week": 1,
+      "days_before_w1_cutoff": 0,
+      "finale_week": 12,
+      "projected_w13_watching": 42000,
+      "projected_score": 8.25,
+      "drop_rate": 0.015,
+      "disc_mult": 1.00,
       "fav_rate": 0.013,
-      "notes": "MAL 62100 | Production +h. (Dededede), Dir Kei Suezawa, CD Naoyuki Asano (Eizouken!), Netflix+NHK, Gen Hoshino OP; award-winning Manga Taisho SoL; Jan 9 (+1d); W3 Score-week Ace",
+      "notes": "MAL 65032 | FLEX #7 (High-score W3 Ace / Anti-Gatekeeper) | Doga Kobo + Mitsue Yamazaki, Jan 10 (+0d); P1 58.5k W & 8.24 score, 55 favs; wins W3 Score-week Ace before Guimi enters",
       "hiatus_weeks": [],
       "observed": {},
       "overrides": {}
@@ -136,7 +135,7 @@
       "drop_rate": 0.022,
       "disc_mult": 1.25,
       "fav_rate": 0.020,
-      "notes": "MAL 64374 | Aniplex + Studio Deen + Dir Souta Ueno (Gimai Seikatsu) + Masaru Yokoyama OST + CONFIRMED 2 consecutive cours + CR; #2 real Fav/PTW (0.42%, 43 favs); Jan 9 (+1d); sole uncapped W13 Auto-Ace + Favorites-week bench weapon",
+      "notes": "MAL 64374 | FLEX #8 (2-cour Favs/W13 Bench vs Bless / Kekkaishi / Hirayasumi based on Dec PTW surge) | Aniplex + Deen + Dir Souta Ueno + 2 cours + CR; #2 real Fav/PTW (0.42%, 43 favs)",
       "hiatus_weeks": [],
       "observed": {},
       "overrides": {}
