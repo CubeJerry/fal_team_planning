@@ -179,3 +179,94 @@ date_utc,snapshot_timestamp_utc,mal_id,title,type,fal_eligible,is_sequel,episode
 2026-12-15,2026-12-15T10:48:12Z,65644,Cardfight!! Vanguard: Veil Lift,TV,False,False,,2027-01-09,Week 1,,0,,202,,,,,,,,,0,,,,0,,1.96
 2026-12-15,2026-12-15T10:48:12Z,65692,Yami Shibai 18,TV,False,False,,2027-01-11,Week 2,,0,,461,,,,,,,,,0,,,,0,,1.96
 2026-12-15,2026-12-15T10:48:12Z,65739,Suieibu Kanojo wa Kashidashi-chuu.,OVA,False,False,,2027-03-26,Week 3+,,0,,28,,,,,,,,,,,,,0,,0.0
+2026-12-16,2026-12-16T06:32:46Z,56732,"Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru Season 2",TV,False,True,12,2027-01-13,Week 2,,416,,103121,,,,,,214,,,3,0.73,,,5,1.22,2.79
+2026-12-16,2026-12-16T06:32:46Z,57557,The One Piece,ONA,False,False,7,2027-02-04,Week 3+,,272,,47513,,,,,,3,,,0,0.00,,,1,0.37,2.79
+2026-12-16,2026-12-16T06:32:46Z,57821,Wanpaku! Touken Ranbu,TV,True,False,,2027-01-06,Week 1,487,0,0.000000,534,0,0,0,0,,,0,0.00,0,,0,0.00,0,,2.79
+2026-12-16,2026-12-16T06:32:46Z,57990,Zombie no Afureta Sekai de Ore dake ga Osowarenai,ONA,False,False,,2027-01-02,Week 1,5431,11,0.002025,5451,3,0,1,0,,,0,0.00,0,0.00,64,1.19,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,58934,Mashle: Sanma Taisou Shinkakusha Saishuu Shiken-hen,TV,False,True,,2027-01-10,Week 1,,244,,96435,,,,,,7,,,2,0.83,,,8,3.39,2.79
+2026-12-16,2026-12-16T06:32:46Z,59928,Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season,TV,True,True,,2027-01-14,Week 2,53478,160,0.002992,53636,13,0,5,1,,3,0,0.00,2,1.27,431,0.81,2,1.27,2.79
+2026-12-16,2026-12-16T06:32:46Z,60160,Love Live! Nijigasaki Gakuen School Idol Doukoukai: Kanketsu-hen Saishuushou,Movie,False,True,1,2027-02-05,Week 3+,,1,,3086,,,,,,,,,0,0.00,,,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,60230,Kidou Senshi Gundam SEED Freedom Zero,Movie,False,False,1,2027-01-15,Week 2,,5,,4008,,,,,,,,,0,0.00,,,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,60253,Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku,TV,True,False,,2027-01-08,Week 1,19591,52,0.002654,19713,10,0,4,0,,,0,0.00,0,0.00,295,1.53,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,60549,Arcanadea,TV,True,False,,2027-01-10,Week 1,3651,4,0.001096,3694,1,0,1,0,,,0,0.00,0,0.00,65,1.81,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,60555,Ramen Akaneko: Sono Ni,TV,True,True,,2027-01-10,Week 1,3106,8,0.002576,3112,0,0,0,0,,,0,0.00,0,0.00,25,0.81,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,61015,Himekishi-sama no Himo,TV,True,False,,2027-01-03,Week 1,21527,50,0.002323,21823,16,0,4,0,,,0,0.00,0,0.00,592,2.83,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,61035,Kininatteru Hito ga Otoko ja Nakatta,TV,True,False,,2027-01-08,Week 1,58387,304,0.005207,59034,160,0,51,5,,53,473,0.82,0,0.00,1005,1.75,2,0.66,2.79
+2026-12-16,2026-12-16T06:32:46Z,61135,Giant Ojousama,TV,True,False,,2027-01-12,Week 2,9367,14,0.001495,9426,5,0,2,0,,1,0,0.00,0,0.00,222,2.43,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,61282,Ore to Yuu-nii!,TV,True,False,,2027-01-10,Week 1,4682,30,0.006408,4817,1,1,2,0,,,0,0.00,0,0.00,165,3.65,1,3.45,2.79
+2026-12-16,2026-12-16T06:32:46Z,61304,Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2,TV,True,True,,2027-01-06,Week 1,24985,83,0.003322,25120,40,1,14,7,,11,93,0.37,0,0.00,185,0.75,1,1.22,2.79
+2026-12-16,2026-12-16T06:32:46Z,61324,BanG Dream! MyGO!!!!! / Ave Mujica,TV,True,True,,2027-01-08,Week 1,8486,29,0.003417,8514,1,1,2,0,,,0,0.00,0,0.00,63,0.75,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,61338,"Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",TV,False,True,,2027-01-10,Week 1,,279,,87613,,,,,,35,,,2,0.72,,,9,3.33,2.79
+2026-12-16,2026-12-16T06:32:46Z,61756,Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero,TV,True,False,,2027-01-07,Week 1,6582,16,0.002431,6651,6,0,0,0,,,0,0.00,0,0.00,165,2.57,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,62100,Hirayasumi,TV,True,False,,2027-01-09,Week 1,17905,34,0.001899,18083,9,0,3,0,,,0,0.00,0,0.00,478,2.74,1,3.03,2.79
+2026-12-16,2026-12-16T06:32:46Z,62188,Kaketa Tsuki no Mercedes,TV,True,False,,2027-01-10,Week 1,7693,12,0.001560,7790,7,0,1,0,,,0,0.00,0,0.00,272,3.67,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,62311,Kekkaishi no Ichirinka,TV,True,False,,2027-01-06,Week 1,15150,47,0.003102,15321,9,0,3,0,,1,0,0.00,0,0.00,373,2.52,1,2.17,2.79
+2026-12-16,2026-12-16T06:32:46Z,62483,Kaze wo Tsugumono,TV,True,False,13,2027-01-10,Week 1,8417,6,0.000713,8492,4,0,2,0,,,0,0.00,0,0.00,180,2.19,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,62580,Shin Samurai-den Yaiba: Kaguya-hen,TV,True,True,,2027-01-09,Week 1,6129,4,0.000653,6152,2,0,0,0,,,0,0.00,0,0.00,62,1.02,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,62605,Matsurika Kanriden,TV,True,False,13,2027-01-05,Week 1,8040,9,0.001119,8133,3,0,2,0,,,0,0.00,0,0.00,189,2.41,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,62808,Isshiki-san wa Koi wo Shiritai.,TV,True,False,12,2027-01-07,Week 1,13395,37,0.002762,13523,4,0,2,0,,,0,0.00,1,2.78,271,2.06,1,2.78,2.79
+2026-12-16,2026-12-16T06:32:46Z,62978,"Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",TV,True,False,,2027-01-07,Week 1,9134,17,0.001861,9300,8,0,2,0,,,0,0.00,0,0.00,342,3.89,-1,-5.56,2.79
+2026-12-16,2026-12-16T06:32:46Z,62989,Kakunaru Ue wa,TV,True,False,,2027-01-09,Week 1,29403,93,0.003163,29597,12,0,4,1,,,0,0.00,0,0.00,487,1.68,1,1.09,2.79
+2026-12-16,2026-12-16T06:32:46Z,63035,Everyday Host (Zoku-hen),,False,True,,,TBA,,1,,1181,,,,,,,,,0,0.00,,,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,63038,Charisma,TV,True,False,,2027-01-07,Week 1,2728,18,0.006598,2791,1,0,0,0,,,0,0.00,0,0.00,73,2.75,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,63139,Sakamoto Days 2nd Season,TV,True,True,,2027-01-19,Week 3+,69233,101,0.001459,69488,21,3,8,1,,7,0,0.00,0,0.00,612,0.89,3,3.06,2.79
+2026-12-16,2026-12-16T06:32:46Z,63174,Jirai nan desu ka? Chihara-san,TV,True,False,,2027-01-08,Week 1,25384,68,0.002679,25595,12,0,2,0,,2,0,0.00,0,0.00,745,3.02,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,63193,One Punch Man 3 Part 2,TV,True,True,13,2027-01-09,Week 1,55533,53,0.000954,55759,19,2,7,4,,1,0,0.00,2,3.92,527,0.96,5,10.42,2.79
+2026-12-16,2026-12-16T06:32:46Z,63215,Historie,TV,True,False,,2027-01-09,Week 1,15489,29,0.001872,15581,8,0,4,0,,,116,0.75,1,3.57,253,1.66,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,63256,"Boukensha License wo Hakudatsu sareta Ossan dakedo, Manamusume ga Dekita node Nonbiri Jinsei wo Ouka suru",TV,True,False,,2027-01-08,Week 1,5593,6,0.001073,5680,2,0,1,0,,,0,0.00,0,0.00,214,3.98,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,63326,Medalist Movie,Movie,False,False,1,2027-02-19,Week 3+,,23,,13723,,,,,,,,,1,4.55,,,1,4.55,2.79
+2026-12-16,2026-12-16T06:32:46Z,63350,Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu,ONA,True,False,,2027-01-04,Week 1,4183,15,0.003586,4283,4,0,2,0,,,0,0.00,0,0.00,49,1.19,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,63419,Mairimashita! Iruma-kun: If Episode of Mafia,TV,True,False,12,2027-01-04,Week 1,21953,56,0.002551,22059,9,0,3,1,,1,0,0.00,2,3.70,266,1.23,3,5.66,2.79
+2026-12-16,2026-12-16T06:32:46Z,63424,"Yuukyuu no Gusha Asley no, Kenja no Susume",TV,True,False,,2027-01-09,Week 1,3448,6,0.001740,3605,5,0,1,0,,,0,0.00,0,0.00,130,3.92,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,63476,"Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni Shuuchaku sareteimasu",TV,True,False,,2027-01-01,Week 1,9692,32,0.003302,9798,6,0,3,0,,,0,0.00,0,0.00,269,2.85,-1,-3.03,2.79
+2026-12-16,2026-12-16T06:32:46Z,63632,Guimi Zhi Zhu: Wu Mian Ren Pian,ONA,True,True,,,TBA,21620,62,0.002868,21717,7,2,1,0,,,0,0.00,-1,-1.59,214,1.00,1,1.64,2.79
+2026-12-16,2026-12-16T06:32:46Z,63640,Bless,TV,True,False,12,2027-01-08,Week 1,14379,36,0.002504,14678,90,0,34,6,,11,0,0.00,0,0.00,428,3.07,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,63706,"Game Sekai Tensei ""Dankatsu"": Gamer wa ""Dungeon Shuukatsu no Susume"" wo ""Hajime kara"" Play suru",TV,True,False,,2027-01-10,Week 1,4596,5,0.001088,4568,9,0,0,0,,,261,6.02,0,0.00,456,11.01,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,63730,Isekai Tensei Soudouki,TV,True,False,,2027-01-06,Week 1,6072,13,0.002141,6182,5,0,1,0,,,0,0.00,0,0.00,181,3.07,1,8.33,2.79
+2026-12-16,2026-12-16T06:32:46Z,63763,Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made,TV,True,False,,2027-01-04,Week 1,9549,15,0.001571,9953,181,0,43,12,,27,0,0.00,0,0.00,333,3.61,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,63822,"Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",TV,True,True,12,2027-01-13,Week 2,36053,60,0.001664,36253,19,1,3,2,,2,0,0.00,0,0.00,449,1.26,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,63850,Golden Kamuy: Bousou Ressha-hen,TV Special,False,False,,2027-03-26,Week 3+,,15,,15520,,,,,,,,,0,0.00,,,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,63851,Love Live! Hasunosora Jogakuin School Idol Club,TV,True,True,7,2027-01-10,Week 1,5125,8,0.001561,5132,0,0,0,0,,,0,0.00,0,0.00,26,0.51,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,63885,The Fable 2nd Season,TV,True,True,,2027-01-10,Week 1,15141,46,0.003038,15195,3,0,2,0,,2,0,0.00,0,0.00,180,1.20,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,63934,Date A Live F: Last Date,Movie,False,False,1,2027-03-26,Week 3+,,86,,19057,,,,,,,,,0,0.00,,,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,63970,Pen to Wappa to Jijitsukon,TV,True,False,,2027-01-10,Week 1,4519,5,0.001106,4613,5,0,1,0,,,0,0.00,1,25.00,95,2.15,1,25.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,63998,Around 40 Kenja no Isekai Seikatsu Nikki,TV,True,False,,2027-01-04,Week 1,4707,9,0.001912,4928,5,0,2,0,,,0,0.00,0,0.00,193,4.28,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,64374,Dengeki Daisy,TV,True,False,,2027-01-09,Week 1,10598,42,0.003963,10737,17,0,4,0,,1,0,0.00,0,0.00,279,2.70,-1,-2.33,2.79
+2026-12-16,2026-12-16T06:32:46Z,64439,Akane-banashi 2nd Season,TV,True,True,,2027-01-09,Week 1,16593,7,0.000422,16663,4,0,1,0,,,0,0.00,0,0.00,210,1.28,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,64466,Nabe ni Tama wo Ukenagara,TV,True,False,,2027-01-06,Week 1,2067,1,0.000484,2123,2,0,0,1,,,0,0.00,0,0.00,85,4.29,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,64467,Sudachi no Maoujou,TV,True,False,,2027-01-04,Week 1,7356,5,0.000680,7493,12,0,4,0,,,0,0.00,0,0.00,317,4.50,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,64524,Marriagetoxin 2nd Season,TV,True,True,,2027-01-05,Week 1,33231,37,0.001113,33392,20,1,5,0,,1,0,0.00,0,0.00,458,1.40,1,2.78,2.79
+2026-12-16,2026-12-16T06:32:46Z,64541,Aikatsu Stars!: Hoshiboshi no Progress,Movie,False,False,1,2027-01-22,Week 3+,,0,,617,,,,,,,,,0,,,,0,,2.79
+2026-12-16,2026-12-16T06:32:46Z,64555,Murciélago,TV,True,False,,2027-01-09,Week 1,11420,38,0.003327,11514,4,0,3,0,,,0,0.00,0,0.00,292,2.62,2,5.56,2.79
+2026-12-16,2026-12-16T06:32:46Z,64600,Kizuguchi to Houtai,TV,True,False,,2027-01-09,Week 1,5831,7,0.001200,5911,4,0,2,1,,,0,0.00,0,0.00,218,3.88,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,64608,Toratsugumi: Tsugumi Project,TV,True,False,,2027-01-07,Week 1,4235,10,0.002361,4441,4,0,1,0,,,0,0.00,0,0.00,198,4.90,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,64665,Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu,TV,True,False,,2027-01-10,Week 1,4645,4,0.000861,4760,5,0,1,0,,,0,0.00,0,0.00,171,3.82,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,64744,Josemaru,TV,True,False,,2027-01-10,Week 1,145,0,0.000000,157,0,0,0,0,,,0,0.00,0,,0,0.00,0,,2.79
+2026-12-16,2026-12-16T06:32:46Z,64746,Komadori Mofmof Parade,TV,True,False,,2027-01-10,Week 1,255,2,0.007843,304,0,0,0,0,,,0,0.00,0,0.00,0,0.00,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,64782,"Akazukin, Tabi no Tochuu de Shitai to Deau.",TV,True,False,,2027-01-11,Week 2,2930,4,0.001365,3064,1,0,1,0,,,0,0.00,0,0.00,149,5.36,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,64906,Aoharu Once More,TV,True,False,,,TBA,1837,9,0.004899,1943,0,0,0,0,,,0,0.00,0,0.00,91,5.21,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,64920,Doraemon Movie 46: Nobita no Jouki Jikansha,Movie,False,False,1,2027-03-05,Week 3+,,2,,413,,,,,,,,,0,0.00,,,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,64950,Shishite Ikiru SSS-kyuu Hunter,TV,True,False,,2027-01-07,Week 1,9690,35,0.003612,9900,12,0,2,1,,,0,0.00,1,2.94,395,4.25,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,65025,Neko to Ryuu 2nd Season,TV,True,True,,2027-01-09,Week 1,7649,5,0.000654,7700,4,0,0,0,,,0,0.00,0,0.00,122,1.62,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,65032,Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2,TV,True,True,,2027-01-10,Week 1,31274,55,0.001759,31459,14,0,6,0,,1,0,0.00,0,0.00,432,1.40,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,65053,Shin Oishinbo,TV,True,False,,2027-01-05,Week 1,1024,2,0.001953,1036,0,0,0,0,,,0,0.00,0,0.00,63,6.56,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,65066,Sekiro: No Defeat (TV),TV,True,False,8,,TBA,1,6,6.000000,4026,0,0,0,0,,1,0,0.00,4,200.00,0,0.00,4,200.00,0.82
+2026-12-16,2026-12-16T06:32:46Z,65078,Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi,TV,True,False,,2027-01-05,Week 1,2842,8,0.002815,2960,2,0,1,0,,,0,0.00,0,0.00,100,3.65,1,14.29,2.79
+2026-12-16,2026-12-16T06:32:46Z,65246,Future GPX Cyber Formula: Early Days Renewal Movie Edition,Movie,False,False,1,2027-02-19,Week 3+,,0,,166,,,,,,,,,0,,,,0,,2.79
+2026-12-16,2026-12-16T06:32:46Z,65247,Future GPX Cyber Formula Asurada,Movie,False,False,1,2027-02-19,Week 3+,,0,,324,,,,,,,,,0,,,,0,,2.79
+2026-12-16,2026-12-16T06:32:46Z,65269,Mama Bokkui,OVA,False,False,,2027-01-29,Week 3+,,0,,257,,,,,,,,,0,,,,0,,2.79
+2026-12-16,2026-12-16T06:32:46Z,65270,Kenja Time no Sukkiri Hitozuma Boukenki!,OVA,False,False,,2027-01-29,Week 3+,,0,,312,,,,,,,,,0,,,,0,,2.79
+2026-12-16,2026-12-16T06:32:46Z,65281,Inaka no Hitozuma-tachi The Animation,OVA,False,False,2,2027-01-29,Week 3+,,1,,345,,,,,,,,,0,0.00,,,1,,2.79
+2026-12-16,2026-12-16T06:32:46Z,65323,Spirit Circle,TV,False,False,18,2026-12-27,Week 1,,28,,11219,,,,,,,,,1,3.70,,,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,65326,Hagure Idol: Jigoku-hen,ONA,True,False,,2027-01-04,Week 1,1350,2,0.001481,1434,0,0,0,1,,,0,0.00,1,100.00,59,4.57,1,100.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,65423,Peropero★Sparkles,TV,True,False,,2027-01-10,Week 1,95,0,0.000000,130,0,0,0,0,,,0,0.00,0,,0,0.00,0,,2.79
+2026-12-16,2026-12-16T06:32:46Z,65437,Isekai Douraku ni Akitara,TV,True,False,,2027-01-08,Week 1,2166,2,0.000923,2232,3,0,2,0,,,0,0.00,0,0.00,179,9.01,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,65451,Atashin'chi Next 3rd Season,ONA,False,True,,2027-01-01,Week 1,,0,,89,,,,,,,,,0,,,,0,,2.79
+2026-12-16,2026-12-16T06:32:46Z,65566,Hitozuma Ona Pet Yukino-san Chounaikai Onsen Ryokou Zenra Bus Guide!,OVA,False,False,,2027-02-26,Week 3+,,0,,158,,,,,,,,,0,,,,0,,2.79
+2026-12-16,2026-12-16T06:32:46Z,65567,Otaku Tomodachi to no Sex wa Saikou ni Kimochi Ii The Animation,OVA,False,False,,2027-01-29,Week 3+,,0,,266,,,,,,,,,0,,,,0,,2.79
+2026-12-16,2026-12-16T06:32:46Z,65569,Kounai de Ichiban Kawaikute Ichiban Oppai ga Dekakute Ichiban Okazu ni Sareteru Ichiban Sukebe na Etou-san,OVA,False,False,,2027-02-05,Week 3+,,0,,189,,,,,,,,,0,,,,0,,2.79
+2026-12-16,2026-12-16T06:32:46Z,65584,Mob-gao Reijou: Otome Game Sekai no Akuyaku Reijou ni Tensei shita noni Doushite Kou Natta,TV,True,False,,2027-01-07,Week 1,503,1,0.001988,562,2,0,1,0,,,0,0.00,0,0.00,28,5.89,0,0.00,2.79
+2026-12-16,2026-12-16T06:32:46Z,65601,Neko Neko Sangokushi,TV,True,False,,2027-01-18,Week 3+,44,0,0.000000,45,0,0,0,0,,,3,7.32,0,,9,25.71,0,,2.79
+2026-12-16,2026-12-16T06:32:46Z,65644,Cardfight!! Vanguard: Veil Lift,TV,False,False,,2027-01-09,Week 1,,0,,224,,,,,,,,,0,,,,0,,2.79
+2026-12-16,2026-12-16T06:32:46Z,65692,Yami Shibai 18,TV,False,False,,2027-01-11,Week 2,,0,,483,,,,,,,,,0,,,,0,,2.79
+2026-12-16,2026-12-16T06:32:46Z,65739,Suieibu Kanojo wa Kashidashi-chuu.,OVA,False,False,,2027-03-26,Week 3+,,0,,58,,,,,,1,,,0,,,,0,,0.82
