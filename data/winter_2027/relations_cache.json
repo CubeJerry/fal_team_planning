@@ -439,6 +439,16 @@
       }
     ]
   },
+  "65527": {
+    "checked_at": "2026-12-23T07:13:11Z",
+    "has_prequel": true,
+    "prequels": [
+      {
+        "mal_id": 63788,
+        "name": "Fei Ren Zai 3rd Season Part 2"
+      }
+    ]
+  },
   "65584": {
     "checked_at": "2026-12-20T17:44:17Z",
     "has_prequel": false,
