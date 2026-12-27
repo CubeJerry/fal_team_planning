@@ -24,7 +24,9 @@ import csv
 import json
 import re
 import statistics
+import subprocess
 import sys
+import tempfile
 import xml.etree.ElementTree as ET
 import zipfile
 from datetime import datetime, timedelta, timezone
@@ -367,6 +369,8 @@ def parse_info_tab(reader: XlsxReader, slug: str, meta_defaults: dict[str, Any])
     start_dt: datetime | None = None
     end_dt: datetime | None = None
     ace_threshold: int | None = None
+    true_current_week: int | None = None
+    last_stats_refresh_dt: datetime | None = None
     status_label: str = meta_defaults["season_status"]
     disqualified: list[str] = []
 
@@ -387,7 +391,15 @@ def parse_info_tab(reader: XlsxReader, slug: str, meta_defaults: dict[str, Any])
                     t = to_int(r[i + 1])
                     if t:
                         ace_threshold = t
-                elif "(season ended)" in low or low == "ended":
+                elif "true current week" in low and i + 1 < len(r):
+                    w = to_int(r[i + 1])
+                    if w is not None:
+                        true_current_week = w
+                elif "last stats refresh" in low and i + 1 < len(r):
+                    dt = excel_serial_to_dt(r[i + 1])
+                    if dt:
+                        last_stats_refresh_dt = dt
+                elif "(season ended)" in low or "(ended)" in low or low == "ended":
                     status_label = "ended"
                 elif "(ongoing)" in low:
                     status_label = "ongoing"
@@ -412,7 +424,7 @@ def parse_info_tab(reader: XlsxReader, slug: str, meta_defaults: dict[str, Any])
     if ace_threshold is None:
         ace_threshold = int(meta_defaults["fallback_ace_threshold"])
 
-    return {
+    meta = {
         "season_slug": slug,
         "source_type": "retrospective_sheet",
         "source_sheet_id": meta_defaults["sheet_id"],
@@ -425,6 +437,102 @@ def parse_info_tab(reader: XlsxReader, slug: str, meta_defaults: dict[str, Any])
         "ace_threshold": ace_threshold,
         "disqualified_listed": disqualified,
     }
+    if true_current_week is not None:
+        meta["true_current_week"] = true_current_week
+    if last_stats_refresh_dt is not None:
+        meta["last_stats_refresh_utc"] = dt_to_iso_minute(last_stats_refresh_dt)
+    return meta
+
+
+def parse_now_tab(
+    reader: XlsxReader,
+) -> tuple[int | None, dict[str, dict[str, Any]], dict[str, dict[str, int | None]]]:
+    """Parse live current-week stats & points from the optional 'Now ' tab (for ongoing sheets).
+
+    Returns (week_num, stats_by_title_lower, pts_by_title_lower).
+    """
+    now_tab = reader.find_tab(["Now"])
+    if not now_tab:
+        return None, {}, {}
+    rows = reader.read_tab(now_tab)
+    if len(rows) < 3:
+        return None, {}, {}
+
+    # Detect week number from row 0 (e.g. "Weekly Ranking (Week 13)")
+    now_week: int | None = None
+    for v in rows[0][:10]:
+        m = re.search(r"week\s*(\d+)", str(v), re.IGNORECASE)
+        if m:
+            now_week = int(m.group(1))
+            break
+
+    # Row 1 holds column headers for the left-hand full table (cols 0..22)
+    hdr = [c.strip().lower() for c in rows[1][:24]]
+    if "anime" not in hdr or "watching" not in hdr:
+        return now_week, {}, {}
+
+    anime_col = hdr.index("anime")
+    # Points columns sit before Status; Statistics columns sit from Status onward
+    status_col = hdr.index("status") if "status" in hdr else -1
+    if status_col < 0:
+        return now_week, {}, {}
+
+    def find_col(names: set[str], start: int, end: int) -> int:
+        for i in range(start, min(end, len(hdr))):
+            if hdr[i] in names:
+                return i
+        return -1
+
+    pts_tot_col = find_col({"total"}, anime_col + 1, status_col)
+    pts_w_col = find_col({"watching"}, anime_col + 1, status_col)
+    pts_d_col = find_col({"discussion", "disc."}, anime_col + 1, status_col)
+    pts_s_col = find_col({"score"}, anime_col + 1, status_col)
+    pts_dr_col = find_col({"dropped"}, anime_col + 1, status_col)
+    pts_f_col = find_col({"favorites"}, anime_col + 1, status_col)
+
+    st_end = len(hdr)
+    st_score_col = find_col({"score"}, status_col + 1, st_end)
+    st_w_col = find_col({"watching"}, status_col + 1, st_end)
+    st_dr_col = find_col({"dropped"}, status_col + 1, st_end)
+    st_f_col = find_col({"favorites"}, status_col + 1, st_end)
+    st_disc_col = find_col({"disc.", "discussion"}, status_col + 1, st_end)
+    st_alld_col = find_col({"all disc."}, status_col + 1, st_end)
+    st_ptw_col = find_col({"planning"}, status_col + 1, st_end)
+
+    stats_by_title: dict[str, dict[str, Any]] = {}
+    pts_by_title: dict[str, dict[str, int | None]] = {}
+
+    for r in rows[2:]:
+        title = cell(r, anime_col)
+        if not title:
+            continue
+        tkey = title.lower()
+        watching = to_int(cell(r, st_w_col)) if st_w_col >= 0 else None
+        score = to_float(cell(r, st_score_col)) if st_score_col >= 0 else None
+        if watching is None and score is None:
+            continue
+        stats_by_title[tkey] = {
+            "status": cell(r, status_col),
+            "score": score if (score and score > 0) else None,
+            "watching": watching,
+            "completed": None,
+            "dropped": to_int(cell(r, st_dr_col)) if st_dr_col >= 0 else None,
+            "favorites": to_int(cell(r, st_f_col)) if st_f_col >= 0 else None,
+            "plan_to_watch": to_int(cell(r, st_ptw_col)) if st_ptw_col >= 0 else None,
+            "discussion": to_int(cell(r, st_disc_col)) if st_disc_col >= 0 else None,
+            "all_discussion": to_int(cell(r, st_alld_col)) if st_alld_col >= 0 else None,
+        }
+        pts_by_title[tkey] = {
+            "pts_total": to_int(cell(r, pts_tot_col)) if pts_tot_col >= 0 else None,
+            "pts_watching": to_int(cell(r, pts_w_col)) if pts_w_col >= 0 else None,
+            "pts_discussion": to_int(cell(r, pts_d_col)) if pts_d_col >= 0 else None,
+            "pts_score": to_int(cell(r, pts_s_col)) if pts_s_col >= 0 else None,
+            "pts_dropped": to_int(cell(r, pts_dr_col)) if pts_dr_col >= 0 else None,
+            "pts_favorites": to_int(cell(r, pts_f_col)) if pts_f_col >= 0 else None,
+        }
+
+    return now_week, stats_by_title, pts_by_title
+
 
 
 def parse_air_tab(reader: XlsxReader) -> dict[int, dict[str, Any]]:
@@ -919,6 +1027,34 @@ def import_season(slug: str, xlsx_path: Path, data_root: Path = DATA_ROOT) -> di
             shows_meta, weekly_data, week_ts_iso = parse_spring_2023(reader, season_start_dt)
         else:
             shows_meta, weekly_data, week_ts_iso = parse_family_d(reader, season_start_dt)
+            now_wk, now_stats, now_pts = parse_now_tab(reader)
+            cur_wk = now_wk or season_meta.get("true_current_week")
+            refresh_ts = season_meta.get("last_stats_refresh_utc")
+            if (
+                season_meta.get("season_status") == "ongoing"
+                and cur_wk is not None
+                and now_stats
+            ):
+                existing_ts = week_ts_iso.get(cur_wk)
+                is_newer = (
+                    refresh_ts is not None
+                    and (existing_ts is None or parse_utc(refresh_ts) > parse_utc(existing_ts))
+                )
+                if is_newer or cur_wk not in weekly_data:
+                    title_to_mid = {sm["title"].lower(): mid for mid, sm in shows_meta.items()}
+                    wk_bucket = weekly_data.setdefault(cur_wk, {})
+                    for tkey, rec in now_stats.items():
+                        mid = title_to_mid.get(tkey)
+                        if mid is None:
+                            continue
+                        wk_bucket[mid] = rec
+                        if tkey in now_pts:
+                            pts_map[(f"id:{mid}", cur_wk)] = now_pts[tkey]
+                            pts_map[(f"t:{tkey}", cur_wk)] = now_pts[tkey]
+                    if refresh_ts:
+                        week_ts_iso[cur_wk] = refresh_ts
+                    elif cur_wk not in week_ts_iso:
+                        week_ts_iso[cur_wk] = dt_to_iso_minute(season_start_dt + timedelta(weeks=cur_wk))
 
     # Filter out empty weeks (e.g., future weeks in ongoing fall_2026) and sort chronologically
     ordered_weeks = sorted(w for w in weekly_data if weekly_data[w])
@@ -1097,12 +1233,49 @@ def import_season(slug: str, xlsx_path: Path, data_root: Path = DATA_ROOT) -> di
     return season_meta
 
 
+def download_sheet_xlsx(sheet_id: str, dest_path: Path, timeout: int = 90) -> Path:
+    """Download a public Google Sheet directly as .xlsx via its export URL."""
+    import requests
+
+    url = f"https://docs.google.com/spreadsheets/d/{sheet_id}/export?format=xlsx"
+    headers = {"User-Agent": "fal-team-planning/1.0 (https://github.com/CubeJerry/fal_team_planning)"}
+    resp = requests.get(url, headers=headers, timeout=timeout, allow_redirects=True)
+    resp.raise_for_status()
+    content = resp.content
+    if not content[:2] == b"PK":
+        raise RuntimeError(
+            f"Google Sheets export for {sheet_id} did not return a valid .xlsx archive "
+            f"(content-type={resp.headers.get('content-type')}, bytes={len(content)})"
+        )
+    dest_path.parent.mkdir(parents=True, exist_ok=True)
+    dest_path.write_bytes(content)
+    return dest_path
+
+
+def find_ongoing_sheet_seasons(data_root: Path = DATA_ROOT) -> list[str]:
+    """Return catalog seasons whose local season_meta.json (or catalog default) is still 'ongoing'."""
+    ongoing: list[str] = []
+    for slug, defaults in HISTORICAL_CATALOG.items():
+        meta_path = data_root / slug / "season_meta.json"
+        if meta_path.exists():
+            try:
+                meta = json.loads(meta_path.read_text(encoding="utf-8"))
+                status = str(meta.get("season_status", "")).strip().lower()
+            except Exception:
+                status = str(defaults.get("season_status", "")).strip().lower()
+        else:
+            status = str(defaults.get("season_status", "")).strip().lower()
+        if status == "ongoing":
+            ongoing.append(slug)
+    return ongoing
+
+
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Import historical FAL .xlsx spreadsheets into data/<season>/.")
     parser.add_argument(
         "--sheets-dir",
         type=Path,
-        required=True,
+        default=None,
         help="Directory containing <season_slug>.xlsx files (e.g. fall_2022.xlsx .. fall_2026.xlsx)",
     )
     parser.add_argument(
@@ -1111,30 +1284,83 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         default=None,
         help="Import a single season slug (default: import all matching files in --sheets-dir)",
     )
+    parser.add_argument(
+        "--download",
+        action="store_true",
+        help="Download target season spreadsheet(s) directly from Google Sheets export URL into a temp dir (or --sheets-dir)",
+    )
+    parser.add_argument(
+        "--sync-ongoing",
+        action="store_true",
+        help="Automatically download and re-import all catalog seasons currently marked season_status='ongoing'",
+    )
+    parser.add_argument(
+        "--rebuild-summaries",
+        action="store_true",
+        help="Run scripts/build_summary.py for each imported season so daily_growth.csv, latest_summary.md, and data/index.json stay in sync",
+    )
     return parser.parse_args(argv)
 
 
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
-    targets = [args.season] if args.season else list(HISTORICAL_CATALOG.keys())
-    imported = 0
-    for slug in targets:
-        xlsx_path = args.sheets_dir / f"{slug}.xlsx"
-        if not xlsx_path.exists():
-            print(f"[SKIP] {slug}: {xlsx_path} not found")
-            continue
-        meta = import_season(slug, xlsx_path)
-        weeks = meta["weeks_recorded"]
-        w_range = f"W{weeks[0]}..W{weeks[-1]}" if weeks else "none"
-        print(
-            f"[OK] {slug:12s} | shows={meta['shows_count']:3d} (elig={meta['eligible_count']:2d}) | "
-            f"weeks={len(weeks):2d} ({w_range:9s}) | rows={meta['history_rows']:4d} | "
-            f"ace={meta['ace_threshold']:,} | fakefal={meta['is_fakefal']}"
-        )
-        imported += 1
-    print(f"\nImported {imported} retrospective season(s) into {DATA_ROOT}/.")
+
+    if args.sync_ongoing:
+        targets = find_ongoing_sheet_seasons(DATA_ROOT)
+        if not targets:
+            print("[OK] No ongoing retrospective FAL sheet seasons to sync.")
+            return 0
+        args.download = True
+    elif args.season:
+        if args.season not in HISTORICAL_CATALOG:
+            print(f"[ERROR] Unknown season slug '{args.season}' in HISTORICAL_CATALOG.", file=sys.stderr)
+            return 1
+        targets = [args.season]
+    else:
+        targets = list(HISTORICAL_CATALOG.keys())
+
+    if not args.download and args.sheets_dir is None:
+        print("[ERROR] Specify --sheets-dir, --download, or --sync-ongoing.", file=sys.stderr)
+        return 2
+
+    tmp_ctx = tempfile.TemporaryDirectory(prefix="fal_sheets_") if (args.download and args.sheets_dir is None) else None
+    sheets_dir = Path(tmp_ctx.name) if tmp_ctx is not None else args.sheets_dir
+    assert sheets_dir is not None
+
+    imported_slugs: list[str] = []
+    try:
+        for slug in targets:
+            xlsx_path = sheets_dir / f"{slug}.xlsx"
+            if args.download:
+                sheet_id = HISTORICAL_CATALOG[slug]["sheet_id"]
+                print(f"[DL] {slug}: exporting Google Sheet {sheet_id} ...")
+                download_sheet_xlsx(sheet_id, xlsx_path)
+            elif not xlsx_path.exists():
+                print(f"[SKIP] {slug}: {xlsx_path} not found")
+                continue
+
+            meta = import_season(slug, xlsx_path)
+            weeks = meta["weeks_recorded"]
+            w_range = f"W{weeks[0]}..W{weeks[-1]}" if weeks else "none"
+            print(
+                f"[OK] {slug:12s} | status={meta['season_status']:7s} | shows={meta['shows_count']:3d} "
+                f"(elig={meta['eligible_count']:2d}) | weeks={len(weeks):2d} ({w_range:9s}) | "
+                f"rows={meta['history_rows']:4d} | ace={meta['ace_threshold']:,} | fakefal={meta['is_fakefal']}"
+            )
+            imported_slugs.append(slug)
+
+        if args.rebuild_summaries and imported_slugs:
+            build_script = SCRIPT_DIR / "build_summary.py"
+            for slug in imported_slugs:
+                subprocess.run([sys.executable, str(build_script), "--season", slug], check=True)
+    finally:
+        if tmp_ctx is not None:
+            tmp_ctx.cleanup()
+
+    print(f"\nImported {len(imported_slugs)} retrospective season(s) into {DATA_ROOT}/.")
     return 0
 
 
 if __name__ == "__main__":
     sys.exit(main())
+

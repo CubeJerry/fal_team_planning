@@ -107,6 +107,11 @@ jobs:
             python scripts/fetch_mal_stats.py --all-enabled $EXTRA_ARGS
           fi
 
+      - name: Sync ongoing official FAL spreadsheets (e.g. Fall 2026 finishing weeks)
+        if: steps.resolve.outputs.should_run == 'true' && inputs.season == ''
+        run: |
+          python scripts/import_retrospective_sheets.py --sync-ongoing --rebuild-summaries || echo "::warning::Ongoing FAL sheet sync encountered a transient error; continuing with live API update."
+
       - name: Build per-season summaries, daily longitudinal CSVs, and master index
         if: steps.resolve.outputs.should_run == 'true'
         env:
