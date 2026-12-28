@@ -19,8 +19,8 @@
     "Tokyo Revengers: Santen Sensou-hen",
     "Ao Ashi Season 2"
   ],
-  "true_current_week": 13,
-  "last_stats_refresh_utc": "2026-12-27T18:04:00Z",
+  "true_current_week": 14,
+  "last_stats_refresh_utc": "2026-12-28T01:37:00Z",
   "weeks_recorded": [
     -1,
     0,
@@ -36,9 +36,10 @@
     10,
     11,
     12,
-    13
+    13,
+    14
   ],
   "shows_count": 60,
   "eligible_count": 58,
-  "history_rows": 900
+  "history_rows": 958
 }

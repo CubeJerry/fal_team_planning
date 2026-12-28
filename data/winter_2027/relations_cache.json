@@ -478,5 +478,15 @@
         "name": "Yami Shibai 17"
       }
     ]
+  },
+  "65814": {
+    "checked_at": "2026-12-28T08:03:45Z",
+    "has_prequel": false,
+    "prequels": []
+  },
+  "65852": {
+    "checked_at": "2026-12-28T08:03:45Z",
+    "has_prequel": false,
+    "prequels": []
   }
 }
