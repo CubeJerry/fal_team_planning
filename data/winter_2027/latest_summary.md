@@ -2,8 +2,8 @@
 
 ## Snapshot Overview
 - **Season Folder:** `data/winter_2027/` (`live_api` | status: `preseason`)
-- **Latest Snapshot (UTC):** `2026-12-31T07:39:59Z`
-- **Longitudinal History Preserved:** `36` total snapshots across `18` UTC day(s) (`2026-12-13T10:43:47Z` → `2026-12-31T07:39:59Z`, span `17.87` days / `428.9` hours)
+- **Latest Snapshot (UTC):** `2026-12-31T07:56:46Z`
+- **Longitudinal History Preserved:** `37` total snapshots across `18` UTC day(s) (`2026-12-13T10:43:47Z` → `2026-12-31T07:56:46Z`, span `17.88` days / `429.2` hours)
 - **Tracked Winter 2027 Entries:** `105` total (`68` eligible, `6` borderline/verify, `3` blacklisted, `28` other ineligible)
 - **Key Winter 2027 FAL Milestones:** Registration opens `2026-12-14T01:00:00Z`, closes **`2027-01-03T22:00:00Z`** (`3.6` days left), Week 1 cutoff `2027-01-10`, Ace Cap = **`55,000`** Watching+Completed.
 - **Full Longitudinal Datasets:** [`shows.csv`](https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/winter_2027/shows.csv) (metadata) | [`history.csv`](https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/winter_2027/history.csv) (slim append-only snapshots) | [`daily_growth.csv`](https://raw.githubusercontent.com/CubeJerry/fal_team_planning/main/data/winter_2027/daily_growth.csv) (daily time-series). Query arbitrary dates via `python scripts/query_history.py --season winter_2027 --days-ago 5`.
@@ -21,13 +21,13 @@
 | 7 | [Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2](https://myanimelist.net/anime/65032/Futsutsuka_na_Akujo_dewa_Gozaimasu_ga__Suuguu_Chouso_Torikae_Den_Part_2) (`65032`) | 36,973 | 37,313 | 71 | 0.19% | Yes | ? | 2027-01-10 | Week 1 | Doga Kobo | Light novel |
 | 8 | [Kakunaru Ue wa](https://myanimelist.net/anime/62989/Kakunaru_Ue_wa) (`62989`) | 35,823 | 36,228 | 113 | 0.32% | No | ? | 2027-01-09 | Week 1 | ROLL2 | Manga |
 | 9 | [Jirai nan desu ka? Chihara-san](https://myanimelist.net/anime/63174/Jirai_nan_desu_ka_Chihara-san) (`63174`) | 32,043 | 32,472 | 89 | 0.28% | No | ? | 2027-01-08 | Week 1 | SynergySP | Web manga |
-| 10 | [Himekishi-sama no Himo](https://myanimelist.net/anime/61015/Himekishi-sama_no_Himo) (`61015`) | 28,969 | 29,434 | 60 | 0.21% | No | 13 | 2027-01-03 | Week 1 | Blade | Light novel |
-| 11 | [Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2](https://myanimelist.net/anime/61304/Kuroiwa_Medaka_ni_Watashi_no_Kawaii_ga_Tsuujinai_Season_2) (`61304`) | 27,515 | 28,068 | 95 | 0.35% | Yes | ? | 2027-01-06 | Week 1 | SynergySP | Manga |
+| 10 | [Himekishi-sama no Himo](https://myanimelist.net/anime/61015/Himekishi-sama_no_Himo) (`61015`) | 29,497 | 29,434 | 60 | 0.20% | No | 13 | 2027-01-03 | Week 1 | Blade | Light novel |
+| 11 | [Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2](https://myanimelist.net/anime/61304/Kuroiwa_Medaka_ni_Watashi_no_Kawaii_ga_Tsuujinai_Season_2) (`61304`) | 27,689 | 28,068 | 95 | 0.34% | Yes | ? | 2027-01-06 | Week 1 | SynergySP | Manga |
 | 12 | [Mairimashita! Iruma-kun: If Episode of Mafia](https://myanimelist.net/anime/63419/Mairimashita_Iruma-kun__If_Episode_of_Mafia) (`63419`) | 25,612 | 25,837 | 65 | 0.25% | No | 12 | 2027-01-04 | Week 1 | Tatsunoko Production | Manga |
 | 13 | [Guimi Zhi Zhu: Wu Mian Ren Pian](https://myanimelist.net/anime/63632/Guimi_Zhi_Zhu__Wu_Mian_Ren_Pian) (`63632`) _[Eligible (Verified on official FAL list); Officially eligible ONA on Winter 2027 FAL (Guimi Zhi Zhu: Wu Mian Ren Pian / Lord of Mysteries S2; Jan 2027 Crunchyroll confirmed, exact day TBA)]_ | 24,779 | 25,010 | 75 | 0.30% | Yes | 14 | 2027-01-16 | Week 2 | B.CMAY PICTURES | Web novel |
 | 14 | [Hirayasumi](https://myanimelist.net/anime/62100/Hirayasumi) (`62100`) | 24,311 | 24,660 | 44 | 0.18% | No | ? | 2027-01-09 | Week 1 | Production +h. | Manga |
 | 15 | [Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku](https://myanimelist.net/anime/60253/Isekai_Munchkin__HP1_no_Mama_de_Saikyou_Saisoku_Dungeon_Kouryaku) (`60253`) | 23,601 | 23,858 | 59 | 0.25% | No | ? | 2027-01-08 | Week 1 | Durandal | Web manga |
-| 16 | [Kekkaishi no Ichirinka](https://myanimelist.net/anime/62311/Kekkaishi_no_Ichirinka) (`62311`) | 19,207 | 19,526 | 59 | 0.31% | No | ? | 2027-01-06 | Week 1 | TROYCA | Novel |
+| 16 | [Kekkaishi no Ichirinka](https://myanimelist.net/anime/62311/Kekkaishi_no_Ichirinka) (`62311`) | 19,458 | 19,526 | 59 | 0.30% | No | ? | 2027-01-06 | Week 1 | TROYCA | Novel |
 | 17 | [Akane-banashi 2nd Season](https://myanimelist.net/anime/64439/Akane-banashi_2nd_Season) (`64439`) | 19,180 | 19,361 | 11 | 0.06% | Yes | ? | 2027-01-09 | Week 1 | Zexcs | Manga |
 | 18 | [Historie](https://myanimelist.net/anime/63215/Historie) (`63215`) | 18,736 | 18,946 | 32 | 0.17% | No | ? | 2027-01-09 | Week 1 | LIDENFILMS | Manga |
 | 19 | [Bless](https://myanimelist.net/anime/63640/Bless) (`63640`) | 18,059 | 18,545 | 35 | 0.19% | No | 12 | 2027-01-08 | Week 1 | A-1 Pictures | Manga |
@@ -41,13 +41,13 @@
 | 27 | [Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made](https://myanimelist.net/anime/63763/Zatsuyou_Fuyo_Jutsushi_ga_Jibun_no_Saikyou_ni_Kizuku_made) (`63763`) | 12,998 | 13,738 | 19 | 0.15% | No | ? | 2027-01-04 | Week 1 | J.C.Staff | Web manga |
 | 28 | [Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni Shuuchaku sareteimasu](https://myanimelist.net/anime/63476/Odebu_Akujo_ni_Tensei_shitara_Nazeka_Last_Boss_Oujisama_ni_Shuuchaku_sareteimasu) (`63476`) | 12,822 | 13,004 | 38 | 0.30% | No | ? | 2027-01-01 | Week 1 | Studio Lings | Web manga |
 | 29 | [Giant Ojousama](https://myanimelist.net/anime/61135/Giant_Ojousama) (`61135`) | 11,721 | 11,895 | 17 | 0.14% | No | ? | 2027-01-12 | Week 2 | Tatsunoko Production | Web manga |
-| 30 | [Kaketa Tsuki no Mercedes](https://myanimelist.net/anime/62188/Kaketa_Tsuki_no_Mercedes) (`62188`) | 10,833 | 11,048 | 14 | 0.13% | No | ? | 2027-01-10 | Week 1 | Teddy | Light novel |
+| 30 | [Kaketa Tsuki no Mercedes](https://myanimelist.net/anime/62188/Kaketa_Tsuki_no_Mercedes) (`62188`) | 11,065 | 11,048 | 14 | 0.13% | No | ? | 2027-01-10 | Week 1 | Teddy | Light novel |
 | 31 | [Kaze wo Tsugumono](https://myanimelist.net/anime/62483/Kaze_wo_Tsugumono) (`62483`) | 10,567 | 10,691 | 7 | 0.07% | No | 13 | 2027-01-10 | Week 1 | Drive; Live2D Creative Studio | Original |
 | 32 | [Matsurika Kanriden](https://myanimelist.net/anime/62605/Matsurika_Kanriden) (`62605`) | 10,304 | 10,447 | 10 | 0.10% | No | 13 | 2027-01-05 | Week 1 | Maho Film | Light novel |
 | 33 | [Sudachi no Maoujou](https://myanimelist.net/anime/64467/Sudachi_no_Maoujou) (`64467`) | 10,144 | 10,346 | 8 | 0.08% | No | ? | 2026-12-31 | Week 1 | Project No.9 | Manga |
 | 34 | [Neko to Ryuu 2nd Season](https://myanimelist.net/anime/65025/Neko_to_Ryuu_2nd_Season) (`65025`) | 9,272 | 9,421 | 6 | 0.06% | Yes | ? | 2027-01-02 | Week 1 | OLM | Light novel |
 | 35 | [BanG Dream! MyGO!!!!! // Ave Mujica](https://myanimelist.net/anime/61324/BanG_Dream_MyGO_Ave_Mujica) (`61324`) | 9,119 | 9,167 | 30 | 0.33% | Yes | ? | 2027-01-09 | Week 1 | Nichicaline | Mixed media |
-| 36 | [Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero](https://myanimelist.net/anime/61756/Gacha_wo_Mawashite_Nakama_wo_Fuyasu__Saikyou_no_Bishoujo_Gundan_wo_Tsukuriagero) (`61756`) | 8,755 | 8,909 | 17 | 0.19% | No | ? | 2027-01-07 | Week 1 | Zero-G; Saber Works | Light novel |
+| 36 | [Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero](https://myanimelist.net/anime/61756/Gacha_wo_Mawashite_Nakama_wo_Fuyasu__Saikyou_no_Bishoujo_Gundan_wo_Tsukuriagero) (`61756`) | 8,913 | 8,909 | 17 | 0.19% | No | ? | 2027-01-07 | Week 1 | Zero-G; Saber Works | Light novel |
 | 37 | [Isekai Tensei Soudouki](https://myanimelist.net/anime/63730/Isekai_Tensei_Soudouki) (`63730`) | 8,689 | 8,851 | 14 | 0.16% | No | ? | 2027-01-06 | Week 1 | Studio Deen | Light novel |
 | 38 | [Kizuguchi to Houtai](https://myanimelist.net/anime/64600/Kizuguchi_to_Houtai) (`64600`) | 8,286 | 8,444 | 10 | 0.12% | No | ? | 2027-01-09 | Week 1 | J.C.Staff | Web manga |
 | 39 | [Boukensha License wo Hakudatsu sareta Ossan dakedo, Manamusume ga Dekita node Nonbiri Jinsei wo Ouka suru](https://myanimelist.net/anime/63256/Boukensha_License_wo_Hakudatsu_sareta_Ossan_dakedo_Manamusume_ga_Dekita_node_Nonbiri_Jinsei_wo_Ouka_suru) (`63256`) | 8,223 | 8,385 | 10 | 0.12% | No | ? | 2027-01-05 | Week 1 | Studio Palette | Light novel |
@@ -56,13 +56,13 @@
 | 42 | [Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu](https://myanimelist.net/anime/64665/Shin_no_Seijo_de_Aru_Watashi_wa_Tsuihou_saremashita_Dakara_Kono_Kuni_wa_Mou_Owari_desu) (`64665`) | 7,151 | 7,285 | 6 | 0.08% | No | ? | 2027-01-10 | Week 1 | Tsumugi Akita Animation Lab | Light novel |
 | 43 | [Toratsugumi: Tsugumi Project](https://myanimelist.net/anime/64608/Toratsugumi__Tsugumi_Project) (`64608`) | 7,135 | 7,326 | 15 | 0.21% | No | ? | 2027-01-07 | Week 1 | Akatsuki | Other |
 | 44 | [Shin Samurai-den Yaiba: Kaguya-hen](https://myanimelist.net/anime/62580/Shin_Samurai-den_Yaiba__Kaguya-hen) (`62580`) | 6,788 | 6,836 | 4 | 0.06% | Yes | ? | 2027-01-09 | Week 1 | Wit Studio; Studio Kurm | Manga |
-| 45 | [Ore to Yuu-nii!](https://myanimelist.net/anime/61282/Ore_to_Yuu-nii) (`61282`) | 6,089 | 6,160 | 32 | 0.53% | No | ? | 2027-01-10 | Week 1 | Studio Hibari | Web manga |
+| 45 | [Ore to Yuu-nii!](https://myanimelist.net/anime/61282/Ore_to_Yuu-nii) (`61282`) | 6,170 | 6,160 | 32 | 0.52% | No | ? | 2027-01-10 | Week 1 | Studio Hibari | Web manga |
 | 46 | [Pen to Wappa to Jijitsukon](https://myanimelist.net/anime/63970/Pen_to_Wappa_to_Jijitsukon) (`63970`) | 6,007 | 6,108 | 7 | 0.12% | No | ? | 2027-01-10 | Week 1 | EMT Squared | Manga |
 | 47 | [Love Live! Hasunosora Jogakuin School Idol Club](https://myanimelist.net/anime/63851/Love_Live_Hasunosora_Jogakuin_School_Idol_Club) (`63851`) _[Eligible (Borderline: low episode count (7 eps < 10))]_ | 5,585 | 5,611 | 9 | 0.16% | Yes | 7 | 2027-01-10 | Week 1 | Sublimation | Other |
 | 48 | [Yuukyuu no Gusha Asley no, Kenja no Susume](https://myanimelist.net/anime/63424/Yuukyuu_no_Gusha_Asley_no_Kenja_no_Susume) (`63424`) | 5,518 | 5,672 | 6 | 0.11% | No | ? | 2027-01-03 | Week 1 | Studio Elle | Light novel |
-| 49 | [Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu](https://myanimelist.net/anime/63350/Doukyo_Shiteiru_Kensei_no_Onna_Shishou_ga_Kawaisugite_Mainichi_Shiawase_desu) (`63350`) _[Eligible (Verified on official FAL list); Officially eligible ONA on Winter 2027 FAL (Doukyo Shiteiru Kensei no Onna Shishou...)]_ | 5,145 | 5,218 | 16 | 0.31% | No | ? | 2027-01-04 | Week 1 | Wolfsbane; Light Box | Web manga |
+| 49 | [Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu](https://myanimelist.net/anime/63350/Doukyo_Shiteiru_Kensei_no_Onna_Shishou_ga_Kawaisugite_Mainichi_Shiawase_desu) (`63350`) _[Eligible (Verified on official FAL list); Officially eligible ONA on Winter 2027 FAL (Doukyo Shiteiru Kensei no Onna Shishou...)]_ | 5,228 | 5,218 | 16 | 0.31% | No | ? | 2027-01-04 | Week 1 | Wolfsbane; Light Box | Web manga |
 | 50 | [Akazukin, Tabi no Tochuu de Shitai to Deau.](https://myanimelist.net/anime/64782/Akazukin_Tabi_no_Tochuu_de_Shitai_to_Deau) (`64782`) | 4,943 | 5,066 | 4 | 0.08% | No | ? | 2027-01-03 | Week 1 | BENTEN Film | Novel |
-| 51 | [Arcanadea](https://myanimelist.net/anime/60549/Arcanadea) (`60549`) | 4,679 | 4,820 | 4 | 0.09% | No | ? | 2027-01-10 | Week 1 | Yokohama Animation Lab | Other |
+| 51 | [Arcanadea](https://myanimelist.net/anime/60549/Arcanadea) (`60549`) | 4,823 | 4,820 | 4 | 0.08% | No | ? | 2027-01-10 | Week 1 | Yokohama Animation Lab | Other |
 | 52 | [Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi](https://myanimelist.net/anime/65078/Monster_Strike__Mera_Death_-_Shinigami_to_Boku_no_Ijou_na_Koi) (`65078`) | 4,598 | 5,023 | 11 | 0.24% | No | ? | 2027-01-05 | Week 1 | Qzil.la; Studio Keel | Game |
 | 53 | [Isekai Douraku ni Akitara](https://myanimelist.net/anime/65437/Isekai_Douraku_ni_Akitara) (`65437`) | 3,991 | 4,258 | 4 | 0.10% | No | ? | 2027-01-08 | Week 1 | Imagica Infos; Imageworks Studio | Light novel |
 | 54 | [Charisma](https://myanimelist.net/anime/63038/Charisma) (`63038`) | 3,550 | 3,586 | 20 | 0.56% | No | ? | 2027-01-07 | Week 1 | Pierrot Films | Mixed media |
@@ -73,7 +73,7 @@
 | 59 | [Shin Oishinbo](https://myanimelist.net/anime/65053/Shin_Oishinbo) (`65053`) | 1,362 | 1,402 | 2 | 0.15% | No | ? | 2027-01-05 | Week 1 | SynergySP; Vega Entertainment | Manga |
 | 60 | [Mob-gao Reijou: Otome Game Sekai no Akuyaku Reijou ni Tensei shita noni Doushite Kou Natta](https://myanimelist.net/anime/65584/Mob-gao_Reijou__Otome_Game_Sekai_no_Akuyaku_Reijou_ni_Tensei_shita_noni_Doushite_Kou_Natta) (`65584`) | 1,227 | 1,262 | 2 | 0.16% | No | ? | 2027-01-07 | Week 1 | Imagica Infos; Imageworks Studio | Web manga |
 | 61 | [Wanpaku! Touken Ranbu](https://myanimelist.net/anime/57821/Wanpaku_Touken_Ranbu) (`57821`) | 543 | 633 | 0 | 0.00% | No | ? | 2027-01-06 | Week 1 | Fanworks | Game |
-| 62 | [Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou](https://myanimelist.net/anime/65989/Doukyo_Shiteiru_Kensei_no_Onna_Shishou_ga_Kawaisugite_Mainichi_Shiawase_desu_Mini_Anime_Gekijou) (`65989`) | 467 | 525 | 0 | 0.00% | No | ? | 2027-01-04 | Week 1 | TBA | Web manga |
+| 62 | [Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou](https://myanimelist.net/anime/65989/Doukyo_Shiteiru_Kensei_no_Onna_Shishou_ga_Kawaisugite_Mainichi_Shiawase_desu_Mini_Anime_Gekijou) (`65989`) | 524 | 525 | 0 | 0.00% | No | ? | 2027-01-04 | Week 1 | TBA | Web manga |
 | 63 | [Komadori Mofmof Parade](https://myanimelist.net/anime/64746/Komadori_Mofmof_Parade) (`64746`) | 389 | 391 | 2 | 0.51% | No | ? | 2027-01-10 | Week 1 | dwarf | Game |
 | 64 | [Josemaru](https://myanimelist.net/anime/64744/Josemaru) (`64744`) | 145 | 203 | 0 | 0.00% | No | ? | 2027-01-10 | Week 1 | dwarf; Flow Entertainment | Other |
 | 65 | [Haru to Gen: 70-sai, Hajimete no Kosodate](https://myanimelist.net/anime/65223/Haru_to_Gen__70-sai_Hajimete_no_Kosodate) (`65223`) | 112 | 181 | 0 | 0.00% | No | ? | 2027-01-04 | Week 1 | Imagica Infos; Imageworks Studio | Web manga |
@@ -86,11 +86,11 @@ _Only select ONAs (and full-length TV series) are eligible — verify high-PTW e
 
 | Title (MAL ID) | Type | PTW | Members | Favs | Eps | Aired From | FAL Week | Note |
 | :--- | :---: | ---: | ---: | ---: | :---: | :---: | :---: | :--- |
-| Zombie no Afureta Sekai de Ore dake ga Osowarenai (`57990`) | ONA | 6,051 | 6,110 | 12 | ? | 2027-01-02 | Week 1 | Borderline (ONA): Only some ONAs are eligible in Winter 2027 — verify on FAL registration page |
+| Zombie no Afureta Sekai de Ore dake ga Osowarenai (`57990`) | ONA | 6,113 | 6,110 | 12 | ? | 2027-01-02 | Week 1 | Borderline (ONA): Only some ONAs are eligible in Winter 2027 — verify on FAL registration page |
 | Heibai Shuanglong (`64584`) | ONA | 3,003 | 3,012 | 4 | ? | TBA | TBA | Borderline (ONA): Only some ONAs are eligible in Winter 2027 — verify on FAL registration page |
 | Liangyao (`62949`) | ONA | 258 | 414 | 0 | 12 | 2027-01-14 | Week 2 | Borderline (ONA): Only some ONAs are eligible in Winter 2027 — verify on FAL registration page |
 | Naui Gwiyeoun Goesugun (`65852`) | ONA | 50 | 222 | 0 | ? | 2027-01-05 | Week 1 | Borderline (ONA): Only some ONAs are eligible in Winter 2027 — verify on FAL registration page |
-| Banjjagbanjjag Mamidu (`66004`) | TV | 7 | 25 | 0 | 24 | 2026-12-07 | Week 1 | Borderline (Short TV): Runtime 11 min per ep (<15 min) — verify FAL eligibility |
+| Banjjagbanjjag Mamidu (`66004`) | TV | 9 | 25 | 0 | 24 | 2026-12-07 | Week 1 | Borderline (Short TV): Runtime 11 min per ep (<15 min) — verify FAL eligibility |
 | Zhao Lin de Tanxian Riji III (`66022`) | TV | 4 | 12 | 0 | 52 | 2026-12-25 | Week 1 | Borderline (Short TV): Runtime 13 min per ep (<15 min) — verify FAL eligibility |
 
 ### Explicitly Blacklisted Winter 2027 Shows (Ineligible per FAL Rules)
@@ -101,26 +101,26 @@ _Only select ONAs (and full-length TV series) are eligible — verify high-PTW e
 ## 2. Growth Velocity Tables (Eligible Shows)
 _Legend: 🔥 = annualized weekly pace >= 5,000 PTW/wk (breakout trigger); ⭐ = >= 2,000 PTW/wk (watchlist trigger)._
 
-### 24-Hour Growth (vs. `2026-12-30T07:53:25Z`, Δ `23.8h`)
+### 24-Hour Growth (vs. `2026-12-30T07:53:25Z`, Δ `24.1h`)
 
 #### Top PTW Risers — Absolute
 | # | Title | PTW | Δ PTW | Δ % | Est/Wk | Seq? | FAL Week |
 | :---: | :--- | ---: | ---: | ---: | ---: | :---: | :---: |
-| 1 | Kininatteru Hito ga Otoko ja Nakatta 🔥 | 70,484 | +919 | +1.32% | +6,494 | No | Week 1 |
-| 2 | Sakamoto Days 2nd Season ⭐ | 78,378 | +659 | +0.85% | +4,656 | Yes | Week 3+ |
-| 3 | One Punch Man 3 Part 2 ⭐ | 62,759 | +564 | +0.91% | +3,985 | Yes | Week 1 |
-| 4 | Himekishi-sama no Himo ⭐ | 28,969 | +526 | +1.85% | +3,717 | No | Week 1 |
-| 5 | Kakunaru Ue wa ⭐ | 35,823 | +505 | +1.43% | +3,568 | No | Week 1 |
-| 6 | Jirai nan desu ka? Chihara-san ⭐ | 32,043 | +504 | +1.60% | +3,561 | No | Week 1 |
-| 7 | Hirayasumi ⭐ | 24,311 | +503 | +2.11% | +3,554 | No | Week 1 |
-| 8 | Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season ⭐ | 42,248 | +476 | +1.14% | +3,363 | Yes | Week 2 |
-| 9 | Marriagetoxin 2nd Season ⭐ | 38,995 | +451 | +1.17% | +3,187 | Yes | Week 1 |
-| 10 | Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2 ⭐ | 36,973 | +407 | +1.11% | +2,876 | Yes | Week 1 |
-| 11 | Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season ⭐ | 58,669 | +352 | +0.60% | +2,487 | Yes | Week 2 |
-| 12 | Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru ⭐ | 13,592 | +323 | +2.43% | +2,282 | No | Week 1 |
-| 13 | Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi ⭐ | 4,598 | +320 | +7.48% | +2,261 | No | Week 1 |
-| 14 | Akazukin, Tabi no Tochuu de Shitai to Deau. ⭐ | 4,943 | +302 | +6.51% | +2,134 | No | Week 1 |
-| 15 | Historie | 18,736 | +279 | +1.51% | +1,971 | No | Week 1 |
+| 1 | Himekishi-sama no Himo 🔥 | 29,497 | +1,054 | +3.71% | +7,361 | No | Week 1 |
+| 2 | Kininatteru Hito ga Otoko ja Nakatta 🔥 | 70,484 | +919 | +1.32% | +6,418 | No | Week 1 |
+| 3 | Sakamoto Days 2nd Season ⭐ | 78,378 | +659 | +0.85% | +4,602 | Yes | Week 3+ |
+| 4 | One Punch Man 3 Part 2 ⭐ | 62,759 | +564 | +0.91% | +3,939 | Yes | Week 1 |
+| 5 | Kekkaishi no Ichirinka ⭐ | 19,458 | +529 | +2.79% | +3,694 | No | Week 1 |
+| 6 | Kakunaru Ue wa ⭐ | 35,823 | +505 | +1.43% | +3,527 | No | Week 1 |
+| 7 | Jirai nan desu ka? Chihara-san ⭐ | 32,043 | +504 | +1.60% | +3,520 | No | Week 1 |
+| 8 | Hirayasumi ⭐ | 24,311 | +503 | +2.11% | +3,513 | No | Week 1 |
+| 9 | Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season ⭐ | 42,248 | +476 | +1.14% | +3,324 | Yes | Week 2 |
+| 10 | Kaketa Tsuki no Mercedes ⭐ | 11,065 | +471 | +4.45% | +3,289 | No | Week 1 |
+| 11 | Marriagetoxin 2nd Season ⭐ | 38,995 | +451 | +1.17% | +3,150 | Yes | Week 1 |
+| 12 | Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2 ⭐ | 36,973 | +407 | +1.11% | +2,842 | Yes | Week 1 |
+| 13 | Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2 ⭐ | 27,689 | +360 | +1.32% | +2,514 | Yes | Week 1 |
+| 14 | Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season ⭐ | 58,669 | +352 | +0.60% | +2,458 | Yes | Week 2 |
+| 15 | Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru ⭐ | 13,592 | +323 | +2.43% | +2,256 | No | Week 1 |
 
 #### Top PTW Risers — Percentage (Baseline PTW >= 500)
 | # | Title | Prev PTW | Curr PTW | Δ PTW | Δ % | Seq? | FAL Week |
@@ -130,16 +130,16 @@ _Legend: 🔥 = annualized weekly pace >= 5,000 PTW/wk (breakout trigger); ⭐ =
 | 3 | Hagure Idol: Jigoku-hen | 2,119 | 2,266 | +147 | +6.94% | No | Week 1 |
 | 4 | Akazukin, Tabi no Tochuu de Shitai to Deau. | 4,641 | 4,943 | +302 | +6.51% | No | Week 1 |
 | 5 | Aoharu Once More | 2,982 | 3,136 | +154 | +5.16% | No | Week 1 |
-| 6 | Nabe ni Tama wo Ukenagara | 2,723 | 2,839 | +116 | +4.26% | No | Week 1 |
-| 7 | Charisma | 3,419 | 3,550 | +131 | +3.83% | No | Week 1 |
-| 8 | Toratsugumi: Tsugumi Project | 6,899 | 7,135 | +236 | +3.42% | No | Week 1 |
-| 9 | Game Sekai Tensei "Dankatsu": Gamer wa "Dungeon Shuukatsu no Susume" wo "Hajime kara" Play suru | 7,078 | 7,285 | +207 | +2.92% | No | Week 1 |
-| 10 | Around 40 Kenja no Isekai Seikatsu Nikki | 7,479 | 7,685 | +206 | +2.75% | No | Week 1 |
-| 11 | Yuukyuu no Gusha Asley no, Kenja no Susume | 5,381 | 5,518 | +137 | +2.55% | No | Week 1 |
-| 12 | Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu | 6,978 | 7,151 | +173 | +2.48% | No | Week 1 |
-| 13 | Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru | 13,269 | 13,592 | +323 | +2.43% | No | Week 1 |
-| 14 | Boukensha License wo Hakudatsu sareta Ossan dakedo, Manamusume ga Dekita node Nonbiri Jinsei wo Ouka suru | 8,035 | 8,223 | +188 | +2.34% | No | Week 1 |
-| 15 | Kaketa Tsuki no Mercedes | 10,594 | 10,833 | +239 | +2.26% | No | Week 1 |
+| 6 | Kaketa Tsuki no Mercedes | 10,594 | 11,065 | +471 | +4.45% | No | Week 1 |
+| 7 | Nabe ni Tama wo Ukenagara | 2,723 | 2,839 | +116 | +4.26% | No | Week 1 |
+| 8 | Charisma | 3,419 | 3,550 | +131 | +3.83% | No | Week 1 |
+| 9 | Himekishi-sama no Himo | 28,443 | 29,497 | +1,054 | +3.71% | No | Week 1 |
+| 10 | Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero | 8,597 | 8,913 | +316 | +3.68% | No | Week 1 |
+| 11 | Toratsugumi: Tsugumi Project | 6,899 | 7,135 | +236 | +3.42% | No | Week 1 |
+| 12 | Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu | 5,059 | 5,228 | +169 | +3.34% | No | Week 1 |
+| 13 | Arcanadea | 4,679 | 4,823 | +144 | +3.08% | No | Week 1 |
+| 14 | Game Sekai Tensei "Dankatsu": Gamer wa "Dungeon Shuukatsu no Susume" wo "Hajime kara" Play suru | 7,078 | 7,285 | +207 | +2.92% | No | Week 1 |
+| 15 | Ore to Yuu-nii! | 6,000 | 6,170 | +170 | +2.83% | No | Week 1 |
 
 #### Top Favorites Risers — Absolute
 | # | Title | Favs | Δ Favs | Δ % | PTW | Seq? | FAL Week |
@@ -155,10 +155,10 @@ _Legend: 🔥 = annualized weekly pace >= 5,000 PTW/wk (breakout trigger); ⭐ =
 | 9 | Jirai nan desu ka? Chihara-san | 89 | +2 | +2.30% | 32,043 | No | Week 1 |
 | 10 | Hirayasumi | 44 | +2 | +4.76% | 24,311 | No | Week 1 |
 | 11 | Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni Shuuchaku sareteimasu | 38 | +2 | +5.56% | 12,822 | No | Week 1 |
-| 12 | Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2 | 95 | +1 | +1.06% | 27,515 | Yes | Week 1 |
+| 12 | Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2 | 95 | +1 | +1.06% | 27,689 | Yes | Week 1 |
 | 13 | Guimi Zhi Zhu: Wu Mian Ren Pian | 75 | +1 | +1.35% | 24,779 | Yes | Week 2 |
 | 14 | Mairimashita! Iruma-kun: If Episode of Mafia | 65 | +1 | +1.56% | 25,612 | No | Week 1 |
-| 15 | Himekishi-sama no Himo | 60 | +1 | +1.69% | 28,969 | No | Week 1 |
+| 15 | Himekishi-sama no Himo | 60 | +1 | +1.69% | 29,497 | No | Week 1 |
 
 #### Top Favorites Risers — Percentage (Baseline Favs >= 20)
 | # | Title | Prev Favs | Curr Favs | Δ Favs | Δ % | Seq? | FAL Week |
@@ -179,26 +179,26 @@ _Legend: 🔥 = annualized weekly pace >= 5,000 PTW/wk (breakout trigger); ⭐ =
 | 14 | Himekishi-sama no Himo | 59 | 60 | +1 | +1.69% | No | Week 1 |
 | 15 | Mairimashita! Iruma-kun: If Episode of Mafia | 64 | 65 | +1 | +1.56% | No | Week 1 |
 
-### 3-Day Growth (vs. `2026-12-28T08:03:45Z`, Δ `71.6h`)
+### 3-Day Growth (vs. `2026-12-28T08:03:45Z`, Δ `71.9h`)
 
 #### Top PTW Risers — Absolute
 | # | Title | PTW | Δ PTW | Δ % | Est/Wk | Seq? | FAL Week |
 | :---: | :--- | ---: | ---: | ---: | ---: | :---: | :---: |
-| 1 | Kininatteru Hito ga Otoko ja Nakatta 🔥 | 70,484 | +2,991 | +4.43% | +7,018 | No | Week 1 |
-| 2 | Sekiro: No Defeat (TV) 🔥 | 15,242 | +2,508 | +19.70% | +5,884 | No | Week 1 |
-| 3 | Sakamoto Days 2nd Season 🔥 | 78,378 | +2,301 | +3.02% | +5,399 | Yes | Week 3+ |
-| 4 | One Punch Man 3 Part 2 ⭐ | 62,759 | +1,834 | +3.01% | +4,303 | Yes | Week 1 |
-| 5 | Himekishi-sama no Himo ⭐ | 28,969 | +1,767 | +6.50% | +4,146 | No | Week 1 |
-| 6 | Jirai nan desu ka? Chihara-san ⭐ | 32,043 | +1,734 | +5.72% | +4,068 | No | Week 1 |
-| 7 | Kakunaru Ue wa ⭐ | 35,823 | +1,696 | +4.97% | +3,979 | No | Week 1 |
-| 8 | Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season ⭐ | 42,248 | +1,593 | +3.92% | +3,738 | Yes | Week 2 |
-| 9 | Hirayasumi ⭐ | 24,311 | +1,589 | +6.99% | +3,728 | No | Week 1 |
-| 10 | Marriagetoxin 2nd Season ⭐ | 38,995 | +1,485 | +3.96% | +3,484 | Yes | Week 1 |
-| 11 | Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2 ⭐ | 36,973 | +1,354 | +3.80% | +3,177 | Yes | Week 1 |
-| 12 | Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season ⭐ | 58,669 | +1,276 | +2.22% | +2,994 | Yes | Week 2 |
-| 13 | Shishite Ikiru SSS-kyuu Hunter ⭐ | 13,646 | +986 | +7.79% | +2,313 | No | Week 1 |
-| 14 | Guimi Zhi Zhu: Wu Mian Ren Pian ⭐ | 24,779 | +865 | +3.62% | +2,029 | Yes | Week 2 |
-| 15 | Bless | 18,059 | +765 | +4.42% | +1,795 | No | Week 1 |
+| 1 | Kininatteru Hito ga Otoko ja Nakatta 🔥 | 70,484 | +2,991 | +4.43% | +6,990 | No | Week 1 |
+| 2 | Sekiro: No Defeat (TV) 🔥 | 15,242 | +2,508 | +19.70% | +5,861 | No | Week 1 |
+| 3 | Sakamoto Days 2nd Season 🔥 | 78,378 | +2,301 | +3.02% | +5,378 | Yes | Week 3+ |
+| 4 | Himekishi-sama no Himo 🔥 | 29,497 | +2,295 | +8.44% | +5,364 | No | Week 1 |
+| 5 | One Punch Man 3 Part 2 ⭐ | 62,759 | +1,834 | +3.01% | +4,286 | Yes | Week 1 |
+| 6 | Jirai nan desu ka? Chihara-san ⭐ | 32,043 | +1,734 | +5.72% | +4,053 | No | Week 1 |
+| 7 | Kakunaru Ue wa ⭐ | 35,823 | +1,696 | +4.97% | +3,964 | No | Week 1 |
+| 8 | Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season ⭐ | 42,248 | +1,593 | +3.92% | +3,723 | Yes | Week 2 |
+| 9 | Hirayasumi ⭐ | 24,311 | +1,589 | +6.99% | +3,714 | No | Week 1 |
+| 10 | Marriagetoxin 2nd Season ⭐ | 38,995 | +1,485 | +3.96% | +3,471 | Yes | Week 1 |
+| 11 | Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2 ⭐ | 36,973 | +1,354 | +3.80% | +3,164 | Yes | Week 1 |
+| 12 | Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season ⭐ | 58,669 | +1,276 | +2.22% | +2,982 | Yes | Week 2 |
+| 13 | Shishite Ikiru SSS-kyuu Hunter ⭐ | 13,646 | +986 | +7.79% | +2,304 | No | Week 1 |
+| 14 | Guimi Zhi Zhu: Wu Mian Ren Pian ⭐ | 24,779 | +865 | +3.62% | +2,022 | Yes | Week 2 |
+| 15 | Kekkaishi no Ichirinka | 19,458 | +821 | +4.41% | +1,919 | No | Week 1 |
 
 #### Top PTW Risers — Percentage (Baseline PTW >= 500)
 | # | Title | Prev PTW | Curr PTW | Δ PTW | Δ % | Seq? | FAL Week |
@@ -206,18 +206,18 @@ _Legend: 🔥 = annualized weekly pace >= 5,000 PTW/wk (breakout trigger); ⭐ =
 | 1 | Sekiro: No Defeat (TV) | 12,734 | 15,242 | +2,508 | +19.70% | No | Week 1 |
 | 2 | Mob-gao Reijou: Otome Game Sekai no Akuyaku Reijou ni Tensei shita noni Doushite Kou Natta | 1,122 | 1,227 | +105 | +9.36% | No | Week 1 |
 | 3 | Isekai Douraku ni Akitara | 3,653 | 3,991 | +338 | +9.25% | No | Week 1 |
-| 4 | Shishite Ikiru SSS-kyuu Hunter | 12,660 | 13,646 | +986 | +7.79% | No | Week 1 |
-| 5 | Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi | 4,278 | 4,598 | +320 | +7.48% | No | Week 1 |
-| 6 | Toratsugumi: Tsugumi Project | 6,655 | 7,135 | +480 | +7.21% | No | Week 1 |
-| 7 | Hirayasumi | 22,722 | 24,311 | +1,589 | +6.99% | No | Week 1 |
-| 8 | Hagure Idol: Jigoku-hen | 2,119 | 2,266 | +147 | +6.94% | No | Week 1 |
-| 9 | Akazukin, Tabi no Tochuu de Shitai to Deau. | 4,641 | 4,943 | +302 | +6.51% | No | Week 1 |
-| 10 | Himekishi-sama no Himo | 27,202 | 28,969 | +1,767 | +6.50% | No | Week 1 |
-| 11 | Game Sekai Tensei "Dankatsu": Gamer wa "Dungeon Shuukatsu no Susume" wo "Hajime kara" Play suru | 6,850 | 7,285 | +435 | +6.35% | No | Week 1 |
-| 12 | Yuukyuu no Gusha Asley no, Kenja no Susume | 5,199 | 5,518 | +319 | +6.14% | No | Week 1 |
-| 13 | Around 40 Kenja no Isekai Seikatsu Nikki | 7,244 | 7,685 | +441 | +6.09% | No | Week 1 |
-| 14 | Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu | 6,762 | 7,151 | +389 | +5.75% | No | Week 1 |
-| 15 | Jirai nan desu ka? Chihara-san | 30,309 | 32,043 | +1,734 | +5.72% | No | Week 1 |
+| 4 | Himekishi-sama no Himo | 27,202 | 29,497 | +2,295 | +8.44% | No | Week 1 |
+| 5 | Shishite Ikiru SSS-kyuu Hunter | 12,660 | 13,646 | +986 | +7.79% | No | Week 1 |
+| 6 | Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi | 4,278 | 4,598 | +320 | +7.48% | No | Week 1 |
+| 7 | Kaketa Tsuki no Mercedes | 10,303 | 11,065 | +762 | +7.40% | No | Week 1 |
+| 8 | Arcanadea | 4,495 | 4,823 | +328 | +7.30% | No | Week 1 |
+| 9 | Toratsugumi: Tsugumi Project | 6,655 | 7,135 | +480 | +7.21% | No | Week 1 |
+| 10 | Hirayasumi | 22,722 | 24,311 | +1,589 | +6.99% | No | Week 1 |
+| 11 | Hagure Idol: Jigoku-hen | 2,119 | 2,266 | +147 | +6.94% | No | Week 1 |
+| 12 | Akazukin, Tabi no Tochuu de Shitai to Deau. | 4,641 | 4,943 | +302 | +6.51% | No | Week 1 |
+| 13 | Game Sekai Tensei "Dankatsu": Gamer wa "Dungeon Shuukatsu no Susume" wo "Hajime kara" Play suru | 6,850 | 7,285 | +435 | +6.35% | No | Week 1 |
+| 14 | Yuukyuu no Gusha Asley no, Kenja no Susume | 5,199 | 5,518 | +319 | +6.14% | No | Week 1 |
+| 15 | Around 40 Kenja no Isekai Seikatsu Nikki | 7,244 | 7,685 | +441 | +6.09% | No | Week 1 |
 
 #### Top Favorites Risers — Absolute
 | # | Title | Favs | Δ Favs | Δ % | PTW | Seq? | FAL Week |
@@ -232,10 +232,10 @@ _Legend: 🔥 = annualized weekly pace >= 5,000 PTW/wk (breakout trigger); ⭐ =
 | 8 | Kakunaru Ue wa | 113 | +3 | +2.73% | 35,823 | No | Week 1 |
 | 9 | Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season | 81 | +3 | +3.85% | 42,248 | Yes | Week 2 |
 | 10 | One Punch Man 3 Part 2 | 69 | +3 | +4.55% | 62,759 | Yes | Week 1 |
-| 11 | Himekishi-sama no Himo | 60 | +3 | +5.26% | 28,969 | No | Week 1 |
-| 12 | Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2 | 95 | +2 | +2.15% | 27,515 | Yes | Week 1 |
+| 11 | Himekishi-sama no Himo | 60 | +3 | +5.26% | 29,497 | No | Week 1 |
+| 12 | Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2 | 95 | +2 | +2.15% | 27,689 | Yes | Week 1 |
 | 13 | Mairimashita! Iruma-kun: If Episode of Mafia | 65 | +2 | +3.17% | 25,612 | No | Week 1 |
-| 14 | Kekkaishi no Ichirinka | 59 | +2 | +3.51% | 19,207 | No | Week 1 |
+| 14 | Kekkaishi no Ichirinka | 59 | +2 | +3.51% | 19,458 | No | Week 1 |
 | 15 | The Fable 2nd Season | 50 | +2 | +4.17% | 16,961 | Yes | Week 1 |
 
 #### Top Favorites Risers — Percentage (Baseline Favs >= 20)
@@ -257,26 +257,26 @@ _Legend: 🔥 = annualized weekly pace >= 5,000 PTW/wk (breakout trigger); ⭐ =
 | 14 | Mairimashita! Iruma-kun: If Episode of Mafia | 63 | 65 | +2 | +3.17% | No | Week 1 |
 | 15 | Kininatteru Hito ga Otoko ja Nakatta | 340 | 350 | +10 | +2.94% | No | Week 1 |
 
-### 7-Day Growth (vs. `2026-12-24T07:24:42Z`, Δ `168.2h`)
+### 7-Day Growth (vs. `2026-12-24T07:24:42Z`, Δ `168.5h`)
 
 #### Top PTW Risers — Absolute
 | # | Title | PTW | Δ PTW | Δ % | Est/Wk | Seq? | FAL Week |
 | :---: | :--- | ---: | ---: | ---: | ---: | :---: | :---: |
-| 1 | Kininatteru Hito ga Otoko ja Nakatta 🔥 | 70,484 | +6,041 | +9.37% | +6,032 | No | Week 1 |
-| 2 | Sekiro: No Defeat (TV) 🔥 | 15,242 | +5,857 | +62.41% | +5,848 | No | Week 1 |
-| 3 | Sakamoto Days 2nd Season ⭐ | 78,378 | +4,816 | +6.55% | +4,809 | Yes | Week 3+ |
-| 4 | One Punch Man 3 Part 2 ⭐ | 62,759 | +3,828 | +6.50% | +3,822 | Yes | Week 1 |
-| 5 | Himekishi-sama no Himo ⭐ | 28,969 | +3,572 | +14.06% | +3,567 | No | Week 1 |
-| 6 | Jirai nan desu ka? Chihara-san ⭐ | 32,043 | +3,447 | +12.05% | +3,442 | No | Week 1 |
-| 7 | Kakunaru Ue wa ⭐ | 35,823 | +3,334 | +10.26% | +3,329 | No | Week 1 |
-| 8 | Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season ⭐ | 42,248 | +3,294 | +8.46% | +3,289 | Yes | Week 2 |
-| 9 | Hirayasumi ⭐ | 24,311 | +3,167 | +14.98% | +3,162 | No | Week 1 |
-| 10 | Marriagetoxin 2nd Season ⭐ | 38,995 | +3,054 | +8.50% | +3,049 | Yes | Week 1 |
-| 11 | Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2 ⭐ | 36,973 | +2,843 | +8.33% | +2,839 | Yes | Week 1 |
-| 12 | Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season ⭐ | 58,669 | +2,634 | +4.70% | +2,630 | Yes | Week 2 |
-| 13 | Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru ⭐ | 13,592 | +2,255 | +19.89% | +2,252 | No | Week 1 |
-| 14 | Isshiki-san wa Koi wo Shiritai. ⭐ | 17,166 | +2,024 | +13.37% | +2,021 | No | Week 1 |
-| 15 | Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku | 23,601 | +1,962 | +9.07% | +1,959 | No | Week 1 |
+| 1 | Kininatteru Hito ga Otoko ja Nakatta 🔥 | 70,484 | +6,041 | +9.37% | +6,022 | No | Week 1 |
+| 2 | Sekiro: No Defeat (TV) 🔥 | 15,242 | +5,857 | +62.41% | +5,838 | No | Week 1 |
+| 3 | Sakamoto Days 2nd Season ⭐ | 78,378 | +4,816 | +6.55% | +4,801 | Yes | Week 3+ |
+| 4 | Himekishi-sama no Himo ⭐ | 29,497 | +4,100 | +16.14% | +4,087 | No | Week 1 |
+| 5 | One Punch Man 3 Part 2 ⭐ | 62,759 | +3,828 | +6.50% | +3,816 | Yes | Week 1 |
+| 6 | Jirai nan desu ka? Chihara-san ⭐ | 32,043 | +3,447 | +12.05% | +3,436 | No | Week 1 |
+| 7 | Kakunaru Ue wa ⭐ | 35,823 | +3,334 | +10.26% | +3,323 | No | Week 1 |
+| 8 | Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season ⭐ | 42,248 | +3,294 | +8.46% | +3,284 | Yes | Week 2 |
+| 9 | Hirayasumi ⭐ | 24,311 | +3,167 | +14.98% | +3,157 | No | Week 1 |
+| 10 | Marriagetoxin 2nd Season ⭐ | 38,995 | +3,054 | +8.50% | +3,044 | Yes | Week 1 |
+| 11 | Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2 ⭐ | 36,973 | +2,843 | +8.33% | +2,834 | Yes | Week 1 |
+| 12 | Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season ⭐ | 58,669 | +2,634 | +4.70% | +2,626 | Yes | Week 2 |
+| 13 | Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru ⭐ | 13,592 | +2,255 | +19.89% | +2,248 | No | Week 1 |
+| 14 | Kekkaishi no Ichirinka ⭐ | 19,458 | +2,193 | +12.70% | +2,186 | No | Week 1 |
+| 15 | Isshiki-san wa Koi wo Shiritai. ⭐ | 17,166 | +2,024 | +13.37% | +2,018 | No | Week 1 |
 
 #### Top PTW Risers — Percentage (Baseline PTW >= 500)
 | # | Title | Prev PTW | Curr PTW | Δ PTW | Δ % | Seq? | FAL Week |
@@ -293,9 +293,9 @@ _Legend: 🔥 = annualized weekly pace >= 5,000 PTW/wk (breakout trigger); ⭐ =
 | 10 | Game Sekai Tensei "Dankatsu": Gamer wa "Dungeon Shuukatsu no Susume" wo "Hajime kara" Play suru | 5,943 | 7,285 | +1,342 | +22.58% | No | Week 1 |
 | 11 | Around 40 Kenja no Isekai Seikatsu Nikki | 6,274 | 7,685 | +1,411 | +22.49% | No | Week 1 |
 | 12 | Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru | 11,337 | 13,592 | +2,255 | +19.89% | No | Week 1 |
-| 13 | Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu | 5,981 | 7,151 | +1,170 | +19.56% | No | Week 1 |
-| 14 | Boukensha License wo Hakudatsu sareta Ossan dakedo, Manamusume ga Dekita node Nonbiri Jinsei wo Ouka suru | 6,921 | 8,223 | +1,302 | +18.81% | No | Week 1 |
-| 15 | Nabe ni Tama wo Ukenagara | 2,417 | 2,839 | +422 | +17.46% | No | Week 1 |
+| 13 | Kaketa Tsuki no Mercedes | 9,240 | 11,065 | +1,825 | +19.75% | No | Week 1 |
+| 14 | Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu | 5,981 | 7,151 | +1,170 | +19.56% | No | Week 1 |
+| 15 | Boukensha License wo Hakudatsu sareta Ossan dakedo, Manamusume ga Dekita node Nonbiri Jinsei wo Ouka suru | 6,921 | 8,223 | +1,302 | +18.81% | No | Week 1 |
 
 #### Top Favorites Risers — Absolute
 | # | Title | Favs | Δ Favs | Δ % | PTW | Seq? | FAL Week |
@@ -308,10 +308,10 @@ _Legend: 🔥 = annualized weekly pace >= 5,000 PTW/wk (breakout trigger); ⭐ =
 | 6 | Jirai nan desu ka? Chihara-san | 89 | +10 | +12.66% | 32,043 | No | Week 1 |
 | 7 | One Punch Man 3 Part 2 | 69 | +9 | +15.00% | 62,759 | Yes | Week 1 |
 | 8 | Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2 | 71 | +8 | +12.70% | 36,973 | Yes | Week 1 |
-| 9 | Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2 | 95 | +7 | +7.95% | 27,515 | Yes | Week 1 |
+| 9 | Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2 | 95 | +7 | +7.95% | 27,689 | Yes | Week 1 |
 | 10 | Marriagetoxin 2nd Season | 47 | +7 | +17.50% | 38,995 | Yes | Week 1 |
-| 11 | Himekishi-sama no Himo | 60 | +6 | +11.11% | 28,969 | No | Week 1 |
-| 12 | Kekkaishi no Ichirinka | 59 | +6 | +11.32% | 19,207 | No | Week 1 |
+| 11 | Himekishi-sama no Himo | 60 | +6 | +11.11% | 29,497 | No | Week 1 |
+| 12 | Kekkaishi no Ichirinka | 59 | +6 | +11.32% | 19,458 | No | Week 1 |
 | 13 | Hirayasumi | 44 | +6 | +15.79% | 24,311 | No | Week 1 |
 | 14 | Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season | 171 | +5 | +3.01% | 58,669 | Yes | Week 2 |
 | 15 | Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni Shuuchaku sareteimasu | 38 | +4 | +11.76% | 12,822 | No | Week 1 |
@@ -335,26 +335,26 @@ _Legend: 🔥 = annualized weekly pace >= 5,000 PTW/wk (breakout trigger); ⭐ =
 | 14 | Kakunaru Ue wa | 103 | 113 | +10 | +9.71% | No | Week 1 |
 | 15 | Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2 | 88 | 95 | +7 | +7.95% | Yes | Week 1 |
 
-### 14-Day Growth (vs. `2026-12-17T07:15:38Z`, Δ `336.4h`)
+### 14-Day Growth (vs. `2026-12-17T07:15:38Z`, Δ `336.7h`)
 
 #### Top PTW Risers — Absolute
 | # | Title | PTW | Δ PTW | Δ % | Est/Wk | Seq? | FAL Week |
 | :---: | :--- | ---: | ---: | ---: | ---: | :---: | :---: |
-| 1 | Kininatteru Hito ga Otoko ja Nakatta 🔥 | 70,484 | +11,553 | +19.60% | +5,770 | No | Week 1 |
-| 2 | Sekiro: No Defeat (TV) 🔥 | 15,242 | +10,825 | +245.08% | +5,406 | No | Week 1 |
-| 3 | Sakamoto Days 2nd Season ⭐ | 78,378 | +8,868 | +12.76% | +4,429 | Yes | Week 3+ |
-| 4 | Himekishi-sama no Himo ⭐ | 28,969 | +7,046 | +32.14% | +3,519 | No | Week 1 |
-| 5 | One Punch Man 3 Part 2 ⭐ | 62,759 | +6,967 | +12.49% | +3,479 | Yes | Week 1 |
-| 6 | Jirai nan desu ka? Chihara-san ⭐ | 32,043 | +6,388 | +24.90% | +3,190 | No | Week 1 |
-| 7 | Kakunaru Ue wa ⭐ | 35,823 | +6,173 | +20.82% | +3,083 | No | Week 1 |
-| 8 | Hirayasumi ⭐ | 24,311 | +6,153 | +33.89% | +3,073 | No | Week 1 |
-| 9 | Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season ⭐ | 42,248 | +5,961 | +16.43% | +2,977 | Yes | Week 2 |
-| 10 | Marriagetoxin 2nd Season ⭐ | 38,995 | +5,565 | +16.65% | +2,779 | Yes | Week 1 |
-| 11 | Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2 ⭐ | 36,973 | +5,465 | +17.34% | +2,729 | Yes | Week 1 |
-| 12 | Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season ⭐ | 58,669 | +4,989 | +9.29% | +2,491 | Yes | Week 2 |
-| 13 | Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru ⭐ | 13,592 | +4,245 | +45.42% | +2,120 | No | Week 1 |
-| 14 | Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku | 23,601 | +3,855 | +19.52% | +1,925 | No | Week 1 |
-| 15 | Kekkaishi no Ichirinka | 19,207 | +3,840 | +24.99% | +1,918 | No | Week 1 |
+| 1 | Kininatteru Hito ga Otoko ja Nakatta 🔥 | 70,484 | +11,553 | +19.60% | +5,765 | No | Week 1 |
+| 2 | Sekiro: No Defeat (TV) 🔥 | 15,242 | +10,825 | +245.08% | +5,401 | No | Week 1 |
+| 3 | Sakamoto Days 2nd Season ⭐ | 78,378 | +8,868 | +12.76% | +4,425 | Yes | Week 3+ |
+| 4 | Himekishi-sama no Himo ⭐ | 29,497 | +7,574 | +34.55% | +3,779 | No | Week 1 |
+| 5 | One Punch Man 3 Part 2 ⭐ | 62,759 | +6,967 | +12.49% | +3,476 | Yes | Week 1 |
+| 6 | Jirai nan desu ka? Chihara-san ⭐ | 32,043 | +6,388 | +24.90% | +3,187 | No | Week 1 |
+| 7 | Kakunaru Ue wa ⭐ | 35,823 | +6,173 | +20.82% | +3,080 | No | Week 1 |
+| 8 | Hirayasumi ⭐ | 24,311 | +6,153 | +33.89% | +3,070 | No | Week 1 |
+| 9 | Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season ⭐ | 42,248 | +5,961 | +16.43% | +2,974 | Yes | Week 2 |
+| 10 | Marriagetoxin 2nd Season ⭐ | 38,995 | +5,565 | +16.65% | +2,777 | Yes | Week 1 |
+| 11 | Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2 ⭐ | 36,973 | +5,465 | +17.34% | +2,727 | Yes | Week 1 |
+| 12 | Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season ⭐ | 58,669 | +4,989 | +9.29% | +2,489 | Yes | Week 2 |
+| 13 | Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru ⭐ | 13,592 | +4,245 | +45.42% | +2,118 | No | Week 1 |
+| 14 | Kekkaishi no Ichirinka ⭐ | 19,458 | +4,091 | +26.62% | +2,041 | No | Week 1 |
+| 15 | Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku | 23,601 | +3,855 | +19.52% | +1,924 | No | Week 1 |
 
 #### Top PTW Risers — Percentage (Baseline PTW >= 500)
 | # | Title | Prev PTW | Curr PTW | Δ PTW | Δ % | Seq? | FAL Week |
@@ -373,7 +373,7 @@ _Legend: 🔥 = annualized weekly pace >= 5,000 PTW/wk (breakout trigger); ⭐ =
 | 12 | Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru | 9,347 | 13,592 | +4,245 | +45.42% | No | Week 1 |
 | 13 | Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu | 4,943 | 7,151 | +2,208 | +44.67% | No | Week 1 |
 | 14 | Boukensha License wo Hakudatsu sareta Ossan dakedo, Manamusume ga Dekita node Nonbiri Jinsei wo Ouka suru | 5,707 | 8,223 | +2,516 | +44.09% | No | Week 1 |
-| 15 | Isekai Tensei Soudouki | 6,193 | 8,689 | +2,496 | +40.30% | No | Week 1 |
+| 15 | Kaketa Tsuki no Mercedes | 7,813 | 11,065 | +3,252 | +41.62% | No | Week 1 |
 
 #### Top Favorites Risers — Absolute
 | # | Title | Favs | Δ Favs | Δ % | PTW | Seq? | FAL Week |
@@ -385,12 +385,12 @@ _Legend: 🔥 = annualized weekly pace >= 5,000 PTW/wk (breakout trigger); ⭐ =
 | 5 | Jirai nan desu ka? Chihara-san | 89 | +20 | +28.99% | 32,043 | No | Week 1 |
 | 6 | Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2 | 71 | +17 | +31.48% | 36,973 | Yes | Week 1 |
 | 7 | One Punch Man 3 Part 2 | 69 | +16 | +30.19% | 62,759 | Yes | Week 1 |
-| 8 | Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2 | 95 | +12 | +14.46% | 27,515 | Yes | Week 1 |
+| 8 | Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2 | 95 | +12 | +14.46% | 27,689 | Yes | Week 1 |
 | 9 | Guimi Zhi Zhu: Wu Mian Ren Pian | 75 | +12 | +19.05% | 24,779 | Yes | Week 2 |
-| 10 | Kekkaishi no Ichirinka | 59 | +12 | +25.53% | 19,207 | No | Week 1 |
+| 10 | Kekkaishi no Ichirinka | 59 | +12 | +25.53% | 19,458 | No | Week 1 |
 | 11 | Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season | 171 | +11 | +6.88% | 58,669 | Yes | Week 2 |
 | 12 | Marriagetoxin 2nd Season | 47 | +10 | +27.03% | 38,995 | Yes | Week 1 |
-| 13 | Himekishi-sama no Himo | 60 | +9 | +17.65% | 28,969 | No | Week 1 |
+| 13 | Himekishi-sama no Himo | 60 | +9 | +17.65% | 29,497 | No | Week 1 |
 | 14 | Sekiro: No Defeat (TV) | 16 | +9 | +128.57% | 15,242 | No | Week 1 |
 | 15 | Mairimashita! Iruma-kun: If Episode of Mafia | 65 | +8 | +14.04% | 25,612 | No | Week 1 |
 
@@ -413,26 +413,26 @@ _Legend: 🔥 = annualized weekly pace >= 5,000 PTW/wk (breakout trigger); ⭐ =
 | 14 | Isshiki-san wa Koi wo Shiritai. | 37 | 43 | +6 | +16.22% | No | Week 1 |
 | 15 | Kininatteru Hito ga Otoko ja Nakatta | 304 | 350 | +46 | +15.13% | No | Week 1 |
 
-### Cumulative Growth Since First Snapshot (17.9 days) (vs. `2026-12-13T10:43:47Z`, Δ `428.9h`)
+### Cumulative Growth Since First Snapshot (17.9 days) (vs. `2026-12-13T10:43:47Z`, Δ `429.2h`)
 
 #### Top PTW Risers — Absolute
 | # | Title | PTW | Δ PTW | Δ % | Est/Wk | Seq? | FAL Week |
 | :---: | :--- | ---: | ---: | ---: | ---: | :---: | :---: |
-| 1 | Kininatteru Hito ga Otoko ja Nakatta 🔥 | 70,484 | +13,102 | +22.83% | +5,132 | No | Week 1 |
-| 2 | Sakamoto Days 2nd Season ⭐ | 78,378 | +9,757 | +14.22% | +3,821 | Yes | Week 3+ |
-| 3 | Himekishi-sama no Himo ⭐ | 28,969 | +8,034 | +38.38% | +3,147 | No | Week 1 |
-| 4 | One Punch Man 3 Part 2 ⭐ | 62,759 | +7,753 | +14.09% | +3,037 | Yes | Week 1 |
-| 5 | Jirai nan desu ka? Chihara-san ⭐ | 32,043 | +7,404 | +30.05% | +2,900 | No | Week 1 |
-| 6 | Kakunaru Ue wa ⭐ | 35,823 | +6,907 | +23.89% | +2,705 | No | Week 1 |
-| 7 | Hirayasumi ⭐ | 24,311 | +6,884 | +39.50% | +2,696 | No | Week 1 |
-| 8 | Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season ⭐ | 42,248 | +6,644 | +18.66% | +2,602 | Yes | Week 2 |
-| 9 | Marriagetoxin 2nd Season ⭐ | 38,995 | +6,222 | +18.99% | +2,437 | Yes | Week 1 |
-| 10 | Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2 ⭐ | 36,973 | +6,131 | +19.88% | +2,401 | Yes | Week 1 |
-| 11 | Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season ⭐ | 58,669 | +5,622 | +10.60% | +2,202 | Yes | Week 2 |
-| 12 | Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru | 13,592 | +4,927 | +56.86% | +1,930 | No | Week 1 |
-| 13 | Kekkaishi no Ichirinka | 19,207 | +4,430 | +29.98% | +1,735 | No | Week 1 |
-| 14 | Shishite Ikiru SSS-kyuu Hunter | 13,646 | +4,351 | +46.81% | +1,704 | No | Week 1 |
-| 15 | Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku | 23,601 | +4,305 | +22.31% | +1,686 | No | Week 1 |
+| 1 | Kininatteru Hito ga Otoko ja Nakatta 🔥 | 70,484 | +13,102 | +22.83% | +5,128 | No | Week 1 |
+| 2 | Sakamoto Days 2nd Season ⭐ | 78,378 | +9,757 | +14.22% | +3,819 | Yes | Week 3+ |
+| 3 | Himekishi-sama no Himo ⭐ | 29,497 | +8,562 | +40.90% | +3,351 | No | Week 1 |
+| 4 | One Punch Man 3 Part 2 ⭐ | 62,759 | +7,753 | +14.09% | +3,035 | Yes | Week 1 |
+| 5 | Jirai nan desu ka? Chihara-san ⭐ | 32,043 | +7,404 | +30.05% | +2,898 | No | Week 1 |
+| 6 | Kakunaru Ue wa ⭐ | 35,823 | +6,907 | +23.89% | +2,703 | No | Week 1 |
+| 7 | Hirayasumi ⭐ | 24,311 | +6,884 | +39.50% | +2,694 | No | Week 1 |
+| 8 | Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season ⭐ | 42,248 | +6,644 | +18.66% | +2,601 | Yes | Week 2 |
+| 9 | Marriagetoxin 2nd Season ⭐ | 38,995 | +6,222 | +18.99% | +2,435 | Yes | Week 1 |
+| 10 | Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2 ⭐ | 36,973 | +6,131 | +19.88% | +2,400 | Yes | Week 1 |
+| 11 | Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season ⭐ | 58,669 | +5,622 | +10.60% | +2,201 | Yes | Week 2 |
+| 12 | Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru | 13,592 | +4,927 | +56.86% | +1,928 | No | Week 1 |
+| 13 | Kekkaishi no Ichirinka | 19,458 | +4,681 | +31.68% | +1,832 | No | Week 1 |
+| 14 | Shishite Ikiru SSS-kyuu Hunter | 13,646 | +4,351 | +46.81% | +1,703 | No | Week 1 |
+| 15 | Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku | 23,601 | +4,305 | +22.31% | +1,685 | No | Week 1 |
 
 #### Top PTW Risers — Percentage (Baseline PTW >= 500)
 | # | Title | Prev PTW | Curr PTW | Δ PTW | Δ % | Seq? | FAL Week |
@@ -449,7 +449,7 @@ _Legend: 🔥 = annualized weekly pace >= 5,000 PTW/wk (breakout trigger); ⭐ =
 | 10 | Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu | 4,474 | 7,151 | +2,677 | +59.83% | No | Week 1 |
 | 11 | Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru | 8,665 | 13,592 | +4,927 | +56.86% | No | Week 1 |
 | 12 | Boukensha License wo Hakudatsu sareta Ossan dakedo, Manamusume ga Dekita node Nonbiri Jinsei wo Ouka suru | 5,379 | 8,223 | +2,844 | +52.87% | No | Week 1 |
-| 13 | Kaketa Tsuki no Mercedes | 7,311 | 10,833 | +3,522 | +48.17% | No | Week 1 |
+| 13 | Kaketa Tsuki no Mercedes | 7,311 | 11,065 | +3,754 | +51.35% | No | Week 1 |
 | 14 | Kizuguchi to Houtai | 5,613 | 8,286 | +2,673 | +47.62% | No | Week 1 |
 | 15 | Isekai Tensei Soudouki | 5,891 | 8,689 | +2,798 | +47.50% | No | Week 1 |
 
@@ -465,12 +465,12 @@ _Legend: 🔥 = annualized weekly pace >= 5,000 PTW/wk (breakout trigger); ⭐ =
 | 7 | Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2 | 71 | +16 | +29.09% | 36,973 | Yes | Week 1 |
 | 8 | Guimi Zhi Zhu: Wu Mian Ren Pian | 75 | +14 | +22.95% | 24,779 | Yes | Week 2 |
 | 9 | Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season | 171 | +13 | +8.23% | 58,669 | Yes | Week 2 |
-| 10 | Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2 | 95 | +13 | +15.85% | 27,515 | Yes | Week 1 |
-| 11 | Kekkaishi no Ichirinka | 59 | +13 | +28.26% | 19,207 | No | Week 1 |
+| 10 | Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2 | 95 | +13 | +15.85% | 27,689 | Yes | Week 1 |
+| 11 | Kekkaishi no Ichirinka | 59 | +13 | +28.26% | 19,458 | No | Week 1 |
 | 12 | Mairimashita! Iruma-kun: If Episode of Mafia | 65 | +12 | +22.64% | 25,612 | No | Week 1 |
 | 13 | Marriagetoxin 2nd Season | 47 | +11 | +30.56% | 38,995 | Yes | Week 1 |
 | 14 | Hirayasumi | 44 | +11 | +33.33% | 24,311 | No | Week 1 |
-| 15 | Himekishi-sama no Himo | 60 | +10 | +20.00% | 28,969 | No | Week 1 |
+| 15 | Himekishi-sama no Himo | 60 | +10 | +20.00% | 29,497 | No | Week 1 |
 
 #### Top Favorites Risers — Percentage (Baseline Favs >= 20)
 | # | Title | Prev Favs | Curr Favs | Δ Favs | Δ % | Seq? | FAL Week |
@@ -494,15 +494,6 @@ _Legend: 🔥 = annualized weekly pace >= 5,000 PTW/wk (breakout trigger); ⭐ =
 ## 3. Premiere Week Breakdown (Eligible Shows)
 _Boundaries: **Week 1** `<= 2027-01-10`, **Week 2** `<= 2027-01-17`, **Week 3+** `> 2027-01-17` (after `2027-02-07` = Week 5 DQ risk), **TBA** = exact day unconfirmed._
 
-### ⚠️ Premiere Date / FAL Week Changes Since Prior Snapshot
-- **Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru** (`62978`): `2027-01-07` (Week 1) → **`2026-12-31` (Week 1)** (PTW: `13,592`)
-- **Sudachi no Maoujou** (`64467`): `2027-01-04` (Week 1) → **`2026-12-31` (Week 1)** (PTW: `10,144`)
-- **Neko to Ryuu 2nd Season** (`65025`): `2027-01-09` (Week 1) → **`2027-01-02` (Week 1)** (PTW: `9,272`)
-- **Boukensha License wo Hakudatsu sareta Ossan dakedo, Manamusume ga Dekita node Nonbiri Jinsei wo Ouka suru** (`63256`): `2027-01-08` (Week 1) → **`2027-01-05` (Week 1)** (PTW: `8,223`)
-- **Yuukyuu no Gusha Asley no, Kenja no Susume** (`63424`): `2027-01-09` (Week 1) → **`2027-01-03` (Week 1)** (PTW: `5,518`)
-- **Akazukin, Tabi no Tochuu de Shitai to Deau.** (`64782`): `2027-01-11` (Week 2) → **`2027-01-03` (Week 1)** (PTW: `4,943`)
-- **Psyren: Kagetora Dakkan-hen** (`66010`): `2026-03-28` (Week 1) → **`2027-03-28` (Week 3+)** (PTW: `—`)
-
 ### Week 1 (62 eligible shows)
 | Title | Aired From | PTW | Favs | Eps | Seq? | Studios |
 | :--- | :---: | ---: | ---: | :---: | :---: | :--- |
@@ -512,12 +503,12 @@ _Boundaries: **Week 1** `<= 2027-01-10`, **Week 2** `<= 2027-01-17`, **Week 3+**
 | Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2 | 2027-01-10 | 36,973 | 71 | ? | Yes | Doga Kobo |
 | Kakunaru Ue wa | 2027-01-09 | 35,823 | 113 | ? | No | ROLL2 |
 | Jirai nan desu ka? Chihara-san | 2027-01-08 | 32,043 | 89 | ? | No | SynergySP |
-| Himekishi-sama no Himo | 2027-01-03 | 28,969 | 60 | 13 | No | Blade |
-| Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2 | 2027-01-06 | 27,515 | 95 | ? | Yes | SynergySP |
+| Himekishi-sama no Himo | 2027-01-03 | 29,497 | 60 | 13 | No | Blade |
+| Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2 | 2027-01-06 | 27,689 | 95 | ? | Yes | SynergySP |
 | Mairimashita! Iruma-kun: If Episode of Mafia | 2027-01-04 | 25,612 | 65 | 12 | No | Tatsunoko Production |
 | Hirayasumi | 2027-01-09 | 24,311 | 44 | ? | No | Production +h. |
 | Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku | 2027-01-08 | 23,601 | 59 | ? | No | Durandal |
-| Kekkaishi no Ichirinka | 2027-01-06 | 19,207 | 59 | ? | No | TROYCA |
+| Kekkaishi no Ichirinka | 2027-01-06 | 19,458 | 59 | ? | No | TROYCA |
 | Akane-banashi 2nd Season | 2027-01-09 | 19,180 | 11 | ? | Yes | Zexcs |
 | Historie | 2027-01-09 | 18,736 | 32 | ? | No | LIDENFILMS |
 | Bless | 2027-01-08 | 18,059 | 35 | 12 | No | A-1 Pictures |
@@ -527,31 +518,31 @@ _Boundaries: **Week 1** `<= 2027-01-10`, **Week 2** `<= 2027-01-17`, **Week 3+**
 | Murciélago | 2027-01-09 | 14,637 | 40 | ? | No | Satelight; Staple Entertainment |
 | Shishite Ikiru SSS-kyuu Hunter | 2027-01-07 | 13,646 | 41 | ? | No | Studio fu |
 | Dengeki Daisy | 2027-01-09 | 13,596 | 44 | ? | No | Studio Deen |
-| Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru 🆕 | 2026-12-31 | 13,592 | 24 | ? | No | Studio Palette |
+| Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru | 2026-12-31 | 13,592 | 24 | ? | No | Studio Palette |
 | Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made | 2027-01-04 | 12,998 | 19 | ? | No | J.C.Staff |
 | Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni Shuuchaku sareteimasu | 2027-01-01 | 12,822 | 38 | ? | No | Studio Lings |
-| Kaketa Tsuki no Mercedes | 2027-01-10 | 10,833 | 14 | ? | No | Teddy |
+| Kaketa Tsuki no Mercedes | 2027-01-10 | 11,065 | 14 | ? | No | Teddy |
 | Kaze wo Tsugumono | 2027-01-10 | 10,567 | 7 | 13 | No | Drive; Live2D Creative Studio |
 | Matsurika Kanriden | 2027-01-05 | 10,304 | 10 | 13 | No | Maho Film |
-| Sudachi no Maoujou 🆕 | 2026-12-31 | 10,144 | 8 | ? | No | Project No.9 |
-| Neko to Ryuu 2nd Season 🆕 | 2027-01-02 | 9,272 | 6 | ? | Yes | OLM |
+| Sudachi no Maoujou | 2026-12-31 | 10,144 | 8 | ? | No | Project No.9 |
+| Neko to Ryuu 2nd Season | 2027-01-02 | 9,272 | 6 | ? | Yes | OLM |
 | BanG Dream! MyGO!!!!! // Ave Mujica | 2027-01-09 | 9,119 | 30 | ? | Yes | Nichicaline |
-| Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero | 2027-01-07 | 8,755 | 17 | ? | No | Zero-G; Saber Works |
+| Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero | 2027-01-07 | 8,913 | 17 | ? | No | Zero-G; Saber Works |
 | Isekai Tensei Soudouki | 2027-01-06 | 8,689 | 14 | ? | No | Studio Deen |
 | Kizuguchi to Houtai | 2027-01-09 | 8,286 | 10 | ? | No | J.C.Staff |
-| Boukensha License wo Hakudatsu sareta Ossan dakedo, Manamusume ga Dekita node Nonbiri Jinsei wo Ouka suru 🆕 | 2027-01-05 | 8,223 | 10 | ? | No | Studio Palette |
+| Boukensha License wo Hakudatsu sareta Ossan dakedo, Manamusume ga Dekita node Nonbiri Jinsei wo Ouka suru | 2027-01-05 | 8,223 | 10 | ? | No | Studio Palette |
 | Around 40 Kenja no Isekai Seikatsu Nikki | 2027-01-04 | 7,685 | 10 | 13 | No | Yanchester |
 | Game Sekai Tensei "Dankatsu": Gamer wa "Dungeon Shuukatsu no Susume" wo "Hajime kara" Play suru | 2027-01-10 | 7,285 | 7 | ? | No | Studio Massket |
 | Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu | 2027-01-10 | 7,151 | 6 | ? | No | Tsumugi Akita Animation Lab |
 | Toratsugumi: Tsugumi Project | 2027-01-07 | 7,135 | 15 | ? | No | Akatsuki |
 | Shin Samurai-den Yaiba: Kaguya-hen | 2027-01-09 | 6,788 | 4 | ? | Yes | Wit Studio; Studio Kurm |
-| Ore to Yuu-nii! | 2027-01-10 | 6,089 | 32 | ? | No | Studio Hibari |
+| Ore to Yuu-nii! | 2027-01-10 | 6,170 | 32 | ? | No | Studio Hibari |
 | Pen to Wappa to Jijitsukon | 2027-01-10 | 6,007 | 7 | ? | No | EMT Squared |
 | Love Live! Hasunosora Jogakuin School Idol Club | 2027-01-10 | 5,585 | 9 | 7 | Yes | Sublimation |
-| Yuukyuu no Gusha Asley no, Kenja no Susume 🆕 | 2027-01-03 | 5,518 | 6 | ? | No | Studio Elle |
-| Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu | 2027-01-04 | 5,145 | 16 | ? | No | Wolfsbane; Light Box |
-| Akazukin, Tabi no Tochuu de Shitai to Deau. 🆕 | 2027-01-03 | 4,943 | 4 | ? | No | BENTEN Film |
-| Arcanadea | 2027-01-10 | 4,679 | 4 | ? | No | Yokohama Animation Lab |
+| Yuukyuu no Gusha Asley no, Kenja no Susume | 2027-01-03 | 5,518 | 6 | ? | No | Studio Elle |
+| Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu | 2027-01-04 | 5,228 | 16 | ? | No | Wolfsbane; Light Box |
+| Akazukin, Tabi no Tochuu de Shitai to Deau. | 2027-01-03 | 4,943 | 4 | ? | No | BENTEN Film |
+| Arcanadea | 2027-01-10 | 4,823 | 4 | ? | No | Yokohama Animation Lab |
 | Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi | 2027-01-05 | 4,598 | 11 | ? | No | Qzil.la; Studio Keel |
 | Isekai Douraku ni Akitara | 2027-01-08 | 3,991 | 4 | ? | No | Imagica Infos; Imageworks Studio |
 | Charisma | 2027-01-07 | 3,550 | 20 | ? | No | Pierrot Films |
@@ -562,7 +553,7 @@ _Boundaries: **Week 1** `<= 2027-01-10`, **Week 2** `<= 2027-01-17`, **Week 3+**
 | Shin Oishinbo | 2027-01-05 | 1,362 | 2 | ? | No | SynergySP; Vega Entertainment |
 | Mob-gao Reijou: Otome Game Sekai no Akuyaku Reijou ni Tensei shita noni Doushite Kou Natta | 2027-01-07 | 1,227 | 2 | ? | No | Imagica Infos; Imageworks Studio |
 | Wanpaku! Touken Ranbu | 2027-01-06 | 543 | 0 | ? | No | Fanworks |
-| Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou | 2027-01-04 | 467 | 0 | ? | No | TBA |
+| Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou | 2027-01-04 | 524 | 0 | ? | No | TBA |
 | Komadori Mofmof Parade | 2027-01-10 | 389 | 2 | ? | No | dwarf |
 | Josemaru | 2027-01-10 | 145 | 0 | ? | No | dwarf; Flow Entertainment |
 | Haru to Gen: 70-sai, Hajimete no Kosodate | 2027-01-04 | 112 | 0 | ? | No | Imagica Infos; Imageworks Studio |
@@ -598,10 +589,10 @@ _Showing top `30` of `56` eligible shows where MAL `episodes` is still unknown/n
 | 5 | Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2 (`65032`) | 36,973 | 71 | Yes | 2027-01-10 | Week 1 | Doga Kobo | Light novel |
 | 6 | Kakunaru Ue wa (`62989`) | 35,823 | 113 | No | 2027-01-09 | Week 1 | ROLL2 | Manga |
 | 7 | Jirai nan desu ka? Chihara-san (`63174`) | 32,043 | 89 | No | 2027-01-08 | Week 1 | SynergySP | Web manga |
-| 8 | Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2 (`61304`) | 27,515 | 95 | Yes | 2027-01-06 | Week 1 | SynergySP | Manga |
+| 8 | Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2 (`61304`) | 27,689 | 95 | Yes | 2027-01-06 | Week 1 | SynergySP | Manga |
 | 9 | Hirayasumi (`62100`) | 24,311 | 44 | No | 2027-01-09 | Week 1 | Production +h. | Manga |
 | 10 | Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku (`60253`) | 23,601 | 59 | No | 2027-01-08 | Week 1 | Durandal | Web manga |
-| 11 | Kekkaishi no Ichirinka (`62311`) | 19,207 | 59 | No | 2027-01-06 | Week 1 | TROYCA | Novel |
+| 11 | Kekkaishi no Ichirinka (`62311`) | 19,458 | 59 | No | 2027-01-06 | Week 1 | TROYCA | Novel |
 | 12 | Akane-banashi 2nd Season (`64439`) | 19,180 | 11 | Yes | 2027-01-09 | Week 1 | Zexcs | Manga |
 | 13 | Historie (`63215`) | 18,736 | 32 | No | 2027-01-09 | Week 1 | LIDENFILMS | Manga |
 | 14 | The Fable 2nd Season (`63885`) | 16,961 | 50 | Yes | 2027-01-10 | Week 1 | Tezuka Productions | Manga |
@@ -612,25 +603,15 @@ _Showing top `30` of `56` eligible shows where MAL `episodes` is still unknown/n
 | 19 | Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made (`63763`) | 12,998 | 19 | No | 2027-01-04 | Week 1 | J.C.Staff | Web manga |
 | 20 | Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni Shuuchaku sareteimasu (`63476`) | 12,822 | 38 | No | 2027-01-01 | Week 1 | Studio Lings | Web manga |
 | 21 | Giant Ojousama (`61135`) | 11,721 | 17 | No | 2027-01-12 | Week 2 | Tatsunoko Production | Web manga |
-| 22 | Kaketa Tsuki no Mercedes (`62188`) | 10,833 | 14 | No | 2027-01-10 | Week 1 | Teddy | Light novel |
+| 22 | Kaketa Tsuki no Mercedes (`62188`) | 11,065 | 14 | No | 2027-01-10 | Week 1 | Teddy | Light novel |
 | 23 | Sudachi no Maoujou (`64467`) | 10,144 | 8 | No | 2026-12-31 | Week 1 | Project No.9 | Manga |
 | 24 | Neko to Ryuu 2nd Season (`65025`) | 9,272 | 6 | Yes | 2027-01-02 | Week 1 | OLM | Light novel |
 | 25 | BanG Dream! MyGO!!!!! // Ave Mujica (`61324`) | 9,119 | 30 | Yes | 2027-01-09 | Week 1 | Nichicaline | Mixed media |
-| 26 | Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero (`61756`) | 8,755 | 17 | No | 2027-01-07 | Week 1 | Zero-G; Saber Works | Light novel |
+| 26 | Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero (`61756`) | 8,913 | 17 | No | 2027-01-07 | Week 1 | Zero-G; Saber Works | Light novel |
 | 27 | Isekai Tensei Soudouki (`63730`) | 8,689 | 14 | No | 2027-01-06 | Week 1 | Studio Deen | Light novel |
 | 28 | Kizuguchi to Houtai (`64600`) | 8,286 | 10 | No | 2027-01-09 | Week 1 | J.C.Staff | Web manga |
 | 29 | Boukensha License wo Hakudatsu sareta Ossan dakedo, Manamusume ga Dekita node Nonbiri Jinsei wo Ouka suru (`63256`) | 8,223 | 10 | No | 2027-01-05 | Week 1 | Studio Palette | Light novel |
 | 30 | Game Sekai Tensei "Dankatsu": Gamer wa "Dungeon Shuukatsu no Susume" wo "Hajime kara" Play suru (`63706`) | 7,285 | 7 | No | 2027-01-10 | Week 1 | Studio Massket | Light novel |
 
 ## 5. New & Changed Entries Since Previous Snapshot
-### Newly Added Shows (1)
-- **Zhao Lin de Tanxian Riji III** (`66022`, TV) — Eligible: `False` (Borderline (Short TV): Runtime 13 min per ep (<15 min) — verify FAL eligibility), PTW: `4`, Members: `12`, Aired: `2026-12-25` (Week 1), Eps: `52`
-
-### Premiere Date / FAL Week Updates (7)
-- **Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru** (`62978`): `2027-01-07` (Week 1) → **`2026-12-31` (Week 1)**
-- **Sudachi no Maoujou** (`64467`): `2027-01-04` (Week 1) → **`2026-12-31` (Week 1)**
-- **Neko to Ryuu 2nd Season** (`65025`): `2027-01-09` (Week 1) → **`2027-01-02` (Week 1)**
-- **Boukensha License wo Hakudatsu sareta Ossan dakedo, Manamusume ga Dekita node Nonbiri Jinsei wo Ouka suru** (`63256`): `2027-01-08` (Week 1) → **`2027-01-05` (Week 1)**
-- **Yuukyuu no Gusha Asley no, Kenja no Susume** (`63424`): `2027-01-09` (Week 1) → **`2027-01-03` (Week 1)**
-- **Akazukin, Tabi no Tochuu de Shitai to Deau.** (`64782`): `2027-01-11` (Week 2) → **`2027-01-03` (Week 1)**
-- **Psyren: Kagetora Dakkan-hen** (`66010`): `2026-03-28` (Week 1) → **`2027-03-28` (Week 3+)**
+_No new shows, removed entries, episode updates, premiere date changes, or eligibility changes since the previous snapshot._

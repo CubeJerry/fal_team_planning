@@ -11,12 +11,12 @@
     "season_status": "preseason",
     "leaderboard_ranked_by": "plan_to_watch",
     "dates_estimated": false,
-    "latest_timestamp_utc": "2026-12-31T07:39:59Z",
+    "latest_timestamp_utc": "2026-12-31T07:56:46Z",
     "earliest_timestamp_utc": "2026-12-13T10:43:47Z",
-    "total_snapshots": 36,
+    "total_snapshots": 37,
     "unique_utc_dates_count": 18,
-    "history_span_hours": 428.94,
-    "history_span_days": 17.87,
+    "history_span_hours": 429.22,
+    "history_span_days": 17.88,
     "total_tracked_entries": 105,
     "eligible_count": 68,
     "borderline_count": 6,
@@ -32,7 +32,7 @@
       "game_ends": "2027-04-04T22:00:00Z",
       "ace_threshold": 55000
     },
-    "days_until_registration_close": 3.6,
+    "days_until_registration_close": 3.59,
     "longitudinal_files": {
       "shows_csv": "data/winter_2027/shows.csv",
       "history_csv": "data/winter_2027/history.csv",
@@ -77,12 +77,13 @@
       "2026-12-29T20:46:19Z",
       "2026-12-30T07:53:25Z",
       "2026-12-30T23:31:18Z",
-      "2026-12-31T07:39:59Z"
+      "2026-12-31T07:39:59Z",
+      "2026-12-31T07:56:46Z"
     ]
   },
   "leaderboard_eligible": [
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 63139,
       "title": "Sakamoto Days 2nd Season",
       "title_english": "Sakamoto Days Season 2",
@@ -109,7 +110,7 @@
       "scored_by": 13
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 61035,
       "title": "Kininatteru Hito ga Otoko ja Nakatta",
       "title_english": "The Guy She Was Interested in Wasn't a Guy at All",
@@ -136,7 +137,7 @@
       "scored_by": 125
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 63193,
       "title": "One Punch Man 3 Part 2",
       "title_english": "One-Punch Man Season 3 Part 2",
@@ -163,7 +164,7 @@
       "scored_by": 6
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 59928,
       "title": "Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season",
       "title_english": "Spice and Wolf: Merchant Meets the Wise Wolf Season 2",
@@ -190,7 +191,7 @@
       "scored_by": 3
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 63822,
       "title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",
       "title_english": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too Season 2",
@@ -217,7 +218,7 @@
       "scored_by": 8
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 64524,
       "title": "Marriagetoxin 2nd Season",
       "title_english": "Marriagetoxin Season 2",
@@ -244,7 +245,7 @@
       "scored_by": 5
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 65032,
       "title": "Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
       "title_english": "Though I Am an Inept Villainess Part 2",
@@ -271,7 +272,7 @@
       "scored_by": 10
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 62989,
       "title": "Kakunaru Ue wa",
       "title_english": "Now That We Draw",
@@ -298,7 +299,7 @@
       "scored_by": 1
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 63174,
       "title": "Jirai nan desu ka? Chihara-san",
       "title_english": "Are You a Jirai Girl, Chihara-san?",
@@ -325,7 +326,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 61015,
       "title": "Himekishi-sama no Himo",
       "title_english": "The Kept Man of the Princess Knight",
@@ -341,18 +342,18 @@
       "fal_eligible": true,
       "eligibility_note": "Eligible",
       "members": 29434,
-      "plan_to_watch": 28969,
-      "watching": 64,
+      "plan_to_watch": 29497,
+      "watching": 84,
       "completed": 0,
-      "on_hold": 9,
-      "dropped": 0,
+      "on_hold": 10,
+      "dropped": 1,
       "favorites": 60,
-      "fav_to_ptw_ratio": 0.002071,
+      "fav_to_ptw_ratio": 0.002034,
       "score": null,
       "scored_by": 1
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 61304,
       "title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2",
       "title_english": "Medaka Kuroiwa is Impervious to My Charms Season 2",
@@ -368,18 +369,18 @@
       "fal_eligible": true,
       "eligibility_note": "Eligible",
       "members": 28068,
-      "plan_to_watch": 27515,
-      "watching": 291,
-      "completed": 2,
-      "on_hold": 68,
-      "dropped": 37,
+      "plan_to_watch": 27689,
+      "watching": 323,
+      "completed": 3,
+      "on_hold": 71,
+      "dropped": 39,
       "favorites": 95,
-      "fav_to_ptw_ratio": 0.003453,
+      "fav_to_ptw_ratio": 0.003431,
       "score": null,
       "scored_by": 46
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 63419,
       "title": "Mairimashita! Iruma-kun: If Episode of Mafia",
       "title_english": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
@@ -406,7 +407,7 @@
       "scored_by": 1
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 63632,
       "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
       "title_english": "Lord of Mysteries Season 2",
@@ -433,7 +434,7 @@
       "scored_by": 6
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 62100,
       "title": "Hirayasumi",
       "title_english": "Hirayasumi",
@@ -460,7 +461,7 @@
       "scored_by": 2
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 60253,
       "title": "Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
       "title_english": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
@@ -487,7 +488,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 62311,
       "title": "Kekkaishi no Ichirinka",
       "title_english": "Bride of the Barrier Master",
@@ -503,18 +504,18 @@
       "fal_eligible": true,
       "eligibility_note": "Eligible",
       "members": 19526,
-      "plan_to_watch": 19207,
-      "watching": 98,
+      "plan_to_watch": 19458,
+      "watching": 116,
       "completed": 0,
-      "on_hold": 15,
+      "on_hold": 19,
       "dropped": 5,
       "favorites": 59,
-      "fav_to_ptw_ratio": 0.003072,
+      "fav_to_ptw_ratio": 0.003032,
       "score": null,
       "scored_by": 4
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 64439,
       "title": "Akane-banashi 2nd Season",
       "title_english": "Akane-banashi Season 2",
@@ -541,7 +542,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 63215,
       "title": "Historie",
       "title_english": "",
@@ -568,7 +569,7 @@
       "scored_by": 1
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 63640,
       "title": "Bless",
       "title_english": "Bless",
@@ -595,7 +596,7 @@
       "scored_by": 16
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 62808,
       "title": "Isshiki-san wa Koi wo Shiritai.",
       "title_english": "Isshiki-san Wants to Know Love",
@@ -622,7 +623,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 63885,
       "title": "The Fable 2nd Season",
       "title_english": "The Fable Season 2",
@@ -649,7 +650,7 @@
       "scored_by": 1
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 65066,
       "title": "Sekiro: No Defeat (TV)",
       "title_english": "Sekiro: No Defeat",
@@ -676,7 +677,7 @@
       "scored_by": 3
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 64555,
       "title": "Murciélago",
       "title_english": "Murciélago",
@@ -703,7 +704,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 64950,
       "title": "Shishite Ikiru SSS-kyuu Hunter",
       "title_english": "SSS-Class Revival Hunter",
@@ -730,7 +731,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 64374,
       "title": "Dengeki Daisy",
       "title_english": "Dengeki Daisy",
@@ -757,7 +758,7 @@
       "scored_by": 12
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 62978,
       "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
       "title_english": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
@@ -784,7 +785,7 @@
       "scored_by": 380
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 63763,
       "title": "Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made",
       "title_english": "Magical Buffs: The Support Caster Is Stronger Than He Realized!",
@@ -811,7 +812,7 @@
       "scored_by": 41
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 63476,
       "title": "Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni Shuuchaku sareteimasu",
       "title_english": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
@@ -838,7 +839,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 61135,
       "title": "Giant Ojousama",
       "title_english": "Giant Ojosama",
@@ -865,7 +866,7 @@
       "scored_by": 1
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 62188,
       "title": "Kaketa Tsuki no Mercedes",
       "title_english": "Mercedes and the Waning Moon",
@@ -881,18 +882,18 @@
       "fal_eligible": true,
       "eligibility_note": "Eligible",
       "members": 11048,
-      "plan_to_watch": 10833,
-      "watching": 35,
+      "plan_to_watch": 11065,
+      "watching": 49,
       "completed": 0,
-      "on_hold": 5,
+      "on_hold": 4,
       "dropped": 1,
       "favorites": 14,
-      "fav_to_ptw_ratio": 0.001292,
+      "fav_to_ptw_ratio": 0.001265,
       "score": null,
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 62483,
       "title": "Kaze wo Tsugumono",
       "title_english": "Inherit the Winds",
@@ -919,7 +920,7 @@
       "scored_by": 2
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 62605,
       "title": "Matsurika Kanriden",
       "title_english": "Tales of Matsurika: The Girl Who Never Forgets",
@@ -946,7 +947,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 64467,
       "title": "Sudachi no Maoujou",
       "title_english": "The Fledgling Demon Lord's Starter Shop",
@@ -973,7 +974,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 65025,
       "title": "Neko to Ryuu 2nd Season",
       "title_english": "The Cat and the Dragon Season 2",
@@ -1000,7 +1001,7 @@
       "scored_by": 3
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 61324,
       "title": "BanG Dream! MyGO!!!!! // Ave Mujica",
       "title_english": "",
@@ -1027,7 +1028,7 @@
       "scored_by": 2
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 61756,
       "title": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
       "title_english": "Gacha Girls Corps",
@@ -1043,18 +1044,18 @@
       "fal_eligible": true,
       "eligibility_note": "Eligible",
       "members": 8909,
-      "plan_to_watch": 8755,
-      "watching": 29,
+      "plan_to_watch": 8913,
+      "watching": 32,
       "completed": 0,
-      "on_hold": 3,
-      "dropped": 2,
+      "on_hold": 5,
+      "dropped": 0,
       "favorites": 17,
-      "fav_to_ptw_ratio": 0.001942,
+      "fav_to_ptw_ratio": 0.001907,
       "score": null,
       "scored_by": 1
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 63730,
       "title": "Isekai Tensei Soudouki",
       "title_english": "Multi-mind Mayhem",
@@ -1081,7 +1082,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 64600,
       "title": "Kizuguchi to Houtai",
       "title_english": "Wound & Bandage",
@@ -1108,7 +1109,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 63256,
       "title": "Boukensha License wo Hakudatsu sareta Ossan dakedo, Manamusume ga Dekita node Nonbiri Jinsei wo Ouka suru",
       "title_english": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
@@ -1135,7 +1136,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 63998,
       "title": "Around 40 Kenja no Isekai Seikatsu Nikki",
       "title_english": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
@@ -1162,7 +1163,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 63706,
       "title": "Game Sekai Tensei \"Dankatsu\": Gamer wa \"Dungeon Shuukatsu no Susume\" wo \"Hajime kara\" Play suru",
       "title_english": "Reincarnated in a World of Roleplaying Game Dan-Katsu a Gamer Starts a New Game of \"Advices to Progress Through the Dungeon\"",
@@ -1189,7 +1190,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 64665,
       "title": "Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu",
       "title_english": "Because I, the True Saint, was Banished, that Country is Done For!",
@@ -1216,7 +1217,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 64608,
       "title": "Toratsugumi: Tsugumi Project",
       "title_english": "Tsugumi Project",
@@ -1243,7 +1244,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 62580,
       "title": "Shin Samurai-den Yaiba: Kaguya-hen",
       "title_english": "Yaiba: Samurai Legend Season 2",
@@ -1270,7 +1271,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 61282,
       "title": "Ore to Yuu-nii!",
       "title_english": "",
@@ -1286,18 +1287,18 @@
       "fal_eligible": true,
       "eligibility_note": "Eligible",
       "members": 6160,
-      "plan_to_watch": 6089,
-      "watching": 5,
+      "plan_to_watch": 6170,
+      "watching": 6,
       "completed": 0,
-      "on_hold": 1,
+      "on_hold": 2,
       "dropped": 1,
       "favorites": 32,
-      "fav_to_ptw_ratio": 0.005255,
+      "fav_to_ptw_ratio": 0.005186,
       "score": null,
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 63970,
       "title": "Pen to Wappa to Jijitsukon",
       "title_english": "A Pen, Handcuffs, and a Common-Law Marriage",
@@ -1324,7 +1325,7 @@
       "scored_by": 1
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 63851,
       "title": "Love Live! Hasunosora Jogakuin School Idol Club",
       "title_english": "",
@@ -1351,7 +1352,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 63424,
       "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
       "title_english": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
@@ -1378,7 +1379,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 63350,
       "title": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu",
       "title_english": "My Sword Saint Master Is Too Cute to Live With!",
@@ -1394,18 +1395,18 @@
       "fal_eligible": true,
       "eligibility_note": "Eligible (Verified on official FAL list); Officially eligible ONA on Winter 2027 FAL (Doukyo Shiteiru Kensei no Onna Shishou...)",
       "members": 5218,
-      "plan_to_watch": 5145,
-      "watching": 19,
-      "completed": 0,
-      "on_hold": 1,
+      "plan_to_watch": 5228,
+      "watching": 10,
+      "completed": 1,
+      "on_hold": 3,
       "dropped": 0,
       "favorites": 16,
-      "fav_to_ptw_ratio": 0.00311,
+      "fav_to_ptw_ratio": 0.00306,
       "score": null,
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 64782,
       "title": "Akazukin, Tabi no Tochuu de Shitai to Deau.",
       "title_english": "Red Riding Hood: A Detective Story",
@@ -1432,7 +1433,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 60549,
       "title": "Arcanadea",
       "title_english": "Arcanadea",
@@ -1448,18 +1449,18 @@
       "fal_eligible": true,
       "eligibility_note": "Eligible",
       "members": 4820,
-      "plan_to_watch": 4679,
-      "watching": 12,
+      "plan_to_watch": 4823,
+      "watching": 13,
       "completed": 0,
-      "on_hold": 2,
+      "on_hold": 3,
       "dropped": 0,
       "favorites": 4,
-      "fav_to_ptw_ratio": 0.000855,
+      "fav_to_ptw_ratio": 0.000829,
       "score": null,
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 65078,
       "title": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
       "title_english": "",
@@ -1486,7 +1487,7 @@
       "scored_by": 7
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 65437,
       "title": "Isekai Douraku ni Akitara",
       "title_english": "",
@@ -1513,7 +1514,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 63038,
       "title": "Charisma",
       "title_english": "",
@@ -1540,7 +1541,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 60555,
       "title": "Ramen Akaneko: Sono Ni",
       "title_english": "Ramen Akaneko Season 2",
@@ -1567,7 +1568,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 64906,
       "title": "Aoharu Once More",
       "title_english": "",
@@ -1594,7 +1595,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 64466,
       "title": "Nabe ni Tama wo Ukenagara",
       "title_english": "Getting Shots on a Frying Pan",
@@ -1621,7 +1622,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 65326,
       "title": "Hagure Idol: Jigoku-hen",
       "title_english": "Booty Royale: Never Go Down Without a Fight!",
@@ -1648,7 +1649,7 @@
       "scored_by": 1
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 65053,
       "title": "Shin Oishinbo",
       "title_english": "Shin Oishinbo",
@@ -1675,7 +1676,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 65584,
       "title": "Mob-gao Reijou: Otome Game Sekai no Akuyaku Reijou ni Tensei shita noni Doushite Kou Natta",
       "title_english": "",
@@ -1702,7 +1703,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 57821,
       "title": "Wanpaku! Touken Ranbu",
       "title_english": "Wanpaku! Touken Ranbu",
@@ -1729,7 +1730,7 @@
       "scored_by": 1
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 65989,
       "title": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou",
       "title_english": "",
@@ -1745,18 +1746,18 @@
       "fal_eligible": true,
       "eligibility_note": "Eligible",
       "members": 525,
-      "plan_to_watch": 467,
+      "plan_to_watch": 524,
       "watching": 1,
       "completed": 0,
       "on_hold": 0,
-      "dropped": 1,
+      "dropped": 0,
       "favorites": 0,
       "fav_to_ptw_ratio": 0.0,
       "score": null,
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 64746,
       "title": "Komadori Mofmof Parade",
       "title_english": "",
@@ -1783,7 +1784,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 64744,
       "title": "Josemaru",
       "title_english": "",
@@ -1810,7 +1811,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 65223,
       "title": "Haru to Gen: 70-sai, Hajimete no Kosodate",
       "title_english": "",
@@ -1837,7 +1838,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 65423,
       "title": "Peropero★Sparkles",
       "title_english": "",
@@ -1864,7 +1865,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 65601,
       "title": "Neko Neko Sangokushi",
       "title_english": "",
@@ -1891,7 +1892,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 65814,
       "title": "Momomo! Ninimo",
       "title_english": "",
@@ -1920,7 +1921,7 @@
   ],
   "borderline_shows": [
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 57990,
       "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
       "title_english": "In a World Filled with Zombies I'm the Only One Who Doesn't Get Attacked",
@@ -1936,18 +1937,18 @@
       "fal_eligible": false,
       "eligibility_note": "Borderline (ONA): Only some ONAs are eligible in Winter 2027 — verify on FAL registration page",
       "members": 6110,
-      "plan_to_watch": 6051,
-      "watching": 19,
+      "plan_to_watch": 6113,
+      "watching": 12,
       "completed": 0,
       "on_hold": 1,
-      "dropped": 1,
+      "dropped": 0,
       "favorites": 12,
-      "fav_to_ptw_ratio": 0.001983,
+      "fav_to_ptw_ratio": 0.001963,
       "score": null,
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 64584,
       "title": "Heibai Shuanglong",
       "title_english": "Hei Bai",
@@ -1974,7 +1975,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 62949,
       "title": "Liangyao",
       "title_english": "Wonder Drug",
@@ -2001,7 +2002,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 65852,
       "title": "Naui Gwiyeoun Goesugun",
       "title_english": "My Cutie-Pie Monster",
@@ -2028,7 +2029,7 @@
       "scored_by": null
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 66004,
       "title": "Banjjagbanjjag Mamidu",
       "title_english": "",
@@ -2044,18 +2045,18 @@
       "fal_eligible": false,
       "eligibility_note": "Borderline (Short TV): Runtime 11 min per ep (<15 min) — verify FAL eligibility",
       "members": 25,
-      "plan_to_watch": 7,
-      "watching": 1,
-      "completed": 1,
-      "on_hold": 1,
-      "dropped": 7,
+      "plan_to_watch": 9,
+      "watching": 3,
+      "completed": 0,
+      "on_hold": 2,
+      "dropped": 11,
       "favorites": 0,
       "fav_to_ptw_ratio": 0.0,
       "score": null,
       "scored_by": 1
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 66022,
       "title": "Zhao Lin de Tanxian Riji III",
       "title_english": "",
@@ -2084,7 +2085,7 @@
   ],
   "blacklisted_shows": [
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 56732,
       "title": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru Season 2",
       "title_english": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",
@@ -2111,7 +2112,7 @@
       "scored_by": 333
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 58934,
       "title": "Mashle: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
       "title_english": "Mashle: Magic and Muscles - The Tri-Magicathlon Divine Visionary Final Exam Arc",
@@ -2138,7 +2139,7 @@
       "scored_by": 16
     },
     {
-      "timestamp_utc": "2026-12-31T07:39:59Z",
+      "timestamp_utc": "2026-12-31T07:56:46Z",
       "mal_id": 61338,
       "title": "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
       "title_english": "Shangri-La Frontier Season 3",
@@ -2170,8 +2171,20 @@
       "available": true,
       "label": "24-Hour Growth",
       "baseline_timestamp_utc": "2026-12-30T07:53:25Z",
-      "elapsed_hours": 23.78,
+      "elapsed_hours": 24.06,
       "ptw_top_abs": [
+        {
+          "mal_id": 61015,
+          "title": "Himekishi-sama no Himo",
+          "mal_url": "https://myanimelist.net/anime/61015/Himekishi-sama_no_Himo",
+          "prev_ptw": 28443,
+          "curr_ptw": 29497,
+          "delta_abs": 1054,
+          "delta_pct": 3.71,
+          "est_weekly_ptw": 7361,
+          "is_sequel": false,
+          "fal_premiere_week": "Week 1"
+        },
         {
           "mal_id": 61035,
           "title": "Kininatteru Hito ga Otoko ja Nakatta",
@@ -2180,7 +2193,7 @@
           "curr_ptw": 70484,
           "delta_abs": 919,
           "delta_pct": 1.32,
-          "est_weekly_ptw": 6494,
+          "est_weekly_ptw": 6418,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -2192,7 +2205,7 @@
           "curr_ptw": 78378,
           "delta_abs": 659,
           "delta_pct": 0.85,
-          "est_weekly_ptw": 4656,
+          "est_weekly_ptw": 4602,
           "is_sequel": true,
           "fal_premiere_week": "Week 3+"
         },
@@ -2204,19 +2217,19 @@
           "curr_ptw": 62759,
           "delta_abs": 564,
           "delta_pct": 0.91,
-          "est_weekly_ptw": 3985,
+          "est_weekly_ptw": 3939,
           "is_sequel": true,
           "fal_premiere_week": "Week 1"
         },
         {
-          "mal_id": 61015,
-          "title": "Himekishi-sama no Himo",
-          "mal_url": "https://myanimelist.net/anime/61015/Himekishi-sama_no_Himo",
-          "prev_ptw": 28443,
-          "curr_ptw": 28969,
-          "delta_abs": 526,
-          "delta_pct": 1.85,
-          "est_weekly_ptw": 3717,
+          "mal_id": 62311,
+          "title": "Kekkaishi no Ichirinka",
+          "mal_url": "https://myanimelist.net/anime/62311/Kekkaishi_no_Ichirinka",
+          "prev_ptw": 18929,
+          "curr_ptw": 19458,
+          "delta_abs": 529,
+          "delta_pct": 2.79,
+          "est_weekly_ptw": 3694,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -2228,7 +2241,7 @@
           "curr_ptw": 35823,
           "delta_abs": 505,
           "delta_pct": 1.43,
-          "est_weekly_ptw": 3568,
+          "est_weekly_ptw": 3527,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -2240,7 +2253,7 @@
           "curr_ptw": 32043,
           "delta_abs": 504,
           "delta_pct": 1.6,
-          "est_weekly_ptw": 3561,
+          "est_weekly_ptw": 3520,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -2252,7 +2265,7 @@
           "curr_ptw": 24311,
           "delta_abs": 503,
           "delta_pct": 2.11,
-          "est_weekly_ptw": 3554,
+          "est_weekly_ptw": 3513,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -2264,9 +2277,21 @@
           "curr_ptw": 42248,
           "delta_abs": 476,
           "delta_pct": 1.14,
-          "est_weekly_ptw": 3363,
+          "est_weekly_ptw": 3324,
           "is_sequel": true,
           "fal_premiere_week": "Week 2"
+        },
+        {
+          "mal_id": 62188,
+          "title": "Kaketa Tsuki no Mercedes",
+          "mal_url": "https://myanimelist.net/anime/62188/Kaketa_Tsuki_no_Mercedes",
+          "prev_ptw": 10594,
+          "curr_ptw": 11065,
+          "delta_abs": 471,
+          "delta_pct": 4.45,
+          "est_weekly_ptw": 3289,
+          "is_sequel": false,
+          "fal_premiere_week": "Week 1"
         },
         {
           "mal_id": 64524,
@@ -2276,7 +2301,7 @@
           "curr_ptw": 38995,
           "delta_abs": 451,
           "delta_pct": 1.17,
-          "est_weekly_ptw": 3187,
+          "est_weekly_ptw": 3150,
           "is_sequel": true,
           "fal_premiere_week": "Week 1"
         },
@@ -2288,7 +2313,19 @@
           "curr_ptw": 36973,
           "delta_abs": 407,
           "delta_pct": 1.11,
-          "est_weekly_ptw": 2876,
+          "est_weekly_ptw": 2842,
+          "is_sequel": true,
+          "fal_premiere_week": "Week 1"
+        },
+        {
+          "mal_id": 61304,
+          "title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2",
+          "mal_url": "https://myanimelist.net/anime/61304/Kuroiwa_Medaka_ni_Watashi_no_Kawaii_ga_Tsuujinai_Season_2",
+          "prev_ptw": 27329,
+          "curr_ptw": 27689,
+          "delta_abs": 360,
+          "delta_pct": 1.32,
+          "est_weekly_ptw": 2514,
           "is_sequel": true,
           "fal_premiere_week": "Week 1"
         },
@@ -2300,7 +2337,7 @@
           "curr_ptw": 58669,
           "delta_abs": 352,
           "delta_pct": 0.6,
-          "est_weekly_ptw": 2487,
+          "est_weekly_ptw": 2458,
           "is_sequel": true,
           "fal_premiere_week": "Week 2"
         },
@@ -2312,43 +2349,7 @@
           "curr_ptw": 13592,
           "delta_abs": 323,
           "delta_pct": 2.43,
-          "est_weekly_ptw": 2282,
-          "is_sequel": false,
-          "fal_premiere_week": "Week 1"
-        },
-        {
-          "mal_id": 65078,
-          "title": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
-          "mal_url": "https://myanimelist.net/anime/65078/Monster_Strike__Mera_Death_-_Shinigami_to_Boku_no_Ijou_na_Koi",
-          "prev_ptw": 4278,
-          "curr_ptw": 4598,
-          "delta_abs": 320,
-          "delta_pct": 7.48,
-          "est_weekly_ptw": 2261,
-          "is_sequel": false,
-          "fal_premiere_week": "Week 1"
-        },
-        {
-          "mal_id": 64782,
-          "title": "Akazukin, Tabi no Tochuu de Shitai to Deau.",
-          "mal_url": "https://myanimelist.net/anime/64782/Akazukin_Tabi_no_Tochuu_de_Shitai_to_Deau",
-          "prev_ptw": 4641,
-          "curr_ptw": 4943,
-          "delta_abs": 302,
-          "delta_pct": 6.51,
-          "est_weekly_ptw": 2134,
-          "is_sequel": false,
-          "fal_premiere_week": "Week 1"
-        },
-        {
-          "mal_id": 63215,
-          "title": "Historie",
-          "mal_url": "https://myanimelist.net/anime/63215/Historie",
-          "prev_ptw": 18457,
-          "curr_ptw": 18736,
-          "delta_abs": 279,
-          "delta_pct": 1.51,
-          "est_weekly_ptw": 1971,
+          "est_weekly_ptw": 2256,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         }
@@ -2362,7 +2363,7 @@
           "curr_ptw": 1227,
           "delta_abs": 105,
           "delta_pct": 9.36,
-          "est_weekly_ptw": 742,
+          "est_weekly_ptw": 733,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -2374,7 +2375,7 @@
           "curr_ptw": 4598,
           "delta_abs": 320,
           "delta_pct": 7.48,
-          "est_weekly_ptw": 2261,
+          "est_weekly_ptw": 2235,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -2386,7 +2387,7 @@
           "curr_ptw": 2266,
           "delta_abs": 147,
           "delta_pct": 6.94,
-          "est_weekly_ptw": 1039,
+          "est_weekly_ptw": 1027,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -2398,7 +2399,7 @@
           "curr_ptw": 4943,
           "delta_abs": 302,
           "delta_pct": 6.51,
-          "est_weekly_ptw": 2134,
+          "est_weekly_ptw": 2109,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -2410,7 +2411,19 @@
           "curr_ptw": 3136,
           "delta_abs": 154,
           "delta_pct": 5.16,
-          "est_weekly_ptw": 1088,
+          "est_weekly_ptw": 1075,
+          "is_sequel": false,
+          "fal_premiere_week": "Week 1"
+        },
+        {
+          "mal_id": 62188,
+          "title": "Kaketa Tsuki no Mercedes",
+          "mal_url": "https://myanimelist.net/anime/62188/Kaketa_Tsuki_no_Mercedes",
+          "prev_ptw": 10594,
+          "curr_ptw": 11065,
+          "delta_abs": 471,
+          "delta_pct": 4.45,
+          "est_weekly_ptw": 3289,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -2422,7 +2435,7 @@
           "curr_ptw": 2839,
           "delta_abs": 116,
           "delta_pct": 4.26,
-          "est_weekly_ptw": 820,
+          "est_weekly_ptw": 810,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -2434,7 +2447,31 @@
           "curr_ptw": 3550,
           "delta_abs": 131,
           "delta_pct": 3.83,
-          "est_weekly_ptw": 926,
+          "est_weekly_ptw": 915,
+          "is_sequel": false,
+          "fal_premiere_week": "Week 1"
+        },
+        {
+          "mal_id": 61015,
+          "title": "Himekishi-sama no Himo",
+          "mal_url": "https://myanimelist.net/anime/61015/Himekishi-sama_no_Himo",
+          "prev_ptw": 28443,
+          "curr_ptw": 29497,
+          "delta_abs": 1054,
+          "delta_pct": 3.71,
+          "est_weekly_ptw": 7361,
+          "is_sequel": false,
+          "fal_premiere_week": "Week 1"
+        },
+        {
+          "mal_id": 61756,
+          "title": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
+          "mal_url": "https://myanimelist.net/anime/61756/Gacha_wo_Mawashite_Nakama_wo_Fuyasu__Saikyou_no_Bishoujo_Gundan_wo_Tsukuriagero",
+          "prev_ptw": 8597,
+          "curr_ptw": 8913,
+          "delta_abs": 316,
+          "delta_pct": 3.68,
+          "est_weekly_ptw": 2207,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -2446,7 +2483,31 @@
           "curr_ptw": 7135,
           "delta_abs": 236,
           "delta_pct": 3.42,
-          "est_weekly_ptw": 1668,
+          "est_weekly_ptw": 1648,
+          "is_sequel": false,
+          "fal_premiere_week": "Week 1"
+        },
+        {
+          "mal_id": 63350,
+          "title": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu",
+          "mal_url": "https://myanimelist.net/anime/63350/Doukyo_Shiteiru_Kensei_no_Onna_Shishou_ga_Kawaisugite_Mainichi_Shiawase_desu",
+          "prev_ptw": 5059,
+          "curr_ptw": 5228,
+          "delta_abs": 169,
+          "delta_pct": 3.34,
+          "est_weekly_ptw": 1180,
+          "is_sequel": false,
+          "fal_premiere_week": "Week 1"
+        },
+        {
+          "mal_id": 60549,
+          "title": "Arcanadea",
+          "mal_url": "https://myanimelist.net/anime/60549/Arcanadea",
+          "prev_ptw": 4679,
+          "curr_ptw": 4823,
+          "delta_abs": 144,
+          "delta_pct": 3.08,
+          "est_weekly_ptw": 1006,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -2458,79 +2519,19 @@
           "curr_ptw": 7285,
           "delta_abs": 207,
           "delta_pct": 2.92,
-          "est_weekly_ptw": 1463,
+          "est_weekly_ptw": 1446,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
         {
-          "mal_id": 63998,
-          "title": "Around 40 Kenja no Isekai Seikatsu Nikki",
-          "mal_url": "https://myanimelist.net/anime/63998/Around_40_Kenja_no_Isekai_Seikatsu_Nikki",
-          "prev_ptw": 7479,
-          "curr_ptw": 7685,
-          "delta_abs": 206,
-          "delta_pct": 2.75,
-          "est_weekly_ptw": 1456,
-          "is_sequel": false,
-          "fal_premiere_week": "Week 1"
-        },
-        {
-          "mal_id": 63424,
-          "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
-          "mal_url": "https://myanimelist.net/anime/63424/Yuukyuu_no_Gusha_Asley_no_Kenja_no_Susume",
-          "prev_ptw": 5381,
-          "curr_ptw": 5518,
-          "delta_abs": 137,
-          "delta_pct": 2.55,
-          "est_weekly_ptw": 968,
-          "is_sequel": false,
-          "fal_premiere_week": "Week 1"
-        },
-        {
-          "mal_id": 64665,
-          "title": "Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu",
-          "mal_url": "https://myanimelist.net/anime/64665/Shin_no_Seijo_de_Aru_Watashi_wa_Tsuihou_saremashita_Dakara_Kono_Kuni_wa_Mou_Owari_desu",
-          "prev_ptw": 6978,
-          "curr_ptw": 7151,
-          "delta_abs": 173,
-          "delta_pct": 2.48,
-          "est_weekly_ptw": 1222,
-          "is_sequel": false,
-          "fal_premiere_week": "Week 1"
-        },
-        {
-          "mal_id": 62978,
-          "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
-          "mal_url": "https://myanimelist.net/anime/62978/Majutsu_wo_Kiwamete_Tabi_ni_Deta_Tensei_Elf_Moteamashita_Jumyou_de_Ikeru_Densetsu_to_Naru",
-          "prev_ptw": 13269,
-          "curr_ptw": 13592,
-          "delta_abs": 323,
-          "delta_pct": 2.43,
-          "est_weekly_ptw": 2282,
-          "is_sequel": false,
-          "fal_premiere_week": "Week 1"
-        },
-        {
-          "mal_id": 63256,
-          "title": "Boukensha License wo Hakudatsu sareta Ossan dakedo, Manamusume ga Dekita node Nonbiri Jinsei wo Ouka suru",
-          "mal_url": "https://myanimelist.net/anime/63256/Boukensha_License_wo_Hakudatsu_sareta_Ossan_dakedo_Manamusume_ga_Dekita_node_Nonbiri_Jinsei_wo_Ouka_suru",
-          "prev_ptw": 8035,
-          "curr_ptw": 8223,
-          "delta_abs": 188,
-          "delta_pct": 2.34,
-          "est_weekly_ptw": 1328,
-          "is_sequel": false,
-          "fal_premiere_week": "Week 1"
-        },
-        {
-          "mal_id": 62188,
-          "title": "Kaketa Tsuki no Mercedes",
-          "mal_url": "https://myanimelist.net/anime/62188/Kaketa_Tsuki_no_Mercedes",
-          "prev_ptw": 10594,
-          "curr_ptw": 10833,
-          "delta_abs": 239,
-          "delta_pct": 2.26,
-          "est_weekly_ptw": 1689,
+          "mal_id": 61282,
+          "title": "Ore to Yuu-nii!",
+          "mal_url": "https://myanimelist.net/anime/61282/Ore_to_Yuu-nii",
+          "prev_ptw": 6000,
+          "curr_ptw": 6170,
+          "delta_abs": 170,
+          "delta_pct": 2.83,
+          "est_weekly_ptw": 1187,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         }
@@ -2676,7 +2677,7 @@
           "curr_favorites": 95,
           "delta_abs": 1,
           "delta_pct": 1.06,
-          "curr_ptw": 27515,
+          "curr_ptw": 27689,
           "is_sequel": true,
           "fal_premiere_week": "Week 1"
         },
@@ -2712,7 +2713,7 @@
           "curr_favorites": 60,
           "delta_abs": 1,
           "delta_pct": 1.69,
-          "curr_ptw": 28969,
+          "curr_ptw": 29497,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         }
@@ -2870,7 +2871,7 @@
           "curr_favorites": 59,
           "delta_abs": 1,
           "delta_pct": 1.72,
-          "curr_ptw": 19207,
+          "curr_ptw": 19458,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -2882,7 +2883,7 @@
           "curr_favorites": 60,
           "delta_abs": 1,
           "delta_pct": 1.69,
-          "curr_ptw": 28969,
+          "curr_ptw": 29497,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -2904,7 +2905,7 @@
       "available": true,
       "label": "3-Day Growth",
       "baseline_timestamp_utc": "2026-12-28T08:03:45Z",
-      "elapsed_hours": 71.6,
+      "elapsed_hours": 71.88,
       "ptw_top_abs": [
         {
           "mal_id": 61035,
@@ -2914,7 +2915,7 @@
           "curr_ptw": 70484,
           "delta_abs": 2991,
           "delta_pct": 4.43,
-          "est_weekly_ptw": 7018,
+          "est_weekly_ptw": 6990,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -2926,7 +2927,7 @@
           "curr_ptw": 15242,
           "delta_abs": 2508,
           "delta_pct": 19.7,
-          "est_weekly_ptw": 5884,
+          "est_weekly_ptw": 5861,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -2938,9 +2939,21 @@
           "curr_ptw": 78378,
           "delta_abs": 2301,
           "delta_pct": 3.02,
-          "est_weekly_ptw": 5399,
+          "est_weekly_ptw": 5378,
           "is_sequel": true,
           "fal_premiere_week": "Week 3+"
+        },
+        {
+          "mal_id": 61015,
+          "title": "Himekishi-sama no Himo",
+          "mal_url": "https://myanimelist.net/anime/61015/Himekishi-sama_no_Himo",
+          "prev_ptw": 27202,
+          "curr_ptw": 29497,
+          "delta_abs": 2295,
+          "delta_pct": 8.44,
+          "est_weekly_ptw": 5364,
+          "is_sequel": false,
+          "fal_premiere_week": "Week 1"
         },
         {
           "mal_id": 63193,
@@ -2950,20 +2963,8 @@
           "curr_ptw": 62759,
           "delta_abs": 1834,
           "delta_pct": 3.01,
-          "est_weekly_ptw": 4303,
+          "est_weekly_ptw": 4286,
           "is_sequel": true,
-          "fal_premiere_week": "Week 1"
-        },
-        {
-          "mal_id": 61015,
-          "title": "Himekishi-sama no Himo",
-          "mal_url": "https://myanimelist.net/anime/61015/Himekishi-sama_no_Himo",
-          "prev_ptw": 27202,
-          "curr_ptw": 28969,
-          "delta_abs": 1767,
-          "delta_pct": 6.5,
-          "est_weekly_ptw": 4146,
-          "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
         {
@@ -2974,7 +2975,7 @@
           "curr_ptw": 32043,
           "delta_abs": 1734,
           "delta_pct": 5.72,
-          "est_weekly_ptw": 4068,
+          "est_weekly_ptw": 4053,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -2986,7 +2987,7 @@
           "curr_ptw": 35823,
           "delta_abs": 1696,
           "delta_pct": 4.97,
-          "est_weekly_ptw": 3979,
+          "est_weekly_ptw": 3964,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -2998,7 +2999,7 @@
           "curr_ptw": 42248,
           "delta_abs": 1593,
           "delta_pct": 3.92,
-          "est_weekly_ptw": 3738,
+          "est_weekly_ptw": 3723,
           "is_sequel": true,
           "fal_premiere_week": "Week 2"
         },
@@ -3010,7 +3011,7 @@
           "curr_ptw": 24311,
           "delta_abs": 1589,
           "delta_pct": 6.99,
-          "est_weekly_ptw": 3728,
+          "est_weekly_ptw": 3714,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3022,7 +3023,7 @@
           "curr_ptw": 38995,
           "delta_abs": 1485,
           "delta_pct": 3.96,
-          "est_weekly_ptw": 3484,
+          "est_weekly_ptw": 3471,
           "is_sequel": true,
           "fal_premiere_week": "Week 1"
         },
@@ -3034,7 +3035,7 @@
           "curr_ptw": 36973,
           "delta_abs": 1354,
           "delta_pct": 3.8,
-          "est_weekly_ptw": 3177,
+          "est_weekly_ptw": 3164,
           "is_sequel": true,
           "fal_premiere_week": "Week 1"
         },
@@ -3046,7 +3047,7 @@
           "curr_ptw": 58669,
           "delta_abs": 1276,
           "delta_pct": 2.22,
-          "est_weekly_ptw": 2994,
+          "est_weekly_ptw": 2982,
           "is_sequel": true,
           "fal_premiere_week": "Week 2"
         },
@@ -3058,7 +3059,7 @@
           "curr_ptw": 13646,
           "delta_abs": 986,
           "delta_pct": 7.79,
-          "est_weekly_ptw": 2313,
+          "est_weekly_ptw": 2304,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3070,19 +3071,19 @@
           "curr_ptw": 24779,
           "delta_abs": 865,
           "delta_pct": 3.62,
-          "est_weekly_ptw": 2029,
+          "est_weekly_ptw": 2022,
           "is_sequel": true,
           "fal_premiere_week": "Week 2"
         },
         {
-          "mal_id": 63640,
-          "title": "Bless",
-          "mal_url": "https://myanimelist.net/anime/63640/Bless",
-          "prev_ptw": 17294,
-          "curr_ptw": 18059,
-          "delta_abs": 765,
-          "delta_pct": 4.42,
-          "est_weekly_ptw": 1795,
+          "mal_id": 62311,
+          "title": "Kekkaishi no Ichirinka",
+          "mal_url": "https://myanimelist.net/anime/62311/Kekkaishi_no_Ichirinka",
+          "prev_ptw": 18637,
+          "curr_ptw": 19458,
+          "delta_abs": 821,
+          "delta_pct": 4.41,
+          "est_weekly_ptw": 1919,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         }
@@ -3096,7 +3097,7 @@
           "curr_ptw": 15242,
           "delta_abs": 2508,
           "delta_pct": 19.7,
-          "est_weekly_ptw": 5884,
+          "est_weekly_ptw": 5861,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3108,7 +3109,7 @@
           "curr_ptw": 1227,
           "delta_abs": 105,
           "delta_pct": 9.36,
-          "est_weekly_ptw": 246,
+          "est_weekly_ptw": 245,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3120,7 +3121,19 @@
           "curr_ptw": 3991,
           "delta_abs": 338,
           "delta_pct": 9.25,
-          "est_weekly_ptw": 793,
+          "est_weekly_ptw": 790,
+          "is_sequel": false,
+          "fal_premiere_week": "Week 1"
+        },
+        {
+          "mal_id": 61015,
+          "title": "Himekishi-sama no Himo",
+          "mal_url": "https://myanimelist.net/anime/61015/Himekishi-sama_no_Himo",
+          "prev_ptw": 27202,
+          "curr_ptw": 29497,
+          "delta_abs": 2295,
+          "delta_pct": 8.44,
+          "est_weekly_ptw": 5364,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3132,7 +3145,7 @@
           "curr_ptw": 13646,
           "delta_abs": 986,
           "delta_pct": 7.79,
-          "est_weekly_ptw": 2313,
+          "est_weekly_ptw": 2304,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3144,7 +3157,31 @@
           "curr_ptw": 4598,
           "delta_abs": 320,
           "delta_pct": 7.48,
-          "est_weekly_ptw": 751,
+          "est_weekly_ptw": 748,
+          "is_sequel": false,
+          "fal_premiere_week": "Week 1"
+        },
+        {
+          "mal_id": 62188,
+          "title": "Kaketa Tsuki no Mercedes",
+          "mal_url": "https://myanimelist.net/anime/62188/Kaketa_Tsuki_no_Mercedes",
+          "prev_ptw": 10303,
+          "curr_ptw": 11065,
+          "delta_abs": 762,
+          "delta_pct": 7.4,
+          "est_weekly_ptw": 1781,
+          "is_sequel": false,
+          "fal_premiere_week": "Week 1"
+        },
+        {
+          "mal_id": 60549,
+          "title": "Arcanadea",
+          "mal_url": "https://myanimelist.net/anime/60549/Arcanadea",
+          "prev_ptw": 4495,
+          "curr_ptw": 4823,
+          "delta_abs": 328,
+          "delta_pct": 7.3,
+          "est_weekly_ptw": 767,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3156,7 +3193,7 @@
           "curr_ptw": 7135,
           "delta_abs": 480,
           "delta_pct": 7.21,
-          "est_weekly_ptw": 1126,
+          "est_weekly_ptw": 1122,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3168,7 +3205,7 @@
           "curr_ptw": 24311,
           "delta_abs": 1589,
           "delta_pct": 6.99,
-          "est_weekly_ptw": 3728,
+          "est_weekly_ptw": 3714,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3180,7 +3217,7 @@
           "curr_ptw": 2266,
           "delta_abs": 147,
           "delta_pct": 6.94,
-          "est_weekly_ptw": 345,
+          "est_weekly_ptw": 344,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3192,19 +3229,7 @@
           "curr_ptw": 4943,
           "delta_abs": 302,
           "delta_pct": 6.51,
-          "est_weekly_ptw": 709,
-          "is_sequel": false,
-          "fal_premiere_week": "Week 1"
-        },
-        {
-          "mal_id": 61015,
-          "title": "Himekishi-sama no Himo",
-          "mal_url": "https://myanimelist.net/anime/61015/Himekishi-sama_no_Himo",
-          "prev_ptw": 27202,
-          "curr_ptw": 28969,
-          "delta_abs": 1767,
-          "delta_pct": 6.5,
-          "est_weekly_ptw": 4146,
+          "est_weekly_ptw": 706,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3216,7 +3241,7 @@
           "curr_ptw": 7285,
           "delta_abs": 435,
           "delta_pct": 6.35,
-          "est_weekly_ptw": 1021,
+          "est_weekly_ptw": 1017,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3228,7 +3253,7 @@
           "curr_ptw": 5518,
           "delta_abs": 319,
           "delta_pct": 6.14,
-          "est_weekly_ptw": 748,
+          "est_weekly_ptw": 746,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3240,31 +3265,7 @@
           "curr_ptw": 7685,
           "delta_abs": 441,
           "delta_pct": 6.09,
-          "est_weekly_ptw": 1035,
-          "is_sequel": false,
-          "fal_premiere_week": "Week 1"
-        },
-        {
-          "mal_id": 64665,
-          "title": "Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu",
-          "mal_url": "https://myanimelist.net/anime/64665/Shin_no_Seijo_de_Aru_Watashi_wa_Tsuihou_saremashita_Dakara_Kono_Kuni_wa_Mou_Owari_desu",
-          "prev_ptw": 6762,
-          "curr_ptw": 7151,
-          "delta_abs": 389,
-          "delta_pct": 5.75,
-          "est_weekly_ptw": 913,
-          "is_sequel": false,
-          "fal_premiere_week": "Week 1"
-        },
-        {
-          "mal_id": 63174,
-          "title": "Jirai nan desu ka? Chihara-san",
-          "mal_url": "https://myanimelist.net/anime/63174/Jirai_nan_desu_ka_Chihara-san",
-          "prev_ptw": 30309,
-          "curr_ptw": 32043,
-          "delta_abs": 1734,
-          "delta_pct": 5.72,
-          "est_weekly_ptw": 4068,
+          "est_weekly_ptw": 1031,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         }
@@ -3398,7 +3399,7 @@
           "curr_favorites": 60,
           "delta_abs": 3,
           "delta_pct": 5.26,
-          "curr_ptw": 28969,
+          "curr_ptw": 29497,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3410,7 +3411,7 @@
           "curr_favorites": 95,
           "delta_abs": 2,
           "delta_pct": 2.15,
-          "curr_ptw": 27515,
+          "curr_ptw": 27689,
           "is_sequel": true,
           "fal_premiere_week": "Week 1"
         },
@@ -3434,7 +3435,7 @@
           "curr_favorites": 59,
           "delta_abs": 2,
           "delta_pct": 3.51,
-          "curr_ptw": 19207,
+          "curr_ptw": 19458,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3508,7 +3509,7 @@
           "curr_favorites": 60,
           "delta_abs": 3,
           "delta_pct": 5.26,
-          "curr_ptw": 28969,
+          "curr_ptw": 29497,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3592,7 +3593,7 @@
           "curr_favorites": 59,
           "delta_abs": 2,
           "delta_pct": 3.51,
-          "curr_ptw": 19207,
+          "curr_ptw": 19458,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3638,7 +3639,7 @@
       "available": true,
       "label": "7-Day Growth",
       "baseline_timestamp_utc": "2026-12-24T07:24:42Z",
-      "elapsed_hours": 168.25,
+      "elapsed_hours": 168.53,
       "ptw_top_abs": [
         {
           "mal_id": 61035,
@@ -3648,7 +3649,7 @@
           "curr_ptw": 70484,
           "delta_abs": 6041,
           "delta_pct": 9.37,
-          "est_weekly_ptw": 6032,
+          "est_weekly_ptw": 6022,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3660,7 +3661,7 @@
           "curr_ptw": 15242,
           "delta_abs": 5857,
           "delta_pct": 62.41,
-          "est_weekly_ptw": 5848,
+          "est_weekly_ptw": 5838,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3672,9 +3673,21 @@
           "curr_ptw": 78378,
           "delta_abs": 4816,
           "delta_pct": 6.55,
-          "est_weekly_ptw": 4809,
+          "est_weekly_ptw": 4801,
           "is_sequel": true,
           "fal_premiere_week": "Week 3+"
+        },
+        {
+          "mal_id": 61015,
+          "title": "Himekishi-sama no Himo",
+          "mal_url": "https://myanimelist.net/anime/61015/Himekishi-sama_no_Himo",
+          "prev_ptw": 25397,
+          "curr_ptw": 29497,
+          "delta_abs": 4100,
+          "delta_pct": 16.14,
+          "est_weekly_ptw": 4087,
+          "is_sequel": false,
+          "fal_premiere_week": "Week 1"
         },
         {
           "mal_id": 63193,
@@ -3684,20 +3697,8 @@
           "curr_ptw": 62759,
           "delta_abs": 3828,
           "delta_pct": 6.5,
-          "est_weekly_ptw": 3822,
+          "est_weekly_ptw": 3816,
           "is_sequel": true,
-          "fal_premiere_week": "Week 1"
-        },
-        {
-          "mal_id": 61015,
-          "title": "Himekishi-sama no Himo",
-          "mal_url": "https://myanimelist.net/anime/61015/Himekishi-sama_no_Himo",
-          "prev_ptw": 25397,
-          "curr_ptw": 28969,
-          "delta_abs": 3572,
-          "delta_pct": 14.06,
-          "est_weekly_ptw": 3567,
-          "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
         {
@@ -3708,7 +3709,7 @@
           "curr_ptw": 32043,
           "delta_abs": 3447,
           "delta_pct": 12.05,
-          "est_weekly_ptw": 3442,
+          "est_weekly_ptw": 3436,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3720,7 +3721,7 @@
           "curr_ptw": 35823,
           "delta_abs": 3334,
           "delta_pct": 10.26,
-          "est_weekly_ptw": 3329,
+          "est_weekly_ptw": 3323,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3732,7 +3733,7 @@
           "curr_ptw": 42248,
           "delta_abs": 3294,
           "delta_pct": 8.46,
-          "est_weekly_ptw": 3289,
+          "est_weekly_ptw": 3284,
           "is_sequel": true,
           "fal_premiere_week": "Week 2"
         },
@@ -3744,7 +3745,7 @@
           "curr_ptw": 24311,
           "delta_abs": 3167,
           "delta_pct": 14.98,
-          "est_weekly_ptw": 3162,
+          "est_weekly_ptw": 3157,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3756,7 +3757,7 @@
           "curr_ptw": 38995,
           "delta_abs": 3054,
           "delta_pct": 8.5,
-          "est_weekly_ptw": 3049,
+          "est_weekly_ptw": 3044,
           "is_sequel": true,
           "fal_premiere_week": "Week 1"
         },
@@ -3768,7 +3769,7 @@
           "curr_ptw": 36973,
           "delta_abs": 2843,
           "delta_pct": 8.33,
-          "est_weekly_ptw": 2839,
+          "est_weekly_ptw": 2834,
           "is_sequel": true,
           "fal_premiere_week": "Week 1"
         },
@@ -3780,7 +3781,7 @@
           "curr_ptw": 58669,
           "delta_abs": 2634,
           "delta_pct": 4.7,
-          "est_weekly_ptw": 2630,
+          "est_weekly_ptw": 2626,
           "is_sequel": true,
           "fal_premiere_week": "Week 2"
         },
@@ -3792,7 +3793,19 @@
           "curr_ptw": 13592,
           "delta_abs": 2255,
           "delta_pct": 19.89,
-          "est_weekly_ptw": 2252,
+          "est_weekly_ptw": 2248,
+          "is_sequel": false,
+          "fal_premiere_week": "Week 1"
+        },
+        {
+          "mal_id": 62311,
+          "title": "Kekkaishi no Ichirinka",
+          "mal_url": "https://myanimelist.net/anime/62311/Kekkaishi_no_Ichirinka",
+          "prev_ptw": 17265,
+          "curr_ptw": 19458,
+          "delta_abs": 2193,
+          "delta_pct": 12.7,
+          "est_weekly_ptw": 2186,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3804,19 +3817,7 @@
           "curr_ptw": 17166,
           "delta_abs": 2024,
           "delta_pct": 13.37,
-          "est_weekly_ptw": 2021,
-          "is_sequel": false,
-          "fal_premiere_week": "Week 1"
-        },
-        {
-          "mal_id": 60253,
-          "title": "Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
-          "mal_url": "https://myanimelist.net/anime/60253/Isekai_Munchkin__HP1_no_Mama_de_Saikyou_Saisoku_Dungeon_Kouryaku",
-          "prev_ptw": 21639,
-          "curr_ptw": 23601,
-          "delta_abs": 1962,
-          "delta_pct": 9.07,
-          "est_weekly_ptw": 1959,
+          "est_weekly_ptw": 2018,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         }
@@ -3830,7 +3831,7 @@
           "curr_ptw": 15242,
           "delta_abs": 5857,
           "delta_pct": 62.41,
-          "est_weekly_ptw": 5848,
+          "est_weekly_ptw": 5838,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3854,7 +3855,7 @@
           "curr_ptw": 2266,
           "delta_abs": 576,
           "delta_pct": 34.08,
-          "est_weekly_ptw": 575,
+          "est_weekly_ptw": 574,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3866,7 +3867,7 @@
           "curr_ptw": 4598,
           "delta_abs": 1027,
           "delta_pct": 28.76,
-          "est_weekly_ptw": 1025,
+          "est_weekly_ptw": 1024,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3878,7 +3879,7 @@
           "curr_ptw": 3991,
           "delta_abs": 849,
           "delta_pct": 27.02,
-          "est_weekly_ptw": 848,
+          "est_weekly_ptw": 846,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3890,7 +3891,7 @@
           "curr_ptw": 3136,
           "delta_abs": 662,
           "delta_pct": 26.76,
-          "est_weekly_ptw": 661,
+          "est_weekly_ptw": 660,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3902,7 +3903,7 @@
           "curr_ptw": 4943,
           "delta_abs": 1030,
           "delta_pct": 26.32,
-          "est_weekly_ptw": 1028,
+          "est_weekly_ptw": 1027,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3914,7 +3915,7 @@
           "curr_ptw": 5518,
           "delta_abs": 1089,
           "delta_pct": 24.59,
-          "est_weekly_ptw": 1087,
+          "est_weekly_ptw": 1086,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3926,7 +3927,7 @@
           "curr_ptw": 7135,
           "delta_abs": 1378,
           "delta_pct": 23.94,
-          "est_weekly_ptw": 1376,
+          "est_weekly_ptw": 1374,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3938,7 +3939,7 @@
           "curr_ptw": 7285,
           "delta_abs": 1342,
           "delta_pct": 22.58,
-          "est_weekly_ptw": 1340,
+          "est_weekly_ptw": 1338,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3950,7 +3951,7 @@
           "curr_ptw": 7685,
           "delta_abs": 1411,
           "delta_pct": 22.49,
-          "est_weekly_ptw": 1409,
+          "est_weekly_ptw": 1407,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3962,7 +3963,19 @@
           "curr_ptw": 13592,
           "delta_abs": 2255,
           "delta_pct": 19.89,
-          "est_weekly_ptw": 2252,
+          "est_weekly_ptw": 2248,
+          "is_sequel": false,
+          "fal_premiere_week": "Week 1"
+        },
+        {
+          "mal_id": 62188,
+          "title": "Kaketa Tsuki no Mercedes",
+          "mal_url": "https://myanimelist.net/anime/62188/Kaketa_Tsuki_no_Mercedes",
+          "prev_ptw": 9240,
+          "curr_ptw": 11065,
+          "delta_abs": 1825,
+          "delta_pct": 19.75,
+          "est_weekly_ptw": 1819,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3974,7 +3987,7 @@
           "curr_ptw": 7151,
           "delta_abs": 1170,
           "delta_pct": 19.56,
-          "est_weekly_ptw": 1168,
+          "est_weekly_ptw": 1166,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -3986,19 +3999,7 @@
           "curr_ptw": 8223,
           "delta_abs": 1302,
           "delta_pct": 18.81,
-          "est_weekly_ptw": 1300,
-          "is_sequel": false,
-          "fal_premiere_week": "Week 1"
-        },
-        {
-          "mal_id": 64466,
-          "title": "Nabe ni Tama wo Ukenagara",
-          "mal_url": "https://myanimelist.net/anime/64466/Nabe_ni_Tama_wo_Ukenagara",
-          "prev_ptw": 2417,
-          "curr_ptw": 2839,
-          "delta_abs": 422,
-          "delta_pct": 17.46,
-          "est_weekly_ptw": 421,
+          "est_weekly_ptw": 1298,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         }
@@ -4108,7 +4109,7 @@
           "curr_favorites": 95,
           "delta_abs": 7,
           "delta_pct": 7.95,
-          "curr_ptw": 27515,
+          "curr_ptw": 27689,
           "is_sequel": true,
           "fal_premiere_week": "Week 1"
         },
@@ -4132,7 +4133,7 @@
           "curr_favorites": 60,
           "delta_abs": 6,
           "delta_pct": 11.11,
-          "curr_ptw": 28969,
+          "curr_ptw": 29497,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -4144,7 +4145,7 @@
           "curr_favorites": 59,
           "delta_abs": 6,
           "delta_pct": 11.32,
-          "curr_ptw": 19207,
+          "curr_ptw": 19458,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -4302,7 +4303,7 @@
           "curr_favorites": 59,
           "delta_abs": 6,
           "delta_pct": 11.32,
-          "curr_ptw": 19207,
+          "curr_ptw": 19458,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -4314,7 +4315,7 @@
           "curr_favorites": 60,
           "delta_abs": 6,
           "delta_pct": 11.11,
-          "curr_ptw": 28969,
+          "curr_ptw": 29497,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -4362,7 +4363,7 @@
           "curr_favorites": 95,
           "delta_abs": 7,
           "delta_pct": 7.95,
-          "curr_ptw": 27515,
+          "curr_ptw": 27689,
           "is_sequel": true,
           "fal_premiere_week": "Week 1"
         }
@@ -4372,7 +4373,7 @@
       "available": true,
       "label": "14-Day Growth",
       "baseline_timestamp_utc": "2026-12-17T07:15:38Z",
-      "elapsed_hours": 336.41,
+      "elapsed_hours": 336.69,
       "ptw_top_abs": [
         {
           "mal_id": 61035,
@@ -4382,7 +4383,7 @@
           "curr_ptw": 70484,
           "delta_abs": 11553,
           "delta_pct": 19.6,
-          "est_weekly_ptw": 5770,
+          "est_weekly_ptw": 5765,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -4394,7 +4395,7 @@
           "curr_ptw": 15242,
           "delta_abs": 10825,
           "delta_pct": 245.08,
-          "est_weekly_ptw": 5406,
+          "est_weekly_ptw": 5401,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -4406,7 +4407,7 @@
           "curr_ptw": 78378,
           "delta_abs": 8868,
           "delta_pct": 12.76,
-          "est_weekly_ptw": 4429,
+          "est_weekly_ptw": 4425,
           "is_sequel": true,
           "fal_premiere_week": "Week 3+"
         },
@@ -4415,10 +4416,10 @@
           "title": "Himekishi-sama no Himo",
           "mal_url": "https://myanimelist.net/anime/61015/Himekishi-sama_no_Himo",
           "prev_ptw": 21923,
-          "curr_ptw": 28969,
-          "delta_abs": 7046,
-          "delta_pct": 32.14,
-          "est_weekly_ptw": 3519,
+          "curr_ptw": 29497,
+          "delta_abs": 7574,
+          "delta_pct": 34.55,
+          "est_weekly_ptw": 3779,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -4430,7 +4431,7 @@
           "curr_ptw": 62759,
           "delta_abs": 6967,
           "delta_pct": 12.49,
-          "est_weekly_ptw": 3479,
+          "est_weekly_ptw": 3476,
           "is_sequel": true,
           "fal_premiere_week": "Week 1"
         },
@@ -4442,7 +4443,7 @@
           "curr_ptw": 32043,
           "delta_abs": 6388,
           "delta_pct": 24.9,
-          "est_weekly_ptw": 3190,
+          "est_weekly_ptw": 3187,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -4454,7 +4455,7 @@
           "curr_ptw": 35823,
           "delta_abs": 6173,
           "delta_pct": 20.82,
-          "est_weekly_ptw": 3083,
+          "est_weekly_ptw": 3080,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -4466,7 +4467,7 @@
           "curr_ptw": 24311,
           "delta_abs": 6153,
           "delta_pct": 33.89,
-          "est_weekly_ptw": 3073,
+          "est_weekly_ptw": 3070,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -4478,7 +4479,7 @@
           "curr_ptw": 42248,
           "delta_abs": 5961,
           "delta_pct": 16.43,
-          "est_weekly_ptw": 2977,
+          "est_weekly_ptw": 2974,
           "is_sequel": true,
           "fal_premiere_week": "Week 2"
         },
@@ -4490,7 +4491,7 @@
           "curr_ptw": 38995,
           "delta_abs": 5565,
           "delta_pct": 16.65,
-          "est_weekly_ptw": 2779,
+          "est_weekly_ptw": 2777,
           "is_sequel": true,
           "fal_premiere_week": "Week 1"
         },
@@ -4502,7 +4503,7 @@
           "curr_ptw": 36973,
           "delta_abs": 5465,
           "delta_pct": 17.34,
-          "est_weekly_ptw": 2729,
+          "est_weekly_ptw": 2727,
           "is_sequel": true,
           "fal_premiere_week": "Week 1"
         },
@@ -4514,7 +4515,7 @@
           "curr_ptw": 58669,
           "delta_abs": 4989,
           "delta_pct": 9.29,
-          "est_weekly_ptw": 2491,
+          "est_weekly_ptw": 2489,
           "is_sequel": true,
           "fal_premiere_week": "Week 2"
         },
@@ -4526,7 +4527,19 @@
           "curr_ptw": 13592,
           "delta_abs": 4245,
           "delta_pct": 45.42,
-          "est_weekly_ptw": 2120,
+          "est_weekly_ptw": 2118,
+          "is_sequel": false,
+          "fal_premiere_week": "Week 1"
+        },
+        {
+          "mal_id": 62311,
+          "title": "Kekkaishi no Ichirinka",
+          "mal_url": "https://myanimelist.net/anime/62311/Kekkaishi_no_Ichirinka",
+          "prev_ptw": 15367,
+          "curr_ptw": 19458,
+          "delta_abs": 4091,
+          "delta_pct": 26.62,
+          "est_weekly_ptw": 2041,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -4538,19 +4551,7 @@
           "curr_ptw": 23601,
           "delta_abs": 3855,
           "delta_pct": 19.52,
-          "est_weekly_ptw": 1925,
-          "is_sequel": false,
-          "fal_premiere_week": "Week 1"
-        },
-        {
-          "mal_id": 62311,
-          "title": "Kekkaishi no Ichirinka",
-          "mal_url": "https://myanimelist.net/anime/62311/Kekkaishi_no_Ichirinka",
-          "prev_ptw": 15367,
-          "curr_ptw": 19207,
-          "delta_abs": 3840,
-          "delta_pct": 24.99,
-          "est_weekly_ptw": 1918,
+          "est_weekly_ptw": 1924,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         }
@@ -4564,7 +4565,7 @@
           "curr_ptw": 15242,
           "delta_abs": 10825,
           "delta_pct": 245.08,
-          "est_weekly_ptw": 5406,
+          "est_weekly_ptw": 5401,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -4576,7 +4577,7 @@
           "curr_ptw": 1227,
           "delta_abs": 724,
           "delta_pct": 143.94,
-          "est_weekly_ptw": 362,
+          "est_weekly_ptw": 361,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -4600,7 +4601,7 @@
           "curr_ptw": 3136,
           "delta_abs": 1183,
           "delta_pct": 60.57,
-          "est_weekly_ptw": 591,
+          "est_weekly_ptw": 590,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -4612,7 +4613,7 @@
           "curr_ptw": 4943,
           "delta_abs": 1852,
           "delta_pct": 59.92,
-          "est_weekly_ptw": 925,
+          "est_weekly_ptw": 924,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -4624,7 +4625,7 @@
           "curr_ptw": 7135,
           "delta_abs": 2668,
           "delta_pct": 59.73,
-          "est_weekly_ptw": 1332,
+          "est_weekly_ptw": 1331,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -4636,7 +4637,7 @@
           "curr_ptw": 7285,
           "delta_abs": 2689,
           "delta_pct": 58.51,
-          "est_weekly_ptw": 1343,
+          "est_weekly_ptw": 1342,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -4660,7 +4661,7 @@
           "curr_ptw": 4598,
           "delta_abs": 1626,
           "delta_pct": 54.71,
-          "est_weekly_ptw": 812,
+          "est_weekly_ptw": 811,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -4672,7 +4673,7 @@
           "curr_ptw": 5518,
           "delta_abs": 1902,
           "delta_pct": 52.6,
-          "est_weekly_ptw": 950,
+          "est_weekly_ptw": 949,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -4684,7 +4685,7 @@
           "curr_ptw": 7685,
           "delta_abs": 2599,
           "delta_pct": 51.1,
-          "est_weekly_ptw": 1298,
+          "est_weekly_ptw": 1297,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -4696,7 +4697,7 @@
           "curr_ptw": 13592,
           "delta_abs": 4245,
           "delta_pct": 45.42,
-          "est_weekly_ptw": 2120,
+          "est_weekly_ptw": 2118,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -4708,7 +4709,7 @@
           "curr_ptw": 7151,
           "delta_abs": 2208,
           "delta_pct": 44.67,
-          "est_weekly_ptw": 1103,
+          "est_weekly_ptw": 1102,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -4720,19 +4721,19 @@
           "curr_ptw": 8223,
           "delta_abs": 2516,
           "delta_pct": 44.09,
-          "est_weekly_ptw": 1256,
+          "est_weekly_ptw": 1255,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
         {
-          "mal_id": 63730,
-          "title": "Isekai Tensei Soudouki",
-          "mal_url": "https://myanimelist.net/anime/63730/Isekai_Tensei_Soudouki",
-          "prev_ptw": 6193,
-          "curr_ptw": 8689,
-          "delta_abs": 2496,
-          "delta_pct": 40.3,
-          "est_weekly_ptw": 1246,
+          "mal_id": 62188,
+          "title": "Kaketa Tsuki no Mercedes",
+          "mal_url": "https://myanimelist.net/anime/62188/Kaketa_Tsuki_no_Mercedes",
+          "prev_ptw": 7813,
+          "curr_ptw": 11065,
+          "delta_abs": 3252,
+          "delta_pct": 41.62,
+          "est_weekly_ptw": 1623,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         }
@@ -4830,7 +4831,7 @@
           "curr_favorites": 95,
           "delta_abs": 12,
           "delta_pct": 14.46,
-          "curr_ptw": 27515,
+          "curr_ptw": 27689,
           "is_sequel": true,
           "fal_premiere_week": "Week 1"
         },
@@ -4854,7 +4855,7 @@
           "curr_favorites": 59,
           "delta_abs": 12,
           "delta_pct": 25.53,
-          "curr_ptw": 19207,
+          "curr_ptw": 19458,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -4890,7 +4891,7 @@
           "curr_favorites": 60,
           "delta_abs": 9,
           "delta_pct": 17.65,
-          "curr_ptw": 28969,
+          "curr_ptw": 29497,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -4988,7 +4989,7 @@
           "curr_favorites": 59,
           "delta_abs": 12,
           "delta_pct": 25.53,
-          "curr_ptw": 19207,
+          "curr_ptw": 19458,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -5060,7 +5061,7 @@
           "curr_favorites": 60,
           "delta_abs": 9,
           "delta_pct": 17.65,
-          "curr_ptw": 28969,
+          "curr_ptw": 29497,
           "is_sequel": false,
           "fal_premiere_week": "Week 1"
         },
@@ -5107,7 +5108,7 @@
     "available": true,
     "label": "Cumulative Growth Since First Snapshot (17.9 days)",
     "baseline_timestamp_utc": "2026-12-13T10:43:47Z",
-    "elapsed_hours": 428.94,
+    "elapsed_hours": 429.22,
     "ptw_top_abs": [
       {
         "mal_id": 61035,
@@ -5117,7 +5118,7 @@
         "curr_ptw": 70484,
         "delta_abs": 13102,
         "delta_pct": 22.83,
-        "est_weekly_ptw": 5132,
+        "est_weekly_ptw": 5128,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       },
@@ -5129,7 +5130,7 @@
         "curr_ptw": 78378,
         "delta_abs": 9757,
         "delta_pct": 14.22,
-        "est_weekly_ptw": 3821,
+        "est_weekly_ptw": 3819,
         "is_sequel": true,
         "fal_premiere_week": "Week 3+"
       },
@@ -5138,10 +5139,10 @@
         "title": "Himekishi-sama no Himo",
         "mal_url": "https://myanimelist.net/anime/61015/Himekishi-sama_no_Himo",
         "prev_ptw": 20935,
-        "curr_ptw": 28969,
-        "delta_abs": 8034,
-        "delta_pct": 38.38,
-        "est_weekly_ptw": 3147,
+        "curr_ptw": 29497,
+        "delta_abs": 8562,
+        "delta_pct": 40.9,
+        "est_weekly_ptw": 3351,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       },
@@ -5153,7 +5154,7 @@
         "curr_ptw": 62759,
         "delta_abs": 7753,
         "delta_pct": 14.09,
-        "est_weekly_ptw": 3037,
+        "est_weekly_ptw": 3035,
         "is_sequel": true,
         "fal_premiere_week": "Week 1"
       },
@@ -5165,7 +5166,7 @@
         "curr_ptw": 32043,
         "delta_abs": 7404,
         "delta_pct": 30.05,
-        "est_weekly_ptw": 2900,
+        "est_weekly_ptw": 2898,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       },
@@ -5177,7 +5178,7 @@
         "curr_ptw": 35823,
         "delta_abs": 6907,
         "delta_pct": 23.89,
-        "est_weekly_ptw": 2705,
+        "est_weekly_ptw": 2703,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       },
@@ -5189,7 +5190,7 @@
         "curr_ptw": 24311,
         "delta_abs": 6884,
         "delta_pct": 39.5,
-        "est_weekly_ptw": 2696,
+        "est_weekly_ptw": 2694,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       },
@@ -5201,7 +5202,7 @@
         "curr_ptw": 42248,
         "delta_abs": 6644,
         "delta_pct": 18.66,
-        "est_weekly_ptw": 2602,
+        "est_weekly_ptw": 2601,
         "is_sequel": true,
         "fal_premiere_week": "Week 2"
       },
@@ -5213,7 +5214,7 @@
         "curr_ptw": 38995,
         "delta_abs": 6222,
         "delta_pct": 18.99,
-        "est_weekly_ptw": 2437,
+        "est_weekly_ptw": 2435,
         "is_sequel": true,
         "fal_premiere_week": "Week 1"
       },
@@ -5225,7 +5226,7 @@
         "curr_ptw": 36973,
         "delta_abs": 6131,
         "delta_pct": 19.88,
-        "est_weekly_ptw": 2401,
+        "est_weekly_ptw": 2400,
         "is_sequel": true,
         "fal_premiere_week": "Week 1"
       },
@@ -5237,7 +5238,7 @@
         "curr_ptw": 58669,
         "delta_abs": 5622,
         "delta_pct": 10.6,
-        "est_weekly_ptw": 2202,
+        "est_weekly_ptw": 2201,
         "is_sequel": true,
         "fal_premiere_week": "Week 2"
       },
@@ -5249,7 +5250,7 @@
         "curr_ptw": 13592,
         "delta_abs": 4927,
         "delta_pct": 56.86,
-        "est_weekly_ptw": 1930,
+        "est_weekly_ptw": 1928,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       },
@@ -5258,10 +5259,10 @@
         "title": "Kekkaishi no Ichirinka",
         "mal_url": "https://myanimelist.net/anime/62311/Kekkaishi_no_Ichirinka",
         "prev_ptw": 14777,
-        "curr_ptw": 19207,
-        "delta_abs": 4430,
-        "delta_pct": 29.98,
-        "est_weekly_ptw": 1735,
+        "curr_ptw": 19458,
+        "delta_abs": 4681,
+        "delta_pct": 31.68,
+        "est_weekly_ptw": 1832,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       },
@@ -5273,7 +5274,7 @@
         "curr_ptw": 13646,
         "delta_abs": 4351,
         "delta_pct": 46.81,
-        "est_weekly_ptw": 1704,
+        "est_weekly_ptw": 1703,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       },
@@ -5285,7 +5286,7 @@
         "curr_ptw": 23601,
         "delta_abs": 4305,
         "delta_pct": 22.31,
-        "est_weekly_ptw": 1686,
+        "est_weekly_ptw": 1685,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       }
@@ -5299,7 +5300,7 @@
         "curr_ptw": 3991,
         "delta_abs": 2004,
         "delta_pct": 100.86,
-        "est_weekly_ptw": 785,
+        "est_weekly_ptw": 784,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       },
@@ -5323,7 +5324,7 @@
         "curr_ptw": 4943,
         "delta_abs": 2162,
         "delta_pct": 77.74,
-        "est_weekly_ptw": 847,
+        "est_weekly_ptw": 846,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       },
@@ -5347,7 +5348,7 @@
         "curr_ptw": 7285,
         "delta_abs": 3145,
         "delta_pct": 75.97,
-        "est_weekly_ptw": 1232,
+        "est_weekly_ptw": 1231,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       },
@@ -5371,7 +5372,7 @@
         "curr_ptw": 7685,
         "delta_abs": 3171,
         "delta_pct": 70.25,
-        "est_weekly_ptw": 1242,
+        "est_weekly_ptw": 1241,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       },
@@ -5383,7 +5384,7 @@
         "curr_ptw": 4598,
         "delta_abs": 1856,
         "delta_pct": 67.69,
-        "est_weekly_ptw": 727,
+        "est_weekly_ptw": 726,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       },
@@ -5395,7 +5396,7 @@
         "curr_ptw": 5518,
         "delta_abs": 2200,
         "delta_pct": 66.31,
-        "est_weekly_ptw": 862,
+        "est_weekly_ptw": 861,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       },
@@ -5419,7 +5420,7 @@
         "curr_ptw": 13592,
         "delta_abs": 4927,
         "delta_pct": 56.86,
-        "est_weekly_ptw": 1930,
+        "est_weekly_ptw": 1928,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       },
@@ -5431,7 +5432,7 @@
         "curr_ptw": 8223,
         "delta_abs": 2844,
         "delta_pct": 52.87,
-        "est_weekly_ptw": 1114,
+        "est_weekly_ptw": 1113,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       },
@@ -5440,10 +5441,10 @@
         "title": "Kaketa Tsuki no Mercedes",
         "mal_url": "https://myanimelist.net/anime/62188/Kaketa_Tsuki_no_Mercedes",
         "prev_ptw": 7311,
-        "curr_ptw": 10833,
-        "delta_abs": 3522,
-        "delta_pct": 48.17,
-        "est_weekly_ptw": 1379,
+        "curr_ptw": 11065,
+        "delta_abs": 3754,
+        "delta_pct": 51.35,
+        "est_weekly_ptw": 1469,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       },
@@ -5455,7 +5456,7 @@
         "curr_ptw": 8286,
         "delta_abs": 2673,
         "delta_pct": 47.62,
-        "est_weekly_ptw": 1047,
+        "est_weekly_ptw": 1046,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       },
@@ -5467,7 +5468,7 @@
         "curr_ptw": 8689,
         "delta_abs": 2798,
         "delta_pct": 47.5,
-        "est_weekly_ptw": 1096,
+        "est_weekly_ptw": 1095,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       }
@@ -5589,7 +5590,7 @@
         "curr_favorites": 95,
         "delta_abs": 13,
         "delta_pct": 15.85,
-        "curr_ptw": 27515,
+        "curr_ptw": 27689,
         "is_sequel": true,
         "fal_premiere_week": "Week 1"
       },
@@ -5601,7 +5602,7 @@
         "curr_favorites": 59,
         "delta_abs": 13,
         "delta_pct": 28.26,
-        "curr_ptw": 19207,
+        "curr_ptw": 19458,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       },
@@ -5649,7 +5650,7 @@
         "curr_favorites": 60,
         "delta_abs": 10,
         "delta_pct": 20.0,
-        "curr_ptw": 28969,
+        "curr_ptw": 29497,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       }
@@ -5735,7 +5736,7 @@
         "curr_favorites": 59,
         "delta_abs": 13,
         "delta_pct": 28.26,
-        "curr_ptw": 19207,
+        "curr_ptw": 19458,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       },
@@ -5795,7 +5796,7 @@
         "curr_favorites": 60,
         "delta_abs": 10,
         "delta_pct": 20.0,
-        "curr_ptw": 28969,
+        "curr_ptw": 29497,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       },
@@ -5839,19 +5840,115 @@
   },
   "since_previous_growth": {
     "available": true,
-    "label": "Since Prior Snapshot (8.1h)",
-    "baseline_timestamp_utc": "2026-12-30T23:31:18Z",
-    "elapsed_hours": 8.14,
+    "label": "Since Prior Snapshot (0.3h)",
+    "baseline_timestamp_utc": "2026-12-31T07:39:59Z",
+    "elapsed_hours": 0.28,
     "ptw_top_abs": [
       {
-        "mal_id": 64746,
-        "title": "Komadori Mofmof Parade",
-        "mal_url": "https://myanimelist.net/anime/64746/Komadori_Mofmof_Parade",
-        "prev_ptw": 308,
-        "curr_ptw": 389,
+        "mal_id": 61015,
+        "title": "Himekishi-sama no Himo",
+        "mal_url": "https://myanimelist.net/anime/61015/Himekishi-sama_no_Himo",
+        "prev_ptw": 28969,
+        "curr_ptw": 29497,
+        "delta_abs": 528,
+        "delta_pct": 1.82,
+        "est_weekly_ptw": 317115,
+        "is_sequel": false,
+        "fal_premiere_week": "Week 1"
+      },
+      {
+        "mal_id": 62311,
+        "title": "Kekkaishi no Ichirinka",
+        "mal_url": "https://myanimelist.net/anime/62311/Kekkaishi_no_Ichirinka",
+        "prev_ptw": 19207,
+        "curr_ptw": 19458,
+        "delta_abs": 251,
+        "delta_pct": 1.31,
+        "est_weekly_ptw": 150750,
+        "is_sequel": false,
+        "fal_premiere_week": "Week 1"
+      },
+      {
+        "mal_id": 62188,
+        "title": "Kaketa Tsuki no Mercedes",
+        "mal_url": "https://myanimelist.net/anime/62188/Kaketa_Tsuki_no_Mercedes",
+        "prev_ptw": 10833,
+        "curr_ptw": 11065,
+        "delta_abs": 232,
+        "delta_pct": 2.14,
+        "est_weekly_ptw": 139338,
+        "is_sequel": false,
+        "fal_premiere_week": "Week 1"
+      },
+      {
+        "mal_id": 61304,
+        "title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2",
+        "mal_url": "https://myanimelist.net/anime/61304/Kuroiwa_Medaka_ni_Watashi_no_Kawaii_ga_Tsuujinai_Season_2",
+        "prev_ptw": 27515,
+        "curr_ptw": 27689,
+        "delta_abs": 174,
+        "delta_pct": 0.63,
+        "est_weekly_ptw": 104504,
+        "is_sequel": true,
+        "fal_premiere_week": "Week 1"
+      },
+      {
+        "mal_id": 61756,
+        "title": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
+        "mal_url": "https://myanimelist.net/anime/61756/Gacha_wo_Mawashite_Nakama_wo_Fuyasu__Saikyou_no_Bishoujo_Gundan_wo_Tsukuriagero",
+        "prev_ptw": 8755,
+        "curr_ptw": 8913,
+        "delta_abs": 158,
+        "delta_pct": 1.8,
+        "est_weekly_ptw": 94894,
+        "is_sequel": false,
+        "fal_premiere_week": "Week 1"
+      },
+      {
+        "mal_id": 60549,
+        "title": "Arcanadea",
+        "mal_url": "https://myanimelist.net/anime/60549/Arcanadea",
+        "prev_ptw": 4679,
+        "curr_ptw": 4823,
+        "delta_abs": 144,
+        "delta_pct": 3.08,
+        "est_weekly_ptw": 86486,
+        "is_sequel": false,
+        "fal_premiere_week": "Week 1"
+      },
+      {
+        "mal_id": 63350,
+        "title": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu",
+        "mal_url": "https://myanimelist.net/anime/63350/Doukyo_Shiteiru_Kensei_no_Onna_Shishou_ga_Kawaisugite_Mainichi_Shiawase_desu",
+        "prev_ptw": 5145,
+        "curr_ptw": 5228,
+        "delta_abs": 83,
+        "delta_pct": 1.61,
+        "est_weekly_ptw": 49849,
+        "is_sequel": false,
+        "fal_premiere_week": "Week 1"
+      },
+      {
+        "mal_id": 61282,
+        "title": "Ore to Yuu-nii!",
+        "mal_url": "https://myanimelist.net/anime/61282/Ore_to_Yuu-nii",
+        "prev_ptw": 6089,
+        "curr_ptw": 6170,
         "delta_abs": 81,
-        "delta_pct": 26.3,
-        "est_weekly_ptw": 1671,
+        "delta_pct": 1.33,
+        "est_weekly_ptw": 48648,
+        "is_sequel": false,
+        "fal_premiere_week": "Week 1"
+      },
+      {
+        "mal_id": 65989,
+        "title": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou",
+        "mal_url": "https://myanimelist.net/anime/65989/Doukyo_Shiteiru_Kensei_no_Onna_Shishou_ga_Kawaisugite_Mainichi_Shiawase_desu_Mini_Anime_Gekijou",
+        "prev_ptw": 467,
+        "curr_ptw": 524,
+        "delta_abs": 57,
+        "delta_pct": 12.21,
+        "est_weekly_ptw": 34234,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       },
@@ -5925,107 +6022,107 @@
         "delta_pct": 0.0,
         "est_weekly_ptw": 0,
         "is_sequel": true,
-        "fal_premiere_week": "Week 1"
-      },
-      {
-        "mal_id": 65032,
-        "title": "Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
-        "mal_url": "https://myanimelist.net/anime/65032/Futsutsuka_na_Akujo_dewa_Gozaimasu_ga__Suuguu_Chouso_Torikae_Den_Part_2",
-        "prev_ptw": 36973,
-        "curr_ptw": 36973,
-        "delta_abs": 0,
-        "delta_pct": 0.0,
-        "est_weekly_ptw": 0,
-        "is_sequel": true,
-        "fal_premiere_week": "Week 1"
-      },
-      {
-        "mal_id": 62989,
-        "title": "Kakunaru Ue wa",
-        "mal_url": "https://myanimelist.net/anime/62989/Kakunaru_Ue_wa",
-        "prev_ptw": 35823,
-        "curr_ptw": 35823,
-        "delta_abs": 0,
-        "delta_pct": 0.0,
-        "est_weekly_ptw": 0,
-        "is_sequel": false,
-        "fal_premiere_week": "Week 1"
-      },
-      {
-        "mal_id": 63174,
-        "title": "Jirai nan desu ka? Chihara-san",
-        "mal_url": "https://myanimelist.net/anime/63174/Jirai_nan_desu_ka_Chihara-san",
-        "prev_ptw": 32043,
-        "curr_ptw": 32043,
-        "delta_abs": 0,
-        "delta_pct": 0.0,
-        "est_weekly_ptw": 0,
-        "is_sequel": false,
-        "fal_premiere_week": "Week 1"
-      },
-      {
-        "mal_id": 61015,
-        "title": "Himekishi-sama no Himo",
-        "mal_url": "https://myanimelist.net/anime/61015/Himekishi-sama_no_Himo",
-        "prev_ptw": 28969,
-        "curr_ptw": 28969,
-        "delta_abs": 0,
-        "delta_pct": 0.0,
-        "est_weekly_ptw": 0,
-        "is_sequel": false,
-        "fal_premiere_week": "Week 1"
-      },
-      {
-        "mal_id": 61304,
-        "title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2",
-        "mal_url": "https://myanimelist.net/anime/61304/Kuroiwa_Medaka_ni_Watashi_no_Kawaii_ga_Tsuujinai_Season_2",
-        "prev_ptw": 27515,
-        "curr_ptw": 27515,
-        "delta_abs": 0,
-        "delta_pct": 0.0,
-        "est_weekly_ptw": 0,
-        "is_sequel": true,
-        "fal_premiere_week": "Week 1"
-      },
-      {
-        "mal_id": 63419,
-        "title": "Mairimashita! Iruma-kun: If Episode of Mafia",
-        "mal_url": "https://myanimelist.net/anime/63419/Mairimashita_Iruma-kun__If_Episode_of_Mafia",
-        "prev_ptw": 25612,
-        "curr_ptw": 25612,
-        "delta_abs": 0,
-        "delta_pct": 0.0,
-        "est_weekly_ptw": 0,
-        "is_sequel": false,
-        "fal_premiere_week": "Week 1"
-      },
-      {
-        "mal_id": 63632,
-        "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
-        "mal_url": "https://myanimelist.net/anime/63632/Guimi_Zhi_Zhu__Wu_Mian_Ren_Pian",
-        "prev_ptw": 24779,
-        "curr_ptw": 24779,
-        "delta_abs": 0,
-        "delta_pct": 0.0,
-        "est_weekly_ptw": 0,
-        "is_sequel": true,
-        "fal_premiere_week": "Week 2"
-      },
-      {
-        "mal_id": 62100,
-        "title": "Hirayasumi",
-        "mal_url": "https://myanimelist.net/anime/62100/Hirayasumi",
-        "prev_ptw": 24311,
-        "curr_ptw": 24311,
-        "delta_abs": 0,
-        "delta_pct": 0.0,
-        "est_weekly_ptw": 0,
-        "is_sequel": false,
         "fal_premiere_week": "Week 1"
       }
     ],
     "ptw_top_pct": [
       {
+        "mal_id": 60549,
+        "title": "Arcanadea",
+        "mal_url": "https://myanimelist.net/anime/60549/Arcanadea",
+        "prev_ptw": 4679,
+        "curr_ptw": 4823,
+        "delta_abs": 144,
+        "delta_pct": 3.08,
+        "est_weekly_ptw": 86486,
+        "is_sequel": false,
+        "fal_premiere_week": "Week 1"
+      },
+      {
+        "mal_id": 62188,
+        "title": "Kaketa Tsuki no Mercedes",
+        "mal_url": "https://myanimelist.net/anime/62188/Kaketa_Tsuki_no_Mercedes",
+        "prev_ptw": 10833,
+        "curr_ptw": 11065,
+        "delta_abs": 232,
+        "delta_pct": 2.14,
+        "est_weekly_ptw": 139338,
+        "is_sequel": false,
+        "fal_premiere_week": "Week 1"
+      },
+      {
+        "mal_id": 61015,
+        "title": "Himekishi-sama no Himo",
+        "mal_url": "https://myanimelist.net/anime/61015/Himekishi-sama_no_Himo",
+        "prev_ptw": 28969,
+        "curr_ptw": 29497,
+        "delta_abs": 528,
+        "delta_pct": 1.82,
+        "est_weekly_ptw": 317115,
+        "is_sequel": false,
+        "fal_premiere_week": "Week 1"
+      },
+      {
+        "mal_id": 61756,
+        "title": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
+        "mal_url": "https://myanimelist.net/anime/61756/Gacha_wo_Mawashite_Nakama_wo_Fuyasu__Saikyou_no_Bishoujo_Gundan_wo_Tsukuriagero",
+        "prev_ptw": 8755,
+        "curr_ptw": 8913,
+        "delta_abs": 158,
+        "delta_pct": 1.8,
+        "est_weekly_ptw": 94894,
+        "is_sequel": false,
+        "fal_premiere_week": "Week 1"
+      },
+      {
+        "mal_id": 63350,
+        "title": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu",
+        "mal_url": "https://myanimelist.net/anime/63350/Doukyo_Shiteiru_Kensei_no_Onna_Shishou_ga_Kawaisugite_Mainichi_Shiawase_desu",
+        "prev_ptw": 5145,
+        "curr_ptw": 5228,
+        "delta_abs": 83,
+        "delta_pct": 1.61,
+        "est_weekly_ptw": 49849,
+        "is_sequel": false,
+        "fal_premiere_week": "Week 1"
+      },
+      {
+        "mal_id": 61282,
+        "title": "Ore to Yuu-nii!",
+        "mal_url": "https://myanimelist.net/anime/61282/Ore_to_Yuu-nii",
+        "prev_ptw": 6089,
+        "curr_ptw": 6170,
+        "delta_abs": 81,
+        "delta_pct": 1.33,
+        "est_weekly_ptw": 48648,
+        "is_sequel": false,
+        "fal_premiere_week": "Week 1"
+      },
+      {
+        "mal_id": 62311,
+        "title": "Kekkaishi no Ichirinka",
+        "mal_url": "https://myanimelist.net/anime/62311/Kekkaishi_no_Ichirinka",
+        "prev_ptw": 19207,
+        "curr_ptw": 19458,
+        "delta_abs": 251,
+        "delta_pct": 1.31,
+        "est_weekly_ptw": 150750,
+        "is_sequel": false,
+        "fal_premiere_week": "Week 1"
+      },
+      {
+        "mal_id": 61304,
+        "title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2",
+        "mal_url": "https://myanimelist.net/anime/61304/Kuroiwa_Medaka_ni_Watashi_no_Kawaii_ga_Tsuujinai_Season_2",
+        "prev_ptw": 27515,
+        "curr_ptw": 27689,
+        "delta_abs": 174,
+        "delta_pct": 0.63,
+        "est_weekly_ptw": 104504,
+        "is_sequel": true,
+        "fal_premiere_week": "Week 1"
+      },
+      {
         "mal_id": 63139,
         "title": "Sakamoto Days 2nd Season",
         "mal_url": "https://myanimelist.net/anime/63139/Sakamoto_Days_2nd_Season",
@@ -6108,165 +6205,9 @@
         "est_weekly_ptw": 0,
         "is_sequel": true,
         "fal_premiere_week": "Week 1"
-      },
-      {
-        "mal_id": 62989,
-        "title": "Kakunaru Ue wa",
-        "mal_url": "https://myanimelist.net/anime/62989/Kakunaru_Ue_wa",
-        "prev_ptw": 35823,
-        "curr_ptw": 35823,
-        "delta_abs": 0,
-        "delta_pct": 0.0,
-        "est_weekly_ptw": 0,
-        "is_sequel": false,
-        "fal_premiere_week": "Week 1"
-      },
-      {
-        "mal_id": 63174,
-        "title": "Jirai nan desu ka? Chihara-san",
-        "mal_url": "https://myanimelist.net/anime/63174/Jirai_nan_desu_ka_Chihara-san",
-        "prev_ptw": 32043,
-        "curr_ptw": 32043,
-        "delta_abs": 0,
-        "delta_pct": 0.0,
-        "est_weekly_ptw": 0,
-        "is_sequel": false,
-        "fal_premiere_week": "Week 1"
-      },
-      {
-        "mal_id": 61015,
-        "title": "Himekishi-sama no Himo",
-        "mal_url": "https://myanimelist.net/anime/61015/Himekishi-sama_no_Himo",
-        "prev_ptw": 28969,
-        "curr_ptw": 28969,
-        "delta_abs": 0,
-        "delta_pct": 0.0,
-        "est_weekly_ptw": 0,
-        "is_sequel": false,
-        "fal_premiere_week": "Week 1"
-      },
-      {
-        "mal_id": 61304,
-        "title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2",
-        "mal_url": "https://myanimelist.net/anime/61304/Kuroiwa_Medaka_ni_Watashi_no_Kawaii_ga_Tsuujinai_Season_2",
-        "prev_ptw": 27515,
-        "curr_ptw": 27515,
-        "delta_abs": 0,
-        "delta_pct": 0.0,
-        "est_weekly_ptw": 0,
-        "is_sequel": true,
-        "fal_premiere_week": "Week 1"
-      },
-      {
-        "mal_id": 63419,
-        "title": "Mairimashita! Iruma-kun: If Episode of Mafia",
-        "mal_url": "https://myanimelist.net/anime/63419/Mairimashita_Iruma-kun__If_Episode_of_Mafia",
-        "prev_ptw": 25612,
-        "curr_ptw": 25612,
-        "delta_abs": 0,
-        "delta_pct": 0.0,
-        "est_weekly_ptw": 0,
-        "is_sequel": false,
-        "fal_premiere_week": "Week 1"
-      },
-      {
-        "mal_id": 63632,
-        "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
-        "mal_url": "https://myanimelist.net/anime/63632/Guimi_Zhi_Zhu__Wu_Mian_Ren_Pian",
-        "prev_ptw": 24779,
-        "curr_ptw": 24779,
-        "delta_abs": 0,
-        "delta_pct": 0.0,
-        "est_weekly_ptw": 0,
-        "is_sequel": true,
-        "fal_premiere_week": "Week 2"
-      },
-      {
-        "mal_id": 62100,
-        "title": "Hirayasumi",
-        "mal_url": "https://myanimelist.net/anime/62100/Hirayasumi",
-        "prev_ptw": 24311,
-        "curr_ptw": 24311,
-        "delta_abs": 0,
-        "delta_pct": 0.0,
-        "est_weekly_ptw": 0,
-        "is_sequel": false,
-        "fal_premiere_week": "Week 1"
-      },
-      {
-        "mal_id": 60253,
-        "title": "Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
-        "mal_url": "https://myanimelist.net/anime/60253/Isekai_Munchkin__HP1_no_Mama_de_Saikyou_Saisoku_Dungeon_Kouryaku",
-        "prev_ptw": 23601,
-        "curr_ptw": 23601,
-        "delta_abs": 0,
-        "delta_pct": 0.0,
-        "est_weekly_ptw": 0,
-        "is_sequel": false,
-        "fal_premiere_week": "Week 1"
       }
     ],
     "favorites_top_abs": [
-      {
-        "mal_id": 63139,
-        "title": "Sakamoto Days 2nd Season",
-        "mal_url": "https://myanimelist.net/anime/63139/Sakamoto_Days_2nd_Season",
-        "prev_favorites": 122,
-        "curr_favorites": 123,
-        "delta_abs": 1,
-        "delta_pct": 0.82,
-        "curr_ptw": 78378,
-        "is_sequel": true,
-        "fal_premiere_week": "Week 3+"
-      },
-      {
-        "mal_id": 63885,
-        "title": "The Fable 2nd Season",
-        "mal_url": "https://myanimelist.net/anime/63885/The_Fable_2nd_Season",
-        "prev_favorites": 49,
-        "curr_favorites": 50,
-        "delta_abs": 1,
-        "delta_pct": 2.04,
-        "curr_ptw": 16961,
-        "is_sequel": true,
-        "fal_premiere_week": "Week 1"
-      },
-      {
-        "mal_id": 62100,
-        "title": "Hirayasumi",
-        "mal_url": "https://myanimelist.net/anime/62100/Hirayasumi",
-        "prev_favorites": 43,
-        "curr_favorites": 44,
-        "delta_abs": 1,
-        "delta_pct": 2.33,
-        "curr_ptw": 24311,
-        "is_sequel": false,
-        "fal_premiere_week": "Week 1"
-      },
-      {
-        "mal_id": 63476,
-        "title": "Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni Shuuchaku sareteimasu",
-        "mal_url": "https://myanimelist.net/anime/63476/Odebu_Akujo_ni_Tensei_shitara_Nazeka_Last_Boss_Oujisama_ni_Shuuchaku_sareteimasu",
-        "prev_favorites": 37,
-        "curr_favorites": 38,
-        "delta_abs": 1,
-        "delta_pct": 2.7,
-        "curr_ptw": 12822,
-        "is_sequel": false,
-        "fal_premiere_week": "Week 1"
-      },
-      {
-        "mal_id": 62978,
-        "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
-        "mal_url": "https://myanimelist.net/anime/62978/Majutsu_wo_Kiwamete_Tabi_ni_Deta_Tensei_Elf_Moteamashita_Jumyou_de_Ikeru_Densetsu_to_Naru",
-        "prev_favorites": 23,
-        "curr_favorites": 24,
-        "delta_abs": 1,
-        "delta_pct": 4.35,
-        "curr_ptw": 13592,
-        "is_sequel": false,
-        "fal_premiere_week": "Week 1"
-      },
       {
         "mal_id": 61035,
         "title": "Kininatteru Hito ga Otoko ja Nakatta",
@@ -6292,6 +6233,18 @@
         "fal_premiere_week": "Week 2"
       },
       {
+        "mal_id": 63139,
+        "title": "Sakamoto Days 2nd Season",
+        "mal_url": "https://myanimelist.net/anime/63139/Sakamoto_Days_2nd_Season",
+        "prev_favorites": 123,
+        "curr_favorites": 123,
+        "delta_abs": 0,
+        "delta_pct": 0.0,
+        "curr_ptw": 78378,
+        "is_sequel": true,
+        "fal_premiere_week": "Week 3+"
+      },
+      {
         "mal_id": 62989,
         "title": "Kakunaru Ue wa",
         "mal_url": "https://myanimelist.net/anime/62989/Kakunaru_Ue_wa",
@@ -6311,7 +6264,7 @@
         "curr_favorites": 95,
         "delta_abs": 0,
         "delta_pct": 0.0,
-        "curr_ptw": 27515,
+        "curr_ptw": 27689,
         "is_sequel": true,
         "fal_premiere_week": "Week 1"
       },
@@ -6386,42 +6339,40 @@
         "curr_ptw": 25612,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
-      }
-    ],
-    "favorites_top_pct": [
+      },
       {
-        "mal_id": 62978,
-        "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
-        "mal_url": "https://myanimelist.net/anime/62978/Majutsu_wo_Kiwamete_Tabi_ni_Deta_Tensei_Elf_Moteamashita_Jumyou_de_Ikeru_Densetsu_to_Naru",
-        "prev_favorites": 23,
-        "curr_favorites": 24,
-        "delta_abs": 1,
-        "delta_pct": 4.35,
-        "curr_ptw": 13592,
+        "mal_id": 61015,
+        "title": "Himekishi-sama no Himo",
+        "mal_url": "https://myanimelist.net/anime/61015/Himekishi-sama_no_Himo",
+        "prev_favorites": 60,
+        "curr_favorites": 60,
+        "delta_abs": 0,
+        "delta_pct": 0.0,
+        "curr_ptw": 29497,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       },
       {
-        "mal_id": 63476,
-        "title": "Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni Shuuchaku sareteimasu",
-        "mal_url": "https://myanimelist.net/anime/63476/Odebu_Akujo_ni_Tensei_shitara_Nazeka_Last_Boss_Oujisama_ni_Shuuchaku_sareteimasu",
-        "prev_favorites": 37,
-        "curr_favorites": 38,
-        "delta_abs": 1,
-        "delta_pct": 2.7,
-        "curr_ptw": 12822,
+        "mal_id": 60253,
+        "title": "Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
+        "mal_url": "https://myanimelist.net/anime/60253/Isekai_Munchkin__HP1_no_Mama_de_Saikyou_Saisoku_Dungeon_Kouryaku",
+        "prev_favorites": 59,
+        "curr_favorites": 59,
+        "delta_abs": 0,
+        "delta_pct": 0.0,
+        "curr_ptw": 23601,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       },
       {
-        "mal_id": 62100,
-        "title": "Hirayasumi",
-        "mal_url": "https://myanimelist.net/anime/62100/Hirayasumi",
-        "prev_favorites": 43,
-        "curr_favorites": 44,
-        "delta_abs": 1,
-        "delta_pct": 2.33,
-        "curr_ptw": 24311,
+        "mal_id": 62311,
+        "title": "Kekkaishi no Ichirinka",
+        "mal_url": "https://myanimelist.net/anime/62311/Kekkaishi_no_Ichirinka",
+        "prev_favorites": 59,
+        "curr_favorites": 59,
+        "delta_abs": 0,
+        "delta_pct": 0.0,
+        "curr_ptw": 19458,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       },
@@ -6429,22 +6380,24 @@
         "mal_id": 63885,
         "title": "The Fable 2nd Season",
         "mal_url": "https://myanimelist.net/anime/63885/The_Fable_2nd_Season",
-        "prev_favorites": 49,
+        "prev_favorites": 50,
         "curr_favorites": 50,
-        "delta_abs": 1,
-        "delta_pct": 2.04,
+        "delta_abs": 0,
+        "delta_pct": 0.0,
         "curr_ptw": 16961,
         "is_sequel": true,
         "fal_premiere_week": "Week 1"
-      },
+      }
+    ],
+    "favorites_top_pct": [
       {
         "mal_id": 63139,
         "title": "Sakamoto Days 2nd Season",
         "mal_url": "https://myanimelist.net/anime/63139/Sakamoto_Days_2nd_Season",
-        "prev_favorites": 122,
+        "prev_favorites": 123,
         "curr_favorites": 123,
-        "delta_abs": 1,
-        "delta_pct": 0.82,
+        "delta_abs": 0,
+        "delta_pct": 0.0,
         "curr_ptw": 78378,
         "is_sequel": true,
         "fal_premiere_week": "Week 3+"
@@ -6553,7 +6506,7 @@
         "curr_favorites": 60,
         "delta_abs": 0,
         "delta_pct": 0.0,
-        "curr_ptw": 28969,
+        "curr_ptw": 29497,
         "is_sequel": false,
         "fal_premiere_week": "Week 1"
       },
@@ -6565,8 +6518,56 @@
         "curr_favorites": 95,
         "delta_abs": 0,
         "delta_pct": 0.0,
-        "curr_ptw": 27515,
+        "curr_ptw": 27689,
         "is_sequel": true,
+        "fal_premiere_week": "Week 1"
+      },
+      {
+        "mal_id": 63419,
+        "title": "Mairimashita! Iruma-kun: If Episode of Mafia",
+        "mal_url": "https://myanimelist.net/anime/63419/Mairimashita_Iruma-kun__If_Episode_of_Mafia",
+        "prev_favorites": 65,
+        "curr_favorites": 65,
+        "delta_abs": 0,
+        "delta_pct": 0.0,
+        "curr_ptw": 25612,
+        "is_sequel": false,
+        "fal_premiere_week": "Week 1"
+      },
+      {
+        "mal_id": 63632,
+        "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+        "mal_url": "https://myanimelist.net/anime/63632/Guimi_Zhi_Zhu__Wu_Mian_Ren_Pian",
+        "prev_favorites": 75,
+        "curr_favorites": 75,
+        "delta_abs": 0,
+        "delta_pct": 0.0,
+        "curr_ptw": 24779,
+        "is_sequel": true,
+        "fal_premiere_week": "Week 2"
+      },
+      {
+        "mal_id": 62100,
+        "title": "Hirayasumi",
+        "mal_url": "https://myanimelist.net/anime/62100/Hirayasumi",
+        "prev_favorites": 44,
+        "curr_favorites": 44,
+        "delta_abs": 0,
+        "delta_pct": 0.0,
+        "curr_ptw": 24311,
+        "is_sequel": false,
+        "fal_premiere_week": "Week 1"
+      },
+      {
+        "mal_id": 60253,
+        "title": "Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
+        "mal_url": "https://myanimelist.net/anime/60253/Isekai_Munchkin__HP1_no_Mama_de_Saikyou_Saisoku_Dungeon_Kouryaku",
+        "prev_favorites": 59,
+        "curr_favorites": 59,
+        "delta_abs": 0,
+        "delta_pct": 0.0,
+        "curr_ptw": 23601,
+        "is_sequel": false,
         "fal_premiere_week": "Week 1"
       }
     ]
@@ -6649,8 +6650,8 @@
         "mal_id": 61015,
         "title": "Himekishi-sama no Himo",
         "aired_from": "2027-01-03",
-        "plan_to_watch": 28969,
-        "watching": 64,
+        "plan_to_watch": 29497,
+        "watching": 84,
         "favorites": 60,
         "episodes": 13,
         "is_sequel": false,
@@ -6661,8 +6662,8 @@
         "mal_id": 61304,
         "title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2",
         "aired_from": "2027-01-06",
-        "plan_to_watch": 27515,
-        "watching": 291,
+        "plan_to_watch": 27689,
+        "watching": 323,
         "favorites": 95,
         "episodes": null,
         "is_sequel": true,
@@ -6709,8 +6710,8 @@
         "mal_id": 62311,
         "title": "Kekkaishi no Ichirinka",
         "aired_from": "2027-01-06",
-        "plan_to_watch": 19207,
-        "watching": 98,
+        "plan_to_watch": 19458,
+        "watching": 116,
         "favorites": 59,
         "episodes": null,
         "is_sequel": false,
@@ -6835,7 +6836,7 @@
         "episodes": null,
         "is_sequel": false,
         "studios": "Studio Palette",
-        "premiere_changed": true
+        "premiere_changed": false
       },
       {
         "mal_id": 63763,
@@ -6865,8 +6866,8 @@
         "mal_id": 62188,
         "title": "Kaketa Tsuki no Mercedes",
         "aired_from": "2027-01-10",
-        "plan_to_watch": 10833,
-        "watching": 35,
+        "plan_to_watch": 11065,
+        "watching": 49,
         "favorites": 14,
         "episodes": null,
         "is_sequel": false,
@@ -6907,7 +6908,7 @@
         "episodes": null,
         "is_sequel": false,
         "studios": "Project No.9",
-        "premiere_changed": true
+        "premiere_changed": false
       },
       {
         "mal_id": 65025,
@@ -6919,7 +6920,7 @@
         "episodes": null,
         "is_sequel": true,
         "studios": "OLM",
-        "premiere_changed": true
+        "premiere_changed": false
       },
       {
         "mal_id": 61324,
@@ -6937,8 +6938,8 @@
         "mal_id": 61756,
         "title": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
         "aired_from": "2027-01-07",
-        "plan_to_watch": 8755,
-        "watching": 29,
+        "plan_to_watch": 8913,
+        "watching": 32,
         "favorites": 17,
         "episodes": null,
         "is_sequel": false,
@@ -6979,7 +6980,7 @@
         "episodes": null,
         "is_sequel": false,
         "studios": "Studio Palette",
-        "premiere_changed": true
+        "premiere_changed": false
       },
       {
         "mal_id": 63998,
@@ -7045,8 +7046,8 @@
         "mal_id": 61282,
         "title": "Ore to Yuu-nii!",
         "aired_from": "2027-01-10",
-        "plan_to_watch": 6089,
-        "watching": 5,
+        "plan_to_watch": 6170,
+        "watching": 6,
         "favorites": 32,
         "episodes": null,
         "is_sequel": false,
@@ -7087,14 +7088,14 @@
         "episodes": null,
         "is_sequel": false,
         "studios": "Studio Elle",
-        "premiere_changed": true
+        "premiere_changed": false
       },
       {
         "mal_id": 63350,
         "title": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu",
         "aired_from": "2027-01-04",
-        "plan_to_watch": 5145,
-        "watching": 19,
+        "plan_to_watch": 5228,
+        "watching": 10,
         "favorites": 16,
         "episodes": null,
         "is_sequel": false,
@@ -7111,14 +7112,14 @@
         "episodes": null,
         "is_sequel": false,
         "studios": "BENTEN Film",
-        "premiere_changed": true
+        "premiere_changed": false
       },
       {
         "mal_id": 60549,
         "title": "Arcanadea",
         "aired_from": "2027-01-10",
-        "plan_to_watch": 4679,
-        "watching": 12,
+        "plan_to_watch": 4823,
+        "watching": 13,
         "favorites": 4,
         "episodes": null,
         "is_sequel": false,
@@ -7249,7 +7250,7 @@
         "mal_id": 65989,
         "title": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou",
         "aired_from": "2027-01-04",
-        "plan_to_watch": 467,
+        "plan_to_watch": 524,
         "watching": 1,
         "favorites": 0,
         "episodes": null,
@@ -7500,7 +7501,7 @@
       "title": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2",
       "title_english": "Medaka Kuroiwa is Impervious to My Charms Season 2",
       "mal_url": "https://myanimelist.net/anime/61304/Kuroiwa_Medaka_ni_Watashi_no_Kawaii_ga_Tsuujinai_Season_2",
-      "plan_to_watch": 27515,
+      "plan_to_watch": 27689,
       "members": 28068,
       "favorites": 95,
       "aired_from": "2027-01-06",
@@ -7542,7 +7543,7 @@
       "title": "Kekkaishi no Ichirinka",
       "title_english": "Bride of the Barrier Master",
       "mal_url": "https://myanimelist.net/anime/62311/Kekkaishi_no_Ichirinka",
-      "plan_to_watch": 19207,
+      "plan_to_watch": 19458,
       "members": 19526,
       "favorites": 59,
       "aired_from": "2027-01-06",
@@ -7696,7 +7697,7 @@
       "title": "Kaketa Tsuki no Mercedes",
       "title_english": "Mercedes and the Waning Moon",
       "mal_url": "https://myanimelist.net/anime/62188/Kaketa_Tsuki_no_Mercedes",
-      "plan_to_watch": 10833,
+      "plan_to_watch": 11065,
       "members": 11048,
       "favorites": 14,
       "aired_from": "2027-01-10",
@@ -7752,7 +7753,7 @@
       "title": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
       "title_english": "Gacha Girls Corps",
       "mal_url": "https://myanimelist.net/anime/61756/Gacha_wo_Mawashite_Nakama_wo_Fuyasu__Saikyou_no_Bishoujo_Gundan_wo_Tsukuriagero",
-      "plan_to_watch": 8755,
+      "plan_to_watch": 8913,
       "members": 8909,
       "favorites": 17,
       "aired_from": "2027-01-07",
@@ -7820,94 +7821,10 @@
   ],
   "changes_since_previous": {
     "has_previous": true,
-    "new_entries": [
-      {
-        "mal_id": 66022,
-        "title": "Zhao Lin de Tanxian Riji III",
-        "type": "TV",
-        "fal_eligible": false,
-        "eligibility_note": "Borderline (Short TV): Runtime 13 min per ep (<15 min) — verify FAL eligibility",
-        "plan_to_watch": 4,
-        "members": 12,
-        "aired_from": "2026-12-25",
-        "fal_premiere_week": "Week 1",
-        "episodes": 52
-      }
-    ],
+    "new_entries": [],
     "removed_entries": [],
     "episode_changes": [],
-    "premiere_changes": [
-      {
-        "mal_id": 62978,
-        "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
-        "fal_eligible": true,
-        "old_aired_from": "2027-01-07",
-        "new_aired_from": "2026-12-31",
-        "old_fal_week": "Week 1",
-        "new_fal_week": "Week 1",
-        "plan_to_watch": 13592
-      },
-      {
-        "mal_id": 64467,
-        "title": "Sudachi no Maoujou",
-        "fal_eligible": true,
-        "old_aired_from": "2027-01-04",
-        "new_aired_from": "2026-12-31",
-        "old_fal_week": "Week 1",
-        "new_fal_week": "Week 1",
-        "plan_to_watch": 10144
-      },
-      {
-        "mal_id": 65025,
-        "title": "Neko to Ryuu 2nd Season",
-        "fal_eligible": true,
-        "old_aired_from": "2027-01-09",
-        "new_aired_from": "2027-01-02",
-        "old_fal_week": "Week 1",
-        "new_fal_week": "Week 1",
-        "plan_to_watch": 9272
-      },
-      {
-        "mal_id": 63256,
-        "title": "Boukensha License wo Hakudatsu sareta Ossan dakedo, Manamusume ga Dekita node Nonbiri Jinsei wo Ouka suru",
-        "fal_eligible": true,
-        "old_aired_from": "2027-01-08",
-        "new_aired_from": "2027-01-05",
-        "old_fal_week": "Week 1",
-        "new_fal_week": "Week 1",
-        "plan_to_watch": 8223
-      },
-      {
-        "mal_id": 63424,
-        "title": "Yuukyuu no Gusha Asley no, Kenja no Susume",
-        "fal_eligible": true,
-        "old_aired_from": "2027-01-09",
-        "new_aired_from": "2027-01-03",
-        "old_fal_week": "Week 1",
-        "new_fal_week": "Week 1",
-        "plan_to_watch": 5518
-      },
-      {
-        "mal_id": 64782,
-        "title": "Akazukin, Tabi no Tochuu de Shitai to Deau.",
-        "fal_eligible": true,
-        "old_aired_from": "2027-01-11",
-        "new_aired_from": "2027-01-03",
-        "old_fal_week": "Week 2",
-        "new_fal_week": "Week 1",
-        "plan_to_watch": 4943
-      },
-      {
-        "mal_id": 66010,
-        "title": "Psyren: Kagetora Dakkan-hen",
-        "fal_eligible": false,
-        "old_aired_from": "2026-03-28",
-        "new_aired_from": "2027-03-28",
-        "old_fal_week": "Week 1",
-        "new_fal_week": "Week 3+",
-        "plan_to_watch": null
-      }
-    ],
+    "premiere_changes": [],
     "eligibility_changes": []
   }
 }
