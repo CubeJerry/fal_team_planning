@@ -498,5 +498,15 @@
     "checked_at": "2026-12-30T07:53:25Z",
     "has_prequel": false,
     "prequels": []
+  },
+  "66022": {
+    "checked_at": "2026-12-31T07:39:59Z",
+    "has_prequel": true,
+    "prequels": [
+      {
+        "mal_id": 61953,
+        "name": "Zhao Lin de Tanxian Riji II"
+      }
+    ]
   }
 }
