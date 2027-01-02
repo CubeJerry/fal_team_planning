@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-01T20:52:55Z",
+  "updated_utc": "2027-01-02T07:44:31Z",
   "tracking_enabled": true,
   "enabled_seasons": [
     "winter_2027"
@@ -593,11 +593,11 @@
       "participants": null,
       "ace_threshold": 55000,
       "enabled_in_config": true,
-      "total_snapshots": 41,
-      "unique_utc_dates_count": 19,
+      "total_snapshots": 42,
+      "unique_utc_dates_count": 20,
       "earliest_timestamp_utc": "2026-12-13T10:43:47Z",
-      "latest_timestamp_utc": "2027-01-01T20:51:25Z",
-      "history_span_days": 19.42,
+      "latest_timestamp_utc": "2027-01-02T07:43:00Z",
+      "history_span_days": 19.87,
       "eligible_count": 68,
       "files": {
         "shows_csv": "data/winter_2027/shows.csv",
